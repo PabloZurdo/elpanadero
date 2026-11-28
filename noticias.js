@@ -306,7 +306,6 @@ window.EP = {
    "caption": "Antonio León Donoso, hermano mayor de la Hermandad del Soberano Poder, durante la entrevista en el programa Alcalá Cofrade.",
    "foto": "soberano-poder-antonio-leon-tv.jpg",
    "fotocredito": "MiGuadaíraTV",
-   "destacado": true,
    "claves": [
     "Antonio León Donoso es hermano mayor de la Hermandad del Soberano Poder desde la toma de posesión del 15 de noviembre de 2026.",
     "Su primera prioridad es el Vía Crucis del Consejo de Hermandades de la próxima Cuaresma, que irá acompañado de un proyecto de caridad que la hermandad presentará en enero.",
@@ -341,7 +340,8 @@ window.EP = {
      "parroquia de San Mateo"
     ]
    ],
-   "hora": "06:57"
+   "hora": "06:57",
+   "destacado": true
   },
   {
    "id": "junta-gobierno-tranvia-linea-alta-tension-procesadora-carnaval",

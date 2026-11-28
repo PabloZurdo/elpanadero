@@ -1,7 +1,7 @@
 window.VMDATA = {
- "revisado": "2026-11-23",
+ "revisado": "2026-11-28",
  "fuente": "https://vivamovil.es/",
- "nota": "Datos de los anuncios de Vivamóvil en El Panadero. Los revisa cada lunes la tarea «Ofertas Vivamóvil». Los precios van con coma decimal, sin el símbolo €, IVA incluido.",
+ "nota": "Datos de los anuncios de Vivamóvil en El Panadero. Los revisa cada lunes la tarea «Ofertas Vivamóvil». Los precios van con coma decimal, sin el símbolo €, IVA incluido. promos.temporales: ofertas que llegan por correo y no están en la web; salen en el robapáginas de Plan Amigo de las noticias entre «desde» y «hasta» y caducan solas.",
  "telefono": "900 833 051",
  "oficina_alcala": "calle Silos, 85 · 954 329 329",
  "condiciones": "IVA incluido. Alta y cuota de línea gratis con 12 meses de permanencia.",
@@ -45,6 +45,22 @@ window.VMDATA = {
    "Coriavisión",
    "La AlgabaTV"
   ],
-  "miguadairatv_url": "https://vivamovil.es/miguadairatv/"
+  "miguadairatv_url": "https://vivamovil.es/miguadairatv/",
+  "temporales": [
+   {
+    "id": "black-friday-tv-0-2026",
+    "antetitulo": "Black Friday · Solo clientes",
+    "grande": "TV a 0 €",
+    "titular": "para los clientes de Vivamóvil",
+    "linea": "¿Aún sin nuestra TV? 3 meses gratis",
+    "letra_pequena": "Promoción Black Friday. Condiciones en el 900 833 051",
+    "cta": "Solicítala",
+    "tema": "negro",
+    "desde": "2026-11-27",
+    "hasta": "2026-11-30",
+    "hasta_estimado": true,
+    "fuente": "Correo de Vivamóvil del 27/11/2026 «Black Friday en Vivamóvil: TV A 0 €»"
+   }
+  ]
  }
 };
