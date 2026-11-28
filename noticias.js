@@ -134,6 +134,13 @@ window.EP = {
    "hasta": "2026-12-04"
   },
   {
+   "cuando": "Vie 4 dic, 16.30",
+   "que": "Alumbrado de Navidad: talleres, pasacalles, encendido a las 19.00 y concierto de R que R",
+   "donde": "Plaza de La Almazara",
+   "noticia": "alumbrado-navidad-4-diciembre-plaza-almazara-r-que-r",
+   "hasta": "2026-12-04"
+  },
+  {
    "cuando": "Sáb 5 dic, 11.00",
    "que": "Ruta de Blas Infante (reserva en el portal municipal)",
    "donde": "Alcalá de Guadaíra",
@@ -245,6 +252,187 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "alumbrado-navidad-4-diciembre-plaza-almazara-r-que-r",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-11-28",
+   "hora": "23:00",
+   "src": "Ana Isabel Jiménez (Facebook)",
+   "fuente_url": "https://www.facebook.com/1595493005932940/posts/1608759931272914",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá encenderá las luces de Navidad el viernes 4 de diciembre en la Plaza de La Almazara",
+   "sub": "La tarde empezará a las 16.30 con talleres infantiles y seguirá con un pasacalles de la Banda del Cristo de la Bondad, el encendido a las 19.00 y un concierto del Grupo R que R",
+   "caption": "Cartel del alumbrado de Navidad de Alcalá de Guadaíra, que se celebra el 4 de diciembre en la Plaza de La Almazara.",
+   "foto": "alumbrado-navidad-almazara-cartel-of.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "encuadre": "contain",
+   "claves": [
+    "El alumbrado de Navidad de Alcalá de Guadaíra será el viernes 4 de diciembre de 2026 en la Plaza de La Almazara.",
+    "Las luces se encenderán a las 19.00, después de un pasacalles musical de la Banda del Cristo de la Bondad a las 18.00.",
+    "Habrá talleres infantiles desde las 16.30, actuación de Hits Kids a las 17.30 y concierto del Grupo R que R a las 19.30.",
+    "La programación incluye sorteos de bicicleta y de patinete."
+   ],
+   "body": [
+    "Alcalá de Guadaíra encenderá el alumbrado de Navidad el viernes 4 de diciembre en la Plaza de La Almazara, con una tarde de actividades que empezará a las 16.30 y terminará con un concierto del Grupo R que R. Así lo ha anunciado la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook, junto al cartel del acto.",
+    "El encendido de las luces está previsto a las 19.00. Media hora antes, a las 18.00, saldrá un pasacalles musical a cargo de la Banda del Cristo de la Bondad, la agrupación musical que <a href='#concierto-bondad-candlelight-san-agustin-medio-millar'>llenó la parroquia de San Agustín con su concierto a la luz de las velas</a> el pasado 21 de noviembre.",
+    "## Programa por horas",
+    "La tarde arrancará a las 16.30 con talleres infantiles de globoflexia y pintacaras. A las 17.30 actuará el grupo Hits Kids. Después del pasacalles y del encendido, el Grupo R que R ofrecerá un concierto a partir de las 19.30.",
+    "Según el cartel, durante la tarde se sortearán una bicicleta y un patinete. La alcaldesa habla en su publicación de «sorteos de bicicletas y patinetes». Ninguno de los dos textos explica cómo se participa en el sorteo ni a qué hora se hará.",
+    "El cartel lleva el escudo del Ayuntamiento de Alcalá de Guadaíra, que organiza el acto. El Ayuntamiento no ha publicado todavía en su web una nota sobre el alumbrado ni el resto de su programa de Navidad.",
+    "El encendido llega mientras la ciudad prepara otras citas navideñas. Las cabalgatas de Reyes de los barrios ya preparan la próxima edición, con <a href='#cabalgata-campo-beatas-coronacion-zambra-reyesilos-papeletas-beduinos'>coronaciones y reparto de papeletas de sitio</a>, y el Ayuntamiento tiene abierta la inscripción del <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>campus deportivo de Navidad</a> para niños de 4 a 14 años.",
+    "<span class='howto'><b>Alumbrado de Navidad.</b> Viernes 4 de diciembre de 2026, Plaza de La Almazara. 16.30: talleres infantiles (globoflexia y pintacaras). 17.30: Hits Kids. 18.00: pasacalles de la Banda del Cristo de la Bondad. 19.00: encendido de las luces. 19.30: concierto del Grupo R que R. Sorteos de bicicleta y patinete. Organiza: Ayuntamiento de Alcalá de Guadaíra.</span>"
+   ],
+   "seo": [
+    "alumbrado-navidad-alcala-guadaira-plaza-almazara",
+    "Alumbrado de Navidad en Alcalá: 4 de diciembre, La Almazara",
+    "Alcalá de Guadaíra enciende las luces de Navidad el 4 de diciembre a las 19.00 en la Plaza de La Almazara, con talleres, pasacalles y concierto de R que R.",
+    [
+     "alumbrado de Navidad",
+     "Plaza de La Almazara",
+     "Banda del Cristo de la Bondad",
+     "Grupo R que R",
+     "Navidad en Alcalá",
+     "Ana Isabel Jiménez"
+    ]
+   ]
+  },
+  {
+   "id": "mascara-oro-carnaval-2027-carlos-javier-garcia-pichon",
+   "sec": "cultura",
+   "kicker": "Carnaval",
+   "iso": "2026-11-28",
+   "hora": "23:00",
+   "src": "Asociación Alcalareña de Carnaval (Facebook)",
+   "fuente_url": "https://www.facebook.com/1611768100989737/posts/1625626069603940",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Carlos Javier García «Pichón», Máscara de Oro del Carnaval de Alcalá 2027 tras 40 años de coplas",
+   "sub": "La Asociación Alcalareña de Carnaval reconoce a un autor que empezó en 1987 con su padre en «Los comecocos» y que ya recibió la primera Pluma de Oro en 2025",
+   "caption": "Imagen publicada por la Asociación Alcalareña de Carnaval con el anuncio de la Máscara de Oro 2027.",
+   "foto": "mascara-oro-2027-pichon-of.jpg",
+   "fotocredito": "Facebook de la Asociación Alcalareña de Carnaval",
+   "claves": [
+    "Carlos Javier García, «Pichón», es la Máscara de Oro del Carnaval de Alcalá de Guadaíra 2027.",
+    "Lo ha anunciado la Asociación Alcalareña de Carnaval, que celebrará con él sus 40 años en la fiesta.",
+    "Empezó en 1987 con su padre en «Los comecocos» y firma agrupaciones propias desde 1992.",
+    "En 2025 recibió la primera Pluma de Oro del Carnaval de Alcalá."
+   ],
+   "body": [
+    "El autor carnavalesco Carlos Javier García, conocido como «Pichón», será la Máscara de Oro del Carnaval de Alcalá de Guadaíra 2027. Lo ha anunciado este sábado 28 de noviembre la Asociación Alcalareña de Carnaval en su perfil de Facebook, que vincula el reconocimiento a los 40 años que cumple en la fiesta.",
+    "La asociación lo presenta como uno de los autores que más ha escrito sobre Alcalá. Según su publicación, García lleva toda la vida dedicado a la música y llevó esa formación al carnaval.",
+    "## De «Los comecocos» a «El Obrador»",
+    "Su recorrido empezó en 1987, junto a su padre, en la agrupación «Los comecocos». Hacia 1992 comenzó a firmar sus propias agrupaciones. Entre sus agrupaciones, la asociación cita «Los que nunca ganan», «Los paísas», «Los hippies», «La alegría de vivir», «Los flamencos de Doñana», «Los pelotas» y «Los Pataítas». Y entre sus comparsas, «Noche de América», «Noches de brujas», «La Hermandad» y «El Obrador».",
+    "No es su primer reconocimiento en la fiesta. En 2025 recibió la Pluma de Oro del Carnaval de Alcalá de Guadaíra, un premio que se entregaba entonces por primera vez.",
+    "La alcaldesa, Ana Isabel Jiménez, también ha felicitado a García en sus redes sociales. En su mensaje destaca los 40 años de dedicación del autor a una fiesta que, según escribe, forma parte de la cultura popular de la ciudad.",
+    "La Junta de Gobierno Local aprobó en su sesión del 20 de noviembre una <a href='#junta-gobierno-tranvia-linea-alta-tension-procesadora-carnaval'>subvención a la Asociación Alcalareña de Carnaval para sus talleres</a>. La asociación no ha concretado todavía la fecha ni el lugar del acto en el que se entregará la Máscara de Oro 2027.",
+    "<span class='howto'><b>Máscara de Oro 2027.</b> Distinción de la Asociación Alcalareña de Carnaval a Carlos Javier García, «Pichón», por sus 40 años en el Carnaval de Alcalá de Guadaíra. Fecha de entrega: pendiente de anunciar.</span>"
+   ],
+   "seo": [
+    "mascara-oro-carnaval-alcala-2027-pichon",
+    "Máscara de Oro del Carnaval de Alcalá 2027 para «Pichón»",
+    "Carlos Javier García «Pichón», autor de agrupaciones y comparsas desde 1987, recibe la Máscara de Oro del Carnaval de Alcalá de Guadaíra 2027 por 40 años.",
+    [
+     "Carnaval de Alcalá",
+     "Máscara de Oro",
+     "Carlos Javier García Pichón",
+     "Asociación Alcalareña de Carnaval",
+     "Pluma de Oro",
+     "comparsas"
+    ]
+   ]
+  },
+  {
+   "id": "magia-ecuestre-subcampeones-copa-andalucia-doma-clasica-paraolimpica",
+   "sec": "deportes",
+   "kicker": "Hípica",
+   "iso": "2026-11-28",
+   "hora": "23:00",
+   "src": "Ana Isabel Jiménez (Facebook)",
+   "fuente_url": "https://www.facebook.com/1595493005932940/posts/1608970994585141",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Dos jinetes de La Magia Ecuestre, subcampeones en la XII Copa de Andalucía de Doma Clásica Paraolímpica",
+   "sub": "Jesús y Raúl, de la asociación alcalareña de terapias con caballos, logran dos segundos puestos en la final del campeonato",
+   "caption": "Los dos jinetes de La Magia Ecuestre con sus trofeos en la final de la XII Copa de Andalucía de Doma Clásica Paraolímpica.",
+   "foto": "magia-ecuestre-doma-paraolimpica-of.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "claves": [
+    "Dos jinetes de la Asociación Alcalareña de Terapias La Magia Ecuestre han sido subcampeones en la final de la XII Copa de Andalucía de Doma Clásica Paraolímpica.",
+    "Los deportistas son Jesús y Raúl; la publicación no da sus apellidos ni las categorías en las que compitieron.",
+    "La alcaldesa, Ana Isabel Jiménez, ha felicitado a los jinetes y al equipo de la asociación en sus redes sociales."
+   ],
+   "body": [
+    "Dos jinetes de la Asociación Alcalareña de Terapias La Magia Ecuestre, Jesús y Raúl, han conseguido sendos subcampeonatos en la final de la XII Copa de Andalucía de Doma Clásica Paraolímpica. Lo ha dado a conocer este sábado 28 de noviembre la alcaldesa de Alcalá de Guadaíra, Ana Isabel Jiménez, en su perfil de Facebook.",
+    "La publicación muestra a los dos deportistas con sus trofeos en una pista cubierta, con público en las gradas. El mensaje no detalla dónde ni cuándo se disputó la final, en qué categorías compitieron ni cuántos jinetes tomaron parte en ellas.",
+    "La doma clásica es la disciplina de la hípica en la que jinete y caballo ejecutan una serie de ejercicios que puntúan los jueces. Su versión adaptada, la paradoma, es la modalidad ecuestre del programa paralímpico.",
+    "## Una asociación de terapias con caballos",
+    "La Magia Ecuestre es una asociación alcalareña que trabaja con terapias asistidas con caballos. En su mensaje, la alcaldesa reconoce el trabajo de su equipo y defiende el deporte como «una herramienta de inclusión, crecimiento y oportunidades». También dedica una mención especial a Marisma, por su papel en el camino de los dos jinetes.",
+    "Jiménez describe los dos subcampeonatos como el reflejo del «esfuerzo, constancia, talento y afán de superación» de Jesús y Raúl, y termina su felicitación con un «¡Qué orgullo para Alcalá contar con personas y entidades como vosotros!».",
+    "El resultado se suma a otros logros recientes de deportistas alcalareños en campeonatos andaluces, como el de <a href='#alvaro-dominguez-mingorance-campeon-andalucia-motocross-85'>Álvaro Domínguez Mingorance, campeón de Andalucía de motocross en 85 cc</a>.",
+    "<span class='howto'><b>Copa de Andalucía de Doma Clásica Paraolímpica.</b> XII edición. Resultado de La Magia Ecuestre: dos subcampeonatos (Jesús y Raúl). Fuente: perfil de Facebook de la alcaldesa de Alcalá de Guadaíra, 28 de noviembre de 2026.</span>"
+   ],
+   "seo": [
+    "magia-ecuestre-subcampeones-doma-clasica-paraolimpica",
+    "La Magia Ecuestre, subcampeona de doma paraolímpica",
+    "Dos jinetes de la asociación alcalareña La Magia Ecuestre logran dos subcampeonatos en la XII Copa de Andalucía de Doma Clásica Paraolímpica en noviembre.",
+    [
+     "La Magia Ecuestre",
+     "doma clásica",
+     "deporte adaptado",
+     "Copa de Andalucía",
+     "hípica",
+     "Alcalá de Guadaíra"
+    ]
+   ]
+  },
+  {
+   "id": "tercera-palabra-fajin-estado-mayor-virgen-angeles-capataz-besamanos",
+   "sec": "hermandades",
+   "kicker": "Tercera Palabra",
+   "iso": "2026-11-28",
+   "hora": "23:00",
+   "src": "Hermandad de la Tercera Palabra (Facebook)",
+   "fuente_url": "https://www.facebook.com/1131681099478430/posts/1144150101564863",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Virgen de los Ángeles de la Tercera Palabra recibe un fajín de Estado Mayor antes de su besamanos",
+   "sub": "Un joven hermano regala la pieza celeste de la Escuela de Guerra durante el triduo; la hermandad renueva además a Javier Baltasar Leiva como capataz del misterio",
+   "caption": "Madre de Dios de los Ángeles, con el fajín celeste de Estado Mayor, junto al hermano que lo ha regalado.",
+   "foto": "tercera-palabra-fajin-estado-mayor-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Tercera Palabra",
+   "claves": [
+    "Madre de Dios de los Ángeles, de la Hermandad de la Tercera Palabra, ha recibido un fajín celeste de Estado Mayor de la Escuela de Guerra de Madrid.",
+    "Lo ha regalado Roberto Encabo Roldán, del grupo joven, durante el triduo de la Virgen.",
+    "La hermandad ha renovado a Javier Baltasar Leiva como capataz del paso de misterio para el Lunes Santo.",
+    "El domingo 29 de noviembre hay función solemne a las 11.00 y después besamanos de la Virgen."
+   ],
+   "body": [
+    "La Hermandad de la Tercera Palabra de Alcalá de Guadaíra ha incorporado al ajuar de Madre de Dios de los Ángeles un fajín celeste de Estado Mayor de la Escuela de Guerra de Madrid. Lo ha regalado durante el triduo el hermano Roberto Encabo Roldán, del grupo joven, según ha informado la hermandad en su perfil de Facebook.",
+    "La hermandad explica que la pieza está confeccionada según los pliegos técnicos que publica el Ejército de Tierra. Se entregó en su estuche original, decorado con el escudo del Estado Mayor serigrafiado en dorado. El fajín se suma al fajín rojo de general de división que otro hermano, Ramón, regaló a la Virgen hace dos años.",
+    "## Renovado el capataz del misterio",
+    "La hermandad también ha comunicado que su hermano Javier Baltasar Leiva recibió el viernes 27 de noviembre el acta de renovación de su nombramiento como capataz del paso de misterio para el próximo Lunes Santo. El acto se celebró con su familia y con su equipo de capataces, al que la hermandad ha extendido su felicitación.",
+    "Con su felicitación, la hermandad recuerda que el trabajo de ese equipo es el que permite que cada Lunes Santo el Señor de San Miguel recorra las calles de Alcalá.",
+    "## Función y besamanos",
+    "Los cultos a Madre de Dios de los Ángeles terminan este domingo 29 de noviembre, primer domingo de Adviento. A las 11.00 se celebrará la función solemne en la parroquia de Santa María y San Miguel y, al terminar, la Virgen quedará expuesta en besamanos. Durante el triduo, la imagen ha estado vestida por José Antonio Grande de León.",
+    "La hermandad ya había anunciado estos cultos en la <a href='#agenda-cofrade-triduo-angeles-zambomba-rosario-foro-consejo'>agenda cofrade de la semana</a>, junto a la zambomba del Rosario y el foro de formación del Consejo de Hermandades.",
+    "<span class='howto'><b>Función y besamanos.</b> Domingo 29 de noviembre de 2026, 11.00, parroquia de Santa María y San Miguel. Al terminar la función, besamanos de Madre de Dios de los Ángeles.</span>"
+   ],
+   "seo": [
+    "tercera-palabra-fajin-estado-mayor-virgen-angeles",
+    "Fajín de Estado Mayor para la Virgen de los Ángeles",
+    "La Virgen de los Ángeles de la Tercera Palabra de Alcalá recibe un fajín celeste de Estado Mayor; el domingo 29 hay función a las 11.00 y besamanos.",
+    [
+     "Hermandad de la Tercera Palabra",
+     "Madre de Dios de los Ángeles",
+     "besamanos",
+     "Lunes Santo",
+     "Javier Baltasar Leiva",
+     "San Miguel"
+    ]
+   ]
+  },
   {
    "id": "ies-hienipa-bioclimatizacion-fotovoltaica-adjudicacion-392341-euros",
    "sec": "alcala",
