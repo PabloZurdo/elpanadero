@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-11-28",
+  "actualizado": "2026-11-29",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -24,45 +24,14 @@ window.EP = {
    {
     "id": "soberano-poder-antonio-leon-hermano-mayor-via-crucis-consejo-reglas",
     "fecha": "2026-11-28"
+   },
+   {
+    "id": "mascara-oro-carnaval-2027-carlos-javier-garcia-pichon",
+    "fecha": "2026-11-29"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "7–28 nov",
-   "que": "Flamenco, poesía, comedia y teatro en el Centro San Miguel",
-   "donde": "Centro San Miguel",
-   "noticia": "agenda-cultural-noviembre-2026",
-   "hasta": "2026-11-28"
-  },
-  {
-   "cuando": "Sáb 28 nov, 11.00",
-   "que": "Reparto de papeletas de beduino de ReyeSilos",
-   "donde": "Sede de la Cabalgata ReyeSilos",
-   "noticia": "cabalgata-campo-beatas-coronacion-zambra-reyesilos-papeletas-beduinos",
-   "hasta": "2026-11-28"
-  },
-  {
-   "cuando": "Sáb 28 nov, 16.30",
-   "que": "IV Zambomba del Rosario",
-   "donde": "Colegio Salesianos",
-   "noticia": "agenda-cofrade-triduo-angeles-zambomba-rosario-foro-consejo",
-   "hasta": "2026-11-28"
-  },
-  {
-   "cuando": "Sáb 28 nov, 20.00",
-   "que": "Rancapino Chico, «El cante por Navidad»",
-   "donde": "Auditorio Riberas del Guadaíra",
-   "noticia": "agenda-cultural-noviembre-2026",
-   "hasta": "2026-11-28"
-  },
-  {
-   "cuando": "Sáb 28 nov, 21.00",
-   "que": "Gala del 33.º Concurso Nacional de Cante Flamenco",
-   "donde": "Peña Cultural Flamenca Soleá",
-   "noticia": "pena-solea-gala-33-concurso-nacional-cante-diego-benitez",
-   "hasta": "2026-11-28"
-  },
   {
    "cuando": "29 nov",
    "que": "Elecciones generales",
@@ -164,7 +133,6 @@ window.EP = {
    "cuando": "16 dic, 19.00",
    "que": "Conversaciones de Vida: conferencia de Isabel Rojas Estapé (aplazada)",
    "donde": "Teatro Auditorio Riberas del Guadaíra",
-   "noticia": "panarrafest-suspendido-luto-oficial",
    "hasta": "2026-12-16"
   },
   {
@@ -252,6 +220,56 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "dulce-nombre-santiago-cano-exaltador-navidad-igualas-soledad-nino-dios",
+   "sec": "hermandades",
+   "kicker": "Hermandades",
+   "iso": "2026-11-29",
+   "hora": "06:54",
+   "src": "Hermandad del Dulce Nombre (Facebook)",
+   "fuente_url": "https://www.facebook.com/1441239044763233/posts/1453857883501349",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Dulce Nombre presenta a Santiago Cano como exaltador de la Navidad, que abrirá su Belén el 8 de diciembre",
+   "sub": "El Santo Entierro cita a los costaleros de la Soledad el 13 de diciembre y la Amargura forma la cuadrilla infantil del Niño Dios para el 2 de enero",
+   "caption": "Santiago Cano González, hermano del Dulce Nombre y exaltador de la Navidad 2026 de la hermandad.",
+   "foto": "dulce-nombre-santiago-cano-exaltador-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Dulce Nombre",
+   "claves": [
+    "La Hermandad de Caridad del Dulce Nombre de María ha anunciado a su hermano Santiago Cano González como exaltador de la Navidad 2026.",
+    "La exaltación acompañará la inauguración del Belén de la hermandad, prevista para el martes 8 de diciembre a las 17.30.",
+    "La Hermandad del Santo Entierro celebrará la igualá de los costaleros de la Virgen de la Soledad el domingo 13 de diciembre a las 12.00 en los salones del Consejo de Hermandades.",
+    "La Hermandad de la Amargura reunió el sábado a niños y jóvenes para formar la cuadrilla que portará al Niño Dios el 2 de enero."
+   ],
+   "body": [
+    "La Hermandad de Caridad de Nuestra Señora del Dulce Nombre de María de Alcalá de Guadaíra ha anunciado a su hermano Santiago Cano González como exaltador de la Navidad 2026. Lo ha comunicado la junta de gobierno en su perfil de Facebook.",
+    "La exaltación se pronunciará el martes 8 de diciembre, a las 17.30, en el acto de inauguración del Belén de la hermandad, que contará también con la actuación de su coro. Así lo detalló la hermandad al presentar su <a href='#dulce-nombre-zambomba-antonio-canales-20-diciembre-belen'>programa navideño, con la primera zambomba junto a Antonio Canales el 20 de diciembre</a>.",
+    "La corporación ha abierto además una colaboración para el exorno floral de su capilla, con flores de pascua dedicadas a la Virgen. Quien quiera participar puede llamar al teléfono que ha facilitado la hermandad, el 685 73 63 23.",
+    "## Igualás para la Soledad y el Niño Dios",
+    "La Hermandad del Santo Entierro ha convocado la igualá de la cuadrilla de costaleros del paso de Nuestra Señora de la Soledad para el domingo 13 de diciembre, a las 12.00. Será en los salones del Consejo General de Hermandades y Cofradías, en la calle Nuestra Señora del Águila, número 30. La hermandad recomienda acudir con el calzado negro que se usará el Viernes Santo.",
+    "El mismo Santo Entierro recuerda a sus hermanos que, para deducir en la declaración de la renta las cuotas y donativos pagados en 2026 por banco, deben comunicarlo a la mayordomía antes de que termine el año. La ley de mecenazgo permite deducir el 80 % de los primeros 250 euros y el 40 % del resto, que puede llegar al 45 % en aportaciones recurrentes. Quien ya hizo el trámite otros años no tiene que repetirlo salvo que cambien sus datos.",
+    "La Hermandad de la Amargura celebró el sábado 28 de noviembre, en su casa hermandad, la igualá de la cuadrilla infantil y juvenil que portará al Niño Dios en su salida del 2 de enero por las calles de Alcalá. La convocatoria estaba abierta a menores de 18 años, con calzado blanco.",
+    "## Cultos de este domingo",
+    "Este domingo 29 de noviembre, primer domingo de Adviento, la Hermandad del Águila celebra a las 11.00 en el Santuario una misa por todos los hermanos difuntos, en el último domingo del mes dedicado a los fieles difuntos. A la misma hora, la Tercera Palabra celebra en la parroquia de Santa María y San Miguel la función de Madre de Dios de los Ángeles, seguida del besamanos, como adelantó El Panadero al contar el <a href='#tercera-palabra-fajin-estado-mayor-virgen-angeles-capataz-besamanos'>fajín de Estado Mayor que ha recibido la Virgen</a>.",
+    "El Consejo de Hermandades mantiene abiertas las inscripciones para su Foro de Formación 2026-2027, que comienza el martes 1 de diciembre, según ha publicado en sus redes sociales.",
+    "<span class='howto'><b>Próximas citas cofrades.</b> Domingo 29 de noviembre, 11.00: misa de difuntos de la Hermandad del Águila (Santuario) y función y besamanos de Madre de Dios de los Ángeles (Santa María y San Miguel). Martes 1 de diciembre: arranca el Foro de Formación del Consejo de Hermandades, con inscripción en el formulario que enlaza el Consejo en Facebook. Martes 8 de diciembre, 17.30: inauguración del Belén y exaltación de la Navidad del Dulce Nombre, a cargo de Santiago Cano González. Domingo 13 de diciembre, 12.00: igualá de costaleros de la Virgen de la Soledad, calle Nuestra Señora del Águila, 30.</span>"
+   ],
+   "seo": [
+    "santiago-cano-exaltador-navidad-dulce-nombre-iguala-soledad",
+    "Santiago Cano, exaltador de la Navidad del Dulce Nombre",
+    "El Dulce Nombre de Alcalá anuncia a Santiago Cano como exaltador de la Navidad; el Santo Entierro cita el 13 de diciembre a los costaleros de la Soledad.",
+    [
+     "Hermandad del Dulce Nombre",
+     "Santiago Cano González",
+     "exaltación de la Navidad",
+     "Hermandad del Santo Entierro",
+     "Virgen de la Soledad",
+     "Hermandad de la Amargura",
+     "Niño Dios",
+     "Adviento"
+    ]
+   ]
+  },
   {
    "id": "alumbrado-navidad-4-diciembre-plaza-almazara-r-que-r",
    "sec": "cultura",
@@ -341,7 +359,8 @@ window.EP = {
      "Pluma de Oro",
      "comparsas"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "magia-ecuestre-subcampeones-copa-andalucia-doma-clasica-paraolimpica",
@@ -528,8 +547,7 @@ window.EP = {
      "parroquia de San Mateo"
     ]
    ],
-   "hora": "06:57",
-   "destacado": true
+   "hora": "06:57"
   },
   {
    "id": "junta-gobierno-tranvia-linea-alta-tension-procesadora-carnaval",
@@ -1434,7 +1452,7 @@ window.EP = {
     "La alcaldesa cifró la inversión en más de 7 millones de euros y calificó el centro como «uno de los proyectos clave de este mandato». Según el Ayuntamiento, la instalación servirá al deporte federado y al deporte base, y también para actividades educativas.",
     "## 600 viviendas protegidas",
     "El centro deportivo será el eje de un nuevo ámbito urbano de 56.000 metros cuadrados de suelo municipal, fruto de un acuerdo entre el Ayuntamiento y la Fundación San Francisco de Paula. Allí se levantarán 600 viviendas, todas protegidas, según la información municipal.",
-    "El Ayuntamiento no ha precisado en esta información la fecha prevista de finalización de las obras ni la empresa que las ejecuta. Los Cercadillos ya apareció en el debate de las <a href='#presupuestos-2027-aportaciones-grupos'>aportaciones de los grupos al presupuesto de 2027</a>.",
+    "El Ayuntamiento no ha precisado en esta información la fecha prevista de finalización de las obras ni la empresa que las ejecuta. Los Cercadillos ya apareció en el debate de las aportaciones de los grupos al presupuesto de 2027.",
     "<span class='howto'><b>Centro Deportivo Los Cercadillos.</b> Estado: 50 % de ejecución (25 de noviembre de 2026). Inversión: más de 7 millones de euros. Equipamiento: pista de atletismo de ocho calles, pista polifuncional, graderío de 531 asientos, 80 plazas de aparcamiento.</span>"
    ],
    "seo": [
@@ -2086,7 +2104,7 @@ window.EP = {
     "## Seis meses de trabajo",
     "La intervención se hizo entre enero y julio de 2026 y la firmaron Jesús Manuel Lozano Muñoz, María de la Cruz Gabarro Bando y Pablo Tejero Cárdenas. El Ayuntamiento de Alcalá ha financiado una parte del coste, cuya cuantía no se ha detallado. La hermandad se acogió para ello al II Ciclo de Conservación Preventiva que organizan la Delegación de Patrimonio y el Consejo General de Hermandades y Cofradías.",
     "La canastilla nació en las primeras décadas del siglo XX como paso de la Virgen, está ligada a San Juan desde 1943 y recibió en 1980 la reforma neobarroca de Manuel Guzmán Bejarano. Según la hermandad, presentaba ataques de insectos xilófagos, grietas, pérdidas de dorado y barnices oxidados. Los restauradores consolidaron la estructura, limpiaron y fijaron el dorado y recuperaron la policromía de los cuatro ángeles de las esquinas.",
-    "El mismo ciclo llevó al Museo en octubre la conferencia del restaurador <a href='#pedro-manzano-conservacion-preventiva'>Pedro Manzano sobre la manipulación de las imágenes</a>, y el 18 de noviembre la presentación de dos pinturas restauradas de la parroquia de San Sebastián.",
+    "El mismo ciclo llevó al Museo en octubre la conferencia del restaurador Pedro Manzano sobre la manipulación de las imágenes, y el 18 de noviembre la presentación de dos pinturas restauradas de la parroquia de San Sebastián.",
     "<span class='howto'><b>Cierre del II Ciclo de Conservación Preventiva.</b> Jueves 26 de noviembre de 2026. Museo de Alcalá de Guadaíra. Hora: 20.00 según el Ayuntamiento; 19.30 según el Consejo de Hermandades. Presentaciones: retablo de la Inmaculada de Santiago y paso de San Juan Evangelista de la Hermandad de Jesús Nazareno. Entrada libre y gratuita.</span>"
    ],
    "seo": [
@@ -2587,7 +2605,7 @@ window.EP = {
     "El Ayuntamiento publica la misma relación en su tablón de anuncios y en el portal de transparencia, a través de la sede electrónica municipal.",
     "## Una plantilla que pide refuerzos",
     "La convocatoria llega en plena reclamación de los bomberos de la ciudad. La plantilla explicó el jueves 19 de noviembre a El Panadero que el parque cuenta con 31 bomberos operativos, tres de ellos interinos, y que <a href='#bomberos-alcala-denuncian-falta-plantilla-vehiculo-altura'>pide al menos nueve efectivos más</a>, además del pago de los servicios de refuerzo que asegura que se le adeudan. Según su versión, los procesos selectivos en marcha tardarán al menos año y medio en dar bomberos operativos.",
-    "El Sindicato Andaluz de Bomberos había pedido a principios de mes que <a href='#bomberos-alcala-sindicato-pide-mas-plantilla-oep-2027'>la oferta de empleo de 2027 aumente la plantilla</a>. Por parte del gobierno municipal, la delegada de Hacienda, Mª de los Ángeles Ballesteros, sostuvo a finales de octubre que el parque ha incorporado cinco bomberos en 2026 y que habrá <a href='#policia-local-bomberos-plazas-tribuna'>nuevas plazas de bombero en 2027</a>, sin concretar cuántas.",
+    "El Sindicato Andaluz de Bomberos había pedido a principios de mes que <a href='#bomberos-alcala-sindicato-pide-mas-plantilla-oep-2027'>la oferta de empleo de 2027 aumente la plantilla</a>. Por parte del gobierno municipal, la delegada de Hacienda, Mª de los Ángeles Ballesteros, sostuvo a finales de octubre que el parque ha incorporado cinco bomberos en 2026 y que habrá nuevas plazas de bombero en 2027, sin concretar cuántas.",
     "<span class='howto'><b>Oposición a bombero (cinco plazas, turno libre).</b> Primera prueba: miércoles 2 de diciembre de 2026, a las 16.00. Lugar: IES Albero, avenida del Tren de los Panaderos, 13, Alcalá de Guadaíra. Lista definitiva de admitidos y excluidos: BOP de Sevilla núm. 226, del 23 de noviembre, y sede electrónica del Ayuntamiento (ciudadalcala.sedelectronica.es).</span>"
    ],
    "seo": [
@@ -3496,7 +3514,7 @@ window.EP = {
     "Los bomberos de Alcalá de Guadaíra reclaman al Ayuntamiento al menos nueve efectivos más, el pago de ocho meses de servicios de refuerzo que, según aseguran, se les adeudan, y un vehículo de altura operativo. La plantilla expuso el jueves 19 de noviembre a El Panadero lo que considera un problema estructural del servicio.",
     "El parque cuenta hoy con 31 bomberos operativos, de los cuales tres son interinos. «Nosotros mínimo estamos pidiendo 40 bomberos», explicó uno de sus integrantes. La plantilla presentó en 2024 un plan de empleo plurianual que tuviera en cuenta las jubilaciones y los pases a segunda actividad.",
     "## Seis plazas en proceso",
-    "Según los bomberos, el Ayuntamiento ha habilitado seis plazas, que llevan un año en proceso y necesitarán otro año para resolverse. «Estamos hablando de mínimo año y medio para que esos bomberos estén operativos», señalan, y para entonces se habrán producido nuevas jubilaciones. El gobierno municipal cifró a finales de octubre en <a href='#policia-local-bomberos-plazas-tribuna'>cinco los bomberos que han entrado en 2026</a>.",
+    "Según los bomberos, el Ayuntamiento ha habilitado seis plazas, que llevan un año en proceso y necesitarán otro año para resolverse. «Estamos hablando de mínimo año y medio para que esos bomberos estén operativos», señalan, y para entonces se habrán producido nuevas jubilaciones. El gobierno municipal cifró a finales de octubre en cinco los bomberos que han entrado en 2026.",
     "El servicio funciona con un mínimo de siete bomberos por turno. Con la plantilla actual, afirman, es difícil cubrir vacaciones, permisos y fechas como la Navidad o el verano sin recurrir a horas extraordinarias.",
     "Esas horas son el segundo frente. Los bomberos sostienen que acumulan ocho meses de deuda por los servicios de refuerzo y que el principio de acuerdo para un plan de pago no se ha llevado a efecto. El Pleno de octubre aprobó más de 1,2 millones de euros para pagar horas extraordinarias del personal municipal.",
     "## Vehículo de altura y segunda actividad",
@@ -4454,7 +4472,7 @@ window.EP = {
     "El anuncio habla de «más de 3.000 participantes», pero el Ayuntamiento no ha dado en su comunicación la cifra exacta, ni cuántas actividades se programaron, cuántas plazas había disponibles o cuál ha sido el coste de la campaña. Tampoco ha aportado datos que permitan medir el gasto en los negocios locales, más allá de la valoración del propio gobierno municipal.",
     "## El pan como reclamo",
     "El Mes del Pan gira en torno a la tradición panadera de Alcalá, que durante siglos abasteció de pan a Sevilla, un papel que la Universidad Pablo de Olavide ha estudiado en sus trabajos sobre los panaderos alcalareños del siglo XVII.",
-    "El oficio sigue teniendo peso en el empleo local: a finales de octubre se conocieron <a href='#convenio-panaderia-tablas-salariales'>las nuevas tablas salariales del convenio de panadería de Sevilla</a> para 2026, que fijan lo que cobran los trabajadores del sector en la provincia.",
+    "El oficio sigue teniendo peso en el empleo local: a finales de octubre se conocieron las nuevas tablas salariales del convenio de panadería de Sevilla para 2026, que fijan lo que cobran los trabajadores del sector en la provincia.",
     "<span class='howto'><b>Mes del Pan 2026.</b> Celebrado los sábados de octubre en Alcalá de Guadaíra. Participantes: más de 3.000, según el Ayuntamiento (+59,3 % sobre 2025). Información de próximas ediciones: web y redes del Ayuntamiento.</span>"
    ],
    "seo": [
@@ -4727,10 +4745,10 @@ window.EP = {
     "El acto forma parte del Ciclo de Conservación Preventiva del Patrimonio que organiza el Consejo General de Hermandades y Cofradías de Alcalá, y llega después de su aplazamiento a finales de octubre.",
     "El Consejo General de Hermandades y Cofradías completó el miércoles 18 en su perfil de Facebook los detalles del acto: a las 19.30 se inauguraba la exposición de la restauración de las pinturas «Santo Cristo de Burgos» y «Cristo de los Desamparados», y a las 20.00, en el Museo de la Ciudad, el vicepresidente del Consejo y conservador de obras de arte Alejandro Redondo y su equipo ofrecían una conferencia sobre el proceso de intervención.",
     "## Aplazado por el luto",
-    "La presentación estaba prevista para el jueves 29 de octubre en el Museo de la Ciudad, pero el Consejo la suspendió por los tres días de <a href='#consejo-suspende-exposicion-pinturas-restauradas'>luto oficial decretado tras el accidente ferroviario de Urda</a> (Toledo). Entonces, el acto incluía la exposición de dos pinturas restauradas, el «Cristo de los Desamparados» de la Amargura y el «Santo Cristo de Burgos» de la parroquia de San Sebastián, y una conferencia sobre su intervención.",
+    "La presentación estaba prevista para el jueves 29 de octubre en el Museo de la Ciudad, pero el Consejo la suspendió por los tres días de luto oficial decretado tras el accidente ferroviario de Urda (Toledo). Entonces, el acto incluía la exposición de dos pinturas restauradas, el «Cristo de los Desamparados» de la Amargura y el «Santo Cristo de Burgos» de la parroquia de San Sebastián, y una conferencia sobre su intervención.",
     "Esa conferencia iba a correr a cargo del conservador de obras de arte Alejandro Redondo, vicepresidente del Consejo y autor de la restauración, y de su equipo: Victoria Fernández Espejo, José Ángel del Valle Serrano y el historiador del arte Enrique Ruiz Portillo.",
     "## Un ciclo sobre cómo cuidar el patrimonio",
-    "El ciclo, que organizan el Consejo de Hermandades y el Ayuntamiento, busca que las cofradías aprendan a conservar sus bienes antes de tener que restaurarlos. En una de sus sesiones de octubre, el restaurador <a href='#pedro-manzano-conservacion-preventiva'>Pedro Manzano pidió a las hermandades de Alcalá cuidar cómo manipulan su patrimonio</a>. Redondo, por su parte, defendió entonces que cada hermandad tenga un responsable de conservación preventiva.",
+    "El ciclo, que organizan el Consejo de Hermandades y el Ayuntamiento, busca que las cofradías aprendan a conservar sus bienes antes de tener que restaurarlos. En una de sus sesiones de octubre, el restaurador Pedro Manzano pidió a las hermandades de Alcalá cuidar cómo manipulan su patrimonio. Redondo, por su parte, defendió entonces que cada hermandad tenga un responsable de conservación preventiva.",
     "La Amargura vive además un año de proyectos patrimoniales: prepara para la próxima Cuaresma la primera fase de su nuevo retablo.",
     "<span class='howto'><b>Presentación de las pinturas restauradas del Cristo de los Desamparados y del Santo Cristo de Burgos.</b> Miércoles 18 de noviembre. Inauguración de la exposición, 19.30; conferencia de Alejandro Redondo y su equipo, 20.00, en el Museo de la Ciudad de Alcalá de Guadaíra. Ciclo de Conservación Preventiva del Consejo General de Hermandades y Cofradías.</span>"
    ],
@@ -4863,12 +4881,12 @@ window.EP = {
     "Según la publicación municipal, estas dotaciones permitirán que los vecinos usen el edificio para trámites administrativos y actividades sociales. El Ayuntamiento enmarca el centro en lo que llama su proyecto de descentralización de servicios y convivencia ciudadana, que busca acercar la atención municipal a los barrios.",
     "El asunto pasó por la Junta de Gobierno Local del viernes 13 de noviembre. La alcaldesa, Ana Isabel Jiménez, incluyó en su resumen de esa sesión, publicado en su perfil de Instagram, el «equipamiento del nuevo Distrito Este, Centro Cívico Medina de Haro», junto a otros acuerdos como el servicio de comidas a domicilio y el mantenimiento del Centro Deportivo Distrito Sur.",
     "## El último paso para abrir",
-    "El mobiliario era lo único que faltaba. A finales de octubre, el gobierno municipal explicó que el Centro Cívico Medina de Haro ya estaba recepcionado y que solo quedaba equiparlo para abrirlo, como recogió este periódico al repasar <a href='#obras-la-mina-tunel-plazos'>el calendario de las obras municipales</a>.",
+    "El mobiliario era lo único que faltaba. A finales de octubre, el gobierno municipal explicó que el Centro Cívico Medina de Haro ya estaba recepcionado y que solo quedaba equiparlo para abrirlo, como recogió este periódico al repasar el calendario de las obras municipales.",
     "La portavoz del gobierno municipal precisó al dar cuenta de los acuerdos de la Junta de Gobierno Local que el suministro se ha adjudicado por algo más de 67.000 euros e incluye mobiliario para puestos de trabajo y aulas de formación, además de elementos de ajardinamiento para el interior y el exterior del edificio. Esta compra completa un proyecto global de casi dos millones de euros cofinanciado con fondos europeos Next Generation.",
     "Según explicó, el centro y la nueva Jefatura de la Policía Local abrirán «en breve», con atención a la ciudadanía, registro y espacios para formación y actividades, aunque el Ayuntamiento no ha fijado todavía la fecha de inauguración ni ha detallado las empresas adjudicatarias.",
     "## Un entorno en obras",
     "El centro cívico forma parte de una transformación más amplia de esta zona del Distrito Este. En el mismo entorno se construye la nueva Jefatura de la Policía Local, que el gobierno municipal prevé poner en servicio en el primer trimestre de 2027. La plaza junto al centro estrenó además una nueva área de juegos infantiles dentro del plan municipal de renovación de parques, el mismo que ahora llega a <a href='#juegos-la-paz-211000-euros-cuatro-meses'>la barriada de La Paz</a>.",
-    "La Jefatura de Medina de Haro figura entre las inversiones que el gobierno municipal quiere terminar con el <a href='#presupuestos-2027-aportaciones-grupos'>presupuesto de 2027</a>, el último del mandato.",
+    "La Jefatura de Medina de Haro figura entre las inversiones que el gobierno municipal quiere terminar con el presupuesto de 2027, el último del mandato.",
     "<span class='howto'><b>Centro Cívico Medina de Haro.</b> Distrito Este de Alcalá de Guadaíra. Uso previsto: servicios administrativos y actividades sociales y vecinales. Fecha de apertura: pendiente de anunciar por el Ayuntamiento.</span>"
    ],
    "seo": [
@@ -5700,7 +5718,7 @@ window.EP = {
    ],
    "body": [
     "El Boletín Oficial de la Provincia de Sevilla publica este miércoles, 11 de noviembre, las <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-11_11_2026-c7d8996d-dd02-11f1-9250-0050569ff69d-1794355264980.pdf'>bases reguladoras</a> de las subvenciones del Ayuntamiento de Alcalá de Guadaíra para pymes, comercios y autónomos que hagan inversiones para mejorar sus negocios. Es el paso previo a la convocatoria, que es la que abrirá el plazo para pedirlas.",
-    "Las bases las aprobó el Pleno en su sesión ordinaria del 20 de octubre (expediente 14275/2026). Corresponden a la línea de ayudas al comercio con fondos europeos que el primer teniente de alcaldesa, Jesús Mora, <a href='#ayudas-comercios-calles-obras'>anunció a finales de octubre</a> en relación con los negocios de las calles afectadas por las obras de reurbanización.",
+    "Las bases las aprobó el Pleno en su sesión ordinaria del 20 de octubre (expediente 14275/2026). Corresponden a la línea de ayudas al comercio con fondos europeos que el primer teniente de alcaldesa, Jesús Mora, anunció a finales de octubre en relación con los negocios de las calles afectadas por las obras de reurbanización.",
     "## Para qué son",
     "Según el texto publicado, las ayudas financian proyectos de inversión que modernicen, digitalicen o hagan más sostenibles o accesibles los establecimientos, o que mejoren los locales. Son a fondo perdido y se conceden en concurrencia competitiva, es decir, las solicitudes se puntúan y se reparten según esa puntuación.",
     "Pueden pedirlas los autónomos y las pequeñas y medianas empresas con actividad económica cuyo establecimiento esté dentro del ámbito del Plan de Actuación Integrado (PAI) de Alcalá. Las bases lo delimitan por secciones censales del INE (01002, 01003, 02001, 03001, 03002, 03003, 04001, 04008, 04015, 04019 y 04029) y añaden los ejes urbanos colindantes que delimite cada convocatoria. El anexo VIII recoge los epígrafes del IAE admitidos, entre ellos el comercio al por menor, la hostelería y los servicios.",
@@ -6621,7 +6639,7 @@ window.EP = {
     "## Qué pide",
     "El colectivo solicita que la próxima oferta de empleo público incluya un incremento de plantilla y medidas que garanticen condiciones de trabajo seguras y una respuesta eficaz ante las emergencias. Los bomberos insisten en que reforzar el servicio es también una cuestión de prevención y seguridad para la ciudadanía de Alcalá.",
     "## Lo que dijo el gobierno municipal",
-    "La petición llega pocos días después de que la portavoz del PSOE y delegada de Hacienda, Mª de los Ángeles Ballesteros, explicara en el programa La Tribuna que el parque ha incorporado cinco bomberos con la oferta de empleo público de 2026 y que habrá nuevas plazas de policía y de bomberos en 2027, sin concretar cuántas, según recoge <a href='#policia-local-bomberos-plazas-tribuna'>la información sobre las plazas de Policía Local y bomberos</a>. El Servicio de Extinción de Incendios estrenó además en octubre un camión ligero para las salidas por el casco urbano."
+    "La petición llega pocos días después de que la portavoz del PSOE y delegada de Hacienda, Mª de los Ángeles Ballesteros, explicara en el programa La Tribuna que el parque ha incorporado cinco bomberos con la oferta de empleo público de 2026 y que habrá nuevas plazas de policía y de bomberos en 2027, sin concretar cuántas, según recoge la información sobre las plazas de Policía Local y bomberos. El Servicio de Extinción de Incendios estrenó además en octubre un camión ligero para las salidas por el casco urbano."
    ],
    "seo": [
     "bomberos-alcala-sindicato-pide-mas-plantilla-oferta-empleo-2027",
@@ -6661,7 +6679,7 @@ window.EP = {
     "## El impacto en el turismo sevillano",
     "En Sevilla, las previsiones de ocupación hotelera para el puente de Todos los Santos han pasado del 90 % al 50 %. Según los datos trasladados por el Ayuntamiento sevillano, la patronal hotelera había previsto inicialmente una ocupación media del 84 % para las tres noches festivas. Los hoteleros han alertado además de cancelaciones y cambios de reservas y de una posible pérdida de entre 3.000 y 4.200 pernoctaciones diarias mientras siga interrumpida la conexión ferroviaria.",
     "## El corte ferroviario",
-    "El plan alternativo de Renfe, las limitaciones de los vuelos y la previsión de tráfico por carretera para el puente se detallan en <a href='#urda-viajar-sevilla-madrid-sin-ave'>la información sobre cómo viajar entre Sevilla y Madrid sin AVE</a>. El Gobierno ha anunciado hoy ayudas para los afectados por el accidente, como recoge <a href='#urda-69-victimas-identificadas-decreto-ayudas'>la información sobre las víctimas identificadas y el decreto</a>."
+    "El plan alternativo de Renfe, las limitaciones de los vuelos y la previsión de tráfico por carretera para el puente se detallan en la información sobre cómo viajar entre Sevilla y Madrid sin AVE. El Gobierno ha anunciado hoy ayudas para los afectados por el accidente, como recoge <a href='#urda-69-victimas-identificadas-decreto-ayudas'>la información sobre las víctimas identificadas y el decreto</a>."
    ],
    "seo": [
     "fica-puente-aereo-sevilla-madrid-urda",
@@ -6701,7 +6719,7 @@ window.EP = {
     "## El cartel",
     "El delegado de Cultura, Christopher Rivas, explicó que actuarán seis artistas. Javi Torres es un DJ y productor sevillano que destaca, según el Ayuntamiento, por sus sesiones de música electrónica, afrohouse y ritmos latinos, acompañadas de percusión en directo. LosPicy trabajan con música electrónica, reggaetón y éxitos comerciales. Completan el cartel Óscar Herrera, DJ Yanyo, Luis Jiménez y Josan Fame. El cartel anuncia además regalos, sorteos y otras sorpresas.",
     "## Una cita que había sido aplazada",
-    "Rivas explicó que la jornada de DJ «tuvo que ser aplazada». El Ayuntamiento suspendió el PanarraFest y el PrePanarraFest por el luto oficial decretado tras el accidente de Urda, como se recoge en <a href='#panarrafest-suspendido-luto-oficial'>esta información</a>. El delegado dijo que la idea es que Alcalá disfrute de una jornada con propuestas que puedan interesar a distintas generaciones. «Queremos que la cultura llegue a públicos diversos, que cada persona encuentre su espacio y que la música en directo siga formando parte de la vida de nuestra ciudad», afirmó.",
+    "Rivas explicó que la jornada de DJ «tuvo que ser aplazada». El Ayuntamiento suspendió el PanarraFest y el PrePanarraFest por el luto oficial decretado tras el accidente de Urda, como se recoge en esta información. El delegado dijo que la idea es que Alcalá disfrute de una jornada con propuestas que puedan interesar a distintas generaciones. «Queremos que la cultura llegue a públicos diversos, que cada persona encuentre su espacio y que la música en directo siga formando parte de la vida de nuestra ciudad», afirmó.",
     "Sobre el espacio, Rivas recordó que la explanada del Auditorio Riberas del Guadaíra permite celebrar grandes eventos musicales en un entorno muy reconocible de Alcalá, «desde el flamenco al rock, el pop, el reggaetón», y que ha reunido ya a miles de personas.",
     "<span class='howto'><b>Cómo asistir:</b> viernes 6 de noviembre, explanada del Auditorio Riberas del Guadaíra. Puertas a las 17.00, comienzo a las 18.00. Entrada libre y gratuita hasta completar aforo. Los menores que vayan sin acompañante deben llevar firmada la autorización de acceso, que se exigirá en la entrada. El Ayuntamiento ofrece el documento en PDF para descargarlo junto a su nota de prensa.</span>"
    ],
@@ -6872,7 +6890,7 @@ window.EP = {
     "Cada una incluye tarjetas con pequeñas misiones, un bloc para dibujar y tomar notas, lápices de colores, lápiz de grafito, goma y un marco de observación para fijarse en detalles concretos de las piezas.",
     "Las misiones se apoyan en las colecciones. Las familias pueden comparar cómo distintos artistas han pintado un mismo paisaje y explorar con preguntas y retos las piezas arqueológicas y el arte religioso. Una de las pruebas se centra en la ballena de Alcalá: los niños tienen que localizar partes de su esqueleto y calcular su longitud aproximada contando sus propios pasos.",
     "«No queremos que los niños y niñas se limiten a mirar las piezas o a leer información, sino que puedan investigar, buscar, comparar, dibujar y descubrir por sí mismos», ha explicado Rivas, que defiende que la visita en familia permite compartir ese descubrimiento entre generaciones.",
-    "La iniciativa se suma a las visitas guiadas, conferencias, talleres infantiles y actividades con escolares del museo. Entre su programación actual está la retrospectiva del escultor Antonio Cerero, abierta hasta el 8 de noviembre, y el <a href='#pedro-manzano-conservacion-preventiva'>II Ciclo de Conservación Preventiva</a>, organizado con el Consejo de Hermandades.",
+    "La iniciativa se suma a las visitas guiadas, conferencias, talleres infantiles y actividades con escolares del museo. Entre su programación actual está la retrospectiva del escultor Antonio Cerero, abierta hasta el 8 de noviembre, y el II Ciclo de Conservación Preventiva, organizado con el Consejo de Hermandades.",
     "<span class='howto'>Mochilas del Museo de Alcalá: gratuitas, sin reserva, unas 30 disponibles. Recomendadas para familias con niños de 6 a 12 años. Se piden en recepción durante el horario de apertura y se devuelven al terminar la visita.</span>"
    ],
    "seo": [
@@ -7046,10 +7064,10 @@ window.EP = {
     "Varios medios de la provincia han publicado también la confirmación de su muerte. La publicación municipal no detalla cuándo se produjo la identificación ni la fecha del sepelio.",
     "## Cuatro días de espera",
     "Iván Romano viajaba en el coche 8 del AVE 2080 de Renfe, que el miércoles 28 de octubre alcanzó por detrás a un tren de Iryo en el punto kilométrico 118 de la línea de alta velocidad Madrid-Sevilla, entre Los Yébenes y Urda. Volvía a Alcalá para pasar unos días con su familia.",
-    "Su entorno difundió el mismo miércoles en redes sociales un llamamiento para pedir información sobre su paradero, y el jueves la familia se desplazó a Toledo. El viernes 30, la Guardia Civil les comunicó que <a href='#policia-alcala-desaparecido-urda'>no figuraba entre los heridos hospitalizados</a>, aunque entonces no había confirmación oficial de su fallecimiento.",
+    "Su entorno difundió el mismo miércoles en redes sociales un llamamiento para pedir información sobre su paradero, y el jueves la familia se desplazó a Toledo. El viernes 30, la Guardia Civil les comunicó que no figuraba entre los heridos hospitalizados, aunque entonces no había confirmación oficial de su fallecimiento.",
     "La identificación de las víctimas del accidente la hacen los forenses de Toledo y Ciudad Real mediante huellas dactilares y cotejo de ADN con familiares directos. La Guardia Civil recuerda que las identificaciones se comunican siempre en persona, nunca por mensaje de texto ni por teléfono.",
     "## Luto en Alcalá",
-    "El Ayuntamiento guardó un minuto de silencio el día del accidente y <a href='#minuto-silencio-urda-alcala-suspende-actos'>suspendió todos sus actos</a> durante los tres días de luto oficial decretados por el Gobierno, del jueves 29 al sábado 31 de octubre. Por ese motivo se aplazaron, entre otros, los <a href='#panarrafest-suspendido-luto-oficial'>festivales PrePanarraFest y PanarraFest</a>.",
+    "El Ayuntamiento guardó un minuto de silencio el día del accidente y suspendió todos sus actos durante los tres días de luto oficial decretados por el Gobierno, del jueves 29 al sábado 31 de octubre. Por ese motivo se aplazaron, entre otros, los festivales PrePanarraFest y PanarraFest.",
     "<span class='howto'>Renfe atiende a los familiares de los pasajeros en el teléfono gratuito 900 10 10 20 e Iryo, en el 900 001 403. Ante mensajes sospechosos que dicen venir de la Guardia Civil para comunicar identificaciones, llame al 062.</span>"
    ],
    "seo": [
@@ -7140,7 +7158,7 @@ window.EP = {
     "El ministro dijo que seguirá viajando en tren y expresó su «absoluta desolación» por la muerte de la exministra Fátima Báñez, que viajaba en el Iryo. Comparecerá a petición propia el martes 3 de noviembre a las 17:00 ante la Diputación Permanente del Congreso. Sus primeras explicaciones, del día del accidente, están en la pieza sobre la orden del centro de control.",
     "## Más de 70 muertos, previsiblemente",
     "El Gobierno de Castilla-La Mancha mantiene en 69 los muertos verificados, aunque su presidente, Emiliano García-Page, admitió el viernes que la cifra superará previsiblemente los 70. Hay 70 denuncias de desaparición y 31 bolsas con restos parciales pendientes de identificar. «Cuando hablamos de fallecidos estamos hablando de cuerpos completos», explicó. La emergencia ha bajado al nivel 1.",
-    "La alta velocidad entre Madrid y Andalucía, la que usan los vecinos de Alcalá de Guadaíra desde Sevilla-Santa Justa, sigue cortada sin fecha de reapertura. El balance y la situación en Alcalá están en <a href='#accidente-tren-urda-ave-iryo'>la noticia principal del accidente</a>, y las alternativas para viajar, en <a href='#urda-viajar-sevilla-madrid-sin-ave'>la guía para ir a Madrid sin AVE</a>."
+    "La alta velocidad entre Madrid y Andalucía, la que usan los vecinos de Alcalá de Guadaíra desde Sevilla-Santa Justa, sigue cortada sin fecha de reapertura. El balance y la situación en Alcalá están en <a href='#accidente-tren-urda-ave-iryo'>la noticia principal del accidente</a>, y las alternativas para viajar, en la guía para ir a Madrid sin AVE."
    ],
    "seo": [
     "oscar-puente-rueda-prensa-urda-centro-control-adif",
@@ -7179,7 +7197,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Alcalá de Guadaíra ha publicado en su agenda la programación cultural de noviembre, que reúne en el auditorio Riberas del Guadaíra a Joana Jiménez, Rancapino Chico y la gala de clausura del circuito Sevilla Flamenca. La oferta se reanuda tras el luto oficial por el accidente de Urda, que termina a las 24.00 horas del sábado 31 de octubre.",
-    "El luto obligó a suspender todos los actos municipales del 29 al 31 de octubre, entre ellos <a href='#panarrafest-suspendido-luto-oficial'>el PanarraFest y el PrePanarraFest</a>, cuyas entradas se devuelven. La agenda de noviembre mantiene las fechas anunciadas para el resto del otoño.",
+    "El luto obligó a suspender todos los actos municipales del 29 al 31 de octubre, entre ellos el PanarraFest y el PrePanarraFest, cuyas entradas se devuelven. La agenda de noviembre mantiene las fechas anunciadas para el resto del otoño.",
     "## Cinco citas en el auditorio",
     "Abre el mes el viernes 6 de noviembre, a las 20.30 horas, «Homenaje al Soul», con Kike Baeza y The Soul Makers. Es un concierto solidario por el 50 aniversario de la Asociación Alcalareña de Educación Especial, con entradas en la web municipal de venta.",
     "El viernes 13 de noviembre, a las 21.00 horas, la cantante Joana Jiménez presenta «Al compás de la Tercera Palabra». Según la ficha municipal, M. José Alcalá y Jesús Navarro actuarán antes del concierto principal. Las entradas se venden en entradas.alcaladeguadaira.es.",
@@ -7229,7 +7247,7 @@ window.EP = {
    ],
    "body": [
     "Dos días después del choque de dos trenes de alta velocidad en Urda (Toledo), el balance provisional es de 69 muertos y 43 heridos que siguen ingresados. Un AVE de Renfe alcanzó a un Iryo a las 8:54 del miércoles 28 de octubre en la línea Madrid-Sevilla, que sigue cortada sin fecha de reapertura.",
-    "En Alcalá de Guadaíra, la Guardia Civil ha comunicado a la familia de <a href='#policia-alcala-desaparecido-urda'>Iván Romano, el policía nacional alcalareño que viajaba en el coche 8 del AVE</a>, que no se encuentra entre los hospitalizados. Según sus allegados, les han pedido que se preparen para la peor noticia, aunque el viernes no había confirmación oficial de su fallecimiento ni de su identificación.",
+    "En Alcalá de Guadaíra, la Guardia Civil ha comunicado a la familia de Iván Romano, el policía nacional alcalareño que viajaba en el coche 8 del AVE, que no se encuentra entre los hospitalizados. Según sus allegados, les han pedido que se preparen para la peor noticia, aunque el viernes no había confirmación oficial de su fallecimiento ni de su identificación.",
     "El choque se produjo en el punto kilométrico 118, entre Los Yébenes y Urda. El AVE 2080 chocó por detrás contra el Iryo 6076 y dos coches del Iryo descarrilaron y cayeron por un terraplén. En los dos trenes viajaban 544 pasajeros, según el Gobierno de Castilla-La Mancha.",
     "<img src='fotos/urda-gfx-trenes.jpg' alt='Gráfico: el AVE 2080 de Renfe alcanzó por detrás al Iryo 6076; los dos iban de Madrid a Sevilla-Santa Justa' loading='lazy' style='display:block;width:100%;height:auto;margin:6px 0'>",
     "García-Page mantuvo el viernes 30 el balance en 69 muertos, aunque no descarta que aumente porque quedan restos humanos pendientes de identificar. De los 43 heridos ingresados, 39 están en hospitales de Castilla-La Mancha, 17 de ellos en la UCI, y cuatro en Madrid; las autoridades sanitarias han informado de la mejoría de cuatro pacientes que estaban muy graves. La Guardia Civil ha recogido 70 denuncias de desaparición, que pueden incluir duplicados; dos de esas personas han sido localizadas con vida.",
@@ -7237,14 +7255,14 @@ window.EP = {
     "La Guardia Civil ha denunciado que algunos familiares de las víctimas reciben SMS de delincuentes que se hacen pasar por el cuerpo para comunicar supuestas identificaciones. El instituto armado recuerda que esa comunicación solo se hace en persona, nunca por mensaje de texto, WhatsApp ni llamada.",
     "## Una avería en el sistema de control",
     "El ministro de Transportes, Óscar Puente, sitúa el origen en la orden del centro de control de Adif en Atocha de reanudar la marcha tras una avería del sistema de control LZB hacia las 8:30.",
-    "Las grabaciones de las comunicaciones del centro de control, difundidas el miércoles por la noche, recogen que a las 8:36 Atocha ordenó al maquinista del AVE reanudar «con marcha normal» y que a las 8:48 la maquinista del Iryo avisó de que seguía parada. <a href='#urda-audios-centro-control-adif'>Qué dicen los audios</a>.",
+    "Las grabaciones de las comunicaciones del centro de control, difundidas el miércoles por la noche, recogen que a las 8:36 Atocha ordenó al maquinista del AVE reanudar «con marcha normal» y que a las 8:48 la maquinista del Iryo avisó de que seguía parada. Qué dicen los audios.",
     "<img src='fotos/urda-gfx-secuencia.jpg' alt='Gráfico: secuencia del accidente de Urda, de la avería del sistema LZB al descarrilamiento de dos coches del Iryo' loading='lazy' style='display:block;width:100%;height:auto;margin:6px 0'>",
     "La jueza de Orgaz (Toledo) que instruye la causa ha decretado el secreto de sumario y ha ordenado incautar las cajas negras de los trenes. La Guardia Civil ha interrogado al operario que autorizó la reanudación, como recoge la información sobre la investigación.",
     "<img src='fotos/urda-gfx-terraplen.jpg' alt='Gráfico: sección transversal del terraplén por el que cayeron dos coches del Iryo' loading='lazy' style='display:block;width:100%;height:auto;margin:6px 0'>",
     "## Alta velocidad cortada y luto en Alcalá",
-    "Adif mantiene cortada sin fecha la alta velocidad entre Madrid y Andalucía. Renfe ha retrasado al martes 3 de noviembre, como pronto, el plan alternativo de transporte que iba a activar este viernes 30, porque el sindicato de maquinistas Semaf exige el plazo reglamentario de 96 horas para cambiar los cuadros de servicio. La venta de billetes en esa relación sigue parada hasta el 13 de diciembre. Las opciones están en <a href='#urda-viajar-sevilla-madrid-sin-ave'>la guía para viajar a Madrid sin AVE</a>.",
+    "Adif mantiene cortada sin fecha la alta velocidad entre Madrid y Andalucía. Renfe ha retrasado al martes 3 de noviembre, como pronto, el plan alternativo de transporte que iba a activar este viernes 30, porque el sindicato de maquinistas Semaf exige el plazo reglamentario de 96 horas para cambiar los cuadros de servicio. La venta de billetes en esa relación sigue parada hasta el 13 de diciembre. Las opciones están en la guía para viajar a Madrid sin AVE.",
     "Los dos trenes iban a Sevilla-Santa Justa, la estación que usan los vecinos de Alcalá de Guadaíra para ir a Madrid.",
-    "El Ayuntamiento de Alcalá ha decretado tres días de luto y ha suspendido todos sus actos hasta la medianoche del sábado 31, entre ellos <a href='#panarrafest-suspendido-luto-oficial'>el PanarraFest</a>.",
+    "El Ayuntamiento de Alcalá ha decretado tres días de luto y ha suspendido todos sus actos hasta la medianoche del sábado 31, entre ellos el PanarraFest.",
     "La Guardia Civil ha confirmado la muerte de uno de sus agentes, un sevillano de 31 años destinado en Madrid que viajaba en el AVE. La CEOE y el PP confirmaron el jueves la muerte de la exministra Fátima Báñez, presidenta de la Fundación CEOE, que viajaba en el Iryo.",
     "Sánchez prometió el jueves aclarar «hasta el último detalle» y reforzar la seguridad ferroviaria. El ministro de Transportes, Óscar Puente, comparecerá el martes 3 de noviembre a las 17:00 ante la Diputación Permanente del Congreso. El luto oficial rige en toda España hasta el sábado 31.",
     "Es el segundo accidente grave del año en esta línea, tras el descarrilamiento de Adamuz (Córdoba), que causó 46 muertos en enero.",
@@ -7289,7 +7307,7 @@ window.EP = {
    ],
    "body": [
     "La Dirección General de Tráfico (DGT) prevé 5.340.000 desplazamientos de largo recorrido por las carreteras españolas en el puente de Todos los Santos. La operación especial empezó a las 15.00 del viernes 30 de octubre y en Andalucía durará hasta la medianoche del lunes 2 de noviembre, festivo en la comunidad. Afecta a Alcalá de Guadaíra porque la A-92, que cruza su término, está entre las vías más cargadas.",
-    "Tráfico advierte de que este año la circulación puede ser mayor en Andalucía por la suspensión de la alta velocidad con Madrid tras el <a href='#accidente-tren-urda-ave-iryo'>accidente de Urda (Toledo)</a>. La DGT calcula que parte de los viajeros que pensaban ir en tren usarán el autobús o el coche. Las alternativas para ir a Madrid están en <a href='#urda-viajar-sevilla-madrid-sin-ave'>la guía para viajar sin AVE</a>.",
+    "Tráfico advierte de que este año la circulación puede ser mayor en Andalucía por la suspensión de la alta velocidad con Madrid tras el <a href='#accidente-tren-urda-ave-iryo'>accidente de Urda (Toledo)</a>. La DGT calcula que parte de los viajeros que pensaban ir en tren usarán el autobús o el coche. Las alternativas para ir a Madrid están en la guía para viajar sin AVE.",
     "## Cuándo habrá más tráfico",
     "Las primeras retenciones se esperaban el mismo viernes entre las 16.00 y las 22.00, en las salidas de las grandes ciudades y en los accesos a la costa y a las zonas turísticas. El sábado 31 la circulación seguirá siendo intensa por la mañana, sobre todo entre las 8.00 y las 14.00.",
     "En Andalucía, los desplazamientos se concentrarán en los grandes corredores: la A-4, la A-92, la A-49 y la AP-4, además de las vías de acceso a las zonas turísticas y de segunda residencia. La operación retorno será distinta a la de otras comunidades, donde empezará el domingo por la tarde: aquí se concentrará el lunes 2 por la tarde, con retenciones previstas en los accesos a las ciudades.",
@@ -7333,7 +7351,7 @@ window.EP = {
    "body": [
     "Alcalá de Guadaíra no tendrá este año las citas de Halloween previstas para el sábado 31 de octubre. La fiesta de la Casa de la Juventud queda cancelada por los tres días de luto oficial tras el <a href='#accidente-tren-urda-ave-iryo'>accidente ferroviario de Urda (Toledo)</a>, y el Survival Zombie Halloween del centro comercial Los Alcores se aplaza al sábado 21 de noviembre.",
     "La fiesta municipal iba a empezar a las 18.00 en la Casa de la Juventud, con un pasaje del terror para los más pequeños, actuaciones musicales, propuestas de animación y sesiones de DJ hasta la medianoche. El Ayuntamiento lo ha recordado en su perfil de Instagram, en un aviso dirigido a los jóvenes, y ha confirmado también la suspensión del pasacalles de Halloween que organizaba con la Asociación de Comerciantes Santa Lucía.",
-    "La anulación forma parte de la suspensión de <a href='#minuto-silencio-urda-alcala-suspende-actos'>todos los actos municipales</a> desde las 00.00 del jueves 29 hasta las 24.00 del sábado 31, la misma medida que ha dejado sin <a href='#panarrafest-suspendido-luto-oficial'>PanarraFest ni PrePanarraFest</a> este fin de semana. El Ayuntamiento no ha anunciado si la fiesta de la Casa de la Juventud tendrá otra fecha.",
+    "La anulación forma parte de la suspensión de todos los actos municipales desde las 00.00 del jueves 29 hasta las 24.00 del sábado 31, la misma medida que ha dejado sin PanarraFest ni PrePanarraFest este fin de semana. El Ayuntamiento no ha anunciado si la fiesta de la Casa de la Juventud tendrá otra fecha.",
     "## El juego de supervivencia, el 21 de noviembre",
     "El Survival Zombie Halloween es una actividad privada que no depende del Ayuntamiento, pero su organización también ha decidido aplazarla por el luto oficial. Se trata de una experiencia de juego en vivo de seis horas en la que los participantes deben sobrevivir en un escenario apocalíptico de zombis, dentro del centro comercial Los Alcores.",
     "La organización ha confirmado que las entradas compradas para el 31 de octubre serán válidas para el sábado 21 de noviembre, por lo que quienes ya las tengan no necesitan hacer ningún cambio.",
@@ -7427,8 +7445,8 @@ window.EP = {
     "Ese mismo sábado 7 la Hermandad del Rocío celebrará el encuentro «Vivencias del camino», que tenía previsto para el sábado 31 de octubre después de su misa de hermandad y que ha aplazado por el accidente ferroviario de Urda. En él, los hermanos repasarán las fotografías de la última romería y elegirán las del próximo boletín.",
     "## Otras citas de las hermandades",
     "La Hermandad del Rosario entregará su cuarto Olivo de Plata a Fernando Domínguez Troncoso, antiguo hermano mayor de la corporación salesiana, y tiene ya a la venta las entradas de su zambomba en el patio de los Salesianos. La Hermandad del Perdón celebra el sábado 31 de octubre el 39.º aniversario de la bendición de Nuestra Señora de las Angustias.",
-    "La presentación de las <a href='#consejo-suspende-exposicion-pinturas-restauradas'>pinturas restauradas del Cristo de Burgos y del Cristo de los Desamparados</a>, suspendida por el luto oficial, se celebrará previsiblemente en la segunda quincena de noviembre, según el restaurador Alejandro Redondo.",
-    "La presentación de las <a href='#consejo-suspende-exposicion-pinturas-restauradas'>pinturas restauradas del Cristo de Burgos y del Cristo de los Desamparados</a>, suspendida por el luto oficial, sigue sin fecha cerrada."
+    "La presentación de las pinturas restauradas del Cristo de Burgos y del Cristo de los Desamparados, suspendida por el luto oficial, se celebrará previsiblemente en la segunda quincena de noviembre, según el restaurador Alejandro Redondo.",
+    "La presentación de las pinturas restauradas del Cristo de Burgos y del Cristo de los Desamparados, suspendida por el luto oficial, sigue sin fecha cerrada."
    ],
    "seo": [
     "elecciones-hermandad-cautivo-jose-david-cobos-hermano-mayor",
@@ -7471,8 +7489,8 @@ window.EP = {
     "Tras la misa se celebrará «Mensajes al cielo», una suelta de globos que llevan atados mensajes escritos por familiares de personas fallecidas. Es un acto que el cementerio de San Mateo repite desde hace algunos años en torno al 2 de noviembre, según el Ayuntamiento.",
     "El recinto se ha preparado para el aumento de visitas con refuerzos de limpieza y mantenimiento. Cuatro trabajadores atienden el cementerio esta semana y ayudan a los visitantes, por ejemplo con las escaleras para llegar a los nichos altos, según explicó a El Panadero uno de sus responsables. Este año las obras se han centrado en los módulos de nichos más antiguos, que se pican, se sanean y se recubren con un mortero más moderno.",
     "La previsión es que la afluencia crezca durante toda la semana y, sobre todo, este fin de semana y el lunes 2, festivo en Andalucía, no solo el día 1. Para este trabajador, son jornadas de mucha emoción para las familias, que buscan sobre todo paz al visitar a sus difuntos.",
-    "El horario especial del cementerio coincide con el luto oficial por el accidente ferroviario de Urda (Toledo). Durante esos tres días, hasta las 24.00 del sábado 31 de octubre, el Ayuntamiento <a href='#minuto-silencio-urda-alcala-suspende-actos'>ha suspendido todos los actos municipales</a>. El cementerio, que es un servicio, mantiene la apertura, y los actos del Día de los Difuntos quedan fuera de ese periodo.",
-    "Sí se han anulado otras citas de este fin de semana: <a href='#panarrafest-suspendido-luto-oficial'>el PanarraFest y el PrePanarraFest</a>, el pasacalles de Halloween previsto con la Asociación de Comerciantes Santa Lucía y las actividades de Halloween de la Casa de la Juventud.",
+    "El horario especial del cementerio coincide con el luto oficial por el accidente ferroviario de Urda (Toledo). Durante esos tres días, hasta las 24.00 del sábado 31 de octubre, el Ayuntamiento ha suspendido todos los actos municipales. El cementerio, que es un servicio, mantiene la apertura, y los actos del Día de los Difuntos quedan fuera de ese periodo.",
+    "Sí se han anulado otras citas de este fin de semana: el PanarraFest y el PrePanarraFest, el pasacalles de Halloween previsto con la Asociación de Comerciantes Santa Lucía y las actividades de Halloween de la Casa de la Juventud.",
     "<span class='howto'>Cementerio Municipal de San Mateo. Sábado 31 de octubre y domingo 1 de noviembre: de 9.00 a 18.00, sin cierre a mediodía, con puesto de flores. Lunes 2 de noviembre: misa a las 17.00 en el cementerio y, después, suelta de globos «Mensajes al cielo».</span>"
    ],
    "seo": [
@@ -7517,7 +7535,7 @@ window.EP = {
     "Antequera no fue el único representante del club en la cita onubense. Fernando Morilla, también del Club CAPA, completó el recorrido de larga distancia y terminó la prueba.",
     "El campeonato dejó además un buen balance para el triatlón andaluz. Los deportistas de la comunidad sumaron 17 medallas en los Campeonatos de España de Triatlón de Larga Distancia y Aquabike disputados en el Desafío Doñana, según los datos de la Federación Andaluza de Triatlón.",
     "El título se suma a otros resultados recientes del deporte de Alcalá, como la clasificación del conjunto Juvenil Base del YBlanco para el Campeonato de España de gimnasia rítmica.",
-    "<span class='howto'>Próxima cita del Club CAPA en Alcalá: el club, junto al CC Los Alcores, organiza el <a href='#cross-escolar-solidario-2026'>XIII Cross Escolar Solidario y la II Carrera Solidaria</a> el sábado 21 de noviembre, con salida a las 9.30 en los Pinares de Oromana. La inscripción es un kilo de alimentos no perecederos y un donativo de 2 euros.</span>"
+    "<span class='howto'>Próxima cita del Club CAPA en Alcalá: el club, junto al CC Los Alcores, organiza el XIII Cross Escolar Solidario y la II Carrera Solidaria el sábado 21 de noviembre, con salida a las 9.30 en los Pinares de Oromana. La inscripción es un kilo de alimentos no perecederos y un donativo de 2 euros.</span>"
    ],
    "seo": [
     "javier-antequera-campeon-espana-aquabike-club-capa",
@@ -7530,735 +7548,6 @@ window.EP = {
      "Desafío Doñana",
      "triatlón",
      "campeonato de España"
-    ]
-   ]
-  },
-  {
-   "id": "panarrafest-suspendido-luto-oficial",
-   "sec": "cultura",
-   "kicker": "Luto oficial",
-   "iso": "2026-10-29",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9961/suspendidos-los-festivales-de-este-fin-de-semana",
-   "rel": [
-    "urda-sanchez-luto-oficial",
-    "consejo-suspende-exposicion-pinturas-restauradas"
-   ],
-   "title": "Alcalá suspende el PanarraFest y el PrePanarraFest por el luto oficial y devolverá el importe de las entradas",
-   "sub": "El Ayuntamiento anula todos sus actos del jueves 29 al sábado 31 de octubre; el dinero se reembolsará por el mismo canal de compra en unas 96 horas",
-   "caption": "Carteles del PanarraFest y del PrePanarraFest con el aviso de suspensión difundido por el Ayuntamiento de Alcalá de Guadaíra.",
-   "foto": "panarrafest-suspendido-luto-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "encuadre": "contain",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha suspendido el PrePanarraFest del viernes 30 de octubre y el PanarraFest del sábado 31 por el luto oficial tras el accidente ferroviario de Urda (Toledo).",
-    "Quedan suspendidos todos los actos y actividades municipales desde las 00.00 del jueves 29 hasta las 24.00 del sábado 31 de octubre, también el pasacalles de Halloween con la Asociación de Comerciantes Santa Lucía y las actividades de Halloween de la Casa de la Juventud.",
-    "Las entradas de los dos conciertos se devolverán íntegras por el mismo canal de compra, en un plazo estimado de 96 horas.",
-    "La conferencia de Isabel Rojas Estapé del ciclo Conversaciones de Vida se celebrará el 16 de diciembre a las 19.00 en el Teatro Auditorio Riberas del Guadaíra."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha suspendido el PrePanarraFest del viernes 30 de octubre y el PanarraFest del sábado 31, los dos conciertos previstos en la explanada del Auditorio Riberas del Guadaíra, por el luto oficial decretado tras el accidente ferroviario de Urda (Toledo). El importe de las entradas se devolverá íntegro.",
-    "La suspensión de los festivales forma parte de una medida más amplia. Según ha comunicado el Ayuntamiento, quedan anulados todos los actos y actividades que organiza el Consistorio desde las 00.00 del jueves 29 hasta las 24.00 del sábado 31 de octubre, los tres días de luto oficial decretados por el Gobierno de España.",
-    "## Cómo se devuelven las entradas",
-    "Las entradas de los dos conciertos se reembolsarán por el mismo canal por el que se compraron, y cada comprador recibirá un correo electrónico de aviso. La Delegación de Cultura calcula que las devoluciones estarán completas en unas 96 horas, es decir, cuatro días. Si pasado ese plazo el dinero no ha llegado, el Ayuntamiento ha habilitado un teléfono y un correo electrónico para revisar cada caso.",
-    "El PrePanarraFest tenía en su cartel a LosPicy, Original Elías, Javi Torres y Óscar Herrera, con entradas a dos euros. El PanarraFest iba a reunir el sábado a Nebulossa y Ladilla Rusa, junto a Carmen Xía, Karmento y Tú Peleas Como Una Vaca. Para las dos noches, el Ayuntamiento había preparado un dispositivo de tráfico y aparcamiento con cortes en la rotonda del Auditorio desde las 17.00.",
-    "En su nota, la Delegación de Cultura explica que ha tomado la decisión «por respeto al dolor de todo el país» y recuerda que la tragedia toca de cerca a la ciudad por la desaparición de un vecino, <a href='#policia-alcala-desaparecido-urda'>un policía nacional que viajaba en uno de los trenes</a>. El Ayuntamiento no ha anunciado si los festivales tendrán nueva fecha.",
-    "## Otros actos aplazados",
-    "La suspensión alcanza también a la noche de Halloween. El Ayuntamiento ha recordado este viernes en su perfil de Instagram que se ha cancelado el pasacalles que preparaba con la Asociación de Comerciantes Santa Lucía y que tampoco habrá las actividades de Halloween organizadas por la Casa de la Juventud. El luto oficial se extiende hasta las doce de la noche del sábado 31 de octubre.",
-    "La medida alcanza también al ciclo Conversaciones de Vida. Según ha publicado el Ayuntamiento en su perfil de Instagram, la conferencia de la psicóloga Isabel Rojas Estapé se celebrará el miércoles 16 de diciembre a las 19.00 en el Teatro Auditorio Riberas del Guadaíra. Las III Jornadas de Memoria Democrática, que ya habían anulado las actividades del miércoles 28, quedan dentro del periodo de suspensión.",
-    "Fuera de la agenda municipal, el Consejo de Hermandades ha suspendido la <a href='#consejo-suspende-exposicion-pinturas-restauradas'>presentación de dos pinturas restauradas</a> que estaba prevista para la tarde del jueves 29 en el Museo de la Ciudad.",
-    "<span class='howto'>Devolución de entradas del PanarraFest y del PrePanarraFest: automática, por el mismo canal de compra, con aviso por correo electrónico. Plazo estimado: 96 horas. Incidencias: teléfono 650 604 774 y correo vgarcia@alcalaguadaira.org. Conferencia de Isabel Rojas Estapé: miércoles 16 de diciembre, 19.00, Teatro Auditorio Riberas del Guadaíra.</span>"
-   ],
-   "seo": [
-    "panarrafest-suspendido-luto-oficial-devolucion-entradas",
-    "PanarraFest suspendido en Alcalá: cómo recuperar la entrada",
-    "Alcalá de Guadaíra suspende el PanarraFest y el PrePanarraFest del 30 y 31 de octubre por el luto oficial y devolverá las entradas en unas 96 horas.",
-    [
-     "PanarraFest",
-     "PrePanarraFest",
-     "luto oficial",
-     "accidente de Urda",
-     "Auditorio Riberas del Guadaíra",
-     "devolución de entradas",
-     "Delegación de Cultura"
-    ]
-   ],
-   "actualizada": "2026-10-30T13:12"
-  },
-  {
-   "id": "minuto-silencio-urda-alcala-suspende-actos",
-   "sec": "alcala",
-   "kicker": "Accidente de Urda",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=5Hy5Ze-ndJw&t=347s",
-   "rel": [
-    "policia-alcala-desaparecido-urda",
-    "accidente-tren-urda-ave-iryo"
-   ],
-   "title": "Alcalá suspende actos municipales y guarda un minuto de silencio por las víctimas del choque de trenes de Urda",
-   "sub": "El Ayuntamiento anuló las Jornadas de Memoria Democrática del miércoles y la charla de Conversaciones de Vida prevista para el jueves 29",
-   "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra, en la plaza del Duque, donde se convocó el minuto de silencio.",
-   "foto": "minuto-silencio-urda-suspende-actos-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra convocó un minuto de silencio a las 20.00 del miércoles 28 de octubre a las puertas del Consistorio por las víctimas del accidente ferroviario de Urda (Toledo).",
-    "Se suspendieron las III Jornadas de Memoria Democrática del miércoles, el Foro del Correo, el encuentro Café con jóvenes y la recepción a la nueva directiva del club CAPA.",
-    "También se canceló la charla del ciclo Conversaciones de Vida prevista para el jueves 29 en el Teatro Auditorio Riberas del Guadaíra."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra convocó a los vecinos a guardar un minuto de silencio a las 20.00 del miércoles 28 de octubre, a las puertas del Consistorio, en memoria de las víctimas del <a href='#accidente-tren-urda-ave-iryo'>choque de dos trenes de alta velocidad en Urda (Toledo)</a>, y suspendió varios actos de su agenda de ese día y del jueves 29.",
-    "El accidente se produjo poco antes de las nueve de la mañana del miércoles, cuando un AVE de Renfe y un tren de Iryo que cubrían servicios con destino a Sevilla colisionaron en la provincia de Toledo. La circulación de alta velocidad entre Madrid y Andalucía quedó interrumpida.",
-    "## Condolencias del Ayuntamiento",
-    "En una nota publicada en su web, el Ayuntamiento trasladó sus condolencias a las familias y amigos de los fallecidos, con los que dice compartir su dolor, y su deseo de que los heridos evolucionen favorablemente. La alcaldesa, Ana Isabel Jiménez, publicó en su perfil de Instagram un mensaje de pésame en el que agradece también el trabajo de los equipos de emergencias que intervienen en la zona. El portal deportivo municipal, Alcalá+Deporte, se sumó con un mensaje de pesar.",
-    "## Los actos suspendidos",
-    "La Delegación de Memoria Democrática suspendió las actividades que las III Jornadas de Memoria Democrática tenían previstas en la tarde del miércoles en la Casa de la Cultura. Las jornadas, con el lema «Memoria, Democracia e Identidad», estaban programadas entre el 28 y el 30 de octubre con conferencias, documentales y actividades educativas. El Ayuntamiento no ha informado de cambios en las sesiones del jueves y el viernes.",
-    "Ese mismo miércoles quedaron suspendidos el Foro del Correo, el encuentro Café con jóvenes y la recepción municipal a la nueva directiva del club CAPA. También se canceló la charla del ciclo Conversaciones de Vida prevista para el jueves 29 en el Teatro Auditorio Riberas del Guadaíra.",
-    "Un vecino de Alcalá, policía nacional, figura entre las personas a las que sus familias buscaban tras el accidente, según han difundido sus allegados: <a href='#policia-alcala-desaparecido-urda'>su familia pide información sobre su paradero</a>.",
-    "<span class='howto'>Los familiares directos de los pasajeros pueden acudir a las dependencias que la Guardia Civil ha habilitado para la toma de muestras de ADN y la identificación de las víctimas. En Andalucía, la oficina está en la Comandancia de Sevilla, avenida de la Borbolla, 8. También hay puntos en Madrid, Córdoba y Toledo.</span>"
-   ],
-   "seo": [
-    "alcala-minuto-silencio-accidente-urda-actos-suspendidos",
-    "Alcalá suspende actos por el accidente de trenes de Urda",
-    "El Ayuntamiento de Alcalá de Guadaíra convocó un minuto de silencio y suspendió las Jornadas de Memoria Democrática y otros actos por el choque de Urda.",
-    [
-     "accidente de Urda",
-     "minuto de silencio",
-     "Ayuntamiento de Alcalá de Guadaíra",
-     "Memoria Democrática",
-     "Conversaciones de Vida",
-     "Ana Isabel Jiménez"
-    ]
-   ]
-  },
-  {
-   "id": "urda-audios-centro-control-adif",
-   "sec": "sucesos",
-   "kicker": "Accidente de Urda",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "title": "Los audios de Urda: Adif ordenó al AVE seguir «con marcha normal» mientras el Iryo estaba parado delante",
-   "sub": "Las grabaciones del centro de control de Atocha recogen el aviso de la maquinista del Iryo seis minutos antes del choque",
-   "caption": "Agentes de la Guardia Civil y equipos de rescate junto a la cabecera del Iryo accidentado en Urda (Toledo).",
-   "foto": "urda-audios-iryo-tv.jpg",
-   "fotocredito": "Guardia Civil (vía MiGuadaíraTV)",
-   "encuadre": "center 30%",
-   "rel": [],
-   "claves": [
-    "Las grabaciones del centro de control de Adif en Madrid-Puerta de Atocha recogen que a las 8:36 del 28 de octubre de 2026 un operador ordenó al maquinista del AVE 2080 reanudar la marcha «con marcha normal», 18 minutos antes de alcanzar al Iryo 6076 en Urda (Toledo).",
-    "A las 8:41 la maquinista del Iryo informó de que estaba detenida en la señal de entrada de Urda y recibió la misma instrucción; a las 8:48 avisó de que no podía restablecer el sistema LZB y seguía parada.",
-    "Las grabaciones difundidas no recogen ninguna orden al AVE para que se detuviera. El choque dejó al menos 68 muertos.",
-    "La jueza de Orgaz investiga el accidente bajo secreto de sumario."
-   ],
-   "body": [
-    "Las grabaciones del centro de control de Adif en Madrid-Puerta de Atocha recogen que a las 8:36 del miércoles 28 de octubre un operador ordenó al maquinista del AVE 2080 reanudar «con marcha normal». A las 8:54, el AVE alcanzó por detrás al Iryo 6076, que estaba parado en Urda (Toledo). El choque dejó al menos 68 muertos.",
-    "Las grabaciones, que se difundieron en la noche del miércoles, reconstruyen los 23 minutos anteriores al accidente. A las 8:31, el maquinista del AVE avisó de que había perdido la transmisión del LZB, el sistema que vigila desde la cabina la velocidad del tren y la distancia con el de delante, y se detuvo. Cinco minutos después, el operador le indicó que reiniciara el sistema y siguiera con marcha normal.",
-    "## Los avisos del Iryo",
-    "<img src='fotos/urda-audios-centro-control-gfx.jpg' alt='Gráfico: cronología de las comunicaciones entre el centro de control de Adif en Atocha y los dos trenes' loading='lazy' style='display:block;width:100%;height:auto;margin:6px 0'>",
-    "A las 8:41, la maquinista del Iryo, que circulaba varios kilómetros por delante, informó de que también había perdido la transmisión y de que estaba detenida en la señal de entrada de Urda. Recibió la misma instrucción que el AVE: reiniciar el LZB y seguir.",
-    "A las 8:48 volvió a llamar al centro de control. No podía restablecer el sistema y seguía parada. El operador le respondió que volviera a llamar si el problema continuaba. Las grabaciones difundidas no recogen ninguna orden al AVE para que se detuviera o redujera la velocidad. Seis minutos después, el AVE alcanzó al Iryo en el punto kilométrico 118, entre Los Yébenes y Urda.",
-    "## Las versiones del ministro y de Iryo",
-    "El ministro de Transportes, Óscar Puente, había atribuido el accidente a la orden del centro de control de reanudar la marcha, que calificó de «inexplicable» y «errónea», y dijo que la señal estaba en rojo. Su comparecencia está en la pieza sobre las explicaciones del ministro.",
-    "Iryo había sostenido que su tren seguía parado porque no había recibido la orden de reanudar la marcha, que el AVE sí tenía. Según las grabaciones, su maquinista recibió la instrucción de reiniciar el sistema y seguir, pero no pudo restablecerlo y no llegó a ponerse en marcha. Adif no ha comentado el contenido de las grabaciones.",
-    "La jueza de Orgaz que instruye la causa ha decretado el secreto de sumario y ha ordenado incautar las cajas negras de los trenes. La Guardia Civil ha interrogado al operario que dio la orden y a todo su turno, como recoge la información sobre la investigación. El balance oficial está en <a href='#accidente-tren-urda-ave-iryo'>la noticia principal</a>.",
-    "<span class='howto'>Qué es el LZB: es el sistema de control de trenes de la línea de alta velocidad Madrid-Sevilla. Transmite a la cabina la velocidad máxima permitida y la distancia hasta el tren de delante, y frena el tren si el maquinista no lo hace. Cuando falla, la circulación depende de las órdenes del centro de control y de las señales de la vía.</span>"
-   ],
-   "seo": [
-    "audios-centro-control-adif-accidente-urda",
-    "Audios de Urda: Adif ordenó al AVE «marcha normal»",
-    "Las grabaciones del centro de control de Adif recogen la orden al AVE de seguir «con marcha normal» y el aviso del Iryo parado en Urda seis minutos antes.",
-    [
-     "accidente ferroviario",
-     "Urda",
-     "Adif",
-     "centro de control de Atocha",
-     "sistema LZB",
-     "Iryo",
-     "AVE Madrid-Sevilla"
-    ]
-   ]
-  },
-  {
-   "id": "urda-viajar-sevilla-madrid-sin-ave",
-   "sec": "alcala",
-   "kicker": "Accidente de Urda",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "title": "Sevilla-Madrid sin AVE: Renfe retrasa al menos al 3 de noviembre su plan alternativo",
-   "sub": "La alta velocidad con Andalucía sigue cortada sin fecha tras el accidente de Urda; Iberia limita sus vuelos a 99 euros y la DGT prevé más tráfico por carretera en el puente",
-   "caption": "Alternativas para viajar entre Sevilla y Madrid mientras la alta velocidad está cortada por el accidente de Urda (Toledo).",
-   "foto": "urda-viajar-sin-ave-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "rel": [],
-   "claves": [
-    "Adif mantiene cortada sin fecha la línea de alta velocidad Madrid-Andalucía tras el accidente de Urda (Toledo) del 28 de octubre de 2026; desde Sevilla-Santa Justa no salen trenes de alta velocidad a Madrid.",
-    "Renfe no pondrá en marcha su plan alternativo de transporte antes del martes 3 de noviembre, porque el sindicato de maquinistas Semaf exige 96 horas para cambiar los cuadros de servicio. La venta de billetes de alta velocidad entre Madrid y Andalucía sigue parada hasta el 13 de diciembre.",
-    "Iryo ha cancelado sus trenes hacia el sur sin previsión, y Ouigo no circulará al menos hasta el 2 de noviembre.",
-    "Iberia limita hasta el 8 de noviembre sus vuelos entre Madrid y Andalucía a 99 euros por trayecto en turista."
-   ],
-   "body": [
-    "Los vecinos de Alcalá de Guadaíra que tengan que viajar a Madrid no pueden hacerlo en alta velocidad desde Sevilla-Santa Justa: Adif mantiene cortada sin fecha la línea Madrid-Andalucía tras el <a href='#accidente-tren-urda-ave-iryo'>accidente de Urda (Toledo)</a> del miércoles 28 de octubre, y Renfe ha retrasado al menos al martes 3 de noviembre su plan alternativo.",
-    "## En tren",
-    "Renfe mantiene suspendidos todos sus trenes de alta velocidad entre Madrid y Andalucía, también los que unen Barcelona y Valencia con Sevilla y Málaga. El plan alternativo de transporte que iba a empezar el viernes 30 no llegará antes del martes 3 de noviembre: el sindicato de maquinistas Semaf exige que se respete el plazo reglamentario de 96 horas para modificar los cuadros de servicio. Renfe ha dicho que informará antes de esa fecha de horarios, recorridos y servicios. Por ahora mantiene trenes por la línea convencional entre Madrid, Ciudad Real y Puertollano.",
-    "La compañía ha parado la venta de billetes de alta velocidad entre Madrid y Andalucía hasta el 13 de diciembre. Renfe aclara que eso no significa que la línea vaya a estar cerrada hasta esa fecha y que volverá a vender si Adif reabre antes. Los billetes de los trenes afectados se pueden cambiar o anular sin coste.",
-    "Iryo ha cancelado todos sus trenes desde Madrid-Puerta de Atocha hacia el sur, sin previsión de cuándo volverán, y ofrece cambios y devoluciones gratis. Ouigo ha suspendido sus servicios entre Madrid y Andalucía al menos hasta el lunes 2 de noviembre.",
-    "El jueves 29, además, los maquinistas de Renfe hicieron una huelga de 24 horas convocada por el sindicato Semaf, que la mantuvo pese al accidente.",
-    "## En avión",
-    "Iberia ha limitado hasta el domingo 8 de noviembre el precio de sus vuelos entre Madrid y Andalucía a 99 euros por trayecto en clase turista y 149 euros en business. El miércoles añadió 520 plazas a sus rutas con Málaga y Sevilla, 158 de ellas en la de Sevilla, y la compañía dice que trabaja para ampliar la oferta en los próximos días. Air Europa también ha añadido vuelos entre Madrid y Sevilla.",
-    "Las empresas de autobús han reforzado sus servicios entre Sevilla y Madrid, pero la demanda ha provocado colas y falta de plazas en algunas salidas, por lo que conviene comprobar la disponibilidad antes de ir a la estación. La Dirección General de Tráfico prevé además que parte de los viajeros que iban a usar el tren se pasen al autobús o al coche durante el <a href='#dgt-puente-todos-los-santos-2026'>puente de Todos los Santos</a>, lo que aumentará la circulación en la A-4 y la A-92.",
-    "## Sin fecha para reabrir",
-    "Adif no ha dado fecha para reabrir la línea. La jueza de Orgaz que investiga el accidente ha prohibido el acceso a la zona y la retirada de elementos para preservar las pruebas, como recoge la información sobre la investigación.",
-    "<span class='howto'>Renfe: cambios y anulaciones sin coste en los trenes afectados por el corte y por la huelga; consulte el estado de su tren antes de ir a la estación. Iryo: cambios y devoluciones gratis. Iberia: cambios de billete en el 900 111 500. Familiares de viajeros del accidente: Renfe, 900 10 10 20; Iryo, 900 001 403.</span>"
-   ],
-   "seo": [
-    "viajar-sevilla-madrid-sin-ave-accidente-urda",
-    "Sevilla-Madrid sin AVE: Renfe retrasa su plan alternativo",
-    "La alta velocidad Madrid-Andalucía sigue cortada tras Urda. Renfe retrasa al 3 de noviembre su plan alternativo e Iberia limita sus vuelos a 99 euros.",
-    [
-     "accidente de Urda",
-     "AVE Madrid-Sevilla",
-     "Renfe",
-     "Iryo",
-     "Ouigo",
-     "Iberia",
-     "Santa Justa",
-     "huelga de maquinistas"
-    ]
-   ],
-   "actualizada": "2026-10-30T23:14"
-  },
-  {
-   "id": "policia-alcala-desaparecido-urda",
-   "sec": "sucesos",
-   "kicker": "Accidente de Urda",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "title": "La familia del policía de Alcalá desaparecido en Urda sabe que no está entre los hospitalizados",
-   "sub": "La Guardia Civil ha comunicado a los allegados de Iván Romano Ramos, de 42 años, que no figura entre los heridos ingresados; no hay confirmación oficial de su fallecimiento ni de su identificación",
-   "caption": "Equipos de rescate sobre los restos de uno de los trenes accidentados en Urda (Toledo).",
-   "foto": "urda-policia-alcala-rescate-tv.jpg",
-   "fotocredito": "Guardia Civil (vía MiGuadaíraTV)",
-   "claves": [
-    "La Guardia Civil ha comunicado a la familia de Iván Romano Ramos, policía nacional de 42 años natural de Alcalá de Guadaíra, que no se encuentra entre las personas hospitalizadas tras el accidente ferroviario de Urda (Toledo).",
-    "Según sus allegados, los agentes les han pedido que se preparen para la peor noticia, pero el viernes 30 de octubre no había confirmación oficial de su fallecimiento ni de su identificación.",
-    "Iván está destinado en Madrid y volvía a Alcalá en el coche 8 del AVE de Renfe que chocó con un Iryo el 28 de octubre. Su familia se desplazó a Toledo para seguir la búsqueda."
-   ],
-   "body": [
-    "La Guardia Civil ha comunicado a la familia de Iván Romano Ramos, el policía nacional de 42 años natural de Alcalá de Guadaíra que viajaba en el AVE del <a href='#accidente-tren-urda-ave-iryo'>choque de trenes de Urda (Toledo)</a>, que no se encuentra entre las personas hospitalizadas. Hasta el viernes 30 de octubre no había confirmación oficial de su fallecimiento.",
-    "Según el testimonio de sus allegados, los agentes les han trasladado que deben prepararse para recibir la peor de las noticias. La comunicación ha aumentado la angustia de la familia, que sigue a la espera de que los forenses completen la identificación de las víctimas, un proceso que se hace con autopsias y pruebas genéticas.",
-    "Iván está destinado en Madrid y volvía a Alcalá para pasar unos días en casa con su familia. Viajaba en el coche 8 del AVE 2080 de Renfe. Su entorno difundió el miércoles 28 en redes sociales un llamamiento para pedir cualquier información sobre su paradero, y el jueves 29 la familia se desplazó a Toledo para seguir de cerca la búsqueda.",
-    "## Cómo se identifica a las víctimas",
-    "Los institutos de medicina legal de Toledo y Ciudad Real han recibido los cuerpos de las 69 personas fallecidas y han practicado 48 autopsias, pero hasta el viernes solo se habían comunicado oficialmente cinco identificaciones. Se han hecho con las huellas dactilares, a través del Servicio de Criminalística de la Guardia Civil, y se completan con el cotejo de ADN de familiares directos.",
-    "La Guardia Civil ha recibido 70 denuncias por desaparición en comandancias de distintas provincias, aunque puede haber comunicaciones duplicadas, y dos de las personas buscadas han aparecido con vida. Más de 70 familiares esperan noticias en la casa de ejercicios El Buen Pastor, en Toledo, donde reciben atención psicológica. Para tomar muestras de ADN, el instituto armado ha habilitado oficinas en Madrid, Toledo, Córdoba y Sevilla.",
-    "La Guardia Civil ha alertado además de mensajes SMS falsos que suplantan al cuerpo para comunicar supuestas identificaciones. Recuerda que esa comunicación se hace siempre en persona, nunca por mensaje de texto, WhatsApp ni llamada telefónica.",
-    "El Ayuntamiento de Alcalá de Guadaíra <a href='#minuto-silencio-urda-alcala-suspende-actos'>convocó un minuto de silencio y suspendió sus actos</a> durante los tres días de luto oficial.",
-    "<span class='howto'>Renfe atiende a los familiares de los pasajeros en el teléfono gratuito 900 10 10 20. Los familiares de primer grado pueden acudir a la Comandancia de la Guardia Civil de Sevilla, avenida de la Borbolla, 8, para la toma de muestras de ADN. Las identificaciones solo se comunican en persona; ante mensajes sospechosos que dicen venir de la Guardia Civil, llame al 062.</span>"
-   ],
-   "seo": [
-    "policia-nacional-alcala-desaparecido-accidente-urda",
-    "Policía de Alcalá desaparecido en Urda: no está ingresado",
-    "La Guardia Civil comunica a la familia de Iván Romano, policía de Alcalá de Guadaíra desaparecido en Urda, que no está entre los hospitalizados.",
-    [
-     "accidente de Urda",
-     "Policía Nacional",
-     "desaparecidos",
-     "Guardia Civil",
-     "identificación de víctimas",
-     "Alcalá de Guadaíra"
-    ]
-   ],
-   "encuadre": "center 30%",
-   "fuente_url": "https://www.youtube.com/watch?v=9-RjEl5XncY&t=102s",
-   "actualizada": "2026-10-30T23:14"
-  },
-  {
-   "id": "vox-congelacion-impuestos-2027",
-   "sec": "politica",
-   "kicker": "Impuestos",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=5Hy5Ze-ndJw&t=592s",
-   "title": "Vox pide bajar los impuestos municipales en Alcalá y llama «bulo» a la congelación anunciada para 2027",
-   "sub": "El gobierno municipal sostiene que no ha subido ningún impuesto ni tasa en este mandato ni en el anterior y que la oposición votó en contra de congelarlos",
-   "caption": "Sesión del Pleno del Ayuntamiento de Alcalá de Guadaíra, en una imagen de archivo.",
-   "foto": "vox-congelacion-impuestos-2027-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El portavoz de Vox en Alcalá de Guadaíra, Pedro Navarro, considera insuficiente la congelación de impuestos y tasas para 2027 y reclama una rebaja fiscal.",
-    "Navarro calificó el anuncio de «bulo» y de «cinismo» y señaló en especial los impuestos que afectan a las herencias.",
-    "La portavoz del gobierno y delegada de Hacienda, Ángeles Ballesteros, defiende que no se ha subido ningún impuesto ni tasa y que la oposición votó en contra de las ordenanzas."
-   ],
-   "body": [
-    "El grupo municipal de Vox en Alcalá de Guadaíra ha criticado la congelación de impuestos y tasas para 2027 que anunció el gobierno local y reclama una rebaja fiscal. Su portavoz, Pedro Navarro, considera que mantener los tributos sin subidas no supone una mejora para los vecinos y asegura que Vox bajará los impuestos si llega a gobernar.",
-    "Navarro calificó el anuncio del gobierno municipal de «bulo» y de «cinismo». Entre sus críticas destacó los impuestos que afectan a las herencias. Vox vincula además la política fiscal con otros asuntos que, a su juicio, no se resuelven, como el desempleo, la seguridad ciudadana y la vivienda pública.",
-    "El portavoz sostiene también que un informe de la Intervención municipal advierte de una situación económica preocupante para las arcas del Ayuntamiento. Vox no ha detallado a qué informe se refiere ni qué datos recoge.",
-    "## La respuesta del gobierno",
-    "La portavoz del grupo socialista y delegada de Hacienda, Ángeles Ballesteros, defendió en el programa La Tribuna del miércoles 28 que el gobierno municipal no ha subido «ningún impuesto, ninguna tasa» ni en este mandato ni en el anterior, y que en ese tiempo ha aplicado bonificaciones. Según Ballesteros, quien dude puede comprobarlo en el Boletín Oficial de la Provincia o en el portal de transparencia.",
-    "La delegada argumentó que, si la estabilidad presupuestaria del Ayuntamiento estuviera en peligro, habría sido necesario subir los impuestos. También recordó que todos los grupos de la oposición votaron en contra de las ordenanzas fiscales que congelan el IBI, las tasas y los precios públicos.",
-    "## Qué recogen las ordenanzas",
-    "Las ordenanzas fiscales de 2027, aprobadas en el Pleno de octubre, mantienen los tipos de los impuestos y tasas municipales. Según Ballesteros, incluyen cambios técnicos para adaptarlas a la normativa y a la jurisprudencia reciente y una nueva bonificación en la tasa por ocupación del dominio público para la construcción de viviendas protegidas, tanto de promoción pública como privada.",
-    "<span class='howto'>Las ordenanzas fiscales de 2027 están en exposición pública: cualquier vecino o entidad puede presentar reclamaciones en el plazo de 30 días abierto tras su publicación en el BOP.</span>"
-   ],
-   "seo": [
-    "vox-bajada-impuestos-alcala-congelacion-2027",
-    "Vox pide bajar impuestos en Alcalá y critica la congelación",
-    "Vox reclama una rebaja fiscal en Alcalá de Guadaíra y llama bulo a la congelación de 2027; el gobierno sostiene que no ha subido ningún impuesto ni tasa.",
-    [
-     "Vox",
-     "Pedro Navarro",
-     "Ángeles Ballesteros",
-     "ordenanzas fiscales 2027",
-     "impuestos municipales",
-     "Pleno de Alcalá"
-    ]
-   ]
-  },
-  {
-   "id": "ayudas-comercios-calles-obras",
-   "sec": "economia",
-   "kicker": "Comercio",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=GIi-cmlhDJ0&t=1166s",
-   "title": "Los comercios de La Mina, el Cabildo y Malasmañanas tendrán ayudas de hasta el 100 % para modernizarse",
-   "sub": "El Pleno ha aprobado las bases, financiadas con fondos europeos; la convocatoria aún no se ha publicado",
-   "caption": "Visita municipal a las obras de la segunda fase de la calle Malasmañanas, en una imagen de archivo.",
-   "foto": "ayudas-comercios-calles-obras-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra prepara ayudas que cubrirán el 100 % de las inversiones de pymes y microempresas de las calles afectadas por grandes obras.",
-    "Tendrán prioridad los negocios de la calle Nuestra Señora del Águila, la Plaza del Cabildo y la calle Malasmañanas; si sobra crédito, se abrirán a otros comercios.",
-    "El Pleno ha aprobado las bases, pero la convocatoria, financiada con fondos europeos, aún no se ha publicado."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra pondrá en marcha unas ayudas que pagarán el 100 % de las inversiones de los pequeños comercios de las calles afectadas por grandes obras: la calle Nuestra Señora del Águila (La Mina), la Plaza del Cabildo y la calle Malasmañanas. El Pleno ya ha aprobado las bases y la convocatoria está pendiente de publicarse.",
-    "Así lo explicó el primer teniente de alcaldesa y delegado de Urbanismo, Jesús Mora, en el programa La Tribuna del miércoles 28 de octubre. Según Mora, las ayudas se financian con fondos europeos, porque la misma convocatoria europea que paga las obras de reurbanización incluye una línea de apoyo a la modernización del comercio.",
-    "## Qué se puede pagar",
-    "Las bases contemplan inversiones en digitalización y modernización de los negocios, eficiencia energética (por ejemplo, cambiar equipos de climatización o vitrinas por otros que consuman menos), escaparatismo, accesibilidad, mobiliario y veladores, y todo lo relacionado con la imagen comercial del establecimiento.",
-    "Las beneficiarias serán pymes y microempresas. Los negocios situados en las tres calles en obras tendrán un primer bloque de acceso a las ayudas. Si queda crédito disponible, el Ayuntamiento abrirá la línea al resto de comercios de la ciudad, según el delegado. El gobierno municipal no ha detallado todavía el importe total de esta línea.",
-    "## Plazos",
-    "Mora no dio fecha para la convocatoria. Explicó que, al proceder de fondos europeos, la tramitación es más compleja y que el Ayuntamiento citará a los comerciantes en cuanto se publique para que puedan preparar sus proyectos.",
-    "El delegado recordó que el Ayuntamiento resolvió el mes pasado otra convocatoria de ayudas para pymes que comenzó con 200.000 euros y que se amplió hasta 600.000. Según sus datos, llegó a 160 comercios y pymes de Alcalá, además de pequeñas industrias con proyectos de industria 4.0.",
-    "Las obras de la segunda fase de La Mina y la Plaza del Cabildo y las de Malasmañanas siguen en marcha. El gobierno municipal prevé terminarlas antes de final de año, como recoge <a href='#obras-la-mina-tunel-plazos'>el repaso al estado de las obras municipales</a>."
-   ],
-   "seo": [
-    "ayudas-comercios-calles-obras-la-mina-malasmananas",
-    "Ayudas del 100 % para comercios de calles en obras en Alcalá",
-    "Alcalá de Guadaíra pagará el 100 % de las inversiones de los comercios de La Mina, el Cabildo y Malasmañanas; falta publicar la convocatoria.",
-    [
-     "ayudas al comercio",
-     "calle La Mina",
-     "Plaza del Cabildo",
-     "Malasmañanas",
-     "fondos europeos",
-     "Jesús Mora"
-    ]
-   ]
-  },
-  {
-   "id": "obras-la-mina-tunel-plazos",
-   "sec": "alcala",
-   "kicker": "Obras",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=GIi-cmlhDJ0&t=1349s",
-   "title": "La Mina terminará de pavimentarse en 15 días y el túnel del carril bici no abrirá hasta tener cámaras y baterías",
-   "sub": "El gobierno municipal prevé acabar Malasmañanas antes de final de año y abrir la nueva Jefatura de la Policía Local en el primer trimestre de 2027",
-   "caption": "La alcaldesa y el delegado de Urbanismo, en una visita a las obras de la calle La Mina en septiembre.",
-   "foto": "obras-la-mina-tunel-plazos-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El delegado de Urbanismo, Jesús Mora, prevé que la calle La Mina quede pavimentada y abierta al público en unos 15 días, salvo remates.",
-    "La tercera fase de Malasmañanas debería estar terminada antes de final de año y la Jefatura de la Policía Local, en servicio en el primer trimestre de 2027.",
-    "El túnel del antiguo tren de los panaderos no se abrirá hasta instalar cámaras y baterías de emergencia para el alumbrado."
-   ],
-   "body": [
-    "La calle Nuestra Señora del Águila, conocida como La Mina, terminará de pavimentarse en los próximos 15 días, salvo algunos remates, y quedará abierta al público. Así lo avanzó el primer teniente de alcaldesa y delegado de Urbanismo de Alcalá de Guadaíra, Jesús Mora, en el programa La Tribuna del miércoles 28 de octubre, en el que repasó el estado de las principales obras municipales.",
-    "## La Mina y el Cabildo",
-    "Tras el pavimento llegarán el mobiliario urbano, el alumbrado, la jardinería y los elementos ornamentales. Mora explicó que la Plaza del Cabildo será accesible por sus dos extremos, con una rampa desde la calle Alcalá y Ortiz y un sistema de elevación desde La Mina. La obra la ejecuta la empresa alcalareña Martín Casillas.",
-    "El delegado evitó dar una fecha de final: «Como toda obra pública, no nos atrevemos a dar plazos», dijo, aunque se marcó como objetivo terminar antes de final de año. En septiembre, el Ayuntamiento situó el final de la segunda fase de La Mina y la Plaza del Cabildo en el último trimestre de 2026. Los comercios de estas calles tendrán <a href='#ayudas-comercios-calles-obras'>ayudas de hasta el 100 % para modernizarse</a>.",
-    "## Malasmañanas, Medina de Haro y la Jefatura",
-    "En la calle Malasmañanas, ya en su tercera fase, los trabajos se centran en la rotonda que comunica con el colegio Antonio Machado, que tendrá una nueva zona ajardinada. Según Mora, la previsión es que la calle esté abierta por completo y la fase terminada antes de final de año. La plantación de árboles empezará en los próximos días, aprovechando la temporada de lluvias.",
-    "El Centro Cívico Medina de Haro, en el Distrito Este, ya está recepcionado y solo falta el mobiliario para abrirlo. El Ayuntamiento no ha fijado la fecha de inauguración. La nueva Jefatura de la Policía Local, en el mismo entorno, está muy avanzada y el gobierno prevé que empiece a dar servicio en el primer trimestre de 2027. Mora citó también los avances del colector de pluviales de La Nocla.",
-    "## El carril bici y el túnel",
-    "El carril bici hacia la universidad ya está abierto, con la nueva pasarela sobre el Guadaíra, hasta el límite del término municipal de Alcalá. El tramo restante corresponde al Ayuntamiento de Dos Hermanas. Mientras lo ejecuta, Alcalá habilitará de forma provisional la margen derecha y un acceso bajo la explanada del canal, acordado con la universidad.",
-    "Más tiempo tardará el túnel del antiguo tren de los panaderos, que conectará la zona de la biblioteca con el Auditorio. Ya tiene instalado el alumbrado, pero el Ayuntamiento no lo abrirá hasta colocar cámaras de videovigilancia y unas baterías que mantengan la luz en caso de apagón. «Hasta que no esté garantizada al 100 % esa seguridad, no vamos a poder abrir el túnel», afirmó Mora, que no dio fecha."
-   ],
-   "seo": [
-    "obras-la-mina-malasmananas-tunel-carril-bici-plazos",
-    "La Mina, Malasmañanas y el túnel: plazos de las obras",
-    "Alcalá de Guadaíra prevé pavimentar La Mina en 15 días y acabar Malasmañanas este año; el túnel del carril bici esperará a tener cámaras y baterías.",
-    [
-     "calle La Mina",
-     "Plaza del Cabildo",
-     "Malasmañanas",
-     "carril bici",
-     "túnel del tren de los panaderos",
-     "Jesús Mora",
-     "Medina de Haro"
-    ]
-   ]
-  },
-  {
-   "id": "epa-tercer-trimestre-2026-sevilla",
-   "sec": "economia",
-   "kicker": "Empleo",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=5Hy5Ze-ndJw&t=460s",
-   "title": "La provincia de Sevilla pierde empleo en el tercer trimestre y el paro sube un 14,7 %, según la EPA",
-   "sub": "La provincia cierra el verano con unos 145.900 parados y una tasa de paro cercana al 15 %",
-   "caption": "Principales datos de la Encuesta de Población Activa del tercer trimestre de 2026 en la provincia de Sevilla.",
-   "foto": "epa-tercer-trimestre-2026-sevilla-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "La ocupación en la provincia de Sevilla bajó un 2,34 % entre el segundo y el tercer trimestre de 2026 y el paro subió un 14,7 %, según la EPA.",
-    "La provincia tiene unas 830.100 personas ocupadas y 145.900 en paro, con una tasa cercana al 15 %.",
-    "En Andalucía la tasa de paro sube al 14,9 %, aunque hay 44.100 ocupados más que hace un año."
-   ],
-   "body": [
-    "La provincia de Sevilla, a la que pertenece Alcalá de Guadaíra, cerró el tercer trimestre de 2026 con menos empleo y más paro, según la Encuesta de Población Activa (EPA). La ocupación bajó un 2,34 % respecto al segundo trimestre y el número de parados aumentó un 14,7 %.",
-    "La provincia registra unas 830.100 personas ocupadas y 145.900 desempleadas, con una tasa de paro cercana al 15 %. La comparación con el mismo periodo del año pasado tampoco es favorable: la ocupación cae un 0,77 % y el paro aumenta un 3,62 %.",
-    "## Andalucía",
-    "En el conjunto de Andalucía, el número de ocupados se redujo en 24.900 personas durante el trimestre, hasta 3.656.300. El paro aumentó en 13.400 personas, hasta 640.500, y la tasa subió al 14,9 %.",
-    "Por sectores, los servicios y la industria crearon empleo en la comunidad, pero las pérdidas en la agricultura y la construcción hicieron bajar la ocupación total. En la comparación anual, Andalucía cuenta con 44.100 ocupados más y 10.400 parados menos que hace un año, una evolución mejor que la de la provincia de Sevilla.",
-    "## Qué dice de Alcalá",
-    "La EPA es una encuesta del Instituto Nacional de Estadística y no ofrece datos por municipios. Para Alcalá, la referencia más cercana es el paro registrado en las oficinas de empleo, que publica cada mes el Servicio Público de Empleo Estatal. Según esa estadística, Alcalá encadena tres meses por debajo de 6.000 parados, una cifra que no veía desde 2008.",
-    "Las dos estadísticas miden cosas distintas. El paro registrado solo cuenta a quienes se inscriben como demandantes de empleo, mientras que la EPA pregunta a una muestra de hogares por su situación laboral, estén inscritos o no."
-   ],
-   "seo": [
-    "epa-tercer-trimestre-2026-sevilla-paro",
-    "EPA: el paro sube un 14,7 % en la provincia de Sevilla",
-    "La provincia de Sevilla pierde un 2,34 % de ocupados en el tercer trimestre de 2026 y suma 145.900 parados, con una tasa cercana al 15 %, según la EPA.",
-    [
-     "EPA",
-     "paro",
-     "provincia de Sevilla",
-     "Andalucía",
-     "empleo",
-     "Encuesta de Población Activa"
-    ]
-   ]
-  },
-  {
-   "id": "pedro-manzano-conservacion-preventiva",
-   "sec": "hermandades",
-   "kicker": "Patrimonio",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=5Hy5Ze-ndJw&t=750s",
-   "title": "El restaurador de la Macarena y el Gran Poder pide a las hermandades de Alcalá cuidar cómo se manipulan las imágenes",
-   "sub": "Pedro Manzano Beltrán habló en el Museo de Alcalá dentro del II Ciclo de Conservación Preventiva, que organizan el Ayuntamiento y el Consejo de Hermandades",
-   "caption": "El restaurador Pedro Manzano Beltrán, a la derecha, en la mesa de la conferencia en el Museo de Alcalá.",
-   "foto": "pedro-manzano-conservacion-preventiva-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El restaurador Pedro Manzano Beltrán dio el martes 27 de octubre la conferencia «Patrimonio en nuestras manos. Claves para su conservación» en el Museo de Alcalá.",
-    "Manzano ha restaurado la Esperanza Macarena, la Esperanza de Triana y el Gran Poder, y en Alcalá el San Mateo de la Hermandad del Águila y las imágenes titulares de la Oración en el Huerto.",
-    "El ciclo, del Ayuntamiento y el Consejo de Hermandades y Cofradías, tiene prevista otra charla sobre dos pinturas de la parroquia de San Sebastián."
-   ],
-   "body": [
-    "El restaurador Pedro Manzano Beltrán, que ha intervenido en imágenes como la Esperanza Macarena y el Señor del Gran Poder, pidió a los miembros de las hermandades de Alcalá de Guadaíra que traten su patrimonio como lo que es, obras de arte que requieren una manipulación específica. Lo hizo el martes 27 de octubre en el Museo de Alcalá, dentro del II Ciclo de Conservación Preventiva.",
-    "Su conferencia, titulada «Patrimonio en nuestras manos. Claves para su conservación», terminó con una serie de recomendaciones básicas dirigidas a quienes manejan imágenes, enseres y ajuares en las hermandades. Manzano explicó a El Panadero que su idea principal era que la gente se concienciara de que esos objetos «necesitan una forma de manipulación y un trato muy distinto» al de cualquier otro.",
-    "## «Con amor, pero de forma incorrecta»",
-    "El restaurador valoró que el ciclo aborde este asunto. A su juicio, el uso que se hace de los bienes en las hermandades se hace con mucha dedicación, pero muchas veces de forma incorrecta. Por eso considera útil dar pautas a las personas que se mueven en ese ambiente para que el patrimonio se transmita en buenas condiciones a las próximas generaciones.",
-    "Manzano tiene más de 35 años de experiencia y es licenciado en Conservación y Restauración de Obras de Arte por la Universidad de Sevilla. Entre sus trabajos figuran las restauraciones de la Esperanza de Triana, la Esperanza Macarena, el Cristo de las Tres Caídas y el Señor del Gran Poder. En Alcalá restauró la talla de San Mateo de la Hermandad de la Virgen del Águila y las imágenes de Nuestro Padre Jesús de la Oración en el Huerto y la Virgen del Rosario, de la Hermandad de la Oración en el Huerto.",
-    "## Un ciclo con exposiciones y charlas",
-    "El II Ciclo de Conservación Preventiva lo organizan el Ayuntamiento, a través del área de Identidad, y el Consejo de Hermandades y Cofradías de Alcalá. Combina exposiciones y conferencias sobre piezas del patrimonio local restauradas con las subvenciones municipales, con entrada libre y gratuita. El Museo expuso hasta el 25 de octubre la peana de la Virgen del Águila, restaurada con ayudas municipales.",
-    "Antes de la charla, el delegado de Patrimonio y Museos, Christopher Rivas, había invitado a los vecinos a conocer de primera mano el trabajo de Manzano, al que atribuye «una dilatada experiencia» y «un gran prestigio».",
-    "El programa tenía prevista para el jueves 29 de octubre una nueva conferencia sobre la intervención en dos pinturas de la parroquia de San Sebastián: el Santo Cristo de Burgos y el Cristo de los Desamparados, de la Hermandad de la Amargura.",
-    "<span class='howto'>Las actividades del II Ciclo de Conservación Preventiva se celebran en el Museo de Alcalá de Guadaíra, con entrada libre y gratuita. La programación se publica en la agenda de la web municipal.</span>"
-   ],
-   "seo": [
-    "pedro-manzano-conservacion-preventiva-museo-alcala",
-    "Pedro Manzano y la conservación del patrimonio cofrade",
-    "El restaurador de la Macarena y el Gran Poder, Pedro Manzano, pidió en el Museo de Alcalá cuidar la manipulación de las imágenes de las hermandades.",
-    [
-     "Pedro Manzano Beltrán",
-     "conservación preventiva",
-     "Museo de Alcalá",
-     "Consejo de Hermandades",
-     "Hermandad de la Oración en el Huerto",
-     "Hermandad de la Amargura"
-    ]
-   ]
-  },
-  {
-   "id": "cross-escolar-solidario-2026",
-   "sec": "deportes",
-   "kicker": "Atletismo",
-   "iso": "2026-10-29",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8421/alcala-de-guadaira-se-prepara-para-una-nueva-jornada-de-deporte-y-solidaridad-con-el-xiii-cross-escolar-solidario",
-   "title": "El XIII Cross Escolar Solidario llenará Oromana el 21 de noviembre: un kilo de comida y 2 euros para correr",
-   "sub": "El club CAPA – CC Los Alcores organiza también la II Carrera Solidaria para adultos; lo recaudado va al Banco de Alimentos de Alcalá y a ANDEX",
-   "caption": "Cartel del XIII Cross Escolar Solidario y la II Carrera Solidaria en los Pinares de Oromana.",
-   "foto": "cross-escolar-solidario-2026-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "encuadre": "contain",
-   "claves": [
-    "El XIII Cross Escolar Solidario y la II Carrera Solidaria se celebran el sábado 21 de noviembre desde las 9.30 en los Pinares de Oromana, en Alcalá de Guadaíra.",
-    "Cada corredor debe aportar un kilo de alimentos no perecederos para el Banco de Alimentos de Alcalá y un donativo de 2 euros para ANDEX.",
-    "Hay pruebas para escolares, una de 3.000 metros para juveniles, otra de 6.000 para adultos y veteranos y relevos mixtos de 4 x 250 metros."
-   ],
-   "body": [
-    "Los Pinares de Oromana, en Alcalá de Guadaíra, acogerán el sábado 21 de noviembre el XIII Cross Escolar Solidario y la II Carrera Solidaria, organizados por el club CAPA – CC Los Alcores. La salida será a las 9.30, junto a los columpios situados frente al Hotel Oromana, y las pruebas están abiertas a escolares, familias y aficionados.",
-    "La inscripción no tiene precio en dinero para el club: cada corredor debe llevar un kilo de alimentos no perecederos, que irá al Banco de Alimentos de Alcalá de Guadaíra, y un donativo de 2 euros que se entregará íntegro a ANDEX, la Asociación de Padres de Niños con Cáncer de Andalucía.",
-    "## Pruebas para todas las edades",
-    "El programa incluye distintas distancias según las categorías escolares, una prueba juvenil de 3.000 metros y una carrera de 6.000 metros para adultos y veteranos. Además se disputarán los Relevos Solidarios, una prueba mixta de 4 x 250 metros en la que pueden correr juntos deportistas, familiares, profesores y entrenadores.",
-    "Todos los escolares que participen recibirán una medalla. El centro educativo que consiga que más alumnos lleguen a meta ganará material deportivo valorado en 100 euros, según la organización.",
-    "Es la decimotercera edición del cross escolar y la segunda de la carrera para adultos. La organización quiere que la jornada vaya más allá de la competición y sirva de espacio de convivencia y de compromiso social, según el anuncio publicado por Alcalá+Deporte.",
-    "El portal deportivo municipal ha difundido el cartel y los enlaces de inscripción, con formularios separados para escolares y para adultos. Las inscripciones también podrán formalizarse en los Pinares el mismo día de la prueba, desde una hora antes de la salida.",
-    "<span class='howto'>XIII Cross Escolar Solidario y II Carrera Solidaria. Sábado 21 de noviembre, 9.30, Pinares de Oromana (salida junto a los columpios frente al Hotel Oromana). Inscripción: un kilo de alimentos no perecederos y 2 euros para ANDEX. Se puede inscribir en los formularios del club CAPA – CC Los Alcores o el mismo día desde las 8.30.</span>"
-   ],
-   "seo": [
-    "cross-escolar-solidario-oromana-2026",
-    "Cross Escolar Solidario en Oromana el 21 de noviembre",
-    "Los Pinares de Oromana acogen el 21 de noviembre el XIII Cross Escolar Solidario del club CAPA: un kilo de alimentos y 2 euros para ANDEX por corredor.",
-    [
-     "Cross Escolar Solidario",
-     "club CAPA",
-     "Pinares de Oromana",
-     "ANDEX",
-     "Banco de Alimentos",
-     "atletismo"
-    ]
-   ]
-  },
-  {
-   "id": "convenio-panaderia-tablas-salariales",
-   "sec": "economia",
-   "kicker": "Panaderos",
-   "iso": "2026-10-29",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Acuerdo-de-la-Comision-Paritaria-del-Convenio-Colectivo-del-sector-de-las-industrias-de-panaderia-y-expendedurias-de-pan-fijando-las-tablas-salariales-para-2024-2025-y-2026/",
-   "title": "Un oficial de panadería cobrará 18.290 euros brutos en 2026 con las nuevas tablas del convenio de Sevilla",
-   "sub": "Patronal y sindicatos fijan los salarios de 2024, 2025 y 2026 y ponen fin al pleito por la revisión salarial que resolvió el TSJA",
-   "caption": "Evolución del salario bruto anual de un oficial de panadería tradicional según el convenio provincial.",
-   "foto": "convenio-panaderia-tablas-salariales-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "El BOP de Sevilla publica el 29 de octubre de 2026 las tablas salariales de 2024, 2025 y 2026 del convenio de industrias de panadería y expendedurías de pan de la provincia.",
-    "Un oficial de panadería tradicional pasa de 17.072,30 euros brutos anuales en 2024 a 18.290,30 euros en 2026.",
-    "El acuerdo entre FEPAN, UGT y CCOO pone fin a un conflicto colectivo que resolvió el Tribunal Superior de Justicia de Andalucía en marzo."
-   ],
-   "body": [
-    "El Boletín Oficial de la Provincia de Sevilla (BOP) publica este jueves 29 de octubre las tablas salariales de 2024, 2025 y 2026 del convenio colectivo de las industrias de panadería y expendedurías de pan de Sevilla y su provincia, que regula el sector en toda la provincia, también en Alcalá de Guadaíra. Con ellas, un oficial de panadería tradicional cobrará 18.290,30 euros brutos al año en 2026.",
-    "Las tablas las aprobó por unanimidad la comisión paritaria del convenio el 15 de septiembre de 2026 en la sede del SERCLA, el sistema andaluz de solución de conflictos laborales. La forman cuatro representantes de la patronal FEPAN y cuatro de los sindicatos, dos de UGT y dos de CCOO.",
-    "## Fin de un pleito",
-    "El acuerdo pone fin al conflicto colectivo por la interpretación del artículo 2 del convenio, el que regula la revisión de los salarios. El caso empezó en el Juzgado de lo Social número 11 de Sevilla y terminó con una sentencia firme de la Sala de lo Social del Tribunal Superior de Justicia de Andalucía en Sevilla, del 12 de marzo de 2026. Las partes renuncian ahora a cualquier otra acción legal sobre estas tablas.",
-    "## Cuánto se cobra",
-    "En la panadería tradicional, el oficial de panadería pasa de 17.072,30 euros brutos anuales en 2024 a 17.772,84 en 2025 y 18.290,30 en 2026, unos 1.218 euros más en dos años, un 7,1 %. El maestro encargado llega en 2026 a 19.195,75 euros; el conductor repartidor, a 17.539,55; y el administrativo, a 19.377,75. Los vendedores, ayudantes, auxiliares administrativos y operarios de limpieza cobrarán 17.094 euros.",
-    "En la panadería semimecanizada, los sueldos son algo más altos. El jefe de fabricación alcanza en 2026 los 24.131,85 euros brutos anuales, el jefe de taller 22.372,35 y el oficial de panadería 18.631,03.",
-    "Los salarios publicados son cantidades brutas anuales. El acta no detalla en cuántas pagas se reparten.",
-    "## Un convenio que acaba este año",
-    "El convenio provincial termina su vigencia el 31 de diciembre de 2026, de modo que patronal y sindicatos tendrán que negociar uno nuevo para los próximos años."
-   ],
-   "seo": [
-    "convenio-panaderia-sevilla-tablas-salariales-2026",
-    "Convenio de panadería de Sevilla: salarios hasta 2026",
-    "El BOP publica las tablas del convenio de panadería de Sevilla: un oficial cobrará 18.290 euros brutos en 2026 tras el pleito resuelto por el TSJA.",
-    [
-     "convenio de panadería",
-     "FEPAN",
-     "UGT",
-     "CCOO",
-     "salarios",
-     "BOP de Sevilla",
-     "panaderos de Alcalá"
-    ]
-   ]
-  },
-  {
-   "id": "vive-alcala-plazas-asesor-administrativo",
-   "sec": "economia",
-   "kicker": "Empleo público",
-   "iso": "2026-10-29",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-del-proceso-de-seleccion-para-el-puesto-de-Asesor-Juridico/",
-   "title": "VIVE Alcalá abre el plazo para cubrir un puesto de asesor jurídico y otro de administrativo",
-   "sub": "La empresa municipal de vivienda los cubrirá por concurso-oposición; las solicitudes se presentan hasta el 18 de noviembre",
-   "caption": "La empresa municipal VIVE Alcalá busca un asesor jurídico y un administrativo.",
-   "foto": "vive-alcala-plazas-asesor-administrativo-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "VIVE Alcalá, la empresa pública de la vivienda de Alcalá de Guadaíra, convoca un puesto de asesor jurídico y otro de administrativo por concurso-oposición.",
-    "El plazo de solicitudes es de 20 días naturales desde el día siguiente a la publicación en el BOP del 29 de octubre de 2026, es decir, hasta el 18 de noviembre.",
-    "Las bases completas se consultan en la sede electrónica de VIVE Alcalá."
-   ],
-   "body": [
-    "VIVE Alcalá, la empresa pública de la vivienda del Ayuntamiento de Alcalá de Guadaíra, ha abierto dos procesos de selección para cubrir un puesto de asesor jurídico y otro de administrativo. El Boletín Oficial de la Provincia de Sevilla (BOP) publica este jueves 29 de octubre las bases, y desde el día siguiente corre un plazo de 20 días naturales para presentar solicitudes.",
-    "Los dos puestos se cubrirán por concurso-oposición, un sistema que combina pruebas y valoración de méritos. Las bases las aprobó el Consejo de Administración de la empresa el 6 de octubre de 2026, según los edictos firmados por su director gerente, Ricardo Martínez Alfaro.",
-    "## Dónde están las bases",
-    "Los anuncios del BOP solo reproducen el apartado de plazos. El resto de las condiciones, como los requisitos de titulación, el tipo de contrato, el temario o el salario, figuran en las bases completas, que se consultan en la sede electrónica de VIVE Alcalá con el código seguro de verificación de cada documento. Las solicitudes que se presenten fuera de plazo o sin la forma prevista no se admitirán.",
-    "## Una empresa en crecimiento",
-    "La convocatoria llega en pleno arranque de las primeras promociones de la empresa municipal. VIVE construye 84 viviendas de alquiler asequible en la Cornisa del Zacatín, cuyas obras empezaron en octubre, y prepara el sorteo de 107 viviendas protegidas en venta en la avenida Mar Mediterráneo, previsto para diciembre. Según el delegado de Urbanismo, Jesús Mora, la empresa trabaja además en los anteproyectos de unas 100 viviendas en Pablo VI y 600 en Cercadillo.",
-    "El BOP del mismo día publica también las bases para cubrir, por concurso de méritos entre funcionarios de carrera del Ayuntamiento, la jefatura de la Sección de Mantenimiento de Edificios, un puesto de arquitectura técnica con un plazo de 15 días hábiles.",
-    "<span class='howto'>Plazo: 20 días naturales desde el 30 de octubre, hasta el miércoles 18 de noviembre de 2026. Bases y solicitudes: sede electrónica de VIVE Alcalá (vivealcaladeguadaira.sedelectronica.es). Códigos de verificación de las bases: 79SRWNCQ7NHMLKM54WXXC9JK7 (asesor jurídico) y 3CYR5AZ293P6DN3AF7XNA3YQ6 (administrativo).</span>"
-   ],
-   "seo": [
-    "vive-alcala-empleo-asesor-juridico-administrativo",
-    "VIVE Alcalá convoca un asesor jurídico y un administrativo",
-    "VIVE Alcalá, la empresa municipal de vivienda de Alcalá de Guadaíra, abre hasta el 18 de noviembre la selección de un asesor jurídico y un administrativo.",
-    [
-     "VIVE Alcalá",
-     "empleo público",
-     "asesor jurídico",
-     "administrativo",
-     "concurso-oposición",
-     "BOP de Sevilla"
-    ]
-   ]
-  },
-  {
-   "id": "consejo-suspende-exposicion-pinturas-restauradas",
-   "sec": "hermandades",
-   "kicker": "Patrimonio",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=-s_rz-gnJk0&t=66s",
-   "rel": [
-    "pedro-manzano-conservacion-preventiva",
-    "peana",
-    "panarrafest-suspendido-luto-oficial"
-   ],
-   "title": "El luto aplaza la presentación de las pinturas restauradas del Cristo de Burgos y del Cristo de los Desamparados",
-   "sub": "La presentación de las dos obras, prevista el jueves 29 en el Museo de la Ciudad, se celebrará previsiblemente en la segunda quincena de noviembre",
-   "caption": "Una sala de exposiciones del Museo de Alcalá de Guadaíra, en una imagen de archivo.",
-   "foto": "museo-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Consejo de Hermandades de Alcalá ha suspendido la exposición y la conferencia sobre la restauración de dos pinturas previstas el jueves 29 de octubre en el Museo de la Ciudad.",
-    "Las obras son el «Santo Cristo de Burgos», de la parroquia de San Sebastián, y el «Cristo de los Desamparados», de la Hermandad de la Amargura.",
-    "El restaurador Alejandro Redondo, vicepresidente del Consejo, sitúa la nueva fecha previsiblemente en la segunda quincena de noviembre.",
-    "La suspensión responde al luto oficial de tres días decretado por el Gobierno tras el accidente ferroviario de Urda (Toledo)."
-   ],
-   "body": [
-    "El Consejo de Hermandades de Alcalá de Guadaíra ha suspendido la exposición y la conferencia sobre la restauración del «Santo Cristo de Burgos» y del «Cristo de los Desamparados» que estaban previstas para la tarde del jueves 29 de octubre en el Museo de la Ciudad, por el luto oficial decretado tras el accidente ferroviario de Urda (Toledo).",
-    "Los dos actos formaban parte del II Ciclo de Conservación Preventiva, que organizan el Ayuntamiento y el Consejo de Hermandades. Según ha informado el Consejo en su web, quedan suspendidos por los tres días de luto oficial que ha decretado el Gobierno de España, del jueves 29 al sábado 31 de octubre.",
-    "## Nueva fecha prevista",
-    "El conservador de obras de arte Alejandro Redondo, que firma la restauración de las dos pinturas, explicó a El Panadero que la presentación queda aplazada y que se celebrará previsiblemente en la segunda quincena de noviembre. Redondo atendió a este periódico en la parroquia de San Sebastián, a la que pertenece el «Santo Cristo de Burgos».",
-    "Redondo defendió que las hermandades piensen en cómo guardar y manipular cada pieza antes de comprarla o restaurarla, y propuso que cada una tenga un responsable de conservación preventiva. «No es lo mismo intervenir cada 15 años que intervenir cada 100», afirmó. El ciclo continúa el sábado 7 de noviembre con una conferencia sobre la conservación de Santa María Magdalena, de la Hermandad del Santo Entierro, y una jornada de puertas abiertas para ver el paso de San Juan.",
-    "## Lo que estaba previsto",
-    "La exposición de las dos obras pictóricas iba a abrirse a las 19.30. El «Santo Cristo de Burgos» pertenece a la parroquia de San Sebastián y el «Cristo de los Desamparados», a la Hermandad de la Amargura.",
-    "A las 20.00 estaba prevista la conferencia sobre el proceso de intervención en ambas pinturas. La iban a ofrecer el conservador de obras de arte Alejandro Redondo, vicepresidente del Consejo, y su equipo: Victoria Fernández Espejo, José Ángel del Valle Serrano y el historiador del arte Enrique Ruiz Portillo. Es el mismo equipo que abrió el ciclo en septiembre con la restauración del retablo de San Juan Bosco, en la capilla de los Salesianos.",
-    "La sesión iba a continuar la del martes 27, cuando el restaurador <a href='#pedro-manzano-conservacion-preventiva'>Pedro Manzano pidió a las hermandades cuidar cómo manipulan su patrimonio</a>. En esa misma sala del Museo se presentó a mediados de octubre la peana restaurada de la Virgen del Águila.",
-    "El Ayuntamiento ha suspendido también todos sus actos durante el luto, entre ellos <a href='#panarrafest-suspendido-luto-oficial'>el PanarraFest y el PrePanarraFest</a>.",
-    "En su web, el Consejo de Hermandades ha trasladado además sus condolencias a las víctimas del accidente y a sus familias."
-   ],
-   "seo": [
-    "pinturas-restauradas-cristo-burgos-desamparados-suspendida",
-    "Aplazada la presentación del Cristo de Burgos restaurado",
-    "El Consejo de Hermandades de Alcalá suspende por el luto la exposición y la charla sobre las pinturas restauradas del Cristo de Burgos y los Desamparados.",
-    [
-     "Consejo de Hermandades de Alcalá",
-     "Hermandad de la Amargura",
-     "parroquia de San Sebastián",
-     "Cristo de los Desamparados",
-     "Santo Cristo de Burgos",
-     "Museo de Alcalá",
-     "restauración"
-    ]
-   ],
-   "actualizada": "2026-10-30T17:14"
-  },
-  {
-   "id": "policia-local-bomberos-plazas-tribuna",
-   "sec": "politica",
-   "kicker": "Seguridad",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=ZSp3fDslwbA&t=183s",
-   "rel": [
-    "bomberos",
-    "policia-local-vehiculos",
-    "horas-extra-pleno-reparo"
-   ],
-   "title": "El gobierno de Alcalá cifra en nueve las plazas de Policía Local en proceso y en cinco los bomberos que han entrado en 2026",
-   "sub": "La portavoz socialista, Mª de los Ángeles Ballesteros, atribuye la falta de agentes a la congelación de plazas de 2012 y anuncia nuevas convocatorias en 2027",
-   "caption": "Plazas de Policía Local y bomberos y vehículos de la Policía Local, según los datos ofrecidos por el gobierno municipal.",
-   "foto": "policia-local-bomberos-plazas-tribuna-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "Según el gobierno municipal, nueve plazas de Policía Local de Alcalá de Guadaíra están en proceso y sus aspirantes terminan las pruebas antes de pasar por la academia.",
-    "Cinco bomberos se han incorporado en 2026 con la oferta pública de empleo de este año, según la portavoz socialista, Mª de los Ángeles Ballesteros.",
-    "Ballesteros atribuye la merma de las plantillas a la congelación de la reposición de plazas aprobada en 2012 y anuncia nuevas plazas de policía y bomberos en 2027.",
-    "Grupos de la oposición han sostenido que faltan efectivos en los dos cuerpos."
-   ],
-   "body": [
-    "El gobierno municipal de Alcalá de Guadaíra tiene en marcha un proceso para cubrir nueve plazas de Policía Local y ha incorporado este año a cinco bomberos, según explicó la portavoz del PSOE y delegada de Hacienda, Mª de los Ángeles Ballesteros, el miércoles 28 de octubre en el programa La Tribuna.",
-    "Ballesteros respondió así a las críticas sobre la falta de efectivos en los dos cuerpos que han planteado grupos de la oposición en ese mismo espacio en las últimas semanas. La portavoz sostuvo que esas reclamaciones toman como referencia ratios generales para toda España, como los que maneja la Federación Española de Municipios y Provincias (FEMP).",
-    "## La congelación de 2012",
-    "La delegada atribuyó la merma de las plantillas a la congelación de la creación y reposición de plazas públicas, incluidas las de Policía Local, aprobada en 2012 por el Gobierno de Mariano Rajoy. Según su versión, durante varios años los ayuntamientos no pudieron cubrir las jubilaciones de agentes, y la plantilla de Alcalá sufrió «una gran merma», como la de los demás municipios.",
-    "Desde que se levantó esa restricción, afirmó, el Ayuntamiento ha ofertado plazas de policía cada año. Los aspirantes a las nueve plazas actuales están terminando las pruebas y después tendrán que pasar por la academia. Ballesteros anunció nuevas plazas de policía y de bomberos en 2027, sin concretar cuántas.",
-    "En el parque de bomberos, los cinco nuevos efectivos han llegado con la oferta pública de empleo aprobada en 2026. La portavoz destacó también los procesos de promoción interna y el refuerzo de mandos superiores e intermedios en los dos cuerpos.",
-    "## Vehículos nuevos",
-    "Ballesteros se refirió además a la renovación de medios. El Servicio de Extinción de Incendios estrenó en octubre un camión ligero para las salidas por el casco urbano, que según la portavoz ha tardado un año en fabricarse para ajustarse a la normativa. La Policía Local, que incorporó coches nuevos con cámara frontal, cuenta con 16 vehículos entre turismos, furgonetas y todoterrenos, además de motocicletas, según sus datos.",
-    "La portavoz no detalló cuántos agentes ni cuántos bomberos tiene hoy la plantilla municipal. El Pleno aprobó este mes 1,2 millones de euros para pagar horas extraordinarias del personal municipal."
-   ],
-   "seo": [
-    "plazas-policia-local-bomberos-alcala-plantilla",
-    "Alcalá: nueve plazas de Policía Local y cinco bomberos",
-    "El gobierno de Alcalá de Guadaíra tiene en proceso nueve plazas de Policía Local y ha incorporado cinco bomberos en 2026, según la portavoz del PSOE.",
-    [
-     "Policía Local de Alcalá",
-     "bomberos de Alcalá",
-     "Mª de los Ángeles Ballesteros",
-     "PSOE de Alcalá",
-     "oferta de empleo público",
-     "La Tribuna"
-    ]
-   ]
-  },
-  {
-   "id": "presupuestos-2027-aportaciones-grupos",
-   "sec": "politica",
-   "kicker": "Presupuestos 2027",
-   "iso": "2026-10-29",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=ZSp3fDslwbA&t=1057s",
-   "rel": [
-    "ordenanzas-fiscales-2027",
-    "vox-congelacion-impuestos-2027",
-    "obras-la-mina-tunel-plazos"
-   ],
-   "title": "El PP pide un papel en el presupuesto de 2027 y Ballesteros responde que la oposición no ha hecho propuestas en tres años",
-   "sub": "La delegada de Hacienda abrirá antes de fin de año un plazo de aportaciones de los grupos para unas cuentas que, según el gobierno, cerrarán las obras del mandato",
-   "caption": "Fachada de la Casa Consistorial de Alcalá de Guadaíra, en la plaza del Duque, en una imagen de archivo.",
-   "foto": "salon-plenos-reforma-of.jpg",
-   "fotocredito": "CarlosVdeHabsburgo / Wikimedia Commons (CC BY-SA 4.0)",
-   "claves": [
-    "El gobierno municipal de Alcalá de Guadaíra ya trabaja en el presupuesto de 2027, el último del mandato 2023-2027.",
-    "El portavoz del PP, Esaú Pérez, ha preguntado qué papel tendrán los grupos de la oposición en la elaboración de esas cuentas.",
-    "La delegada de Hacienda, Mª de los Ángeles Ballesteros, dice que abre cada año un plazo de aportaciones en el último trimestre y que los grupos no han presentado propuestas presupuestarias en tres años."
-   ],
-   "body": [
-    "La delegada de Hacienda de Alcalá de Guadaíra, Mª de los Ángeles Ballesteros (PSOE), abrirá en el último trimestre del año un plazo para que los grupos municipales hagan aportaciones al presupuesto de 2027. Lo dijo el miércoles 28 de octubre en el programa La Tribuna, al responder a una pregunta del portavoz del PP, Esaú Pérez.",
-    "Pérez planteó qué está dispuesto a hacer el gobierno para que las cuentas del próximo año respondan a las necesidades de los vecinos, qué papel tendrán los grupos de la oposición para participar y proponer, y qué esfuerzo hará para ganarse su confianza.",
-    "## La respuesta del gobierno",
-    "Ballesteros afirmó que cada año, antes de la aprobación inicial del presupuesto, abre un periodo de aportaciones para los grupos. Según su versión, el año pasado todos lo declinaron, y el anterior el PP presentó propuestas, algunas de las cuales el gobierno incorporó.",
-    "La delegada sostuvo que en tres años no ha recibido de los grupos ninguna propuesta dirigida de forma directa al presupuesto, aunque reconoció que el gobierno ha cumplido varias de sus mociones y que eso tiene reflejo en las cuentas. A su juicio, la oposición declina participar para justificar su voto en contra, como hizo con las ordenanzas fiscales de 2027, que el gobierno presenta como una congelación de impuestos y tasas y que la oposición rechaza que lo sea.",
-    "## Las cuentas del final del mandato",
-    "Ballesteros explicó en el mismo programa que la Delegación de Hacienda ya trabaja en el presupuesto, el último del mandato 2023-2027. Según el gobierno, servirá para terminar las inversiones en marcha, entre ellas la calle La Mina, la plaza del Cabildo, la <a href='#obras-la-mina-tunel-plazos'>Jefatura de Policía Local en Medina de Haro</a>, la pista de atletismo de los Cercadillos y el carril bici, además de mantener los servicios municipales.",
-    "La política fiscal del gobierno es uno de los asuntos de debate de este final de mandato. Vox, por ejemplo, ha calificado de «bulo» la congelación y <a href='#vox-congelacion-impuestos-2027'>reclama una bajada de impuestos</a>. El gobierno no ha dado todavía una fecha para presentar el proyecto de presupuesto de 2027 ni para abrir el plazo de aportaciones."
-   ],
-   "seo": [
-    "presupuesto-2027-alcala-oposicion-aportaciones",
-    "Presupuesto 2027 de Alcalá: el PP pide participar",
-    "El PP pide un papel en el presupuesto de 2027 de Alcalá de Guadaíra y la delegada de Hacienda abrirá un plazo de aportaciones antes de fin de año.",
-    [
-     "presupuesto 2027",
-     "Mª de los Ángeles Ballesteros",
-     "Esaú Pérez",
-     "PP de Alcalá",
-     "PSOE de Alcalá",
-     "Ayuntamiento de Alcalá de Guadaíra",
-     "La Tribuna"
     ]
    ]
   },
