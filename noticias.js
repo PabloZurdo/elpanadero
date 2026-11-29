@@ -3,7 +3,7 @@ window.EP = {
   "actualizado": "2026-11-29",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
-  "apertura": 2,
+  "apertura": 3,
   "destacado_historial": [
    {
     "id": "centenaria-libro-historias-contadas-50-anos",
@@ -220,6 +220,54 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "29n-participacion-alcala",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-29",
+   "hora": "18:42",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La participación en Alcalá de Guadaíra llega al 67,12 % a las 18.00, 15,54 puntos más que en 2023",
+   "sub": "En la provincia de Sevilla había votado a esa hora el 69,18 % del censo y en el conjunto de España, el 68,15 %, según el segundo avance del Ministerio del Interior",
+   "caption": "Participación a las 18.00 en Alcalá de Guadaíra, la provincia de Sevilla, Andalucía y España en las generales del 29 de noviembre de 2026 y del 23 de julio de 2023.",
+   "foto": "29n-participacion-alcala-gfx-1842.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "El 67,12 % de los electores de Alcalá de Guadaíra había votado a las 18.00 del domingo 29 de noviembre de 2026, según el segundo avance del Ministerio del Interior.",
+    "La participación en Alcalá a las 18.00 es 15,54 puntos superior a la de la misma hora de las generales del 23 de julio de 2023, cuando era del 51,58 %.",
+    "En la provincia de Sevilla votaba a las 18.00 el 69,18 % del censo; en Andalucía, el 66,82 %, y en el conjunto de España, el 68,15 %.",
+    "A las 14.00, la participación en Alcalá era del 44,81 %, frente al 42,26 % a la misma hora de 2023."
+   ],
+   "body": [
+    "El 67,12 % de los electores de Alcalá de Guadaíra había votado a las 18.00 de este domingo 29 de noviembre en las elecciones generales, según el segundo avance de participación del Ministerio del Interior. Son 41.921 votantes de un censo de 62.454 y 15,54 puntos más que a la misma hora de las generales del 23 de julio de 2023, cuando la participación era del 51,58 %.",
+    "En el primer avance, a las 14.00, había votado en Alcalá el 44,81 % del censo, 27.986 personas, frente al 42,26 % de la misma hora de 2023. Entre las 14.00 y las 18.00 votaron en el municipio 13.935 electores más. El dato de las 18.00 recoge las 107 mesas de Alcalá.",
+    "## Alcalá, por debajo de la provincia",
+    "En la provincia de Sevilla había votado a las 18.00 el 69,18 % del censo, 15,85 puntos más que en 2023, con el 99,96 % de las mesas contabilizadas. Alcalá queda 2,06 puntos por debajo de la media provincial. El municipio también votó menos que la provincia en <a href='#participacion-alcala-generales-secciones-guia-29n'>las cuatro generales celebradas entre 2016 y 2023</a>.",
+    "Entre los municipios cercanos de tamaño similar, Dos Hermanas alcanzaba a las 18.00 el 68,88 %, 16,2 puntos más que en 2023, y Utrera, el 67,32 %, 15,34 puntos más.",
+    "En Andalucía la participación a las 18.00 era del 66,82 %, frente al 53,18 % de 2023, y en el conjunto de España, del 68,15 %, frente al 53,13 %, con 24.498.736 votantes y el 99,97 % de las mesas contabilizadas. A las 14.00 había votado el 45,12 % en la provincia (42,77 % en 2023), el 44,11 % en Andalucía (42,05 %) y el 45,73 % en España (40,48 %).",
+    "## Qué falta por conocer",
+    "Los avances no son la participación definitiva, que se conocerá con el escrutinio tras el cierre de los colegios a las 20.00. La web de resultados del Ministerio del Interior prevé ofrecer los resultados provisionales a partir de las 21.00. En julio de 2023, la participación final en Alcalá fue del 66,0 % del censo de residentes, frente al 70,2 % provincial.",
+    "<span class='howto'><b>Hasta las 20.00.</b> Los colegios electorales cierran a las 20.00; quien esté a esa hora dentro del colegio o en su acceso todavía puede votar. Identificación: DNI físico o digital (aplicación MiDNI), pasaporte o permiso de conducir, originales y con fotografía. Los datos de participación y los resultados se publican en resultados.29neleccionesgenerales.es.</span>"
+   ],
+   "seo": [
+    "participacion-alcala-guadaira-18-horas-elecciones-29n",
+    "Participación en Alcalá a las 18.00: 67,12 % el 29N",
+    "La participación en Alcalá de Guadaíra llega al 67,12 % a las 18.00 de las generales del 29N, 15,54 puntos más que en 2023, según datos de Interior.",
+    [
+     "elecciones generales 29N",
+     "participación electoral",
+     "Alcalá de Guadaíra",
+     "provincia de Sevilla",
+     "Ministerio del Interior",
+     "Dos Hermanas",
+     "Utrera"
+    ]
+   ]
+  },
   {
    "id": "dulce-nombre-santiago-cano-exaltador-navidad-igualas-soledad-nino-dios",
    "sec": "hermandades",
