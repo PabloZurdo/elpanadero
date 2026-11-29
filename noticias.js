@@ -417,6 +417,322 @@ window.EP = {
    "actualizada": "2026-11-29T21:38"
   },
   {
+   "id": "el-juana-gana-33-concurso-nacional-cante-flamenco-pena-solea",
+   "sec": "cultura",
+   "kicker": "Flamenco",
+   "iso": "2026-11-29",
+   "hora": "21:54",
+   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1620212886817718",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El sevillano Juan Ruiz «El Juana» gana el 33.º Concurso Nacional de Cante Flamenco de la Peña Soleá",
+   "sub": "Se impuso en la final del sábado 28 a otros cuatro cantaores, entre ellos el alcalareño Diego Benítez; La Debla y Pedro Cortés completan el cuadro de honor",
+   "caption": "Los premiados del 33.º Concurso Nacional de Cante Flamenco, con sus cuadros, en el escenario de la Peña Flamenca Soleá de Alcalá.",
+   "foto": "juana-concurso-cante-solea-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Juan Ruiz «El Juana», de Sevilla, ganó el 33.º Concurso Nacional de Cante Flamenco de la Peña Flamenca Soleá de Alcalá de Guadaíra.",
+    "La final se celebró el sábado 28 de noviembre en la sede de la peña, que organiza el certamen con la Delegación municipal de Cultura.",
+    "Julia Moreno «La Debla» (premio Manolito el de María) y Pedro Cortés Cortés (premio Soleá de Alcalá) completan el cuadro de honor.",
+    "Entre los cinco finalistas estaba el cantaor alcalareño Diego Benítez."
+   ],
+   "body": [
+    "El cantaor sevillano Juan Ruiz, «El Juana», ganó la noche del sábado 28 de noviembre el 33.º Concurso Nacional de Cante Flamenco de la Peña Flamenca Soleá de Alcalá de Guadaíra, según ha informado el Ayuntamiento en Facebook. La peña organiza el certamen con la Delegación municipal de Cultura.",
+    "Con su victoria en la final, El Juana se suma al cuadro de honor de esta edición, en el que ya figuraban los dos premios especiales que la peña había dado a conocer antes de la gala: la cantaora Julia Moreno, «La Debla», de Lopera (Jaén), con el premio Manolito el de María, y el gaditano de San Roque Pedro Cortés Cortés, con el premio Soleá de Alcalá. El Panadero adelantó esos dos nombres en la <a href='#pena-solea-gala-33-concurso-nacional-cante-diego-benitez'>previa de la gala</a>.",
+    "## Cinco cantaores en la final",
+    "El cartel de la final lo formaban cinco cantaores: el alicantino Iván Segura, «El Chaskío»; la gaditana de Vejer de la Frontera Susana Romero; el propio Juan Ruiz «El Juana»; el onubense Estéfano Molin, «El Nani», y el alcalareño Diego Benítez, único representante de la ciudad entre los finalistas. El Ayuntamiento no ha detallado la cuantía de los premios.",
+    "El delegado municipal de Cultura, Christopher Rivas, describió la final como «una noche para el recuerdo» y sostuvo que el resultado reafirma «la tradición y la fuerza de Alcalá de Guadaíra como vértice de nuestro arte flamenco». Rivas felicitó a los cinco finalistas y agradeció el trabajo de la Peña Soleá.",
+    "El delegado afirmó también que el apoyo municipal al flamenco no se limita a las aportaciones económicas y que incluye la difusión del cante y el respaldo a los nuevos talentos y a quienes trabajan por el flamenco en Alcalá.",
+    "## La soleá de Alcalá, en el centro",
+    "El concurso, con más de tres décadas de historia, se dedica a conservar y difundir el cante flamenco, con especial atención a la soleá de Alcalá, el estilo ligado a figuras locales como Joaquín el de la Paula y Manolito el de María, que da nombre a uno de los dos premios especiales.",
+    "La peña combina el certamen con actividades de difusión. Este mes abrió su sede a <a href='#pena-solea-125-alumnos-institutos-dia-flamenco'>125 alumnos de tres institutos de Alcalá por el Día del Flamenco</a>.",
+    "<span class='howto'><b>33.º Concurso Nacional de Cante Flamenco.</b> Organizan: Peña Flamenca Soleá de Alcalá y Delegación de Cultura del Ayuntamiento. Final: sábado 28 de noviembre de 2026. Ganador: Juan Ruiz «El Juana» (Sevilla). Premio Manolito el de María: Julia Moreno «La Debla» (Lopera, Jaén). Premio Soleá de Alcalá: Pedro Cortés Cortés (San Roque, Cádiz).</span>"
+   ],
+   "seo": [
+    "el-juana-gana-concurso-nacional-cante-flamenco-pena-solea-alcala",
+    "«El Juana» gana el Concurso de Cante de la Peña Soleá",
+    "El sevillano Juan Ruiz «El Juana» gana el 33.º Concurso Nacional de Cante Flamenco de la Peña Soleá de Alcalá de Guadaíra, con La Debla y Pedro Cortés.",
+    [
+     "Peña Flamenca Soleá",
+     "Concurso Nacional de Cante Flamenco",
+     "Juan Ruiz El Juana",
+     "soleá de Alcalá",
+     "Diego Benítez",
+     "Christopher Rivas"
+    ]
+   ]
+  },
+  {
+   "id": "campo-beatas-corona-reyes-magos-estrella-ilusion-2027",
+   "sec": "cultura",
+   "kicker": "Cabalgatas",
+   "iso": "2026-11-29",
+   "hora": "21:54",
+   "src": "Ana Isabel Jiménez (Facebook)",
+   "fuente_url": "https://www.facebook.com/1595493005932940/posts/1610015934480647",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Campo de las Beatas corona a Claudia Ruiz como Estrella de la Ilusión y a sus tres Reyes Magos de 2027",
+   "sub": "Francisco Aguilera será Melchor; Francisco José Chamorro, Gaspar, y Francisco Yeray de Heras, Baltasar, en la cabalgata del barrio",
+   "caption": "La Estrella de la Ilusión y los Reyes Magos del Campo de las Beatas para 2027, junto a representantes municipales, tras la coronación.",
+   "foto": "beatas-reyes-estrella-2027-of.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "claves": [
+    "La Cabalgata del Campo de las Beatas, en Alcalá de Guadaíra, coronó el domingo 29 de noviembre a sus Reyes Magos y a su Estrella de la Ilusión para 2027.",
+    "Claudia Ruiz Gómez será la Estrella de la Ilusión; Francisco Aguilera Sibianes, Melchor; Francisco José Chamorro Jiménez, Gaspar, y Francisco Yeray de Heras Martín, Baltasar.",
+    "La alcaldesa, Ana Isabel Jiménez, ha difundido los nombres en su perfil de Facebook."
+   ],
+   "body": [
+    "La Cabalgata de Reyes Magos del Campo de las Beatas, en Alcalá de Guadaíra, coronó el domingo 29 de noviembre a quienes encarnarán a sus Reyes Magos y a su Estrella de la Ilusión en 2027. Los nombres los ha difundido la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook.",
+    "La Estrella de la Ilusión será Claudia Ruiz Gómez. Francisco Aguilera Sibianes será el rey Melchor; Francisco José Chamorro Jiménez, Gaspar, y Francisco Yeray de Heras Martín, Baltasar.",
+    "La coronación estaba prevista desde el mediodía en el restaurante Zambra, como <a href='#cabalgata-campo-beatas-coronacion-zambra-reyesilos-papeletas-beduinos'>anunció la organización la semana pasada</a>. Con ella, los cuatro protagonistas reciben las coronas que llevarán en el cortejo del barrio.",
+    "## Un costalero de la Esperanza, Baltasar",
+    "La Hermandad Servita de Jesús Cautivo ha felicitado en sus redes a Francisco Yeray de Heras, al que presenta como hermano de la corporación y costalero del paso de Nuestra Señora de la Esperanza, por su designación como rey Baltasar.",
+    "En su publicación, la alcaldesa sitúa el recorrido de la cabalgata del Campo de las Beatas en la mañana del 6 de enero. La asociación ya repartió en noviembre las <a href='#cabalgatas-beduinos-campo-beatas-almuerzo-coronacion-reyesilos'>papeletas de sitio para sus beduinos</a>.",
+    "## Las cabalgatas de 2027",
+    "El Campo de las Beatas es una de las cabalgatas de barrio de Alcalá, junto a la de Silos, ReyeSilos, que coronó a sus Reyes el 21 de noviembre y ya tiene <a href='#cartel-reyesilos-2027-eliseo-leon-rodriguez'>cartel para 2027</a>. El desfile principal de la ciudad, que organiza la Asociación de la Cabalgata de Reyes, ya cuenta también con <a href='#cartel-cabalgata-reyes-2027-mariano-fernandez-goncer'>su cartel, obra de Mariano Fernández Goncer</a>.",
+    "<span class='howto'><b>Cabalgata del Campo de las Beatas 2027.</b> Estrella de la Ilusión: Claudia Ruiz Gómez. Melchor: Francisco Aguilera Sibianes. Gaspar: Francisco José Chamorro Jiménez. Baltasar: Francisco Yeray de Heras Martín. Salida: mañana del 6 de enero de 2027, según la alcaldesa; la organización no ha publicado todavía el recorrido.</span>"
+   ],
+   "seo": [
+    "campo-beatas-reyes-magos-estrella-ilusion-2027",
+    "Campo de las Beatas corona a sus Reyes Magos de 2027",
+    "Claudia Ruiz será la Estrella de la Ilusión del Campo de las Beatas en 2027, con Francisco Aguilera, Francisco José Chamorro y Yeray de Heras como Reyes.",
+    [
+     "Cabalgata Campo de las Beatas",
+     "Reyes Magos 2027",
+     "Estrella de la Ilusión",
+     "cabalgatas de Alcalá",
+     "Hermandad del Cautivo"
+    ]
+   ]
+  },
+  {
+   "id": "calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones",
+   "sec": "cultura",
+   "kicker": "Carnaval",
+   "iso": "2026-11-29",
+   "hora": "21:54",
+   "src": "Asociación Alcalareña de Carnaval (Facebook)",
+   "fuente_url": "https://www.facebook.com/1611768100989737/posts/1626878436145370",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Carnaval de Alcalá 2027 empieza el 8 de enero y celebra su concurso del 28 de enero al 6 de febrero",
+   "sub": "Juan Manuel Moreno Gandul dará el pregón el 16 de enero, día de la entrega de la Máscara de Oro; el Desfile de la Ilusión cierra el 13 de febrero",
+   "caption": "Cartel con el calendario del Carnaval 2027 publicado por la Asociación Alcalareña de Carnaval.",
+   "foto": "calendario-carnaval-2027-cartel-of.jpg",
+   "fotocredito": "Facebook de la Asociación Alcalareña de Carnaval",
+   "encuadre": "contain",
+   "claves": [
+    "La Asociación Alcalareña de Carnaval ha publicado el calendario del Carnaval de Alcalá de Guadaíra 2027, que empieza el viernes 8 de enero con la Merienda Cantera.",
+    "El sábado 16 de enero se presenta el cartel, se entrega la Máscara de Oro a Carlos García «Pichón» y Juan Manuel Moreno Gandul pronuncia el pregón.",
+    "El XXXIX Concurso de Agrupaciones se celebrará del jueves 28 de enero al sábado 6 de febrero.",
+    "La Gran Fiesta del Hornazo será el domingo 7 de febrero y el Gran Desfile de la Ilusión, el sábado 13 de febrero."
+   ],
+   "body": [
+    "La Asociación Alcalareña de Carnaval ha publicado en su perfil de Facebook el calendario del Carnaval de Alcalá de Guadaíra 2027, que comenzará el viernes 8 de enero y terminará el sábado 13 de febrero con el Gran Desfile de la Ilusión. El XXXIX Concurso de Agrupaciones se celebrará del 28 de enero al 6 de febrero.",
+    "La asociación avisa de que algunos horarios están todavía por confirmar y que los publicará más adelante.",
+    "## Pregón y Máscara de Oro, el 16 de enero",
+    "El primer acto es la Merienda Cantera, el viernes 8 de enero a las 16.00. El sábado 16 de enero, a las 20.00, llega uno de los días centrales: la presentación del cartel, la entrega de la Máscara de Oro a Carlos García, «Pichón», y el pregón del Carnaval 2027, a cargo de Juan Manuel Moreno Gandul.",
+    "La designación de Pichón como <a href='#mascara-oro-carnaval-2027-carlos-javier-garcia-pichon'>Máscara de Oro 2027</a> se conoció este fin de semana. La asociación le reconoce 40 años de trayectoria como autor de agrupaciones, desde que empezó en 1987 con «Los comecocos».",
+    "El carnaval infantil ocupa el viernes 22 de enero, desde las 16.00, y el domingo 24 de enero, desde las 15.00, con la Gala Infantil, el Concurso del Cartel infantil y el pregón infantil, que darán Pablo y Carmen Fernández Chacón.",
+    "## Concurso, Hornazo y desfile",
+    "El domingo 24 de enero, a las 12.00, se sortea el orden de actuación del XXXIX Concurso de Agrupaciones, que se celebrará entre el jueves 28 de enero y el sábado 6 de febrero. El calendario no detalla todavía el lugar del concurso.",
+    "Tras el concurso, el domingo 7 de febrero será la Gran Fiesta del Hornazo, y el sábado 13 de febrero el Gran Desfile de la Ilusión pondrá fin a la programación.",
+    "<span class='howto'><b>Carnaval de Alcalá 2027.</b> Viernes 8 de enero, 16.00: Merienda Cantera. Sábado 16 de enero, 20.00: cartel, Máscara de Oro y pregón. Viernes 22 de enero (16.00) y domingo 24 de enero (15.00): Gala Infantil, Concurso del Cartel infantil y pregón infantil. Domingo 24 de enero, 12.00: sorteo del concurso. Del 28 de enero al 6 de febrero: XXXIX Concurso de Agrupaciones. Domingo 7 de febrero: Gran Fiesta del Hornazo. Sábado 13 de febrero: Gran Desfile de la Ilusión. Horarios pendientes de confirmar, según la asociación.</span>"
+   ],
+   "seo": [
+    "calendario-carnaval-alcala-2027",
+    "Calendario del Carnaval de Alcalá 2027: fechas y pregón",
+    "El Carnaval de Alcalá de Guadaíra 2027 empieza el 8 de enero, su concurso de agrupaciones va del 28 de enero al 6 de febrero y el desfile es el 13.",
+    [
+     "Carnaval de Alcalá",
+     "Asociación Alcalareña de Carnaval",
+     "Concurso de Agrupaciones",
+     "Máscara de Oro",
+     "Juan Manuel Moreno Gandul",
+     "Fiesta del Hornazo"
+    ]
+   ]
+  },
+  {
+   "id": "zambomba-solidaria-te-naces-caseta-municipal-navidad-inclusiva",
+   "sec": "alcala",
+   "kicker": "Inclusión",
+   "iso": "2026-11-29",
+   "hora": "21:54",
+   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1620395683466105",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Te-Naces celebra su II Zambomba Solidaria en la Caseta Municipal por «una Navidad más inclusiva»",
+   "sub": "La asociación, que atiende a personas con discapacidad o diversidad funcional, reunió el sábado 28 a familias y artistas en el Recinto Ferial de San Juan",
+   "caption": "Actuación musical en la II Zambomba Solidaria de Te-Naces en la Caseta Municipal del Recinto Ferial de San Juan.",
+   "foto": "zambomba-solidaria-tenaces-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Asociación Te-Naces celebró el sábado 28 de noviembre su II Zambomba Solidaria en la Caseta Municipal del Recinto Ferial de San Juan, en Alcalá de Guadaíra.",
+    "El lema de esta edición fue «Juntos por una Navidad más inclusiva».",
+    "Actuaron Juanmi Matalia, José Luis Ortiz Sánchez y la Zambomba «Al Compás del Guadaíra»."
+   ],
+   "body": [
+    "La Asociación Te-Naces celebró en la tarde del sábado 28 de noviembre su II Zambomba Solidaria en la Caseta Municipal del Recinto Ferial de San Juan, en Alcalá de Guadaíra, con el lema «Juntos por una Navidad más inclusiva», según ha informado el Ayuntamiento en su perfil de Facebook.",
+    "La cita combinó una jornada de convivencia con actuaciones musicales de Juanmi Matalia, José Luis Ortiz Sánchez y la Zambomba «Al Compás del Guadaíra». El Ayuntamiento no ha detallado cuántas personas asistieron ni a qué se destinará lo recaudado.",
+    "## Apoyo terapéutico y ocio inclusivo",
+    "Te-Naces es una entidad sin ánimo de lucro de Alcalá dedicada al apoyo terapéutico, la intervención psicoeducativa, el deporte y el ocio inclusivo para personas con discapacidad o diversidad funcional y sus familias.",
+    "La asociación forma parte de la Mesa de las Capacidades, que agrupa a la Delegación municipal de Servicios Sociales y a once entidades de la ciudad y que <a href='#mesa-capacidades-diez-anos-gala'>celebró este mes sus diez años con una gala</a>.",
+    "A la zambomba asistió la delegada municipal de Servicios Sociales, Rocío Bastida, con otros miembros del gobierno municipal. Bastida felicitó a la asociación por la iniciativa y destacó su trabajo con las personas con discapacidad: «Su compromiso, el acierto de todo lo que emprenden, su tenacidad, se reflejan en el bienestar de las personas y las familias a las que se dedican», afirmó.",
+    "Es una de las zambombas navideñas que entidades y hermandades de Alcalá organizan estas semanas. El Dulce Nombre, por ejemplo, <a href='#dulce-nombre-zambomba-antonio-canales-20-diciembre-belen'>celebrará la suya el 20 de diciembre con Antonio Canales</a>.",
+    "<span class='howto'><b>II Zambomba Solidaria de Te-Naces.</b> Sábado 28 de noviembre de 2026, por la tarde. Caseta Municipal del Recinto Ferial de San Juan. Lema: «Juntos por una Navidad más inclusiva». Organiza: Asociación Te-Naces, integrante de la Mesa de las Capacidades.</span>"
+   ],
+   "seo": [
+    "zambomba-solidaria-te-naces-navidad-inclusiva",
+    "II Zambomba Solidaria de Te-Naces en Alcalá",
+    "La Asociación Te-Naces celebró su II Zambomba Solidaria en la Caseta Municipal del Recinto Ferial de San Juan de Alcalá por una Navidad más inclusiva.",
+    [
+     "Te-Naces",
+     "zambomba solidaria",
+     "Mesa de las Capacidades",
+     "discapacidad",
+     "Rocío Bastida",
+     "Recinto Ferial de San Juan"
+    ]
+   ]
+  },
+  {
+   "id": "poomsae-bronce-arturo-regadera-isabel-cubero-shiaolin-osbo-campeonato-andalucia",
+   "sec": "deportes",
+   "kicker": "Taekwondo",
+   "iso": "2026-11-29",
+   "hora": "21:54",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8451/arturo-regadera-e-isabel-maria-cubero-consiguen-el-bronce-en-el-campeonato-de-andalucia-de-poomsae",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Arturo Regadera e Isabel María Cubero, bronce en el Campeonato de Andalucía de Poomsae",
+   "sub": "Los dos deportistas del Club Shiaolin OsBo Do Sport subieron al podio en Alameda (Málaga); Alba María Pérez, lesionada, se quedó a décimas en la final júnior",
+   "caption": "Los deportistas del Club Shiaolin OsBo Do Sport en el pabellón de Alameda, durante el Campeonato de Andalucía de Poomsae.",
+   "foto": "poomsae-bronce-shiaolin-osbo-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "Los alcalareños Arturo Regadera Pastor e Isabel María Cubero Sánchez ganaron la medalla de bronce en poomsae en el Campeonato de Andalucía disputado el 28 de noviembre en Alameda (Málaga).",
+    "Los dos compiten con el Club Shiaolin OsBo Do Sport, de Alcalá de Guadaíra.",
+    "Alba María Pérez Guardia llegó a la final júnior pese a estar lesionada y se quedó a décimas del podio."
+   ],
+   "body": [
+    "Los taekwondistas alcalareños Arturo Regadera Pastor e Isabel María Cubero Sánchez, del Club Shiaolin OsBo Do Sport, ganaron la medalla de bronce en la modalidad de poomsae en el Campeonato de Andalucía de Poomsae, Freestyle y Adaptado, celebrado el sábado 28 de noviembre en Alameda (Málaga), según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
+    "El club alcalareño llevó a la cita autonómica a una tercera deportista, Alba María Pérez Guardia, que competía en categoría júnior. Pérez superó la semifinal y se clasificó para la final pese a estar lesionada, y terminó a escasas décimas de las medallas.",
+    "## Qué es el poomsae",
+    "El poomsae es la modalidad técnica del taekwondo: el deportista no combate con un rival, sino que ejecuta una secuencia fija de movimientos de ataque y defensa ante un panel de jueces, que puntúa la precisión, el equilibrio, la potencia y la expresión. Por eso las diferencias entre los finalistas se miden en décimas.",
+    "El campeonato, que en el calendario federativo figura como el de 2027, reunía en la misma cita las pruebas de poomsae tradicional, freestyle, que añade música y acrobacias, y la modalidad adaptada para deportistas con discapacidad.",
+    "La Delegación de Deportes del Ayuntamiento ha felicitado a los tres deportistas y al club por sus resultados. Alcalá+Deporte no ha detallado el número de participantes en cada categoría ni la puntuación de los alcalareños.",
+    "El bronce se suma a otros podios autonómicos de deportistas de Alcalá este otoño, como el de <a href='#alvaro-dominguez-mingorance-campeon-andalucia-motocross-85'>Álvaro Domínguez Mingorance, campeón de Andalucía de Motocross en 85 cc</a>, o los dos <a href='#magia-ecuestre-subcampeones-copa-andalucia-doma-clasica-paraolimpica'>subcampeonatos de La Magia Ecuestre en doma clásica paralímpica</a>.",
+    "<span class='howto'><b>Campeonato de Andalucía de Poomsae, Freestyle y Adaptado.</b> Sábado 28 de noviembre de 2026, Alameda (Málaga). Bronce en poomsae: Arturo Regadera Pastor e Isabel María Cubero Sánchez. Finalista júnior: Alba María Pérez Guardia. Club: Shiaolin OsBo Do Sport (Alcalá de Guadaíra).</span>"
+   ],
+   "seo": [
+    "poomsae-bronce-campeonato-andalucia-shiaolin-osbo-alcala",
+    "Bronce andaluz en poomsae para dos taekwondistas de Alcalá",
+    "Arturo Regadera e Isabel María Cubero, del Club Shiaolin OsBo Do Sport de Alcalá, ganan el bronce en el Campeonato de Andalucía de Poomsae en Alameda.",
+    [
+     "taekwondo",
+     "poomsae",
+     "Club Shiaolin OsBo Do Sport",
+     "Campeonato de Andalucía",
+     "Arturo Regadera",
+     "Isabel María Cubero"
+    ]
+   ]
+  },
+  {
+   "id": "belinda-campeona-andalucia-canicross-samuel-bronce-mushing-lopera",
+   "sec": "deportes",
+   "kicker": "Mushing",
+   "iso": "2026-11-29",
+   "hora": "21:54",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8454/belinda-campeona-de-andalucia-de-canicross-y-samuel-bronce-en-mushing-tierra",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La alcalareña Belinda, campeona de Andalucía de canicross, y Samuel, bronce en mushing en Lopera",
+   "sub": "Los dos deportistas, de la misma familia, subieron al podio el domingo 29 en el Campeonato de Andalucía de Mushing Tierra 2026",
+   "caption": "Samuel y Belinda, con sus medallas y la bandera de Alcalá+Deporte, en el podio de Lopera.",
+   "foto": "canicross-belinda-mushing-lopera-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "La alcalareña Belinda se proclamó el domingo 29 de noviembre campeona de Andalucía de canicross en Lopera (Jaén).",
+    "Samuel, con su perro Simba, fue tercero en la modalidad DS1.",
+    "La prueba, el I Mushing «Entre Olivos», era el Campeonato de Andalucía de Mushing Tierra 2026 y la primera fase de la Copa de Andalucía 2026/27."
+   ],
+   "body": [
+    "La deportista alcalareña Belinda se proclamó el domingo 29 de noviembre campeona de Andalucía de canicross, y Samuel, también de Alcalá de Guadaíra, logró el bronce en la modalidad DS1 junto a su perro Simba, en el Campeonato de Andalucía de Mushing Tierra 2026 celebrado en Lopera (Jaén), según ha informado Alcalá+Deporte.",
+    "Los dos deportistas, de la misma familia según el portal deportivo municipal, compartieron podio en el I Mushing «Entre Olivos», disputado en el paraje de San Isidro de la localidad jiennense. Alcalá+Deporte no ha publicado sus apellidos ni el club con el que compiten.",
+    "## Una prueba con doble valor",
+    "La competición la organizaron la Federación Andaluza de Deportes de Invierno (FADI) y el Club Deportivo Córdoba Mushing Team. Era a la vez el Campeonato de Andalucía de Mushing Tierra de 2026 y la primera fase de la Copa de Andalucía de la temporada 2026/27.",
+    "El mushing tierra es la versión sin nieve de las carreras con perros de trineo. En el canicross, el deportista corre unido a su perro por un arnés y una línea elástica. El DS1 es una modalidad de patinete tirado por un perro. En todas, la compenetración entre deportista y animal es decisiva.",
+    "La Delegación de Deportes del Ayuntamiento de Alcalá ha felicitado a ambos por llevar el nombre de la ciudad a los podios andaluces. El portal no ha detallado tiempos ni el número de participantes en cada categoría.",
+    "Este fin de semana han sumado también medallas autonómicas los taekwondistas del Club Shiaolin OsBo Do Sport, con <a href='#poomsae-bronce-arturo-regadera-isabel-cubero-shiaolin-osbo-campeonato-andalucia'>dos bronces en el Campeonato de Andalucía de Poomsae</a>.",
+    "<span class='howto'><b>I Mushing «Entre Olivos».</b> Domingo 29 de noviembre de 2026, paraje de San Isidro, Lopera (Jaén). Campeonato de Andalucía de Mushing Tierra 2026 y 1.ª fase de la Copa de Andalucía 2026/27. Organizan: FADI y CD Córdoba Mushing Team. Alcalá: Belinda, oro en canicross; Samuel y Simba, bronce en DS1.</span>"
+   ],
+   "seo": [
+    "belinda-campeona-andalucia-canicross-mushing-lopera",
+    "Belinda, campeona andaluza de canicross desde Alcalá",
+    "La alcalareña Belinda gana el Campeonato de Andalucía de canicross en Lopera y Samuel, con su perro Simba, logra el bronce en mushing tierra DS1.",
+    [
+     "canicross",
+     "mushing tierra",
+     "Campeonato de Andalucía",
+     "Lopera",
+     "Federación Andaluza de Deportes de Invierno",
+     "deportistas de Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "palomas-raza-hienipa-xvii-concurso-exposicion-ganadores",
+   "sec": "deportes",
+   "kicker": "Colombicultura",
+   "iso": "2026-11-29",
+   "hora": "21:54",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8452/alcala-de-guadaira-clausura-su-xvii-concurso-exposicion-local-de-palomas-de-raza",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Juan José Puerto logra la nota más alta en el concurso de palomas de raza del CD Hienipa con 88,5 puntos",
+   "sub": "El XVII Concurso-Exposición Local cerró el domingo 29 con premios en cinco razas: laudino sevillano, jienense, moroncelo, clase y gaditano",
+   "caption": "Trofeos del Concurso-Exposición de Palomas de Raza de Alcalá de Guadaíra, ante las jaulas de la exposición.",
+   "foto": "palomas-raza-hienipa-premios-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "El Club Deportivo de Colombicultura Hienipa clausuró el domingo 29 de noviembre el XVII Concurso-Exposición Local de Palomas de Raza de Alcalá de Guadaíra.",
+    "La puntuación más alta fue la de Juan José Puerto Fernández en gaditano, con 88,5 puntos; José Manuel Ceballos Mendoza ganó en laudino sevillano con 88.",
+    "Compitieron ejemplares de cinco razas en las instalaciones de la avenida de Portugal, del 25 al 29 de noviembre."
+   ],
+   "body": [
+    "El Club Deportivo de Colombicultura Hienipa clausuró el domingo 29 de noviembre el XVII Concurso-Exposición Local de Palomas de Raza de Alcalá de Guadaíra con la entrega de premios en cinco razas. La nota más alta fue la de Juan José Puerto Fernández, que ganó en gaditano con 88,5 puntos, según ha informado Alcalá+Deporte.",
+    "El certamen se celebró del 25 al 29 de noviembre en las instalaciones de la avenida de Portugal, con la colaboración del Ayuntamiento y de la Federación Andaluza de Colombicultura. Participaron criadores de Alcalá, de municipios cercanos y de otras provincias. El Panadero publicó en su día la <a href='#concurso-exposicion-palomas-raza-hienipa-25-29-noviembre'>convocatoria del concurso</a>.",
+    "## Ganadores por raza",
+    "En laudino sevillano ganó José Manuel Ceballos Mendoza, con 88 puntos, por delante de Manuel García Morales (86,5); el tercer puesto fue también para Ceballos, con otro ejemplar (86). En jienense, el primero fue Santiago Blanco Giraldo (84,5), seguido de José Luis Zárate Durán (84) y José Michael Ramírez Jiménez (83,5).",
+    "En moroncelo se impuso Francisco Javier Acevedo Cabezas (87,5), con Antonio Benítez Díaz segundo (86,75) y Acevedo de nuevo tercero (86). En la raza clase ganó Carmen González Sánchez (86,5), por delante de Laura Díaz Moreno (85,25), y González repitió en el tercer puesto (84,75).",
+    "En gaditano, Juan José Puerto Fernández ocupó los dos primeros puestos, con 88,5 y 87,5 puntos, y Juan José Aroca Valverde fue tercero (86).",
+    "## La junta del Hienipa",
+    "El club está presidido por José Ramírez Postigo. Completan la junta directiva José Michael Ramírez Jiménez, vicepresidente; Jesús Hermosín Nieto, secretario; Miguel Ángel Fernández Álvarez, tesorero, y José Morante Pardo y Francisco Romano Nuflo, vocales.",
+    "<span class='howto'><b>XVII Concurso-Exposición Local de Palomas de Raza.</b> Del 25 al 29 de noviembre de 2026, avenida de Portugal (Alcalá de Guadaíra). Organiza: CD de Colombicultura Hienipa. Razas: laudino sevillano, jienense, moroncelo, clase y gaditano. Mejor puntuación: Juan José Puerto Fernández, gaditano, 88,5 puntos.</span>"
+   ],
+   "seo": [
+    "concurso-exposicion-palomas-raza-hienipa-ganadores",
+    "Ganadores del concurso de palomas de raza del Hienipa",
+    "El CD Hienipa clausura en Alcalá de Guadaíra su XVII Concurso-Exposición de Palomas de Raza: Juan José Puerto logra la nota más alta, 88,5 en gaditano.",
+    [
+     "colombicultura",
+     "palomas de raza",
+     "CD Hienipa",
+     "Federación Andaluza de Colombicultura",
+     "avenida de Portugal",
+     "laudino sevillano"
+    ]
+   ]
+  },
+  {
    "id": "dulce-nombre-santiago-cano-exaltador-navidad-igualas-soledad-nino-dios",
    "sec": "hermandades",
    "kicker": "Hermandades",
