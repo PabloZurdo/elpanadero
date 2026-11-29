@@ -3,7 +3,7 @@ window.EP = {
   "actualizado": "2026-11-29",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
-  "apertura": 3,
+  "apertura": 4,
   "destacado_historial": [
    {
     "id": "centenaria-libro-historias-contadas-50-anos",
@@ -220,6 +220,52 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "29n-directo-espana",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-29",
+   "hora": "20:48",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Resultados de las elecciones generales del 29N en España, en directo",
+   "sub": "Votos y escaños del Congreso, participación y sondeo a pie de urna con los datos oficiales del Ministerio del Interior, actualizados cada minuto",
+   "caption": "Mesas electorales durante la jornada de votación del 29 de noviembre.",
+   "foto": "mesas-electorales-29n-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Interior difunde desde las 21:00 el escrutinio provisional del Congreso; esta página se actualiza con cada envío.",
+    "A las 18:00 había votado el 68,15 % del censo, frente al 53,13 % a la misma hora en julio de 2023.",
+    "Según el sondeo de Sigma Dos para RTVE y FORTA, el PP obtendría entre 129 y 134 escaños, el PSOE entre 119 y 124 y Vox entre 44 y 48.",
+    "La mayoría absoluta del Congreso está en 176 escaños."
+   ],
+   "body": [
+    "El Ministerio del Interior difunde desde las 21:00 el escrutinio provisional de las elecciones generales de este domingo 29 de noviembre. El Panadero sigue en esta página, en directo, el recuento de votos y escaños del Congreso, la participación y el sondeo a pie de urna de las 20:00, con los datos oficiales que Interior publica en su web de resultados. Las cifras se actualizan solas.",
+    "## Participación más alta que en 2023",
+    "A las 18:00 había votado el 68,15 % de los 35.953.542 electores residentes, frente al 53,13 % a la misma hora en las generales del 23 de julio de 2023. A las 14:00 la participación era del 45,73 %, 5,25 puntos más que entonces.",
+    "## Lo que dicen los sondeos",
+    "Según el sondeo a pie de urna de Sigma Dos para RTVE y FORTA, difundido a las 20:00, el PP obtendría entre 129 y 134 escaños y el 32,2 % de los votos; el PSOE, entre 119 y 124 y el 28,8 %, y Vox, entre 44 y 48 y el 16,2 %. Frente Amplio lograría entre 10 y 11. La lista conjunta de UPN y PP en Navarra sumaría dos. La mayoría absoluta está en 176 escaños.",
+    "Los sondeos son estimaciones hechas a partir de entrevistas a la salida de los colegios. En julio de 2023, el de GAD3 para Mediaset dio al PP 150 escaños a las 20:00 y el recuento le dejó en 137.",
+    "## Cómo leer el escrutinio",
+    "Los datos de esta noche son provisionales. Los transmiten las mesas al terminar el recuento y no incluyen el voto de los residentes en el extranjero, que se suma el miércoles en el escrutinio general. Los resultados oficiales los proclama la Junta Electoral de cada provincia. El reparto de escaños cambia a medida que avanzan las mesas contadas. La participación en Alcalá de Guadaíra se sigue en <a href='#29n-participacion-alcala'>la pieza de participación de El Panadero</a>, y los resultados del municipio también aparecen al final de esta página."
+   ],
+   "seo": [
+    "resultados-elecciones-generales-29n-espana-directo",
+    "Resultados de las elecciones generales del 29N, en directo",
+    "Escrutinio del Congreso en directo: votos y escaños por partido, participación y sondeo de Sigma Dos, con los datos oficiales del Ministerio del Interior.",
+    [
+     "elecciones generales",
+     "29N",
+     "resultados",
+     "escrutinio",
+     "Congreso",
+     "Ministerio del Interior",
+     "sondeo"
+    ]
+   ]
+  },
   {
    "id": "29n-participacion-alcala",
    "sec": "politica",
