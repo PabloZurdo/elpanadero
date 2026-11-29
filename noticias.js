@@ -221,6 +221,173 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "29n-escrutinio-directo",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-29",
+   "hora": "00:40",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Escrutinio del 29N: el PP gana en Alcalá de Guadaíra con el 100 % escrutado y suma 132 escaños en España",
+   "sub": "En la provincia de Sevilla, con el 99,65 % de las mesas, PP y PSOE tendrían cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos",
+   "caption": "Voto al Congreso en Alcalá de Guadaíra, con el 100 % escrutado, y en la provincia de Sevilla, con el 99,65 %, en las generales del 29 de noviembre de 2026, según el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-escrutinio-directo-gfx-0040.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "Con el 100 % de las mesas escrutadas en Alcalá de Guadaíra, el PP suma el 29,47 % de los votos al Congreso y el PSOE, el 25,92 %, 1.711 votos menos, según el Ministerio del Interior.",
+    "VOX logra en Alcalá el 18,84 % y ADELANTE ANDALUCÍA, el 16,95 %; la participación es del 78,01 %.",
+    "En la provincia de Sevilla, con el 99,65 % escrutado, PP y PSOE tendrían cuatro de los 12 escaños cada uno, VOX dos y ADELANTE ANDALUCÍA dos.",
+    "En España, con el 99,77 % de las mesas, el PP tendría 132 escaños, el PSOE 116 y VOX 52; son datos provisionales."
+   ],
+   "body": [
+    "<i>Actualizado a las 00:40 con el 100 % escrutado en Alcalá, el 99,65 % en la provincia y el 99,77 % en España.</i>",
+    "El PP es la candidatura más votada en Alcalá de Guadaíra al Congreso de los Diputados en las elecciones generales del domingo 29 de noviembre, con las 107 mesas escrutadas: suma 14.199 votos, el 29,47 % de los válidos, según el escrutinio provisional del Ministerio del Interior, completo desde las 23.39. El PSOE le sigue a 1.711 votos, con 12.488 y el 25,92 %.",
+    "VOX logra el 18,84 % (9.079 votos); ADELANTE ANDALUCÍA, el 16,95 % (8.169); SALF, el 3,64 % (1.755), y FA, el 2,57 % (1.240). Han votado 48.723 personas, el 78,01 % del censo, frente al 66,01 % de 2023. El análisis completo del municipio, con la comparación con 2023, está en <a href='#29n-resultados-alcala'>los resultados de Alcalá</a>.",
+    "En los municipios cercanos, en Dos Hermanas, con el 98,4 % escrutado, el PP logra el 30 % y el PSOE, el 26,64 %; en Utrera, con el 100 %, el PP suma el 30,7 % y el PSOE, el 26,59 %.",
+    "## Provincia de Sevilla",
+    "En la circunscripción de Sevilla, que elige 12 diputados, el escrutinio llega al 99,65 % de las mesas con datos de las 00.30. El PP logra el 31,92 % (396.954 votos y cuatro escaños); el PSOE, el 28,8 % (358.140 votos y cuatro escaños); VOX, el 16,83 % (209.292 votos y dos escaños), y ADELANTE ANDALUCÍA, el 14,48 % (180.169 votos y dos escaños). FA (3,04 %) y SALF (2,6 %) no obtendrían escaño.",
+    "En 2023, en la provincia, el PSOE obtuvo el 36,63 % y cinco escaños; el PP, el 33,37 % y cuatro; SUMAR, el 14 % y dos, y VOX, el 13,32 % y uno. La participación provincial es del 80,77 %, frente al 70,17 % de 2023.",
+    "El escrutinio del Senado en Sevilla llega al 92,03 % de las mesas con datos de las 00.34. Los cuatro candidatos más votados son Juan Manuel Ávila Gutiérrez (PP), con 452.555 votos; María Teresa Astolfi González-Mogena (PP), con 443.733; Rosario Andújar Torrejón (SDP, la candidatura de PSOE, IU y MS), con 369.134, y Antonio Gutiérrez Limones (SDP), con 357.312. La quinta es Eva Patricia Bueno Campanario (SDP), con 350.535, 6.777 votos por detrás del cuarto.",
+    "## Andalucía y España",
+    "En Andalucía, con el 99,68 % escrutado, el PP logra el 34,41 % (23 escaños), el PSOE el 27,94 % (19), VOX el 19,92 % (14) y ADELANTE ANDALUCÍA el 10,61 % (cuatro), con los escaños sumados de las ocho provincias. En 2023, el PP sumó 25 escaños andaluces, el PSOE 21, VOX nueve y SUMAR seis.",
+    "En el conjunto de España, con el 99,77 % de las mesas escrutadas y datos de las 00.33, el PP logra el 32,53 % (9.182.385 votos y 132 escaños); el PSOE, el 28,87 % (8.148.122 votos y 116 escaños), y VOX, el 16,09 % (4.542.730 votos y 52 escaños). Les siguen ERC, con 11 escaños, y FA, con 10. La mayoría absoluta del Congreso está en 176 de 350. En 2023, el PP obtuvo 136 escaños, el PSOE 122, VOX 33 y SUMAR 31. La participación es del 79,52 %, frente al 70,4 % de 2023. El reparto completo está en <a href='#29n-directo-espana'>el escrutinio del Congreso en directo</a>.",
+    "Los datos provisionales pueden cambiar en las últimas mesas y no incluyen el voto de los residentes en el extranjero. La participación de la jornada está en <a href='#29n-participacion-alcala'>la pieza de participación</a>.",
+    "<span class='howto'><b>Dónde seguir el recuento.</b> El Ministerio del Interior publica el escrutinio provisional por municipio y por mesa en resultados.29neleccionesgenerales.es. Los resultados provisionales no son los oficiales: el escrutinio general lo hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "escrutinio-elecciones-generales-29n-alcala-guadaira-directo",
+    "Escrutinio del 29N en Alcalá de Guadaíra, en directo",
+    "Escrutinio del 29N: el PP gana en Alcalá de Guadaíra con el 29,47 % y el 100 % escrutado. Resultados de la provincia de Sevilla, Andalucía y España.",
+    [
+     "elecciones generales 29N",
+     "escrutinio",
+     "Alcalá de Guadaíra",
+     "provincia de Sevilla",
+     "Congreso de los Diputados",
+     "Ministerio del Interior"
+    ]
+   ],
+   "rel": [
+    "29n-resultados-alcala",
+    "29n-participacion-alcala",
+    "29n-directo-espana",
+    "29n-pactos-directo"
+   ],
+   "actualizada": "2026-11-30T00:40"
+  },
+  {
+   "id": "29n-resultados-alcala",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "00:40",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El PP gana las generales del 29N en Alcalá de Guadaíra con el 29,47 % y el PSOE pasa a segunda fuerza",
+   "sub": "Con el 100 % escrutado, VOX es tercero con el 18,84 % y ADELANTE ANDALUCÍA, cuarta con el 16,95 %; la participación llega al 78,01 %, 12 puntos más que en 2023",
+   "caption": "Porcentaje de voto al Congreso por candidatura en Alcalá de Guadaíra en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, con el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-resultados-alcala-gfx-0040.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "El PP es la candidatura más votada al Congreso en Alcalá de Guadaíra en las generales del 29 de noviembre de 2026, con 14.199 votos (29,47 %) y el 100 % de las mesas escrutadas, según el Ministerio del Interior.",
+    "El PSOE, primero en julio de 2023 con el 36,05 %, queda segundo con 12.488 votos (25,92 %), 1.711 menos que el PP.",
+    "VOX sube del 15,48 % al 18,84 % y ADELANTE ANDALUCÍA, que no se presentó en la provincia de Sevilla en 2023, logra el 16,95 %.",
+    "La participación es del 78,01 %, frente al 66,01 % de 2023: votan 48.723 personas, 9.400 más."
+   ],
+   "body": [
+    "El PP ha sido la candidatura más votada al Congreso de los Diputados en Alcalá de Guadaíra en las elecciones generales del domingo 29 de noviembre de 2026. Con las 107 mesas escrutadas, suma 14.199 votos, el 29,47 % de los válidos, según el escrutinio provisional del Ministerio del Interior. El PSOE queda segundo con 12.488 votos.",
+    "La diferencia entre las dos primeras candidaturas es de 1.711 votos. El PSOE obtiene el 25,92 %; VOX es tercero con 9.079 votos (18,84 %), y ADELANTE ANDALUCÍA, cuarta con 8.169 (16,95 %). Les siguen SALF, con 1.755 votos (3,64 %); FA, con 1.240 (2,57 %), y PACMA, con 305 (0,63 %). El resto de candidaturas no llega al 0,5 %.",
+    "## Cambio en el primer puesto respecto a 2023",
+    "En las generales del 23 de julio de 2023, el PSOE fue primero en Alcalá con 13.955 votos (36,05 %); el PP, segundo con 11.797 (30,47 %); VOX, tercero con 5.995 (15,48 %), y SUMAR, cuarto con 5.563 (14,37 %). PP y PSOE intercambian ahora las dos primeras posiciones, y el cuarto puesto, que entonces ocupó SUMAR, es para ADELANTE ANDALUCÍA, que en 2023 no concurrió en la provincia de Sevilla.",
+    "El PP gana 2.402 votos respecto a 2023, aunque su porcentaje baja un punto por el aumento de la participación. El PSOE pierde 1.467 votos y 10,13 puntos. VOX suma 3.084 votos más y sube 3,36 puntos. El PSOE había sido el partido más votado en el municipio en las cuatro generales celebradas entre 2016 y 2023, según <a href='#alcala-generales-secciones-2016-2023'>el análisis por secciones de El Panadero</a> con datos de Interior.",
+    "Han votado 48.723 personas de un censo de 62.454, el 78,01 %, frente al 66,01 % de 2023, cuando votaron 39.323. Hubo 611 votos en blanco y 547 nulos. La participación de Alcalá queda 2,76 puntos por debajo de la provincial, del 80,77 % con el 99,65 % escrutado. La evolución de la jornada está en <a href='#29n-participacion-alcala'>la pieza de participación</a>.",
+    "## Dos Hermanas y Utrera",
+    "El PP también es primero en los municipios cercanos. En Dos Hermanas, con el 98,4 % escrutado, logra el 30 %, frente al 26,64 % del PSOE, el 18,61 % de VOX y el 16,45 % de ADELANTE ANDALUCÍA. En Utrera, con el recuento completo, el PP suma el 30,7 %; el PSOE, el 26,59 %; VOX, el 21,13 %, y ADELANTE ANDALUCÍA, el 13,69 %. En 2023, el PSOE ganó en los dos municipios, con el 36,97 % y el 36,11 %.",
+    "En la circunscripción de Sevilla, con el 99,65 % escrutado, PP y PSOE logran cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos. El recuento provincial y nacional se sigue en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es, consultables por municipio y por mesa. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "resultados-elecciones-generales-29n-alcala-guadaira",
+    "Resultados del 29N en Alcalá: el PP gana con el 29,47 %",
+    "El PP gana las generales del 29N en Alcalá de Guadaíra con el 29,47 % y el PSOE es segundo con el 25,92 %, con el 100 % escrutado. Comparación con 2023.",
+    [
+     "elecciones generales 29N",
+     "resultados electorales",
+     "Alcalá de Guadaíra",
+     "PP",
+     "PSOE",
+     "VOX",
+     "ADELANTE ANDALUCÍA",
+     "Ministerio del Interior"
+    ]
+   ],
+   "rel": [
+    "29n-escrutinio-directo",
+    "29n-participacion-alcala",
+    "alcala-generales-secciones-2016-2023"
+   ],
+   "actualizada": "2026-11-30T00:40"
+  },
+  {
+   "id": "29n-participacion-alcala",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-29",
+   "hora": "00:40",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La participación en Alcalá de Guadaíra en las generales del 29N es del 78,01 %, 12 puntos más que en 2023",
+   "sub": "Con el escrutinio provisional completo votan 48.723 alcalareños; la provincia de Sevilla llega al 80,77 % y España, al 79,52 %, con el recuento casi terminado",
+   "caption": "Participación en el escrutinio provisional y a las 18.00 en Alcalá de Guadaíra, la provincia de Sevilla, Andalucía y España en las generales del 29 de noviembre de 2026, frente a 2023.",
+   "foto": "29n-participacion-alcala-gfx-0040.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "Con el 100 % de las mesas escrutadas en Alcalá de Guadaíra, la participación en las generales del 29 de noviembre de 2026 es del 78,01 %, según el escrutinio provisional del Ministerio del Interior.",
+    "En la noche electoral de 2023, el escrutinio provisional dio en Alcalá una participación del 66,01 %, 12 puntos menos; han votado 48.723 personas, 9.400 más.",
+    "En la provincia de Sevilla, con el 99,65 % escrutado, vota el 80,77 % (el 70,17 % en 2023); en Andalucía, el 78,9 % (68,99 %), y en España, el 79,52 % (70,4 %).",
+    "A las 18.00 había votado en Alcalá el 67,12 % del censo, 15,54 puntos más que a la misma hora de 2023."
+   ],
+   "body": [
+    "<i>Actualizado a las 00:40 con el 100 % escrutado en Alcalá.</i>",
+    "La participación en las elecciones generales del domingo 29 de noviembre de 2026 en Alcalá de Guadaíra ha sido del 78,01 %, con las 107 mesas escrutadas, según el escrutinio provisional del Ministerio del Interior. Han votado 48.723 de los 62.454 electores del censo; la abstención es del 21,98 %.",
+    "El dato supera en 12 puntos al del escrutinio provisional de las generales del 23 de julio de 2023, cuando la participación en Alcalá fue del 66,01 % y votaron 39.323 personas, 9.400 menos que ahora. En la provincia de Sevilla, con el 99,65 % escrutado, la participación es del 80,77 %, frente al 70,17 % de 2023. Alcalá queda 2,76 puntos por debajo del dato provincial.",
+    "En Andalucía, con el 99,68 % de las mesas, vota el 78,9 % (el 68,99 % en 2023), y en España, con el 99,77 %, el 79,52 % (el 70,4 %). Entre los municipios cercanos, en Dos Hermanas, con el 98,4 % escrutado, la participación es del 80,95 % (68,68 % en 2023), y en Utrera, con el recuento completo, del 77,74 % (65,94 %).",
+    "## Los avances de la jornada",
+    "El 67,12 % de los electores de Alcalá de Guadaíra había votado a las 18.00 de este domingo 29 de noviembre en las elecciones generales, según el segundo avance de participación del Ministerio del Interior. Son 41.921 votantes de un censo de 62.454 y 15,54 puntos más que a la misma hora de las generales del 23 de julio de 2023, cuando la participación era del 51,58 %.",
+    "En el primer avance, a las 14.00, había votado en Alcalá el 44,81 % del censo, 27.986 personas, frente al 42,26 % de la misma hora de 2023. Entre las 14.00 y las 18.00 votaron en el municipio 13.935 electores más. Los dos avances recogen las 107 mesas de Alcalá.",
+    "## Alcalá, por debajo de la provincia",
+    "En la provincia de Sevilla votaba a las 18.00 el 69,18 % del censo, 1.081.562 electores, frente al 53,33 % de la misma hora de 2023, ya con las 2.625 mesas contabilizadas. Alcalá queda 2,06 puntos por debajo de la media provincial. El municipio también votó menos que la provincia en <a href='#participacion-alcala-generales-secciones-guia-29n'>las cuatro generales celebradas entre 2016 y 2023</a>.",
+    "Entre los municipios cercanos de tamaño similar, Dos Hermanas alcanzaba a las 18.00 el 68,88 %, 16,2 puntos más que en 2023, y Utrera, el 67,32 %, 15,34 puntos más.",
+    "En Andalucía la participación a las 18.00 era del 66,82 %, 4.365.775 votantes, frente al 53,18 % de 2023, y en el conjunto de España, del 68,15 %, frente al 53,13 %, con 24.503.423 votantes. Ambos datos recogen ya el 100 % de las mesas. A las 14.00 había votado el 45,12 % en la provincia (42,77 % en 2023), el 44,09 % en Andalucía (42,05 %) y el 45,73 % en España (40,48 %).",
+    "Los datos de esta noche no incluyen el voto de los residentes en el extranjero, que se suma en el escrutinio general. El reparto de votos está en <a href='#29n-resultados-alcala'>los resultados de Alcalá</a> y en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "<span class='howto'><b>Dónde consultar los datos.</b> El Ministerio del Interior publica la participación y los resultados provisionales, mesa a mesa y por municipio, en resultados.29neleccionesgenerales.es. Los resultados provisionales no son los oficiales: el escrutinio general lo hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "participacion-alcala-guadaira-18-horas-elecciones-29n",
+    "Participación en Alcalá el 29N: 78,01 %",
+    "La participación en Alcalá de Guadaíra en las generales del 29N es del 78,01 % con el 100 % escrutado, 12 puntos más que el 66,01 % de 2023.",
+    [
+     "elecciones generales 29N",
+     "participación electoral",
+     "Alcalá de Guadaíra",
+     "provincia de Sevilla",
+     "Ministerio del Interior",
+     "Dos Hermanas",
+     "Utrera"
+    ]
+   ],
+   "actualizada": "2026-11-30T00:40"
+  },
+  {
    "id": "29n-directo-espana",
    "sec": "politica",
    "kicker": "Elecciones 29N",
@@ -309,116 +476,6 @@ window.EP = {
      "escaños"
     ]
    ]
-  },
-  {
-   "id": "29n-escrutinio-directo",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "23:33",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Escrutinio del 29N en Alcalá de Guadaíra: el PP supera al PSOE por 1.775 votos con el 99,06 % escrutado",
-   "sub": "En la provincia de Sevilla, con el 98,13 % de las mesas, PP y PSOE sumarían cuatro escaños cada uno; en España, con el 98,11 %, el PP tendría 133 escaños y el PSOE, 115",
-   "caption": "Escrutinio provisional en Alcalá de Guadaíra frente a las generales de 2023 y reparto provisional de escaños en la provincia de Sevilla en las elecciones del 29 de noviembre de 2026, con datos parciales del Ministerio del Interior.",
-   "foto": "29n-escrutinio-directo-gfx-2333.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "Con el 99,06 % de las mesas escrutadas en Alcalá de Guadaíra (106 de 107), el PP suma el 29,56 % de los votos al Congreso y el PSOE, el 25,85 %, 1.775 votos menos, según el Ministerio del Interior.",
-    "VOX logra en Alcalá el 18,84 % y ADELANTE ANDALUCÍA, el 16,93 %; la participación en las mesas escrutadas es del 78,16 %.",
-    "En la provincia de Sevilla, con el 98,13 % escrutado, PP y PSOE tendrían cuatro de los 12 escaños cada uno, VOX dos y ADELANTE ANDALUCÍA dos.",
-    "En España, con el 98,11 % de las mesas, el PP tendría 133 escaños, el PSOE 115 y VOX 52; son datos provisionales."
-   ],
-   "body": [
-    "<i>Actualizado a las 23:33 con el 99,06 % escrutado en Alcalá y el 98,11 % en España.</i>",
-    "El PP es la candidatura más votada en Alcalá de Guadaíra al Congreso de los Diputados con el 99,06 % de las mesas escrutadas en las elecciones generales de este domingo 29 de noviembre: suma 14.160 votos, el 29,56 % de los válidos, según el escrutinio provisional del Ministerio del Interior con datos de las 23.24. El PSOE le sigue a 1.775 votos, con 12.385 y el 25,85 %.",
-    "El recuento en el municipio incluye 106 de las 107 mesas y 48.447 votos. VOX logra el 18,84 % (9.028 votos); ADELANTE ANDALUCÍA, el 16,93 % (8.112); SALF, el 3,64 % (1.746), y FA, el 2,58 % (1.236). La participación en las mesas escrutadas es del 78,16 %, frente al 66,01 % de la noche electoral de 2023.",
-    "En las generales del 23 de julio de 2023, en Alcalá, el PSOE obtuvo el 36,05 %; el PP, el 30,47 %; VOX, el 15,48 %, y SUMAR, el 14,37 %. Con el recuento actual, el PP está 0,91 puntos por debajo de su resultado de entonces; el PSOE, 10,2 puntos por debajo, y VOX, 3,36 puntos por encima. Entre los municipios cercanos, en Dos Hermanas, con el 94,68 % escrutado, el PP logra el 29,99 % y el PSOE, el 26,87 %; en Utrera, con el 100 %, el PP suma el 30,7 % y el PSOE, el 26,59 %.",
-    "## Provincia de Sevilla",
-    "En la circunscripción de Sevilla, que elige 12 diputados, el escrutinio llega al 98,13 % de las mesas con datos de las 23.33. El PP logra el 31,95 % (390.771 votos y cuatro escaños); el PSOE, el 28,8 % (352.179 votos y cuatro escaños); VOX, el 16,81 % (205.617 votos y dos escaños), y ADELANTE ANDALUCÍA, el 14,48 % (177.111 votos y dos escaños). FA (3,04 %) y SALF (2,6 %) no obtendrían escaño.",
-    "En 2023, en la provincia, el PSOE obtuvo el 36,6 % y cinco escaños; el PP, el 33,38 % y cuatro; SUMAR, el 14,04 % y dos, y VOX, el 13,31 % y uno. La participación en las mesas escrutadas de la provincia es del 80,76 %, frente al 70,17 % de la noche electoral de 2023.",
-    "El escrutinio del Senado en Sevilla avanza más despacio: a las 23.34 se había contado el 58,05 % de las mesas. Con ese dato, los cuatro candidatos más votados son Juan Manuel Ávila Gutiérrez (PP), con 261.149 votos; María Teresa Astolfi González-Mogena (PP), con 255.615; Rosario Andújar Torrejón (SDP, la candidatura de PSOE, IU y MS), con 227.679, y Antonio Gutiérrez Limones (SDP), con 220.820. La quinta es Eva Patricia Bueno Campanario (SDP), con 216.665. El reparto puede cambiar hasta el final del recuento.",
-    "## Andalucía y España",
-    "En Andalucía, con el 97,95 % escrutado, el PP logra el 34,42 % (23 escaños), el PSOE el 27,95 % (19), VOX el 19,91 % (14) y ADELANTE ANDALUCÍA el 10,59 % (cuatro), con los escaños sumados de las ocho provincias. En 2023, el PP sumó 25 escaños andaluces, el PSOE 21, VOX nueve y SUMAR seis.",
-    "En el conjunto de España, con el 98,11 % de las mesas escrutadas y datos de las 23.33, el PP logra el 32,55 % (9.019.121 votos y 133 escaños); el PSOE, el 28,87 % (7.999.907 votos y 115 escaños), y VOX, el 16,07 % (4.452.905 votos y 52 escaños). La mayoría absoluta del Congreso está en 176 de 350. En 2023, el PP obtuvo 137 escaños, el PSOE 121, VOX 33 y SUMAR 31. La participación en las mesas escrutadas es del 79,56 %. El reparto completo, partido a partido, está en <a href='#29n-directo-espana'>el escrutinio del Congreso en directo</a>.",
-    "Los datos provisionales pueden cambiar en las últimas mesas. La participación de la jornada está en <a href='#29n-participacion-alcala'>la pieza de participación</a>.",
-    "<span class='howto'><b>Dónde seguir el recuento.</b> El Ministerio del Interior publica el escrutinio provisional por municipio y por mesa en resultados.29neleccionesgenerales.es. Los resultados provisionales no son los oficiales: el escrutinio general lo hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
-   ],
-   "seo": [
-    "escrutinio-elecciones-generales-29n-alcala-guadaira-directo",
-    "Escrutinio del 29N en Alcalá de Guadaíra, en directo",
-    "Escrutinio del 29N en Alcalá de Guadaíra: PP 29,56 % y PSOE 25,85 % con el 99,06 % escrutado. Resultados de la provincia de Sevilla y de España.",
-    [
-     "elecciones generales 29N",
-     "escrutinio",
-     "Alcalá de Guadaíra",
-     "provincia de Sevilla",
-     "Congreso de los Diputados",
-     "Ministerio del Interior"
-    ]
-   ],
-   "rel": [
-    "29n-participacion-alcala",
-    "29n-directo-espana",
-    "29n-pactos-directo"
-   ],
-   "actualizada": "2026-11-29T23:33"
-  },
-  {
-   "id": "29n-participacion-alcala",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "23:33",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La participación en Alcalá de Guadaíra sube al 78,16 % con el 99,06 % escrutado, frente al 66,01 % de 2023",
-   "sub": "En la provincia de Sevilla llega al 80,76 % y en España, al 79,56 %, con el recuento casi terminado; a las 18.00 había votado en Alcalá el 67,12 %",
-   "caption": "Participación a las 14.00, a las 18.00 y en el escrutinio provisional en Alcalá de Guadaíra, la provincia de Sevilla, Andalucía y España en las generales del 29 de noviembre de 2026, frente a 2023.",
-   "foto": "29n-participacion-alcala-gfx-2333.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "Con el 99,06 % de las mesas escrutadas en Alcalá de Guadaíra (106 de 107), la participación es del 78,16 %, según el escrutinio provisional del Ministerio del Interior.",
-    "En la noche electoral de las generales de 2023, el escrutinio provisional dio en Alcalá una participación del 66,01 %, 12,15 puntos menos que el dato actual.",
-    "En la provincia de Sevilla, con el 98,13 % escrutado, vota el 80,76 % (el 70,17 % en 2023); en Andalucía, el 78,9 % (68,99 %), y en España, el 79,56 % (70,4 %).",
-    "A las 18.00 había votado en Alcalá el 67,12 % del censo, 15,54 puntos más que a la misma hora de 2023."
-   ],
-   "body": [
-    "<i>Actualizado a las 23:33 con el 99,06 % escrutado en Alcalá.</i>",
-    "La participación en las elecciones generales de este domingo 29 de noviembre en Alcalá de Guadaíra es del 78,16 % con el 99,06 % de las mesas escrutadas, 106 de 107, según el escrutinio provisional del Ministerio del Interior con datos de las 23.24. En las mesas contadas han votado 48.447 personas.",
-    "El dato supera en 12,15 puntos al del escrutinio provisional de la noche de las generales del 23 de julio de 2023, cuando la participación en Alcalá fue del 66,01 %. En la provincia de Sevilla, con el 98,13 % escrutado, la participación es del 80,76 %, frente al 70,17 % de 2023. Alcalá queda 2,6 puntos por debajo del dato provincial.",
-    "En Andalucía, con el 97,95 % de las mesas, vota el 78,9 % (el 68,99 % en 2023), y en España, con el 98,11 %, el 79,56 % (el 70,4 %). Entre los municipios cercanos, en Dos Hermanas, con el 94,68 % escrutado, la participación es del 80,7 % (68,68 % en 2023), y en Utrera, con el recuento completo, del 77,74 % (65,94 %).",
-    "## Los avances de la jornada",
-    "El 67,12 % de los electores de Alcalá de Guadaíra había votado a las 18.00 de este domingo 29 de noviembre en las elecciones generales, según el segundo avance de participación del Ministerio del Interior. Son 41.921 votantes de un censo de 62.454 y 15,54 puntos más que a la misma hora de las generales del 23 de julio de 2023, cuando la participación era del 51,58 %.",
-    "En el primer avance, a las 14.00, había votado en Alcalá el 44,81 % del censo, 27.986 personas, frente al 42,26 % de la misma hora de 2023. Entre las 14.00 y las 18.00 votaron en el municipio 13.935 electores más. Los dos avances recogen las 107 mesas de Alcalá.",
-    "## Alcalá, por debajo de la provincia",
-    "En la provincia de Sevilla votaba a las 18.00 el 69,18 % del censo, 1.081.562 electores, frente al 53,33 % de la misma hora de 2023, ya con las 2.625 mesas contabilizadas. Alcalá queda 2,06 puntos por debajo de la media provincial. El municipio también votó menos que la provincia en <a href='#participacion-alcala-generales-secciones-guia-29n'>las cuatro generales celebradas entre 2016 y 2023</a>.",
-    "Entre los municipios cercanos de tamaño similar, Dos Hermanas alcanzaba a las 18.00 el 68,88 %, 16,2 puntos más que en 2023, y Utrera, el 67,32 %, 15,34 puntos más.",
-    "En Andalucía la participación a las 18.00 era del 66,82 %, 4.365.775 votantes, frente al 53,18 % de 2023, y en el conjunto de España, del 68,15 %, frente al 53,13 %, con 24.503.423 votantes. Ambos datos recogen ya el 100 % de las mesas. A las 14.00 había votado el 45,12 % en la provincia (42,77 % en 2023), el 44,09 % en Andalucía (42,05 %) y el 45,73 % en España (40,48 %).",
-    "La participación definitiva se conocerá al terminar el escrutinio provisional. Los datos de esta noche no incluyen el voto de los residentes en el extranjero, que se suma en el escrutinio general. El seguimiento del recuento está en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
-    "<span class='howto'><b>Dónde consultar los datos.</b> El Ministerio del Interior publica la participación y los resultados provisionales, mesa a mesa y por municipio, en resultados.29neleccionesgenerales.es. Los resultados provisionales no son los oficiales: el escrutinio general lo hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
-   ],
-   "seo": [
-    "participacion-alcala-guadaira-18-horas-elecciones-29n",
-    "Participación en Alcalá el 29N, con el escrutinio",
-    "La participación en Alcalá de Guadaíra el 29N es del 78,16 % con el 99,06 % escrutado, frente al 66,01 % de 2023, según el Ministerio del Interior.",
-    [
-     "elecciones generales 29N",
-     "participación electoral",
-     "Alcalá de Guadaíra",
-     "provincia de Sevilla",
-     "Ministerio del Interior",
-     "Dos Hermanas",
-     "Utrera"
-    ]
-   ],
-   "actualizada": "2026-11-29T23:33"
   },
   {
    "id": "el-juana-gana-33-concurso-nacional-cante-flamenco-pena-solea",
