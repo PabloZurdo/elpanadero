@@ -275,6 +275,57 @@ window.EP = {
    "actualizada": "2026-11-30T01:38"
   },
   {
+   "id": "alcala-29n-pp-primera-fuerza-municipios-sevilla",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "04:27",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá es uno de los 16 municipios de Sevilla donde el PP releva al PSOE como lista más votada el 29N",
+   "sub": "El PP gana ahora en 33 de los 106 municipios de la provincia, frente a 18 en 2023; entre los grandes, el cambio se da en siete, con Dos Hermanas y Utrera",
+   "caption": "Número de municipios de la provincia de Sevilla en los que cada candidatura fue la más votada al Congreso en las generales de 2023 y en las del 29 de noviembre de 2026.",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "El PP es la lista más votada al Congreso en 33 de los 106 municipios de la provincia de Sevilla en las generales del 29 de noviembre de 2026, frente a 18 en julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
+    "Alcalá de Guadaíra es uno de los 16 municipios donde el PP pasa por delante del PSOE; solo Dos Hermanas, de ellos, tiene más electores.",
+    "Entre los 20 municipios de la provincia con 15.000 electores o más, el PSOE fue primero en 13 en 2023 y pierde ese puesto en siete: Alcalá, Dos Hermanas, Carmona, Lebrija, Utrera, El Viso del Alcor y Marchena.",
+    "La participación en Alcalá sube 12 puntos, hasta el 78,01 %, y su distancia con la media provincial baja de 4,16 a 2,78 puntos."
+   ],
+   "body": [
+    "Alcalá de Guadaíra es uno de los 16 municipios de la provincia de Sevilla en los que el PP ha pasado por delante del PSOE como lista más votada al Congreso en las elecciones generales del domingo 29 de noviembre de 2026, según el escrutinio provisional del Ministerio del Interior. Entre ellos, solo Dos Hermanas tiene más electores.",
+    "En Alcalá, el PP obtiene 14.199 votos (29,47 %) y el PSOE, 12.488 (25,92 %), con 1.711 votos de diferencia. En julio de 2023 el orden era el contrario: PSOE, 13.955 votos (36,05 %), y PP, 11.797 (30,47 %). El resultado completo está en <a href='#29n-resultados-alcala'>la información de los resultados en Alcalá</a>.",
+    "## El mapa de la provincia",
+    "El PP es la candidatura más votada en 33 de los 106 municipios de la provincia, frente a 18 en 2023. El PSOE lo es en 72, frente a 84. SUMAR, que fue primera en cuatro municipios hace tres años, no se presenta en Sevilla en estas elecciones, y PODEMOS gana en uno, Marinaleda.",
+    "En total, 21 municipios cambian de lista más votada respecto a 2023. En 16 el PSOE cede el primer puesto al PP. En los demás, el PSOE gana en tres donde ganó SUMAR (Pedrera, Badolatosa y Casariche) y en uno donde ganó el PP (Alanís), y PODEMOS, en Marinaleda.",
+    "El cambio se concentra en las ciudades medias. De los 20 municipios con 15.000 electores o más, el PSOE fue primero en 13 en 2023 y conserva ese puesto en seis: Morón de la Frontera, Coria del Río, San Juan de Aznalfarache, Arahal, Camas y La Rinconada. En los otros siete pasa a ser primero el PP: Alcalá, Dos Hermanas, Carmona, Lebrija, Utrera, El Viso del Alcor y Marchena. El PP es ahora la lista más votada en 14 de los 20, el doble que en 2023.",
+    "El porcentaje del PSOE en Alcalá, del 25,92 %, es el 14.º de esos 20 municipios. El de ADELANTE ANDALUCÍA, del 16,95 %, es el tercero más alto, por detrás de La Rinconada y Mairena del Aljarafe. VOX logra en Alcalá el 18,84 %, 3,36 puntos más que en 2023.",
+    "## Participación",
+    "En Alcalá han votado 48.723 de los 62.454 electores, el 78,01 %, 12 puntos más que en 2023. Entre los municipios grandes, solo Coria del Río, Dos Hermanas y El Viso del Alcor tienen una subida mayor. La distancia con la media provincial, del 80,79 % con el 99,96 % de las mesas escrutadas, baja de 4,16 puntos en 2023 a 2,78. Alcalá ha votado por debajo de la provincia en las cinco generales desde 2016, como contó El Panadero en <a href='#participacion-alcala-generales-secciones-guia-29n'>su análisis por secciones previo a la jornada</a>.",
+    "Interior todavía no ha publicado los resultados de 2026 por sección censal, por lo que aún no se puede saber en qué barrios de Alcalá ha cambiado más el voto.",
+    "<span class='howto'><b>De dónde salen los datos.</b> Escrutinio provisional del Congreso del Ministerio del Interior (resultados.29neleccionesgenerales.es), consultado el 30 de noviembre a las 4.20 para los 106 municipios de la provincia, con la comparación con julio de 2023 que publica la misma web. Todos están escrutados al 100 %, salvo Sevilla capital (99,89 %). «Lista más votada» se refiere al número de votos en cada municipio; los escaños se reparten en el conjunto de la provincia, como recoge <a href='#29n-resultados-provincia-sevilla'>la pieza de resultados provinciales</a>. Los datos por mesa llegarán a la web Infoelectoral de Interior.</span>"
+   ],
+   "seo": [
+    "alcala-pp-lista-mas-votada-municipios-sevilla-29n",
+    "29N: el PP gana en Alcalá y en 33 municipios de Sevilla",
+    "Alcalá de Guadaíra es uno de los 16 municipios de Sevilla donde el PP supera al PSOE el 29N. El PP es primero en 33 de 106 municipios, frente a 18 en 2023.",
+    [
+     "elecciones generales 29N",
+     "Alcalá de Guadaíra",
+     "provincia de Sevilla",
+     "PP",
+     "PSOE",
+     "ADELANTE ANDALUCÍA",
+     "VOX",
+     "Ministerio del Interior"
+    ]
+   ],
+   "foto": "alcala-29n-pp-primera-fuerza-municipios-sevilla-gfx.jpg"
+  },
+  {
    "sec": "politica",
    "kicker": "Elecciones 29N",
    "iso": "2026-11-30",
