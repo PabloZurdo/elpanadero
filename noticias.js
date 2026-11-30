@@ -3,7 +3,7 @@ window.EP = {
   "actualizado": "2026-11-29",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
-  "apertura": 4,
+  "apertura": 3,
   "destacado_historial": [
    {
     "id": "centenaria-libro-historias-contadas-50-anos",
@@ -224,43 +224,39 @@ window.EP = {
    "id": "29n-escrutinio-directo",
    "sec": "politica",
    "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "00:40",
+   "iso": "2026-11-30",
+   "hora": "01:38",
    "src": "Ministerio del Interior",
    "fuente_url": "https://resultados.29neleccionesgenerales.es/",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
-   "title": "Escrutinio del 29N: el PP gana en Alcalá de Guadaíra con el 100 % escrutado y suma 132 escaños en España",
-   "sub": "En la provincia de Sevilla, con el 99,65 % de las mesas, PP y PSOE tendrían cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos",
-   "caption": "Voto al Congreso en Alcalá de Guadaíra, con el 100 % escrutado, y en la provincia de Sevilla, con el 99,65 %, en las generales del 29 de noviembre de 2026, según el escrutinio provisional del Ministerio del Interior.",
-   "foto": "29n-escrutinio-directo-gfx-0040.jpg",
+   "title": "Escrutinio del 29N: el PP gana en Alcalá, en la provincia de Sevilla y en España, con casi todo escrutado",
+   "sub": "En Sevilla, con el 99,92 % de las mesas, PP y PSOE logran cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos; en España, el PP suma 132 diputados",
+   "caption": "Voto al Congreso en Alcalá de Guadaíra, con el 100 % escrutado, y en la provincia de Sevilla, con el 99,92 %, en las generales del 29 de noviembre de 2026, según el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-escrutinio-directo-gfx-0135.jpg",
    "fotocredito": "Gráfico El Panadero",
    "encuadre": "contain",
    "claves": [
-    "Con el 100 % de las mesas escrutadas en Alcalá de Guadaíra, el PP suma el 29,47 % de los votos al Congreso y el PSOE, el 25,92 %, 1.711 votos menos, según el Ministerio del Interior.",
-    "VOX logra en Alcalá el 18,84 % y ADELANTE ANDALUCÍA, el 16,95 %; la participación es del 78,01 %.",
-    "En la provincia de Sevilla, con el 99,65 % escrutado, PP y PSOE tendrían cuatro de los 12 escaños cada uno, VOX dos y ADELANTE ANDALUCÍA dos.",
-    "En España, con el 99,77 % de las mesas, el PP tendría 132 escaños, el PSOE 116 y VOX 52; son datos provisionales."
+    "Con el 100 % de las mesas escrutadas en Alcalá de Guadaíra, el PP suma el 29,47 % de los votos al Congreso y el PSOE, el 25,92 %, según el Ministerio del Interior.",
+    "En la provincia de Sevilla, con el 99,92 % escrutado, PP y PSOE logran cuatro de los 12 escaños cada uno, VOX dos y ADELANTE ANDALUCÍA dos.",
+    "En Andalucía, con el 99,97 %, el PP suma 23 escaños, el PSOE 19, VOX 14 y ADELANTE ANDALUCÍA cuatro.",
+    "En España, con el 99,98 % de las mesas, el PP logra 132 escaños, el PSOE 116 y VOX 52; son datos provisionales."
    ],
    "body": [
-    "<i>Actualizado a las 00:40 con el 100 % escrutado en Alcalá, el 99,65 % en la provincia y el 99,77 % en España.</i>",
-    "El PP es la candidatura más votada en Alcalá de Guadaíra al Congreso de los Diputados en las elecciones generales del domingo 29 de noviembre, con las 107 mesas escrutadas: suma 14.199 votos, el 29,47 % de los válidos, según el escrutinio provisional del Ministerio del Interior, completo desde las 23.39. El PSOE le sigue a 1.711 votos, con 12.488 y el 25,92 %.",
-    "VOX logra el 18,84 % (9.079 votos); ADELANTE ANDALUCÍA, el 16,95 % (8.169); SALF, el 3,64 % (1.755), y FA, el 2,57 % (1.240). Han votado 48.723 personas, el 78,01 % del censo, frente al 66,01 % de 2023. El análisis completo del municipio, con la comparación con 2023, está en <a href='#29n-resultados-alcala'>los resultados de Alcalá</a>.",
-    "En los municipios cercanos, en Dos Hermanas, con el 98,4 % escrutado, el PP logra el 30 % y el PSOE, el 26,64 %; en Utrera, con el 100 %, el PP suma el 30,7 % y el PSOE, el 26,59 %.",
+    "<i>Actualizado a las 01:38 con el 100 % escrutado en Alcalá, el 99,92 % en la provincia y el 99,98 % en España.</i>",
+    "El PP es la candidatura más votada en Alcalá de Guadaíra al Congreso de los Diputados en las elecciones generales del domingo 29 de noviembre, con las 107 mesas escrutadas: suma 14.199 votos, el 29,47 % de los válidos, según el escrutinio provisional del Ministerio del Interior. El PSOE le sigue a 1.711 votos, con 12.488 y el 25,92 %.",
+    "VOX logra en Alcalá el 18,84 % (9.079 votos); ADELANTE ANDALUCÍA, el 16,95 % (8.169); SALF, el 3,64 % (1.755), y FA, el 2,57 % (1.240). Han votado 48.723 personas, el 78,01 % del censo, frente al 66,01 % de 2023. El análisis del municipio está en <a href='#29n-resultados-alcala'>los resultados de Alcalá</a>.",
     "## Provincia de Sevilla",
-    "En la circunscripción de Sevilla, que elige 12 diputados, el escrutinio llega al 99,65 % de las mesas con datos de las 00.30. El PP logra el 31,92 % (396.954 votos y cuatro escaños); el PSOE, el 28,8 % (358.140 votos y cuatro escaños); VOX, el 16,83 % (209.292 votos y dos escaños), y ADELANTE ANDALUCÍA, el 14,48 % (180.169 votos y dos escaños). FA (3,04 %) y SALF (2,6 %) no obtendrían escaño.",
-    "En 2023, en la provincia, el PSOE obtuvo el 36,63 % y cinco escaños; el PP, el 33,37 % y cuatro; SUMAR, el 14 % y dos, y VOX, el 13,32 % y uno. La participación provincial es del 80,77 %, frente al 70,17 % de 2023.",
-    "El escrutinio del Senado en Sevilla llega al 92,03 % de las mesas con datos de las 00.34. Los cuatro candidatos más votados son Juan Manuel Ávila Gutiérrez (PP), con 452.555 votos; María Teresa Astolfi González-Mogena (PP), con 443.733; Rosario Andújar Torrejón (SDP, la candidatura de PSOE, IU y MS), con 369.134, y Antonio Gutiérrez Limones (SDP), con 357.312. La quinta es Eva Patricia Bueno Campanario (SDP), con 350.535, 6.777 votos por detrás del cuarto.",
+    "En la circunscripción de Sevilla, que elige 12 diputados, el escrutinio llega al 99,92 % con datos de las 00.57. El PP logra el 31,92 % y cuatro escaños; el PSOE, el 28,79 % y cuatro; VOX, el 16,82 % y dos, y ADELANTE ANDALUCÍA, el 14,5 % y dos. En 2023, el PSOE obtuvo cinco escaños, el PP cuatro, SUMAR dos y VOX uno. La participación provincial es del 80,79 %. Al Senado, con el 98,24 % escrutado, los cuatro más votados son dos candidatos del PP y dos de SDP. El detalle está en <a href='#29n-resultados-provincia-sevilla'>los resultados de la provincia</a>.",
     "## Andalucía y España",
-    "En Andalucía, con el 99,68 % escrutado, el PP logra el 34,41 % (23 escaños), el PSOE el 27,94 % (19), VOX el 19,92 % (14) y ADELANTE ANDALUCÍA el 10,61 % (cuatro), con los escaños sumados de las ocho provincias. En 2023, el PP sumó 25 escaños andaluces, el PSOE 21, VOX nueve y SUMAR seis.",
-    "En el conjunto de España, con el 99,77 % de las mesas escrutadas y datos de las 00.33, el PP logra el 32,53 % (9.182.385 votos y 132 escaños); el PSOE, el 28,87 % (8.148.122 votos y 116 escaños), y VOX, el 16,09 % (4.542.730 votos y 52 escaños). Les siguen ERC, con 11 escaños, y FA, con 10. La mayoría absoluta del Congreso está en 176 de 350. En 2023, el PP obtuvo 136 escaños, el PSOE 122, VOX 33 y SUMAR 31. La participación es del 79,52 %, frente al 70,4 % de 2023. El reparto completo está en <a href='#29n-directo-espana'>el escrutinio del Congreso en directo</a>.",
-    "Los datos provisionales pueden cambiar en las últimas mesas y no incluyen el voto de los residentes en el extranjero. La participación de la jornada está en <a href='#29n-participacion-alcala'>la pieza de participación</a>.",
-    "<span class='howto'><b>Dónde seguir el recuento.</b> El Ministerio del Interior publica el escrutinio provisional por municipio y por mesa en resultados.29neleccionesgenerales.es. Los resultados provisionales no son los oficiales: el escrutinio general lo hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+    "En Andalucía, con el 99,97 % escrutado, el PP logra el 34,41 % y 23 escaños; el PSOE, el 27,93 % y 19; VOX, el 19,92 % y 14, y ADELANTE ANDALUCÍA, el 10,61 % y cuatro (<a href='#29n-resultados-andalucia'>resultados de Andalucía</a>).",
+    "En el conjunto de España, con el 99,98 % de las mesas y datos de las 01.33, el PP logra el 32,53 % y 132 escaños; el PSOE, el 28,87 % y 116, y VOX, el 16,1 % y 52. Ninguna candidatura alcanza la mayoría absoluta de 176. La participación es del 79,52 %, frente al 70,4 % de 2023. El reparto completo está en <a href='#29n-resultados-espana'>los resultados de España</a> y la participación de la jornada, en <a href='#29n-participacion-alcala'>la pieza de participación</a>.",
+    "<span class='howto'><b>Dónde consultar el recuento.</b> El Ministerio del Interior publica el escrutinio provisional por municipio y por mesa en resultados.29neleccionesgenerales.es. Los resultados provisionales no son los oficiales: el escrutinio general lo hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
    ],
    "seo": [
     "escrutinio-elecciones-generales-29n-alcala-guadaira-directo",
     "Escrutinio del 29N en Alcalá de Guadaíra, en directo",
-    "Escrutinio del 29N: el PP gana en Alcalá de Guadaíra con el 29,47 % y el 100 % escrutado. Resultados de la provincia de Sevilla, Andalucía y España.",
+    "Escrutinio del 29N: el PP gana en Alcalá de Guadaíra con el 29,47 %, en la provincia de Sevilla y en España. Resultados con el recuento casi completo.",
     [
      "elecciones generales 29N",
      "escrutinio",
@@ -272,11 +268,167 @@ window.EP = {
    ],
    "rel": [
     "29n-resultados-alcala",
-    "29n-participacion-alcala",
-    "29n-directo-espana",
-    "29n-pactos-directo"
+    "29n-resultados-provincia-sevilla",
+    "29n-resultados-andalucia",
+    "29n-resultados-espana"
    ],
-   "actualizada": "2026-11-30T00:40"
+   "actualizada": "2026-11-30T01:38"
+  },
+  {
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "01:38",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "id": "29n-resultados-provincia-sevilla",
+   "title": "PP y PSOE logran cuatro diputados cada uno por Sevilla en el 29N y VOX y ADELANTE ANDALUCÍA, dos",
+   "sub": "Con el 99,92 % escrutado, el PSOE pierde un escaño respecto a 2023 y VOX gana uno; en el Senado, PP y SDP se reparten los cuatro puestos",
+   "caption": "Porcentaje de voto y escaños al Congreso por candidatura en la circunscripción de Sevilla en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-resultados-provincia-sevilla-gfx-0135.jpg",
+   "claves": [
+    "En la circunscripción de Sevilla, que elige 12 diputados, el PP logra el 31,92 % y cuatro escaños, y el PSOE, el 28,79 % y cuatro, con el 99,92 % de las mesas escrutadas, según el Ministerio del Interior.",
+    "VOX obtiene el 16,82 % y dos escaños, uno más que en 2023, y ADELANTE ANDALUCÍA, el 14,5 % y dos.",
+    "El PSOE, primero en 2023 con el 36,63 % y cinco escaños, pierde uno y pasa a segunda fuerza.",
+    "Al Senado, con el 98,24 % escrutado, los cuatro más votados son dos candidatos del PP y dos de SDP (PSOE, IU y MS)."
+   ],
+   "body": [
+    "El PP ha sido la candidatura más votada al Congreso en la provincia de Sevilla en las elecciones generales del domingo 29 de noviembre de 2026. Con el 99,92 % de las mesas escrutadas, suma 398.313 votos, el 31,92 % de los válidos, y cuatro de los 12 escaños de la circunscripción, según el escrutinio provisional del Ministerio del Interior.",
+    "El PSOE obtiene 359.258 votos (28,79 %) y otros cuatro diputados, 39.055 votos por detrás. VOX logra 209.900 votos (16,82 %) y dos escaños, y ADELANTE ANDALUCÍA, 180.979 votos (14,5 %) y dos. FA, con el 3,04 %, y SALF, con el 2,6 %, se quedan sin representación. El dato es de las 00.57 y quedan por escrutar dos de las 2.625 mesas.",
+    "## Un escaño menos para el PSOE y uno más para VOX",
+    "En las generales del 23 de julio de 2023, el PSOE ganó en la provincia con el 36,63 % y cinco escaños; el PP fue segundo con el 33,37 % y cuatro; SUMAR logró el 14 % y dos, y VOX, el 13,32 % y uno. El PSOE pierde ahora un diputado y 27.255 votos. El PP mantiene sus cuatro escaños y suma 46.211 votos más, aunque baja 1,45 puntos. VOX gana un escaño y 69.378 votos. Los dos diputados que tuvo SUMAR van ahora a ADELANTE ANDALUCÍA, que en 2023 no se presentó en la provincia de Sevilla.",
+    "La participación provincial es del 80,79 %, frente al 70,17 % de 2023: han votado 1.262.296 personas, 191.651 más. En <a href='#29n-resultados-alcala'>Alcalá de Guadaíra</a>, con el recuento completo, el PP es primero con el 29,47 % y el PSOE, segundo con el 25,92 %.",
+    "## Senado",
+    "El escrutinio del Senado en Sevilla llega al 98,24 % de las mesas con datos de las 01.34. Los cuatro candidatos más votados son Juan Manuel Ávila Gutiérrez (PP), con 493.298 votos; María Teresa Astolfi González-Mogena (PP), con 483.901; Rosario Andújar Torrejón (SDP, la candidatura de PSOE, IU y MS), con 397.671, y Antonio Gutiérrez Limones (SDP), con 384.938. La quinta es Eva Patricia Bueno Campanario (SDP), con 377.440, 7.498 votos por detrás del cuarto. Interior todavía no ha marcado a los cuatro como electos.",
+    "El reparto en Andalucía está en <a href='#29n-resultados-andalucia'>los resultados andaluces</a> y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "resultados-elecciones-generales-29n-provincia-sevilla-escanos",
+    "Resultados del 29N en Sevilla: PP y PSOE, 4 escaños",
+    "PP y PSOE logran cuatro diputados cada uno por Sevilla en las generales del 29N, VOX y ADELANTE ANDALUCÍA dos. Resultados del Congreso y el Senado.",
+    [
+     "elecciones generales 29N",
+     "provincia de Sevilla",
+     "resultados electorales",
+     "Congreso de los Diputados",
+     "Senado",
+     "PP",
+     "PSOE",
+     "VOX"
+    ]
+   ],
+   "rel": [
+    "29n-escrutinio-directo",
+    "29n-resultados-alcala",
+    "29n-resultados-andalucia"
+   ]
+  },
+  {
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "01:38",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "id": "29n-resultados-andalucia",
+   "title": "El PP gana en Andalucía las generales del 29N con 23 escaños y VOX sube de nueve a 14",
+   "sub": "Con el 99,97 % escrutado, el PSOE logra 19 diputados andaluces, dos menos que en 2023, y ADELANTE ANDALUCÍA entra con cuatro",
+   "caption": "Porcentaje de voto y escaños al Congreso por candidatura en Andalucía en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-resultados-andalucia-gfx-0135.jpg",
+   "claves": [
+    "El PP es la candidatura más votada al Congreso en Andalucía en las generales del 29 de noviembre de 2026, con el 34,41 % y 23 de los 61 escaños andaluces, con el 99,97 % escrutado.",
+    "El PSOE logra el 27,93 % y 19 escaños; VOX, el 19,92 % y 14, y ADELANTE ANDALUCÍA, el 10,61 % y cuatro.",
+    "En 2023, el PP sumó 25 escaños andaluces, el PSOE 21, VOX nueve y SUMAR seis.",
+    "La participación en Andalucía es del 78,9 %, frente al 68,99 % de 2023."
+   ],
+   "body": [
+    "El PP ha sido la candidatura más votada al Congreso en Andalucía en las elecciones generales del domingo 29 de noviembre de 2026. Con el 99,97 % de las mesas escrutadas, suma 1.754.144 votos, el 34,41 %, y 23 de los 61 diputados que eligen las ocho provincias, según el escrutinio provisional del Ministerio del Interior, con datos de las 01.33.",
+    "El PSOE obtiene 1.424.028 votos (27,93 %) y 19 escaños. VOX logra 1.015.486 votos (19,92 %) y 14 diputados, y ADELANTE ANDALUCÍA, 541.304 votos (10,61 %) y cuatro. FA (2,51 %) y SALF (2,41 %) no obtienen escaño en la comunidad.",
+    "## Cambios respecto a 2023",
+    "En las generales del 23 de julio de 2023, el PP sumó en Andalucía el 36,44 % y 25 escaños; el PSOE, el 33,48 % y 21; VOX, el 15,33 % y nueve, y SUMAR, el 11,95 % y seis. El PP pierde ahora dos diputados aunque gana 165.965 votos; el PSOE pierde dos escaños y 35.236 votos, y VOX gana cinco escaños y 347.207 votos. ADELANTE ANDALUCÍA, que en 2023 solo logró el 0,2 % en la comunidad, consigue cuatro diputados.",
+    "Han votado 5.153.823 andaluces, el 78,9 % del censo, frente al 68,99 % de 2023. En la <a href='#29n-resultados-provincia-sevilla'>provincia de Sevilla</a>, PP y PSOE logran cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos. El reparto nacional está en <a href='#29n-resultados-espana'>los resultados de España</a> y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "resultados-elecciones-generales-29n-andalucia-escanos",
+    "Resultados del 29N en Andalucía: el PP logra 23 escaños",
+    "El PP gana en Andalucía las generales del 29N con 23 escaños, el PSOE logra 19, VOX 14 y ADELANTE ANDALUCÍA cuatro, con el 99,97 % escrutado.",
+    [
+     "elecciones generales 29N",
+     "Andalucía",
+     "resultados electorales",
+     "Congreso de los Diputados",
+     "PP",
+     "PSOE",
+     "VOX",
+     "ADELANTE ANDALUCÍA"
+    ]
+   ],
+   "rel": [
+    "29n-escrutinio-directo",
+    "29n-resultados-provincia-sevilla",
+    "29n-resultados-espana"
+   ]
+  },
+  {
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "01:38",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "id": "29n-resultados-espana",
+   "title": "El PP gana las generales del 29N con 132 escaños, el PSOE logra 116 y VOX, 52",
+   "sub": "Con el 99,98 % escrutado, ninguna candidatura llega a la mayoría absoluta de 176 diputados; la participación sube al 79,52 %",
+   "caption": "Escaños del Congreso por candidatura en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-resultados-espana-gfx-0135.jpg",
+   "claves": [
+    "El PP es la candidatura más votada en las generales del 29 de noviembre de 2026, con el 32,53 % y 132 escaños, con el 99,98 % escrutado, según el Ministerio del Interior.",
+    "El PSOE logra el 28,87 % y 116 diputados, y VOX, el 16,1 % y 52.",
+    "Ninguna candidatura alcanza la mayoría absoluta del Congreso, fijada en 176 de 350 escaños.",
+    "La participación es del 79,52 %, frente al 70,4 % de 2023."
+   ],
+   "body": [
+    "El PP ha sido la candidatura más votada en las elecciones generales del domingo 29 de noviembre de 2026. Con el 99,98 % de las mesas escrutadas, suma 9.202.033 votos, el 32,53 %, y 132 de los 350 escaños del Congreso, según el escrutinio provisional del Ministerio del Interior, con datos de las 01.33. Ninguna candidatura alcanza la mayoría absoluta, de 176.",
+    "El PSOE obtiene 8.167.284 votos (28,87 %) y 116 diputados, y VOX, 4.554.310 votos (16,1 %) y 52. Les siguen ERC, con 11 escaños; FA, con 10; EH BILDU, con siete; JxCat, con cinco; ADELANTE ANDALUCÍA, con cuatro; COMPROMIS-EUPV-PODEM-ERPV, BNG y EAJ-PNV, con tres cada una, y CCa-1ºCAN y UPN-PP, con dos cada una. SALF, con el 1,63 %, no obtiene escaño.",
+    "## Cambios respecto a 2023",
+    "En las generales del 23 de julio de 2023, el PP obtuvo 136 escaños; el PSOE, 122; VOX, 33; SUMAR, 31; ERC y JxCAT - JUNTS, siete cada una; EH Bildu, seis, y EAJ-PNV, cinco. El PP pierde ahora cuatro diputados aunque suma 1.110.193 votos más; el PSOE pierde seis y gana 406.314 votos, y VOX gana 19 escaños y 1.520.566 votos. ERC pasa de siete a 11, BNG de uno a tres, EAJ-PNV de cinco a tres y JxCat de siete a cinco.",
+    "Han votado 28.588.605 personas, el 79,52 % del censo, frente al 70,4 % de 2023. Los pactos posibles se siguen en <a href='#29n-pactos-directo'>las cuentas de la investidura</a>. Los resultados de <a href='#29n-resultados-andalucia'>Andalucía</a>, de <a href='#29n-resultados-provincia-sevilla'>la provincia de Sevilla</a> y de <a href='#29n-resultados-alcala'>Alcalá de Guadaíra</a> están en sus piezas, y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "resultados-elecciones-generales-29n-espana-escanos-congreso",
+    "Resultados del 29N en España: PP 132, PSOE 116 y VOX 52",
+    "El PP gana las generales del 29N con 132 escaños, el PSOE logra 116 y VOX 52, con el 99,98 % escrutado. Ningún partido llega a la mayoría absoluta.",
+    [
+     "elecciones generales 29N",
+     "resultados electorales",
+     "Congreso de los Diputados",
+     "escaños",
+     "PP",
+     "PSOE",
+     "VOX",
+     "mayoría absoluta"
+    ]
+   ],
+   "rel": [
+    "29n-escrutinio-directo",
+    "29n-resultados-andalucia",
+    "29n-pactos-directo"
+   ]
   },
   {
    "id": "29n-resultados-alcala",
