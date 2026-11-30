@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 3,
@@ -28,52 +28,14 @@ window.EP = {
    {
     "id": "mascara-oro-carnaval-2027-carlos-javier-garcia-pichon",
     "fecha": "2026-11-29"
+   },
+   {
+    "id": "zambomba-solidaria-te-naces-caseta-municipal-navidad-inclusiva",
+    "fecha": "2026-11-30"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "29 nov",
-   "que": "Elecciones generales",
-   "donde": "Colegios electorales de Alcalá",
-   "noticia": "mesas-electorales-sorteo-pleno-29-noviembre",
-   "hasta": "2026-11-29"
-  },
-  {
-   "cuando": "Dom 29 nov, 11.00",
-   "que": "Función y besamanos a la Madre de Dios de los Ángeles",
-   "donde": "Hermandad de la Tercera Palabra",
-   "noticia": "agenda-cofrade-triduo-angeles-zambomba-rosario-foro-consejo",
-   "hasta": "2026-11-29"
-  },
-  {
-   "cuando": "Dom 29 nov, 12.00",
-   "que": "Concierto de Santa Cecilia de la Asociación Musical Nuestra Señora del Águila (entrada, 5 euros)",
-   "donde": "Auditorio Riberas del Guadaíra",
-   "noticia": "concierto-santa-cecilia-auditorio-riberas-29-noviembre",
-   "hasta": "2026-11-29"
-  },
-  {
-   "cuando": "Dom 29 nov, 12.00",
-   "que": "Teatro «Voces invisibles», a beneficio de Bulanda",
-   "donde": "Teatro Gutiérrez de Alba",
-   "noticia": "voces-invisibles-bulanda-teatro-divertido-gutierrez-de-alba-29-noviembre",
-   "hasta": "2026-11-29"
-  },
-  {
-   "cuando": "Dom 29 nov, 13.00",
-   "que": "Coronación de la Cabalgata del Campo de las Beatas",
-   "donde": "Restaurante Zambra",
-   "noticia": "cabalgata-campo-beatas-coronacion-zambra-reyesilos-papeletas-beduinos",
-   "hasta": "2026-11-29"
-  },
-  {
-   "cuando": "Vie 27 a dom 29 nov",
-   "que": "XVII Concurso-Exposición Local de Palomas de Raza",
-   "donde": "CD Colombicultura Hienipa, avenida de Portugal",
-   "noticia": "concurso-exposicion-palomas-raza-hienipa-25-29-noviembre",
-   "hasta": "2026-11-29"
-  },
   {
    "cuando": "1 dic",
    "que": "Charla del arcipreste José Antonio Martínez en el Foro de Formación del Consejo de Hermandades",
@@ -115,6 +77,13 @@ window.EP = {
    "donde": "Alcalá de Guadaíra",
    "noticia": "paseo-matematico-al-andalus-dia-bandera-alba-molina",
    "hasta": "2026-12-05"
+  },
+  {
+   "cuando": "Lun 7 dic, 19.00",
+   "que": "Ofrenda floral de las hermandades a la Inmaculada",
+   "donde": "Capilla del Santo Entierro",
+   "noticia": "ofrenda-inmaculada-2026-capilla-santo-entierro",
+   "hasta": "2026-12-07"
   },
   {
    "cuando": "8 dic, 17.30",
@@ -183,6 +152,13 @@ window.EP = {
    "donde": "VIVE Alcalá y sede electrónica",
    "noticia": "zacatin-84-viviendas-alquiler-adjudicacion-31-diciembre",
    "hasta": "2026-12-31"
+  },
+  {
+   "cuando": "Sáb 2 ene",
+   "que": "Procesión del Niño Dios de la Hermandad de la Amargura",
+   "donde": "Calles de la feligresía",
+   "noticia": "amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades",
+   "hasta": "2027-01-02"
   },
   {
    "cuando": "Lun 28 dic, 9.00",
@@ -538,6 +514,99 @@ window.EP = {
    "actualizada": "2026-11-30T00:40"
   },
   {
+   "id": "amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades",
+   "sec": "hermandades",
+   "kicker": "Adviento",
+   "iso": "2026-11-30",
+   "hora": "06:55",
+   "src": "Hermandad de la Amargura (Facebook)",
+   "fuente_url": "https://www.facebook.com/1491046389785408/posts/1504685335088180",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Amargura presenta el cartel de la procesión del Niño Dios, que saldrá el 2 de enero en Alcalá",
+   "sub": "Las hermandades alcalareñas abren el Adviento con la corona del Santuario del Águila, la Soledad del Santo Entierro ataviada y la Divina Pastora vestida para la Inmaculada",
+   "caption": "Cartel anunciador de la salida procesional del Niño Dios de la Hermandad de la Amargura, el 2 de enero de 2027, con fotografía de Jacobo Díaz.",
+   "foto": "amargura-procesion-nino-dios-2-enero-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Amargura",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Amargura de Alcalá de Guadaíra presentó el domingo 29 de noviembre el cartel de la procesión del Niño Dios, que recorrerá las calles de su feligresía el sábado 2 de enero de 2027.",
+    "Los hermanos pueden acompañar al Niño Dios con varita, cirio o insignia, o salir de monaguillo; la música la pondrá la Banda de Cornetas y Tambores Juvenil de la Centuria Romana Macarena.",
+    "El Santuario de Nuestra Señora del Águila ya tiene su corona de Adviento y la Soledad del Santo Entierro y la Divina Pastora lucen ya los atuendos del nuevo tiempo litúrgico.",
+    "El calendario cofrade de diciembre incluye la ofrenda floral a la Inmaculada del lunes 7 a las 19.00 en la capilla del Santo Entierro."
+   ],
+   "body": [
+    "La Hermandad de la Amargura de Alcalá de Guadaíra presentó el domingo 29 de noviembre, primer domingo de Adviento, el cartel de la procesión del Niño Dios, que saldrá por su feligresía el sábado 2 de enero de 2027, víspera del Dulce Nombre de Jesús, según ha publicado en su perfil de Facebook.",
+    "El cartel muestra la imagen del Niño Dios sobre su paso, entre candelabros y ángeles, con el lema «Salida procesional | 2 de enero». La fotografía es de Jacobo Díaz Portillo, a quien la hermandad agradece su colaboración.",
+    "La corporación invita a formar parte del cortejo portando varita, cirio o insignia, o como monaguillo. El acompañamiento musical correrá a cargo, un año más, de la Banda de Cornetas y Tambores Juvenil de la Centuria Romana Macarena. La hermandad no ha publicado todavía la hora de salida ni el recorrido.",
+    "## El Adviento en las hermandades de Alcalá",
+    "El inicio del Adviento, el tiempo de cuatro semanas que prepara la Navidad y abre el año litúrgico, ha cambiado el aspecto de varios altares de la ciudad este fin de semana, según han contado las propias hermandades en sus redes sociales.",
+    "La Hermandad de Nuestra Señora del Águila, patrona de Alcalá, ha instalado en el Santuario la corona de Adviento. Según la hermandad, lleva tres velas moradas y una de tono rojizo, que se encenderá el tercer domingo, llamado Gaudete.",
+    "En su capilla, la Hermandad del Santo Entierro ha ataviado ya para el Adviento a Nuestra Señora de la Soledad. La Asociación Parroquial de Fieles de la Divina Pastora, por su parte, ha vestido a su titular para la solemnidad de la Inmaculada Concepción y las fiestas de Navidad, con fotografías de Miguel Carrasco.",
+    "El Consejo General de Hermandades y Cofradías ha concretado además la hora de la <a href='#ofrenda-inmaculada-2026-capilla-santo-entierro'>ofrenda floral de las hermandades a la Inmaculada</a>: será el lunes 7 de diciembre a las 19.00 en la capilla del Santo Entierro. Al día siguiente, el martes 8, el Dulce Nombre celebra a las 17.30 la <a href='#dulce-nombre-santiago-cano-exaltador-navidad-igualas-soledad-nino-dios'>exaltación de la Navidad a cargo de Santiago Cano</a> y la bendición de su belén.",
+    "Entre los jóvenes cofrades, la Hermandad Servita de Jesús Cautivo ha convocado la primera reunión del curso de su grupo joven el miércoles 2 de diciembre a las 19.00 en su casa de hermandad de la calle San Sebastián, 25, para organizar las actividades de los próximos meses.",
+    "<span class='howto'>Procesión del Niño Dios de la Amargura: sábado 2 de enero de 2027, por las calles de la feligresía (hora y recorrido, pendientes de publicar). Para salir en el cortejo con varita, cirio, insignia o de monaguillo, hay que dirigirse a la hermandad. Ofrenda floral a la Inmaculada: lunes 7 de diciembre, 19.00, capilla del Santo Entierro. Exaltación de la Navidad del Dulce Nombre: martes 8 de diciembre, 17.30.</span>"
+   ],
+   "seo": [
+    "procesion-nino-dios-amargura-alcala-2-enero-adviento",
+    "Procesión del Niño Dios de la Amargura en Alcalá: 2 de enero",
+    "La Hermandad de la Amargura de Alcalá de Guadaíra presenta el cartel del Niño Dios, que saldrá el 2 de enero, y las hermandades abren el Adviento.",
+    [
+     "Hermandad de la Amargura",
+     "Niño Dios",
+     "Adviento",
+     "Hermandad del Águila",
+     "Santo Entierro",
+     "Divina Pastora",
+     "Inmaculada"
+    ]
+   ]
+  },
+  {
+   "id": "zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint",
+   "sec": "alcala",
+   "kicker": "Inclusión",
+   "iso": "2026-11-30",
+   "hora": "06:55",
+   "src": "Asociación ZALO (Facebook)",
+   "fuente_url": "https://www.facebook.com/1094918843550115/posts/1109182862123713",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El alumnado de ZALO aprende a sublimar productos con la máquina que compró gracias a una ayuda municipal",
+   "sub": "La formación, dentro del programa de Transición a la Vida Adulta de la asociación alcalareña, la impartió la empresaria Sara Córdoba Gaitán, de Soluciones Gráficas Guadaprint",
+   "caption": "Un alumno de la Asociación ZALO maneja la máquina de sublimación durante la formación en la sede de la entidad, en Alcalá de Guadaíra.",
+   "foto": "zalo-formacion-sublimacion-vida-adulta-of.jpg",
+   "fotocredito": "Facebook de la Asociación ZALO",
+   "claves": [
+    "El alumnado del programa de Transición a la Vida Adulta de la Asociación ZALO, de Alcalá de Guadaíra, ha recibido una formación en sublimación, una técnica para estampar diseños en tejidos y objetos.",
+    "La asociación usó una máquina de sublimación 8 en 1 que compró con la subvención municipal para mejoras de las sedes de entidades sociales.",
+    "Impartió la formación Sara Córdoba Gaitán, de la empresa Soluciones Gráficas Guadaprint.",
+    "ZALO es una de las 11 entidades que forman la Mesa de las Capacidades de Alcalá junto a la Delegación municipal de Servicios Sociales."
+   ],
+   "body": [
+    "El alumnado del programa de Transición a la Vida Adulta de la Asociación ZALO, entidad de Alcalá de Guadaíra que trabaja con personas con discapacidad, ha recibido una formación en sublimación para adquirir nuevas competencias laborales, según ha publicado la asociación en su perfil de Facebook el domingo 29 de noviembre.",
+    "La sublimación es una técnica de estampación por calor que permite pasar un diseño a tejidos, tazas, gorras u otros objetos. Para el taller, la asociación usó una máquina de sublimación 8 en 1, que admite varias piezas intercambiables para estampar soportes distintos.",
+    "ZALO explica que compró esa máquina con la subvención del Ayuntamiento de Alcalá para mejoras de las sedes de las entidades. La asociación no precisa de qué convocatoria procede la ayuda. La línea municipal de ayudas para equipar sedes de entidades sociales abrió su convocatoria de 2026 el 13 de noviembre, con 63.400 euros, como <a href='#subvenciones-sedes-entidades-sociales-2026-63400'>publicó el Boletín Oficial de la Provincia</a>.",
+    "La formación la impartió Sara Córdoba Gaitán, de la empresa Soluciones Gráficas Guadaprint, a quien la entidad agradece haber compartido «sus conocimientos, su tiempo y su experiencia» para acercar a sus alumnos al oficio. Según ZALO, el objetivo era que adquirieran «nuevas habilidades ocupacionales», y la asociación vincula el taller a sus productos solidarios.",
+    "El programa de Transición a la Vida Adulta es la línea de ZALO que acompaña a sus usuarios en el paso a la etapa adulta, y la entidad lo presenta con el lema «Avanzamos juntos en tu transición a la vida adulta». Con este taller, según la asociación, el alumnado suma competencias laborales nuevas.",
+    "ZALO forma parte de la Mesa de las Capacidades, que agrupa a la Delegación municipal de Servicios Sociales y a 11 entidades de la ciudad que trabajan por la inclusión y que cumplió diez años este otoño con <a href='#mesa-capacidades-diez-anos-gala'>una gala en la que participaron usuarios y familias</a>.",
+    "<span class='howto'>Quién: Asociación ZALO, entidad de Alcalá de Guadaíra que integra la Mesa de las Capacidades. Qué: formación en sublimación del programa de Transición a la Vida Adulta. Con quién: Sara Córdoba Gaitán (Soluciones Gráficas Guadaprint). Equipo: máquina de sublimación 8 en 1, comprada con una ayuda municipal para sedes de entidades sociales.</span>"
+   ],
+   "seo": [
+    "zalo-formacion-sublimacion-transicion-vida-adulta-alcala",
+    "ZALO forma a su alumnado en sublimación en Alcalá",
+    "La Asociación ZALO de Alcalá de Guadaíra forma en sublimación a su alumnado de Transición a la Vida Adulta con una máquina pagada con una ayuda municipal.",
+    [
+     "Asociación ZALO",
+     "discapacidad",
+     "Mesa de las Capacidades",
+     "formación",
+     "Transición a la Vida Adulta",
+     "Guadaprint"
+    ]
+   ]
+  },
+  {
    "id": "29n-participacion-alcala",
    "sec": "politica",
    "kicker": "Elecciones 29N",
@@ -861,7 +930,8 @@ window.EP = {
      "Rocío Bastida",
      "Recinto Ferial de San Juan"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "poomsae-bronce-arturo-regadera-isabel-cubero-shiaolin-osbo-campeonato-andalucia",
@@ -1135,8 +1205,7 @@ window.EP = {
      "Pluma de Oro",
      "comparsas"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "magia-ecuestre-subcampeones-copa-andalucia-doma-clasica-paraolimpica",
@@ -1485,7 +1554,7 @@ window.EP = {
     "## Palio, cultos y aniversarios",
     "Para Nuestra Señora de la Esperanza, la nueva junta estrenará el próximo Miércoles Santo el techo de palio presentado recientemente, un proyecto de la junta anterior. También mantiene el proyecto de un manto y una saya bordados, que se harán con un traje de luces donado por un hermano.",
     "Los priostes ya preparan el altar de los cultos de la Esperanza, cuyo día es el 18 de diciembre, con su función y su besamanos. El mandato coincidirá con dos aniversarios: en 2028 se cumplen 50 años de la fusión de la Hermandad Servita con la del Cautivo, y en 2030, 75 años de la hechura y bendición del Cautivo.",
-    "Cobos, con 25 años como hermano, fue diputado de cultos y de formación. La entrevista se grabó antes del cabildo de oficiales que nombró <a href='#cautivo-vestidor-david-del-toro-nombramientos-capataces'>al nuevo vestidor y a los capataces</a>. Su candidatura se impuso en <a href='#cautivo-elecciones-jose-david-cobos'>las elecciones de octubre</a>.",
+    "Cobos, con 25 años como hermano, fue diputado de cultos y de formación. La entrevista se grabó antes del cabildo de oficiales que nombró <a href='#cautivo-vestidor-david-del-toro-nombramientos-capataces'>al nuevo vestidor y a los capataces</a>. Su candidatura se impuso en las elecciones de octubre.",
     "<span class='howto'><b>Próximos cultos del Cautivo.</b> Misa de hermandad el último viernes de cada mes, a las 20.00, en la parroquia de San Sebastián. Cultos de Nuestra Señora de la Esperanza: en torno al 18 de diciembre, con función y besamanos; la hermandad publicará el horario.</span>"
    ],
    "seo": [
@@ -1754,7 +1823,7 @@ window.EP = {
     "La Hermandad Servita de Jesús Cautivo de Alcalá de Guadaíra ha designado a David del Toro Ríos vestidor de sus dos titulares marianas, María Santísima de los Dolores y Nuestra Señora de la Esperanza, según ha publicado la propia hermandad en su perfil de Facebook este jueves 26 de noviembre.",
     "Del Toro es natural de Morón de la Frontera y tiene trayectoria en el mundo cofrade y en la decoración floral para Semana Santa y eventos. Ha sido prioste segundo de la Hermandad de la Redención de Sevilla. Según la hermandad, viste ya a 12 imágenes, entre ellas María Santísima del Rocío Coronada, de Sevilla, y el Dulce Nombre de Bellavista, además de varias dolorosas de Morón, Bollullos Par del Condado, Ronda, Tocina y La Rinconada.",
     "## Nuevos cargos",
-    "El nombramiento llega un día después de que la Junta de Gobierno, reunida en Cabildo de Oficiales el miércoles 25, acordara los nuevos cargos para esta etapa, según ha comunicado la hermandad. La hermandad eligió en octubre como hermano mayor a José David Cobos, como contó El Panadero en <a href='#cautivo-elecciones-jose-david-cobos'>la información sobre sus elecciones</a>.",
+    "El nombramiento llega un día después de que la Junta de Gobierno, reunida en Cabildo de Oficiales el miércoles 25, acordara los nuevos cargos para esta etapa, según ha comunicado la hermandad. La hermandad eligió en octubre como hermano mayor a José David Cobos, como contó El Panadero en la información sobre sus elecciones.",
     "Uno de esos relevos se ha conocido por otra hermandad: la Asociación Parroquial de la Divina Pastora ha felicitado en Facebook a su hermano José Luis Jiménez Díaz, miembro de la cuadrilla de capataces de la Virgen, por su nombramiento como capataz del paso de Nuestro Padre Jesús Cautivo y Rescatado.",
     "La Hermandad de Jesús, por su parte, ha felicitado en sus redes a su hermano Enrique Pavón Arroyo por su designación como capataz de la Virgen de la Esperanza.",
     "## Meditación y Adviento",
@@ -3004,18 +3073,19 @@ window.EP = {
    "foto": "capilla-santo-entierro-ofrenda-inmaculada-of.jpg",
    "fotocredito": "Consejo de Hermandades de Alcalá",
    "claves": [
-    "La ofrenda de flores de las hermandades de Alcalá de Guadaíra a la Inmaculada se celebrará este año en la capilla del Santo Entierro, en la víspera de la festividad.",
+    "La ofrenda de flores de las hermandades de Alcalá de Guadaíra a la Inmaculada será el lunes 7 de diciembre a las 19.00 en la capilla del Santo Entierro, en la víspera de la festividad.",
     "La sede la propuso la Junta Superior del Consejo de Hermandades y la Hermandad del Santo Entierro aceptó.",
     "El altar estará presidido por la pintura de la Inmaculada de la capilla, obra del pintor alcalareño Manuel Márquez."
    ],
    "body": [
-    "La capilla del Santo Entierro será este año el templo de la ofrenda de flores que las hermandades de Alcalá de Guadaíra dedican a la Inmaculada en la víspera de su festividad, según ha anunciado el Consejo General de Hermandades y Cofradías este lunes 23 de noviembre en su web y en sus redes sociales.",
-    "La elección partió de una propuesta de la Junta Superior del Consejo, que la Hermandad del Santo Entierro aceptó, según la nota. En el acto participarán todas las hermandades alcalareñas, que ofrecerán flores y oraciones,, con una participación especial de la Hermandad del Santo Entierro.",
+    "La capilla del Santo Entierro será este año el templo de la ofrenda de flores que las hermandades de Alcalá de Guadaíra dedican a la Inmaculada en la víspera de su festividad, según ha anunciado el Consejo General de Hermandades y Cofradías el lunes 23 de noviembre en su web y en sus redes sociales.",
+    "El Consejo ha fijado después la hora del acto: será el lunes 7 de diciembre a las 19.00, según ha publicado en su perfil de Facebook el domingo 29 de noviembre.",
+    "La elección partió de una propuesta de la Junta Superior del Consejo, que la Hermandad del Santo Entierro aceptó, según la nota. En el acto participarán todas las hermandades alcalareñas, que ofrecerán flores y oraciones, con una participación especial de la Hermandad del Santo Entierro, la del Viernes Santo.",
     "## La Inmaculada de Manuel Márquez",
     "El altar de la ofrenda estará presidido por la pintura de la Inmaculada que se conserva en la capilla, obra del pintor alcalareño Manuel Márquez, según el Consejo.",
-    "La festividad de la Inmaculada Concepción se celebra el 8 de diciembre, por lo que la ofrenda corresponde al lunes 7 de diciembre. El Consejo no ha detallado todavía la hora del acto ni el orden de participación de las hermandades.",
+    "La festividad de la Inmaculada Concepción se celebra el 8 de diciembre, por lo que la ofrenda corresponde al lunes 7 de diciembre, a las 19.00. El Consejo no ha detallado el orden de participación de las hermandades.",
     "La ofrenda llega en plena actividad de cultos de las hermandades de la ciudad en el final del año litúrgico, que este domingo 22 de noviembre incluyó la solemnidad de Cristo Rey, con la <a href='#cristo-rey-2026-borriquita-procesion-eucaristica-san-agustin'>procesión eucarística de la Borriquita por San Agustín</a>.",
-    "<span class='howto'>Qué: ofrenda de flores de las hermandades a la Inmaculada. Dónde: capilla del Santo Entierro. Cuándo: víspera de la Inmaculada (lunes 7 de diciembre); la hora no se ha anunciado. Participan: todas las hermandades de Alcalá, con especial participación de la Hermandad del Santo Entierro. Organiza: Consejo General de Hermandades y Cofradías de Alcalá de Guadaíra.</span>"
+    "<span class='howto'>Qué: ofrenda de flores de las hermandades a la Inmaculada. Dónde: capilla del Santo Entierro. Cuándo: lunes 7 de diciembre, víspera de la Inmaculada, a las 19.00. Participan: todas las hermandades de Alcalá, con especial participación de la Hermandad del Santo Entierro. Organiza: Consejo General de Hermandades y Cofradías de Alcalá de Guadaíra.</span>"
    ],
    "seo": [
     "ofrenda-floral-inmaculada-capilla-santo-entierro-alcala",
@@ -3028,7 +3098,8 @@ window.EP = {
      "ofrenda floral",
      "Manuel Márquez"
     ]
-   ]
+   ],
+   "actualizada": "2026-11-30T06:55"
   },
   {
    "id": "rescate-conductor-furgoneta-a92-km12-bomberos",
@@ -5752,7 +5823,7 @@ window.EP = {
     "## Nuevas Reglas",
     "El aniversario llega dos semanas después de un cabildo importante para la vida interna de la hermandad. En el cabildo general extraordinario del sábado 7 de noviembre, celebrado en San Agustín, los hermanos aprobaron por amplia mayoría el proyecto de nuevas Reglas, según comunicó la corporación el domingo 15.",
     "El nuevo texto adapta el funcionamiento de la hermandad a las normas diocesanas vigentes de la Archidiócesis de Sevilla y al Código de Derecho Canónico. Según la hermandad, moderniza su organización interna e incorpora a los estatutos su título de Hospitalaria. El expediente se enviará a la Delegación Episcopal para los Asuntos Jurídicos de las Hermandades y Cofradías del Arzobispado de Sevilla, que debe darle la sanción definitiva para que entre en vigor.",
-    "Ese mismo día 7, la hermandad tenía previsto celebrar su encuentro «Vivencias del camino», que había aplazado, como recogió este periódico en su <a href='#cautivo-elecciones-jose-david-cobos'>agenda cofrade de principios de mes</a>.",
+    "Ese mismo día 7, la hermandad tenía previsto celebrar su encuentro «Vivencias del camino», que había aplazado, como recogió este periódico en su agenda cofrade de principios de mes.",
     "<span class='howto'><b>XLIII aniversario de la Hermandad del Rocío.</b> Sábado 21 de noviembre. Misa: 19.30, parroquia de San Agustín, con el coro de la hermandad y el coro infantil. Cena de aniversario: 21.00, Salón de Celebraciones Zambra, con la proclamación del pregonero de 2027 y el reconocimiento a los hermanos con 25 años de antigüedad.</span>"
    ],
    "seo": [
@@ -6060,7 +6131,7 @@ window.EP = {
     "Dos hermandades de penitencia de Alcalá de Guadaíra han cambiado de gobierno este fin de semana. La Hermandad del Cautivo celebró el sábado 14 de noviembre la toma de posesión de la junta que encabeza José David Cobos Martínez, y la del Soberano Poder hizo lo mismo el domingo 15 con la de Antonio J. León Donoso. Así lo han informado las propias hermandades y el Consejo General de Hermandades y Cofradías de la ciudad.",
     "## El Cautivo, tras la misa del sábado",
     "Según ha publicado la Hermandad del Cautivo en su perfil de Facebook, la nueva Junta de Gobierno juró sus cargos tras la misa de las 20.00 horas en su capilla, con la presencia del párroco y director espiritual, Álvaro Montilla González. La hermandad encomendó la nueva etapa a sus titulares: María Santísima de los Dolores, Nuestro Padre Jesús Cautivo y Rescatado y Nuestra Señora de la Esperanza.",
-    "Cobos ganó el <a href='#cautivo-elecciones-jose-david-cobos'>cabildo de elecciones del 25 de octubre</a> con 335 votos frente a los 252 de la candidatura del hermano mayor saliente, Juan Carlos Navarro. Al acto asistió el vicepresidente del Consejo de Hermandades, Alejandro Redondo, que según la <a href='https://www.consejohermandadesalcala.es/2026/11/15/nueva-junta-de-la-hermandad-de-jesus-cautivo/'>nota del Consejo</a> deseó a la nueva junta un mandato fructífero y agradeció a Navarro su trabajo en la Junta Superior.",
+    "Cobos ganó el cabildo de elecciones del 25 de octubre con 335 votos frente a los 252 de la candidatura del hermano mayor saliente, Juan Carlos Navarro. Al acto asistió el vicepresidente del Consejo de Hermandades, Alejandro Redondo, que según la <a href='https://www.consejohermandadesalcala.es/2026/11/15/nueva-junta-de-la-hermandad-de-jesus-cautivo/'>nota del Consejo</a> deseó a la nueva junta un mandato fructífero y agradeció a Navarro su trabajo en la Junta Superior.",
     "## El Soberano Poder, en San Mateo",
     "La Hermandad del Soberano Poder, con sede en la barriada de Pablo VI, celebró la toma de posesión el domingo 15 durante la eucaristía en la parroquia de San Mateo. Según ha publicado la hermandad en Facebook, Antonio J. León, como hermano mayor, y los miembros de la nueva Junta de Gobierno asumieron sus cargos ante Nuestro Padre Jesús del Soberano Poder y María Santísima de la Caridad.",
     "En este caso acudió el presidente del Consejo, Enrique Ruiz, que, según la <a href='https://www.consejohermandadesalcala.es/2026/11/16/nueva-junta-de-la-hermandad-de-jesus-del-soberano-poder/'>nota del Consejo</a>, agradeció al hermano mayor saliente, Jaime Otero, su labor en la Junta Superior. La alcaldesa, Ana Isabel Jiménez, felicitó a las dos nuevas juntas en sus redes sociales.",
@@ -7287,7 +7358,7 @@ window.EP = {
     "El Consejo de Ministros ha abordado hoy un Real Decreto específico para los afectados, que toma como referencia las ayudas aprobadas tras el accidente de Adamuz. Según el paquete anunciado por el presidente del Gobierno, Pedro Sánchez, incluye cuatro medidas.",
     "La primera es duplicar las cuantías del seguro obligatorio de viajeros. La segunda, un mecanismo para anticipar las indemnizaciones, de modo que familias y heridos puedan recibir una primera compensación sin esperar a que terminen todos los procedimientos. La tercera, un procedimiento específico de incapacidad temporal con mejor cobertura para quienes sufrieron lesiones. La cuarta, la creación de oficinas de atención integral y personalizada en las delegaciones y subdelegaciones del Gobierno de las comunidades donde residan las víctimas. Los detalles definitivos sobre cuantías, requisitos y procedimientos se conocerán cuando se apruebe y se publique la norma.",
     "## La investigación sigue abierta",
-    "Con las 69 víctimas identificadas se cierra una etapa para las familias, pero la investigación judicial continúa para esclarecer las causas del accidente, como se detalla en el secreto de sumario decretado por la jueza de Orgaz. Para el resto de la cronología del suceso, <a href='#accidente-tren-urda-ave-iryo'>la crónica de los dos primeros días</a> recoge la evolución desde los primeros días."
+    "Con las 69 víctimas identificadas se cierra una etapa para las familias, pero la investigación judicial continúa para esclarecer las causas del accidente, como se detalla en el secreto de sumario decretado por la jueza de Orgaz. Para el resto de la cronología del suceso, la crónica de los dos primeros días recoge la evolución desde los primeros días."
    ],
    "seo": [
     "urda-69-victimas-identificadas-decreto-ayudas",
@@ -7791,7 +7862,7 @@ window.EP = {
    "body": [
     "La Hermandad del Rosario de Alcalá de Guadaíra celebrará su IV Zambomba el sábado 28 de noviembre, a las 13.00, en el patio del Colegio Salesianos, según el cartel que ha difundido la corporación. Actuarán Juan Tejero y el grupo Tirititrán, bajo el lema «Que suenen los villancicos y se encienda la Navidad».",
     "La entrada cuesta cinco euros e incluye una tapa de garbanzos. El cartel anuncia también un ambigú a precios populares y otras actuaciones, sin concretar cuáles. Las entradas <a href='https://www.giglon.com/todos?idEvent=zambomba-hermandad-del-rosario20261128'>ya están a la venta en la plataforma Giglon</a>.",
-    "La hermandad <a href='#cautivo-elecciones-jose-david-cobos'>había adelantado la venta de entradas en el programa Alcalá Cofrade</a>, donde anunció además la entrega de su cuarto Olivo de Plata a Fernando Domínguez Troncoso, antiguo hermano mayor.",
+    "La hermandad había adelantado la venta de entradas en el programa Alcalá Cofrade, donde anunció además la entrega de su cuarto Olivo de Plata a Fernando Domínguez Troncoso, antiguo hermano mayor.",
     "Es una de las zambombas de estas fechas en la ciudad. La <a href='#agenda-cultural-noviembre-2026'>agenda cultural de noviembre</a> incluye la del Coro de San Miguel el día 27, y la Hermandad del Dulce Nombre tiene la suya prevista para el 20 de diciembre.",
     "<span class='howto'>IV Zambomba del Rosario. Sábado 28 de noviembre, 13.00. Patio del Colegio Salesianos, Alcalá de Guadaíra. Entrada: 5 euros, con tapa de garbanzos. Venta en giglon.com.</span>"
    ],
@@ -7835,7 +7906,7 @@ window.EP = {
     "El Consistorio ha trasladado el pésame a su familia y lo ha extendido a todas las víctimas del choque, en una publicación del sábado 31 de octubre en Instagram."
    ],
    "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha confirmado el fallecimiento de Iván Romano Ramos, el policía nacional alcalareño de 42 años que viajaba en el AVE del <a href='#accidente-tren-urda-ave-iryo'>choque de trenes de Urda (Toledo)</a>. Lo ha hecho en una publicación del sábado 31 de octubre en Instagram, compartida por el perfil del Ayuntamiento y por el de la alcaldesa, Ana Isabel Jiménez.",
+    "El Ayuntamiento de Alcalá de Guadaíra ha confirmado el fallecimiento de Iván Romano Ramos, el policía nacional alcalareño de 42 años que viajaba en el AVE del choque de trenes de Urda (Toledo). Lo ha hecho en una publicación del sábado 31 de octubre en Instagram, compartida por el perfil del Ayuntamiento y por el de la alcaldesa, Ana Isabel Jiménez.",
     "En ese mensaje, el Consistorio expresa su «profundo pesar» por la muerte de quien define como «vecino de nuestra ciudad» y traslada su pésame y su cariño a la familia, los amigos y los seres queridos. Extiende las condolencias a las familias de todas las personas fallecidas y desea una pronta recuperación a los heridos. «Alcalá de Guadaíra se une a su dolor y permanece a su lado», concluye la publicación.",
     "Varios medios de la provincia han publicado también la confirmación de su muerte. La publicación municipal no detalla cuándo se produjo la identificación ni la fecha del sepelio.",
     "## Cuatro días de espera",
@@ -7934,7 +8005,7 @@ window.EP = {
     "El ministro dijo que seguirá viajando en tren y expresó su «absoluta desolación» por la muerte de la exministra Fátima Báñez, que viajaba en el Iryo. Comparecerá a petición propia el martes 3 de noviembre a las 17:00 ante la Diputación Permanente del Congreso. Sus primeras explicaciones, del día del accidente, están en la pieza sobre la orden del centro de control.",
     "## Más de 70 muertos, previsiblemente",
     "El Gobierno de Castilla-La Mancha mantiene en 69 los muertos verificados, aunque su presidente, Emiliano García-Page, admitió el viernes que la cifra superará previsiblemente los 70. Hay 70 denuncias de desaparición y 31 bolsas con restos parciales pendientes de identificar. «Cuando hablamos de fallecidos estamos hablando de cuerpos completos», explicó. La emergencia ha bajado al nivel 1.",
-    "La alta velocidad entre Madrid y Andalucía, la que usan los vecinos de Alcalá de Guadaíra desde Sevilla-Santa Justa, sigue cortada sin fecha de reapertura. El balance y la situación en Alcalá están en <a href='#accidente-tren-urda-ave-iryo'>la noticia principal del accidente</a>, y las alternativas para viajar, en la guía para ir a Madrid sin AVE."
+    "La alta velocidad entre Madrid y Andalucía, la que usan los vecinos de Alcalá de Guadaíra desde Sevilla-Santa Justa, sigue cortada sin fecha de reapertura. El balance y la situación en Alcalá están en la noticia principal del accidente, y las alternativas para viajar, en la guía para ir a Madrid sin AVE."
    ],
    "seo": [
     "oscar-puente-rueda-prensa-urda-centro-control-adif",
@@ -7997,333 +8068,6 @@ window.EP = {
      "María Terremoto",
      "Sevilla Flamenca",
      "Centro San Miguel"
-    ]
-   ]
-  },
-  {
-   "id": "accidente-tren-urda-ave-iryo",
-   "sec": "sucesos",
-   "kicker": "Accidente de Urda",
-   "iso": "2026-10-30",
-   "src": "El Panadero",
-   "title": "Urda, dos días después: 69 muertos, 43 heridos ingresados y solo cinco víctimas identificadas",
-   "sub": "La Guardia Civil comunica a la familia del policía de Alcalá desaparecido que no está entre los hospitalizados; Renfe retrasa al menos al 3 de noviembre su plan alternativo por el plazo que exigen los maquinistas",
-   "caption": "Pedro Sánchez y Emiliano García-Page, en la reunión del centro de coordinación de la emergencia en Toledo, el jueves 29 de octubre.",
-   "foto": "urda-cecopi-sanchez-page-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "rel": [
-    "policia-alcala-desaparecido-urda",
-    "urda-fatima-banez-exministra"
-   ],
-   "claves": [
-    "Al menos 69 personas han muerto en el choque de un AVE de Renfe y un Iryo en Urda (Toledo) el 28 de octubre de 2026. Siguen ingresadas 43: 39 en hospitales de Castilla-La Mancha, 17 de ellas en la UCI, y cuatro en Madrid.",
-    "Los forenses han practicado 48 autopsias, pero hasta el viernes 30 solo se habían comunicado oficialmente cinco identificaciones. La Guardia Civil alerta de SMS falsos que suplantan al cuerpo.",
-    "La Guardia Civil ha comunicado a la familia del policía nacional de Alcalá de Guadaíra que viajaba en el AVE que no está entre los hospitalizados; no hay confirmación oficial de su fallecimiento.",
-    "Renfe no pondrá en marcha su plan alternativo de transporte antes del martes 3 de noviembre. Teléfonos para familias: Renfe 900 10 10 20 e Iryo 900 001 403."
-   ],
-   "body": [
-    "Dos días después del choque de dos trenes de alta velocidad en Urda (Toledo), el balance provisional es de 69 muertos y 43 heridos que siguen ingresados. Un AVE de Renfe alcanzó a un Iryo a las 8:54 del miércoles 28 de octubre en la línea Madrid-Sevilla, que sigue cortada sin fecha de reapertura.",
-    "En Alcalá de Guadaíra, la Guardia Civil ha comunicado a la familia de Iván Romano, el policía nacional alcalareño que viajaba en el coche 8 del AVE, que no se encuentra entre los hospitalizados. Según sus allegados, les han pedido que se preparen para la peor noticia, aunque el viernes no había confirmación oficial de su fallecimiento ni de su identificación.",
-    "El choque se produjo en el punto kilométrico 118, entre Los Yébenes y Urda. El AVE 2080 chocó por detrás contra el Iryo 6076 y dos coches del Iryo descarrilaron y cayeron por un terraplén. En los dos trenes viajaban 544 pasajeros, según el Gobierno de Castilla-La Mancha.",
-    "<img src='fotos/urda-gfx-trenes.jpg' alt='Gráfico: el AVE 2080 de Renfe alcanzó por detrás al Iryo 6076; los dos iban de Madrid a Sevilla-Santa Justa' loading='lazy' style='display:block;width:100%;height:auto;margin:6px 0'>",
-    "García-Page mantuvo el viernes 30 el balance en 69 muertos, aunque no descarta que aumente porque quedan restos humanos pendientes de identificar. De los 43 heridos ingresados, 39 están en hospitales de Castilla-La Mancha, 17 de ellos en la UCI, y cuatro en Madrid; las autoridades sanitarias han informado de la mejoría de cuatro pacientes que estaban muy graves. La Guardia Civil ha recogido 70 denuncias de desaparición, que pueden incluir duplicados; dos de esas personas han sido localizadas con vida.",
-    "Las grúas movieron el jueves el coche que cayó por el terraplén, sin que aparecieran más cuerpos. Los forenses de Toledo y Ciudad Real han practicado 48 autopsias, pero hasta el viernes solo se habían comunicado oficialmente cinco identificaciones, hechas con las huellas dactilares; el resto se hará también con muestras de ADN de los familiares. El nivel de emergencia ha bajado del 2 al 1, lo que permitirá reducir los efectivos desplegados en la zona.",
-    "La Guardia Civil ha denunciado que algunos familiares de las víctimas reciben SMS de delincuentes que se hacen pasar por el cuerpo para comunicar supuestas identificaciones. El instituto armado recuerda que esa comunicación solo se hace en persona, nunca por mensaje de texto, WhatsApp ni llamada.",
-    "## Una avería en el sistema de control",
-    "El ministro de Transportes, Óscar Puente, sitúa el origen en la orden del centro de control de Adif en Atocha de reanudar la marcha tras una avería del sistema de control LZB hacia las 8:30.",
-    "Las grabaciones de las comunicaciones del centro de control, difundidas el miércoles por la noche, recogen que a las 8:36 Atocha ordenó al maquinista del AVE reanudar «con marcha normal» y que a las 8:48 la maquinista del Iryo avisó de que seguía parada. Qué dicen los audios.",
-    "<img src='fotos/urda-gfx-secuencia.jpg' alt='Gráfico: secuencia del accidente de Urda, de la avería del sistema LZB al descarrilamiento de dos coches del Iryo' loading='lazy' style='display:block;width:100%;height:auto;margin:6px 0'>",
-    "La jueza de Orgaz (Toledo) que instruye la causa ha decretado el secreto de sumario y ha ordenado incautar las cajas negras de los trenes. La Guardia Civil ha interrogado al operario que autorizó la reanudación, como recoge la información sobre la investigación.",
-    "<img src='fotos/urda-gfx-terraplen.jpg' alt='Gráfico: sección transversal del terraplén por el que cayeron dos coches del Iryo' loading='lazy' style='display:block;width:100%;height:auto;margin:6px 0'>",
-    "## Alta velocidad cortada y luto en Alcalá",
-    "Adif mantiene cortada sin fecha la alta velocidad entre Madrid y Andalucía. Renfe ha retrasado al martes 3 de noviembre, como pronto, el plan alternativo de transporte que iba a activar este viernes 30, porque el sindicato de maquinistas Semaf exige el plazo reglamentario de 96 horas para cambiar los cuadros de servicio. La venta de billetes en esa relación sigue parada hasta el 13 de diciembre. Las opciones están en la guía para viajar a Madrid sin AVE.",
-    "Los dos trenes iban a Sevilla-Santa Justa, la estación que usan los vecinos de Alcalá de Guadaíra para ir a Madrid.",
-    "El Ayuntamiento de Alcalá ha decretado tres días de luto y ha suspendido todos sus actos hasta la medianoche del sábado 31, entre ellos el PanarraFest.",
-    "La Guardia Civil ha confirmado la muerte de uno de sus agentes, un sevillano de 31 años destinado en Madrid que viajaba en el AVE. La CEOE y el PP confirmaron el jueves la muerte de la exministra Fátima Báñez, presidenta de la Fundación CEOE, que viajaba en el Iryo.",
-    "Sánchez prometió el jueves aclarar «hasta el último detalle» y reforzar la seguridad ferroviaria. El ministro de Transportes, Óscar Puente, comparecerá el martes 3 de noviembre a las 17:00 ante la Diputación Permanente del Congreso. El luto oficial rige en toda España hasta el sábado 31.",
-    "Es el segundo accidente grave del año en esta línea, tras el descarrilamiento de Adamuz (Córdoba), que causó 46 muertos en enero.",
-    "<span class='howto'>Familiares de viajeros: Renfe, 900 10 10 20; Iryo, 900 001 403; juzgado de Orgaz, 925 317 020. Familiares de primer grado de personas no localizadas: oficinas de la Guardia Civil para muestras de ADN en Madrid, Sevilla, Córdoba y Toledo. Las identificaciones solo se comunican en persona; ante mensajes o llamadas sospechosas, Guardia Civil (062) o INCIBE (017). Emergencias: 112.</span>",
-    "Rectificación, 28 de octubre de 2026: una versión anterior daba 50 muertos y 179 heridos, cifras que el Gobierno de Castilla-La Mancha no había confirmado. 29 de octubre: las 29 denuncias de desaparición eran del miércoles por la noche; hasta el jueves por la mañana fueron 64. 30 de octubre: se ha retirado el nombre del guardia civil fallecido, que las fuentes dan de forma distinta. 30 de octubre, noche: los 39 ingresados del balance anterior eran los de Castilla-La Mancha; con los de Madrid son 43."
-   ],
-   "seo": [
-    "accidente-tren-urda-toledo-ave-iryo",
-    "Accidente de Urda: 69 muertos y 43 heridos ingresados",
-    "El choque de un AVE y un Iryo en Urda (Toledo) deja 69 muertos y 43 ingresados. Solo cinco víctimas identificadas; Renfe retrasa su plan alternativo.",
-    [
-     "accidente ferroviario",
-     "Urda",
-     "AVE Madrid-Sevilla",
-     "Iryo",
-     "Adif",
-     "identificación de víctimas",
-     "luto oficial",
-     "Santa Justa"
-    ]
-   ],
-   "actualizada": "2026-10-30T23:14"
-  },
-  {
-   "id": "dgt-puente-todos-los-santos-2026",
-   "sec": "alcala",
-   "kicker": "Tráfico",
-   "iso": "2026-10-30",
-   "hora": "23:14",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=9-RjEl5XncY&t=809s",
-   "title": "La DGT prevé 5,34 millones de viajes en el puente de Todos los Santos, con la A-92 entre las vías más cargadas",
-   "sub": "En Andalucía la operación especial dura hasta la medianoche del lunes 2, festivo, y Tráfico espera más coches por el corte de la alta velocidad tras el accidente de Urda",
-   "caption": "Tráfico en una autovía de acceso a Sevilla al atardecer.",
-   "foto": "dgt-puente-todos-los-santos-2026.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Dirección General de Tráfico (DGT) prevé 5.340.000 desplazamientos de largo recorrido por carretera en el puente de Todos los Santos de 2026.",
-    "La operación especial empezó a las 15.00 del viernes 30 de octubre y en Andalucía se prolonga hasta las 24.00 del lunes 2 de noviembre, festivo en la comunidad.",
-    "La A-92, que atraviesa el término de Alcalá de Guadaíra, está entre los corredores andaluces con más tráfico previsto, junto a la A-4, la A-49 y la AP-4.",
-    "La DGT espera más coches y autobuses porque la alta velocidad entre Madrid y Andalucía sigue cortada tras el accidente de Urda."
-   ],
-   "body": [
-    "La Dirección General de Tráfico (DGT) prevé 5.340.000 desplazamientos de largo recorrido por las carreteras españolas en el puente de Todos los Santos. La operación especial empezó a las 15.00 del viernes 30 de octubre y en Andalucía durará hasta la medianoche del lunes 2 de noviembre, festivo en la comunidad. Afecta a Alcalá de Guadaíra porque la A-92, que cruza su término, está entre las vías más cargadas.",
-    "Tráfico advierte de que este año la circulación puede ser mayor en Andalucía por la suspensión de la alta velocidad con Madrid tras el <a href='#accidente-tren-urda-ave-iryo'>accidente de Urda (Toledo)</a>. La DGT calcula que parte de los viajeros que pensaban ir en tren usarán el autobús o el coche. Las alternativas para ir a Madrid están en la guía para viajar sin AVE.",
-    "## Cuándo habrá más tráfico",
-    "Las primeras retenciones se esperaban el mismo viernes entre las 16.00 y las 22.00, en las salidas de las grandes ciudades y en los accesos a la costa y a las zonas turísticas. El sábado 31 la circulación seguirá siendo intensa por la mañana, sobre todo entre las 8.00 y las 14.00.",
-    "En Andalucía, los desplazamientos se concentrarán en los grandes corredores: la A-4, la A-92, la A-49 y la AP-4, además de las vías de acceso a las zonas turísticas y de segunda residencia. La operación retorno será distinta a la de otras comunidades, donde empezará el domingo por la tarde: aquí se concentrará el lunes 2 por la tarde, con retenciones previstas en los accesos a las ciudades.",
-    "Para el dispositivo, Tráfico ha desplegado agentes de la Guardia Civil, helicópteros, drones, radares y cámaras. También habilitará carriles adicionales y reversibles en los tramos con más intensidad y parará las obras que puedan afectar a la circulación.",
-    "La DGT recomienda planificar el viaje, consultar el estado de las carreteras antes de salir y extremar la precaución por la posible lluvia o niebla y por la reducción de horas de luz propia de estas fechas.",
-    "<span class='howto'>Operación especial de Todos los Santos en Andalucía: desde las 15.00 del viernes 30 de octubre hasta las 24.00 del lunes 2 de noviembre. Horas de más tráfico: viernes de 16.00 a 22.00, sábado de 8.00 a 14.00 y lunes por la tarde (retorno). Estado de las carreteras: teléfono 011 y web de la DGT.</span>"
-   ],
-   "seo": [
-    "dgt-operacion-puente-todos-los-santos-a92",
-    "La DGT prevé 5,34 millones de viajes en el puente",
-    "La DGT prevé 5,34 millones de viajes en el puente de Todos los Santos. En Andalucía la operación dura hasta el lunes 2 y la A-92 irá muy cargada.",
-    [
-     "DGT",
-     "operación salida",
-     "Todos los Santos",
-     "A-92",
-     "tráfico",
-     "accidente de Urda",
-     "Andalucía"
-    ]
-   ]
-  },
-  {
-   "id": "halloween-suspendido-survival-zombie-aplazado",
-   "sec": "cultura",
-   "kicker": "Halloween",
-   "iso": "2026-10-30",
-   "hora": "23:14",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=9-RjEl5XncY&t=594s",
-   "title": "Alcalá se queda sin Halloween: cancelada la fiesta de la Casa de la Juventud y aplazado el Survival Zombie",
-   "sub": "El luto oficial por el accidente de Urda anula los actos municipales del sábado 31; las entradas del juego de supervivencia del centro comercial Los Alcores valen para la nueva fecha",
-   "caption": "Vista aérea del centro comercial Los Alcores, en Alcalá de Guadaíra, donde se celebrará el Survival Zombie Halloween.",
-   "foto": "halloween-suspendido-survival-zombie-aplazado.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La fiesta de Halloween de la Casa de la Juventud de Alcalá de Guadaíra, prevista para el sábado 31 de octubre desde las 18.00, queda cancelada por el luto oficial tras el accidente de Urda.",
-    "También se ha suspendido el pasacalles de Halloween que el Ayuntamiento preparaba con la Asociación de Comerciantes Santa Lucía.",
-    "El Survival Zombie Halloween del centro comercial Los Alcores se aplaza al sábado 21 de noviembre y las entradas compradas para el 31 de octubre sirven para la nueva fecha."
-   ],
-   "body": [
-    "Alcalá de Guadaíra no tendrá este año las citas de Halloween previstas para el sábado 31 de octubre. La fiesta de la Casa de la Juventud queda cancelada por los tres días de luto oficial tras el <a href='#accidente-tren-urda-ave-iryo'>accidente ferroviario de Urda (Toledo)</a>, y el Survival Zombie Halloween del centro comercial Los Alcores se aplaza al sábado 21 de noviembre.",
-    "La fiesta municipal iba a empezar a las 18.00 en la Casa de la Juventud, con un pasaje del terror para los más pequeños, actuaciones musicales, propuestas de animación y sesiones de DJ hasta la medianoche. El Ayuntamiento lo ha recordado en su perfil de Instagram, en un aviso dirigido a los jóvenes, y ha confirmado también la suspensión del pasacalles de Halloween que organizaba con la Asociación de Comerciantes Santa Lucía.",
-    "La anulación forma parte de la suspensión de todos los actos municipales desde las 00.00 del jueves 29 hasta las 24.00 del sábado 31, la misma medida que ha dejado sin PanarraFest ni PrePanarraFest este fin de semana. El Ayuntamiento no ha anunciado si la fiesta de la Casa de la Juventud tendrá otra fecha.",
-    "## El juego de supervivencia, el 21 de noviembre",
-    "El Survival Zombie Halloween es una actividad privada que no depende del Ayuntamiento, pero su organización también ha decidido aplazarla por el luto oficial. Se trata de una experiencia de juego en vivo de seis horas en la que los participantes deben sobrevivir en un escenario apocalíptico de zombis, dentro del centro comercial Los Alcores.",
-    "La organización ha confirmado que las entradas compradas para el 31 de octubre serán válidas para el sábado 21 de noviembre, por lo que quienes ya las tengan no necesitan hacer ningún cambio.",
-    "<span class='howto'>Fiesta de Halloween de la Casa de la Juventud (sábado 31 de octubre): cancelada. Pasacalles de Halloween con la Asociación de Comerciantes Santa Lucía: suspendido. Survival Zombie Halloween: aplazado al sábado 21 de noviembre en el centro comercial Los Alcores; las entradas del 31 de octubre siguen siendo válidas.</span>"
-   ],
-   "seo": [
-    "halloween-alcala-cancelado-survival-zombie-aplazado",
-    "Halloween en Alcalá: fiesta cancelada y Survival aplazado",
-    "Alcalá de Guadaíra cancela la fiesta de Halloween de la Casa de la Juventud por el luto y el Survival Zombie de Los Alcores pasa al 21 de noviembre.",
-    [
-     "Halloween",
-     "Casa de la Juventud",
-     "Survival Zombie",
-     "centro comercial Los Alcores",
-     "luto oficial",
-     "accidente de Urda"
-    ]
-   ]
-  },
-  {
-   "id": "junta-gobierno-arboles-colegios-feria-empleo",
-   "sec": "alcala",
-   "kicker": "Junta de Gobierno",
-   "iso": "2026-10-30",
-   "hora": "23:14",
-   "src": "Ana Isabel Jiménez (Instagram)",
-   "fuente_url": "https://www.instagram.com/anaisabel_jc/p/DfHYJaViJOe/",
-   "title": "La Junta de Gobierno de Alcalá aprueba contratar la plantación de árboles en los colegios",
-   "sub": "El órgano de gobierno municipal da luz verde también al convenio con Cruz Roja para la feria de empleo del 10 de noviembre y a trabajos de limpieza junto a edificios municipales",
-   "caption": "Árboles en una zona verde. Imagen de recurso",
-   "foto": "arbolado-stock.jpg",
-   "fotocredito": "Unsplash",
-   "claves": [
-    "La Junta de Gobierno Local de Alcalá de Guadaíra aprobó el viernes 30 de octubre de 2026 el expediente de contratación para plantar árboles en los centros educativos, según la alcaldesa, Ana Isabel Jiménez.",
-    "También aprobó el convenio con Cruz Roja para la feria de empleo del 10 de noviembre y actuaciones de mantenimiento, conservación y limpieza de zonas ajardinadas junto a edificios municipales."
-   ],
-   "body": [
-    "La Junta de Gobierno Local de Alcalá de Guadaíra aprobó el viernes 30 de octubre el expediente de contratación para plantar árboles en los centros educativos de la ciudad, según ha publicado la alcaldesa, Ana Isabel Jiménez, en su perfil de Instagram. La sesión dio luz verde también a un convenio con Cruz Roja y a trabajos de limpieza en espacios públicos.",
-    "La aprobación del expediente es el paso previo a la licitación: con él, el Ayuntamiento puede sacar a concurso el contrato. La alcaldesa no ha detallado el importe, el número de árboles, las especies ni en qué colegios se plantarán. Cuando se publique la licitación, esos datos deberán figurar en el perfil del contratante municipal.",
-    "## Convenio para la feria de empleo",
-    "El segundo acuerdo es el convenio con Cruz Roja para celebrar la feria de empleo del lunes 10 de noviembre, la IV edición de «Creando Oportunidades para el Empleo». El Ayuntamiento ya había anunciado que reunirá a más de 40 empresas en la Caseta Municipal. El convenio formaliza la colaboración entre las dos entidades.",
-    "La Junta de Gobierno aprobó además actuaciones de mantenimiento, conservación y limpieza de espacios públicos y de zonas ajardinadas junto a edificios municipales.",
-    "La Junta de Gobierno Local es el órgano que, con la alcaldesa y los concejales que ella designa, aprueba buena parte de los contratos y convenios del Ayuntamiento entre plenos.",
-    "La sesión coincidió con los días de luto oficial por el <a href='#accidente-tren-urda-ave-iryo'>accidente de Urda</a>, durante los que el Ayuntamiento ha suspendido sus actos públicos, pero no la actividad administrativa.",
-    "<span class='howto'>Feria de empleo «Creando Oportunidades para el Empleo»: lunes 10 de noviembre, Caseta Municipal de Alcalá de Guadaíra, con más de 40 empresas. Las licitaciones municipales se publican en el perfil del contratante del Ayuntamiento y en la Plataforma de Contratación del Sector Público.</span>"
-   ],
-   "seo": [
-    "junta-gobierno-alcala-arboles-colegios-cruz-roja",
-    "Alcalá aprueba plantar árboles en los colegios",
-    "La Junta de Gobierno de Alcalá de Guadaíra aprueba el expediente para plantar árboles en colegios y el convenio con Cruz Roja para la feria de empleo.",
-    [
-     "Junta de Gobierno Local",
-     "arbolado",
-     "centros educativos",
-     "Cruz Roja",
-     "feria de empleo",
-     "Ana Isabel Jiménez"
-    ]
-   ]
-  },
-  {
-   "id": "cautivo-elecciones-jose-david-cobos",
-   "sec": "hermandades",
-   "kicker": "Elecciones en las hermandades",
-   "iso": "2026-10-30",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=3DRHC8SgWKA&t=1091s",
-   "title": "José David Cobos gana las elecciones del Cautivo con 335 votos y sucede a Juan Carlos Navarro",
-   "sub": "El cabildo reunió a 596 votantes; el Soberano Poder elige junta el 7 de noviembre y el Rocío traslada a esa fecha su encuentro sobre la romería",
-   "caption": "Una de las imágenes marianas de la Hermandad del Cautivo, ataviada para el mes de noviembre.",
-   "foto": "cautivo-elecciones-david-cobos.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "rel": [
-    "jesus-palio-socorro-borriquita-cristo-bondad",
-    "rocio-pregonero-2027",
-    "consejo-suspende-exposicion-pinturas-restauradas"
-   ],
-   "claves": [
-    "José David Cobos Martínez ha ganado el cabildo de elecciones de la Hermandad del Cautivo de Alcalá de Guadaíra, celebrado el domingo 25 de octubre.",
-    "Su candidatura obtuvo 335 votos y la del hermano mayor saliente, Juan Carlos Navarro Huertas, 252; hubo ocho votos en blanco y 596 votos en total.",
-    "La nueva junta de gobierno dirigirá la hermandad los próximos cuatro años, tras la aprobación de la autoridad eclesiástica y la toma de posesión.",
-    "La Hermandad del Soberano Poder vota el sábado 7 de noviembre, con Antonio León Donoso como candidato a hermano mayor."
-   ],
-   "body": [
-    "José David Cobos Martínez será el nuevo hermano mayor de la Hermandad de Nuestro Padre Jesús Cautivo de Alcalá de Guadaíra. Su candidatura ganó el cabildo de elecciones del domingo 25 de octubre con 335 votos, frente a los 252 de la encabezada por el hermano mayor saliente, Juan Carlos Navarro Huertas.",
-    "Según los resultados difundidos por la propia hermandad, votaron 596 hermanos y hubo ocho papeletas en blanco. La diferencia entre las dos listas fue de 83 votos. La elección queda a expensas de la aprobación de la autoridad eclesiástica, y la junta de Cobos tendrá el gobierno de la cofradía durante los próximos cuatro años.",
-    "La jornada transcurrió con una participación alta y, más allá de algún comentario fuera de lugar durante el escrutinio, las dos candidaturas pidieron respeto y no hubo incidentes. Hasta que se produzca el traspaso de poderes, la junta saliente sigue al frente: en estos días ha cambiado el atuendo de Nuestra Señora de la Esperanza y de María Santísima de los Dolores, que visten ya de luto para noviembre, el mes de los difuntos.",
-    "El cabildo cerraba un proceso con dos candidaturas que El Panadero ya anunció la semana pasada. Cobos tiene previsto pasar por el programa Alcalá Cofrade cuando tome posesión para explicar su proyecto.",
-    "## El Soberano Poder vota el 7 de noviembre",
-    "La próxima hermandad que pasa por las urnas es la del Soberano Poder, que celebra cabildo de elecciones el sábado 7 de noviembre. Antonio León Donoso presentó su candidatura el domingo 25 de octubre en la sede de la Asociación de Amigos de los Reyes Magos, la de la Cabalgata, con una junta que combina a hermanos con trayectoria en la cofradía del Miércoles Santo y a otros que se estrenan en el gobierno. Sustituirá a Jaime Otero, que deja el cargo tras cuatro años, como ya contó este periódico.",
-    "Ese mismo sábado 7 la Hermandad del Rocío celebrará el encuentro «Vivencias del camino», que tenía previsto para el sábado 31 de octubre después de su misa de hermandad y que ha aplazado por el accidente ferroviario de Urda. En él, los hermanos repasarán las fotografías de la última romería y elegirán las del próximo boletín.",
-    "## Otras citas de las hermandades",
-    "La Hermandad del Rosario entregará su cuarto Olivo de Plata a Fernando Domínguez Troncoso, antiguo hermano mayor de la corporación salesiana, y tiene ya a la venta las entradas de su zambomba en el patio de los Salesianos. La Hermandad del Perdón celebra el sábado 31 de octubre el 39.º aniversario de la bendición de Nuestra Señora de las Angustias.",
-    "La presentación de las pinturas restauradas del Cristo de Burgos y del Cristo de los Desamparados, suspendida por el luto oficial, se celebrará previsiblemente en la segunda quincena de noviembre, según el restaurador Alejandro Redondo.",
-    "La presentación de las pinturas restauradas del Cristo de Burgos y del Cristo de los Desamparados, suspendida por el luto oficial, sigue sin fecha cerrada."
-   ],
-   "seo": [
-    "elecciones-hermandad-cautivo-jose-david-cobos-hermano-mayor",
-    "Elecciones del Cautivo en Alcalá: gana José David Cobos",
-    "José David Cobos gana con 335 votos las elecciones de la Hermandad del Cautivo de Alcalá de Guadaíra; el Soberano Poder vota el 7 de noviembre.",
-    [
-     "Hermandad del Cautivo",
-     "José David Cobos",
-     "Juan Carlos Navarro",
-     "Hermandad del Soberano Poder",
-     "Antonio León Donoso",
-     "Hermandad del Rocío de Alcalá",
-     "elecciones en las hermandades"
-    ]
-   ],
-   "hora": "17:14"
-  },
-  {
-   "id": "cementerio-san-mateo-todos-los-santos",
-   "sec": "alcala",
-   "kicker": "Todos los Santos",
-   "iso": "2026-10-30",
-   "hora": "13:12",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=9-RjEl5XncY&t=655s",
-   "title": "El cementerio de San Mateo abrirá de 9.00 a 18.00 sin cierre el fin de semana de Todos los Santos",
-   "sub": "El lunes 2 de noviembre, Día de los Difuntos, habrá misa en el cementerio a las 17.00 y una suelta de globos con mensajes de las familias",
-   "caption": "Cruces y panteones del Cementerio Municipal de San Mateo, en Alcalá de Guadaíra, en vísperas de Todos los Santos.",
-   "foto": "cementerio-san-mateo-todos-los-santos-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Cementerio Municipal de San Mateo, en Alcalá de Guadaíra, abrirá de 9.00 a 18.00 sin interrupción el sábado 31 de octubre y el domingo 1 de noviembre, con un puesto de flores y cuatro trabajadores de refuerzo.",
-    "El lunes 2 de noviembre, Día de los Difuntos, habrá misa en el cementerio a las 17.00 y, después, la suelta de globos «Mensajes al cielo».",
-    "El luto oficial por el accidente de Urda suspende los actos municipales hasta el sábado 31, pero no afecta a la apertura del cementerio."
-   ],
-   "body": [
-    "El Cementerio Municipal de San Mateo, en Alcalá de Guadaíra, abrirá sin interrupción de 9.00 a 18.00 el sábado 31 de octubre y el domingo 1 de noviembre, día de Todos los Santos, con un puesto de flores instalado en el recinto, según ha publicado el Ayuntamiento en su perfil de Instagram.",
-    "El lunes 2 de noviembre, Día de los Difuntos, habrá misa en el propio cementerio a las 17.00, con música de la coral que, según el Ayuntamiento, dirige el padre Manuel Ángel Cano. El Ayuntamiento no ha detallado el horario de apertura del recinto para ese lunes.",
-    "## «Mensajes al cielo»",
-    "Tras la misa se celebrará «Mensajes al cielo», una suelta de globos que llevan atados mensajes escritos por familiares de personas fallecidas. Es un acto que el cementerio de San Mateo repite desde hace algunos años en torno al 2 de noviembre, según el Ayuntamiento.",
-    "El recinto se ha preparado para el aumento de visitas con refuerzos de limpieza y mantenimiento. Cuatro trabajadores atienden el cementerio esta semana y ayudan a los visitantes, por ejemplo con las escaleras para llegar a los nichos altos, según explicó a El Panadero uno de sus responsables. Este año las obras se han centrado en los módulos de nichos más antiguos, que se pican, se sanean y se recubren con un mortero más moderno.",
-    "La previsión es que la afluencia crezca durante toda la semana y, sobre todo, este fin de semana y el lunes 2, festivo en Andalucía, no solo el día 1. Para este trabajador, son jornadas de mucha emoción para las familias, que buscan sobre todo paz al visitar a sus difuntos.",
-    "El horario especial del cementerio coincide con el luto oficial por el accidente ferroviario de Urda (Toledo). Durante esos tres días, hasta las 24.00 del sábado 31 de octubre, el Ayuntamiento ha suspendido todos los actos municipales. El cementerio, que es un servicio, mantiene la apertura, y los actos del Día de los Difuntos quedan fuera de ese periodo.",
-    "Sí se han anulado otras citas de este fin de semana: el PanarraFest y el PrePanarraFest, el pasacalles de Halloween previsto con la Asociación de Comerciantes Santa Lucía y las actividades de Halloween de la Casa de la Juventud.",
-    "<span class='howto'>Cementerio Municipal de San Mateo. Sábado 31 de octubre y domingo 1 de noviembre: de 9.00 a 18.00, sin cierre a mediodía, con puesto de flores. Lunes 2 de noviembre: misa a las 17.00 en el cementerio y, después, suelta de globos «Mensajes al cielo».</span>"
-   ],
-   "seo": [
-    "cementerio-san-mateo-horario-todos-los-santos",
-    "Cementerio de San Mateo: horario de Todos los Santos",
-    "El cementerio de San Mateo de Alcalá de Guadaíra abre de 9.00 a 18.00 el 31 de octubre y el 1 de noviembre; el 2 habrá misa a las 17.00 y suelta de globos.",
-    [
-     "Cementerio de San Mateo",
-     "Todos los Santos",
-     "Día de los Difuntos",
-     "Mensajes al cielo",
-     "Ayuntamiento de Alcalá de Guadaíra",
-     "horarios"
-    ]
-   ],
-   "actualizada": "2026-10-30T23:14"
-  },
-  {
-   "id": "antequera-aquabike-campeon-espana",
-   "sec": "deportes",
-   "kicker": "Triatlón",
-   "iso": "2026-10-30",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8417/el-alcalareno-javier-antequera-se-proclama-campeon-de-espana-de-aquabike-de-larga-distancia-en-el-desafio-donana",
-   "title": "El alcalareño Javier Antequera, del Club CAPA, gana el Campeonato de España de Aquabike de Larga Distancia",
-   "sub": "Se impuso en la categoría de 20 a 24 años en el Desafío Doñana, una prueba de 3 kilómetros de natación y 110 de ciclismo",
-   "caption": "Javier Antequera, en lo más alto del podio del Desafío Doñana 2026, en el cartel con el que el Club CAPA celebra su título nacional.",
-   "foto": "antequera-aquabike-campeon-espana-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "encuadre": "contain",
-   "claves": [
-    "Javier Antequera, del Club CAPA de Alcalá de Guadaíra, es campeón de España de Aquabike de Larga Distancia en la categoría de 20 a 24 años.",
-    "Ganó el título el sábado 17 de octubre en el Desafío Doñana 2026, en Matalascañas (Huelva).",
-    "La prueba sumaba 3 kilómetros de natación y 110 kilómetros de ciclismo, sin carrera a pie.",
-    "Andalucía logró 17 medallas en los Campeonatos de España de Triatlón de Larga Distancia y Aquabike, según la Federación Andaluza de Triatlón."
-   ],
-   "body": [
-    "El triatleta alcalareño Javier Antequera, del Club CAPA, se ha proclamado campeón de España de Aquabike de Larga Distancia en la categoría de 20 a 24 años. Logró el título el sábado 17 de octubre en el Desafío Doñana 2026, en Matalascañas (Huelva), según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento de Alcalá de Guadaíra.",
-    "El aquabike es una modalidad del triatlón sin el tramo de carrera a pie: solo se nada y se pedalea. En la distancia larga del Desafío Doñana, los participantes nadaron 3 kilómetros y recorrieron después 110 kilómetros en bicicleta. Antequera fue el primero de su grupo de edad, el de 20 a 24 años.",
-    "El club ha atribuido el resultado a la constancia del deportista. «Estamos enormemente orgullosos de Javier. Detrás de este Campeonato de España hay muchas horas de entrenamiento, sacrificio y compromiso», han señalado desde el Club CAPA, que considera la victoria «un reconocimiento al trabajo de todo el equipo».",
-    "## Dos alcalareños en Doñana",
-    "Antequera no fue el único representante del club en la cita onubense. Fernando Morilla, también del Club CAPA, completó el recorrido de larga distancia y terminó la prueba.",
-    "El campeonato dejó además un buen balance para el triatlón andaluz. Los deportistas de la comunidad sumaron 17 medallas en los Campeonatos de España de Triatlón de Larga Distancia y Aquabike disputados en el Desafío Doñana, según los datos de la Federación Andaluza de Triatlón.",
-    "El título se suma a otros resultados recientes del deporte de Alcalá, como la clasificación del conjunto Juvenil Base del YBlanco para el Campeonato de España de gimnasia rítmica.",
-    "<span class='howto'>Próxima cita del Club CAPA en Alcalá: el club, junto al CC Los Alcores, organiza el XIII Cross Escolar Solidario y la II Carrera Solidaria el sábado 21 de noviembre, con salida a las 9.30 en los Pinares de Oromana. La inscripción es un kilo de alimentos no perecederos y un donativo de 2 euros.</span>"
-   ],
-   "seo": [
-    "javier-antequera-campeon-espana-aquabike-club-capa",
-    "Javier Antequera, campeón de España de aquabike",
-    "El alcalareño Javier Antequera, del Club CAPA, gana el Campeonato de España de Aquabike de Larga Distancia (20-24 años) en el Desafío Doñana.",
-    [
-     "Javier Antequera",
-     "Club CAPA",
-     "aquabike",
-     "Desafío Doñana",
-     "triatlón",
-     "campeonato de España"
     ]
    ]
   },
