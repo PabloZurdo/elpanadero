@@ -514,6 +514,143 @@ window.EP = {
    "actualizada": "2026-11-30T00:40"
   },
   {
+   "id": "distrito-sur-adjudicacion-servicios-888870-euros",
+   "sec": "deportes",
+   "kicker": "Instalaciones deportivas",
+   "iso": "2026-11-30",
+   "hora": "21:58",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10040/el-complejo-deportivo-distrito-sur-refuerza-su-oferta-de-deporte-y-ocio-saludable",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá adjudica por 888.870 euros al año los servicios del Complejo Deportivo Distrito Sur",
+   "sub": "El contrato incluye mantenimiento, socorrismo, monitores y control de acceso, y prevé nuevos espacios deportivos y más de 60 horas de formación al año",
+   "caption": "Responsables municipales, durante una visita al pabellón polideportivo del Complejo Deportivo Distrito Sur.",
+   "foto": "distrito-sur-servicios-888870-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha adjudicado todos los servicios del Complejo Deportivo Urbano Distrito Sur con una inversión anual de 888.870 euros.",
+    "El contrato cubre el mantenimiento, el socorrismo, los monitores de actividades dirigidas, el control de acceso y los servicios auxiliares.",
+    "Según el delegado de Deportes, Pedro Gracia, la nueva prestación incorporará espacios deportivos interiores y al aire libre y el acondicionamiento de la sala de transferencia.",
+    "El Ayuntamiento no ha detallado qué empresa presta el servicio ni la duración del contrato."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha adjudicado todos los servicios necesarios para el funcionamiento del Complejo Deportivo Urbano Distrito Sur, una de las mayores instalaciones deportivas municipales, con una inversión anual de 888.870 euros, según ha informado el propio Ayuntamiento. El contrato incluye el mantenimiento, el socorrismo, los monitores de actividades dirigidas, el control de acceso y los servicios auxiliares.",
+    "El delegado municipal de Deportes, Pedro Gracia, ha explicado que con la nueva prestación de servicios se incorporarán nuevos espacios deportivos, tanto al aire libre como en el interior del complejo. El contrato prevé además el acondicionamiento de la sala de transferencia, uno de los espacios del centro, y más de 60 horas anuales de formación para personal municipal y para agentes deportivos locales.",
+    "La nota municipal no detalla qué empresa o empresas prestarán los servicios, cuánto dura el contrato ni qué nuevos espacios deportivos se construirán o habilitarán, ni en qué plazo.",
+    "## Un complejo abierto todo el año",
+    "El Distrito Sur abre durante todo el año. Cuenta con piscinas cubiertas, pabellón polideportivo, campo de fútbol, pistas de pádel, pista de vóley playa y salas de entrenamiento. Su oferta incluye cursos de natación para todas las edades, natación terapéutica y para embarazadas, aquagym, programas de ejercicio saludable, acondicionamiento físico, fisioterapia y readaptación deportiva, además del alquiler de pistas de pádel, del campo de fútbol y del pabellón.",
+    "El complejo alberga también una Unidad Activa de Ejercicio Físico (UAEF), que funciona en colaboración con los centros de salud de Alcalá para promover la actividad física como forma de mejorar la calidad de vida.",
+    "Gracia sostiene que la instalación da servicio a toda la ciudad, pero en especial a los vecinos de su entorno, una zona que, según el delegado, está creciendo con la construcción de cientos de viviendas en las proximidades del complejo. «Es una pieza fundamental para dar servicio de proximidad a todas las personas que las habitarán», afirmó.",
+    "## Sede de campus y competiciones",
+    "El Distrito Sur es una de las dos sedes, junto al complejo de Malasmañanas, del <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>campus deportivo de Navidad que organiza el Ayuntamiento</a> para niños de 4 a 14 años, y su pabellón acoge los partidos del CB Alcalá, que ganó allí <a href='#cb-alcala-gana-san-fernando-tercera-feb'>76-70 al CB San Fernando</a>. La ciudad tiene en obras otra gran instalación, el <a href='#cercadillos-centro-deportivo-obras-50-por-ciento'>Centro Deportivo Los Cercadillos</a>, que alcanzó el 50 % de ejecución en noviembre.",
+    "<span class='howto'><b>Complejo Deportivo Urbano Distrito Sur.</b> Gestión: Delegación de Deportes del Ayuntamiento de Alcalá de Guadaíra. Servicios adjudicados: mantenimiento, socorrismo, monitores, control de acceso y servicios auxiliares, por 888.870 euros al año. Instalaciones: piscinas cubiertas, pabellón, campo de fútbol, pádel, vóley playa y salas de entrenamiento. Abierto todo el año.</span>"
+   ],
+   "seo": [
+    "complejo-deportivo-distrito-sur-adjudicacion-servicios",
+    "Distrito Sur: servicios adjudicados por 888.870 € al año",
+    "El Ayuntamiento de Alcalá de Guadaíra adjudica mantenimiento, socorrismo y monitores del Complejo Deportivo Distrito Sur por 888.870 euros anuales.",
+    [
+     "Complejo Deportivo Distrito Sur",
+     "Pedro Gracia",
+     "Delegación de Deportes",
+     "instalaciones deportivas",
+     "contratos municipales",
+     "natación"
+    ]
+   ]
+  },
+  {
+   "id": "pena-ajedrecistica-oromana-subcampeona-espana-division-honor",
+   "sec": "deportes",
+   "kicker": "Ajedrez",
+   "iso": "2026-11-30",
+   "hora": "21:58",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8456/la-pena-ajedrecistica-oromana-se-proclama-subcampeona-de-espana-por-equipos-en-division-de-honor",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Peña Ajedrecística Oromana, subcampeona de España por equipos en División de Honor",
+   "sub": "El equipo alcalareño, que compite como Oromana CEN Solutions, terminó segundo en Marbella por detrás del aragonés Jaime Casas de Monzón",
+   "caption": "Jugadores y directivos del Oromana CEN Solutions, con la bandera de la Peña Ajedrecística Oromana, en el Campeonato de España de División de Honor en Marbella.",
+   "foto": "oromana-subcampeona-espana-division-honor-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "La Peña Ajedrecística Oromana, de Alcalá de Guadaíra, terminó segunda en el Campeonato de España por equipos de División de Honor, la máxima categoría del ajedrez nacional.",
+    "El torneo se jugó del 20 al 26 de noviembre de 2026 en Marbella (Málaga) con los ocho mejores clubes del país.",
+    "El campeón fue el equipo aragonés Jaime Casas de Monzón; el alcalareño mantuvo opciones de título hasta la última ronda."
+   ],
+   "body": [
+    "La Peña Ajedrecística Oromana, de Alcalá de Guadaíra, se ha proclamado subcampeona de España por equipos en la División de Honor, la máxima categoría del ajedrez nacional, en el campeonato disputado del 20 al 26 de noviembre en Marbella (Málaga), según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
+    "El equipo alcalareño, que compite con el nombre de Oromana CEN Solutions por su patrocinador principal, lideró la clasificación en distintos momentos del torneo y llegó a la última ronda con opciones de ganar el título. Terminó en segunda posición, solo por detrás del equipo aragonés Jaime Casas de Monzón, campeón de esta edición.",
+    "En el campeonato participaron los ocho mejores clubes de España. Antes de empezar, El Panadero contó que la peña <a href='#pena-ajedrecistica-oromana-division-honor-marbella-2026'>viajaba a Marbella con una plantilla de primer nivel</a> para competir en esta categoría.",
+    "## Una plantilla internacional",
+    "Entre los jugadores del Oromana CEN Solutions en Marbella figuraban Nodirbek Yakubboev, Parham Maghsoodloo, David Antón, Alan Pichot y Sara Khadem, a los que Alcalá+Deporte presenta como referentes del ajedrez nacional e internacional. El portal atribuye el resultado al nivel de la plantilla, a la cohesión del grupo y al respaldo del patrocinador.",
+    "La Delegación de Deportes del Ayuntamiento ha felicitado a todos los integrantes del equipo y a la peña por el resultado, que el portal municipal califica de histórico para el club.",
+    "## Más de siete décadas de ajedrez en Alcalá",
+    "La Peña Ajedrecística Oromana tiene más de 70 años de trayectoria. Además del equipo de élite, mantiene una escuela de formación, organiza torneos y desarrolla actividades para acercar el ajedrez a los jóvenes de Alcalá. Según el portal municipal, el subcampeonato consolida a la ciudad como referente del ajedrez andaluz y nacional.",
+    "<span class='howto'><b>Campeonato de España por equipos, División de Honor 2026.</b> Sede: Marbella (Málaga). Fechas: del 20 al 26 de noviembre. Participantes: ocho clubes. Campeón: Jaime Casas de Monzón (Aragón). Subcampeón: Oromana CEN Solutions (Peña Ajedrecística Oromana, Alcalá de Guadaíra).</span>"
+   ],
+   "seo": [
+    "pena-ajedrecistica-oromana-subcampeona-espana-division-honor",
+    "Oromana, subcampeona de España de ajedrez por equipos",
+    "La Peña Ajedrecística Oromana de Alcalá de Guadaíra termina segunda en la División de Honor jugada en Marbella, por detrás de Jaime Casas de Monzón.",
+    [
+     "Peña Ajedrecística Oromana",
+     "Oromana CEN Solutions",
+     "ajedrez",
+     "División de Honor",
+     "Marbella",
+     "Campeonato de España por equipos"
+    ]
+   ]
+  },
+  {
+   "id": "pepe-garcia-campeon-mutua-madrid-open-sub16-malaga",
+   "sec": "deportes",
+   "kicker": "Tenis",
+   "iso": "2026-11-30",
+   "hora": "21:58",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8455/el-alcalareno-pepe-garcia-se-proclama-campeon-del-mutua-madrid-open-sub-16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El alcalareño Pepe García gana en Málaga la prueba del Mutua Madrid Open sub-16 sin ceder un set",
+   "sub": "El título le da plaza en el Máster del circuito, que se jugará en abril de 2027 en la Caja Mágica de Madrid durante el Mutua Madrid Open",
+   "caption": "Pepe García, con el trofeo de campeón de la prueba de Málaga del circuito Mutua Madrid Open sub-16.",
+   "foto": "pepe-garcia-mutua-madrid-open-sub16-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "El tenista alcalareño Pepe García ganó la prueba de Málaga del circuito Mutua Madrid Open sub-16, disputada del 27 al 29 de noviembre de 2026.",
+    "En la final venció a Diego Ignacio Inostroza Alfaro por 6-3 y 7-5 y no perdió ningún set en todo el torneo.",
+    "Con el título se clasifica para el Máster del circuito, en abril de 2027 en la Caja Mágica de Madrid."
+   ],
+   "body": [
+    "El tenista alcalareño Pepe García ha ganado la prueba de Málaga del circuito Mutua Madrid Open sub-16, disputada del viernes 27 al domingo 29 de noviembre, sin ceder un solo set, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento de Alcalá de Guadaíra. El título le da plaza en el Máster del circuito.",
+    "García, que acudió al torneo con su entrenador, Agustín Boje, ganó sus cuatro partidos en dos sets. En primera ronda se impuso a Robert López Balak por 6-1 y 6-0; en segunda, a Artem Pandrak por 7-5 y 6-2, y en semifinales, a Alberto Hernández por 6-0 y 6-3.",
+    "En la final, el alcalareño derrotó a Diego Ignacio Inostroza Alfaro por 6-3 y 7-5. Ninguno de sus cuatro rivales le ganó un set.",
+    "## Al Máster de la Caja Mágica",
+    "Con esta victoria, Pepe García jugará el Máster del circuito sub-16, que se celebrará en abril de 2027 en la Caja Mágica de Madrid, a la vez que el Mutua Madrid Open profesional. Según el portal municipal, los tenistas del Máster comparten esos días instalaciones, vestuarios, comedor y pistas de entrenamiento con los profesionales del circuito internacional, como ocurre en el Trofeo Conde de Godó.",
+    "El portal deportivo del Ayuntamiento presenta el título como un paso más en la trayectoria del joven tenista, al que sitúa entre las promesas del tenis nacional.",
+    "## Tenis alcalareño en noviembre",
+    "El tenis base de Alcalá ya sumó otro podio este otoño: Irene Torres y Claudia Gavira, del Club de Tenis Oromana, fueron <a href='#tenis-oromana-subcampeonas-andalucia-dobles-sub13'>subcampeonas de Andalucía de dobles sub-13</a>.",
+    "<span class='howto'><b>Mutua Madrid Open sub-16, prueba de Málaga.</b> Fechas: del 27 al 29 de noviembre de 2026. Campeón: Pepe García (Alcalá de Guadaíra), entrenado por Agustín Boje. Final: 6-3 y 7-5 a Diego Ignacio Inostroza Alfaro. Premio: plaza en el Máster del circuito, en abril de 2027 en la Caja Mágica de Madrid.</span>"
+   ],
+   "seo": [
+    "pepe-garcia-campeon-mutua-madrid-open-sub16",
+    "Pepe García gana el Mutua Madrid Open sub-16 en Málaga",
+    "El tenista de Alcalá de Guadaíra Pepe García gana la prueba de Málaga del Mutua Madrid Open sub-16 sin perder un set y jugará el Máster de la Caja Mágica.",
+    [
+     "Pepe García",
+     "tenis",
+     "Mutua Madrid Open sub-16",
+     "Caja Mágica",
+     "Agustín Boje",
+     "tenis base"
+    ]
+   ]
+  },
+  {
    "id": "amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades",
    "sec": "hermandades",
    "kicker": "Adviento",
@@ -768,10 +905,11 @@ window.EP = {
     "Juan Ruiz «El Juana», de Sevilla, ganó el 33.º Concurso Nacional de Cante Flamenco de la Peña Flamenca Soleá de Alcalá de Guadaíra.",
     "La final se celebró el sábado 28 de noviembre en la sede de la peña, que organiza el certamen con la Delegación municipal de Cultura.",
     "Julia Moreno «La Debla» (premio Manolito el de María) y Pedro Cortés Cortés (premio Soleá de Alcalá) completan el cuadro de honor.",
-    "Entre los cinco finalistas estaba el cantaor alcalareño Diego Benítez."
+    "Susana Romero (premio Excelentísimo Ayuntamiento) quedó segunda; Estéfano Molin «El Nani» ganó el premio Peña Flamenca y el alcalareño Diego Benítez, el segundo accésit."
    ],
    "body": [
     "El cantaor sevillano Juan Ruiz, «El Juana», ganó la noche del sábado 28 de noviembre el 33.º Concurso Nacional de Cante Flamenco de la Peña Flamenca Soleá de Alcalá de Guadaíra, según ha informado el Ayuntamiento en Facebook. La peña organiza el certamen con la Delegación municipal de Cultura.",
+    "Por detrás del ganador, la gaditana Susana Romero logró el premio Excelentísimo Ayuntamiento, que la sitúa en segundo lugar; el onubense Estéfano Molin, «El Nani», se llevó el premio Peña Flamenca, y el alcalareño Diego Benítez obtuvo el segundo accésit de la noche. Más de 40 cantaores se inscribieron en el concurso y 40 pasaron por las sesiones de semifinales, que se celebraron durante un mes en la sede de la peña.",
     "Con su victoria en la final, El Juana se suma al cuadro de honor de esta edición, en el que ya figuraban los dos premios especiales que la peña había dado a conocer antes de la gala: la cantaora Julia Moreno, «La Debla», de Lopera (Jaén), con el premio Manolito el de María, y el gaditano de San Roque Pedro Cortés Cortés, con el premio Soleá de Alcalá. El Panadero adelantó esos dos nombres en la <a href='#pena-solea-gala-33-concurso-nacional-cante-diego-benitez'>previa de la gala</a>.",
     "## Cinco cantaores en la final",
     "El cartel de la final lo formaban cinco cantaores: el alicantino Iván Segura, «El Chaskío»; la gaditana de Vejer de la Frontera Susana Romero; el propio Juan Ruiz «El Juana»; el onubense Estéfano Molin, «El Nani», y el alcalareño Diego Benítez, único representante de la ciudad entre los finalistas. El Ayuntamiento no ha detallado la cuantía de los premios.",
@@ -780,6 +918,7 @@ window.EP = {
     "## La soleá de Alcalá, en el centro",
     "El concurso, con más de tres décadas de historia, se dedica a conservar y difundir el cante flamenco, con especial atención a la soleá de Alcalá, el estilo ligado a figuras locales como Joaquín el de la Paula y Manolito el de María, que da nombre a uno de los dos premios especiales.",
     "La peña combina el certamen con actividades de difusión. Este mes abrió su sede a <a href='#pena-solea-125-alumnos-institutos-dia-flamenco'>125 alumnos de tres institutos de Alcalá por el Día del Flamenco</a>.",
+    "El delegado del Gobierno de la Junta de Andalucía en Sevilla, que asistió a la final, defendió en declaraciones a El Panadero el papel de las peñas: «Están los espectáculos, están los grandes eventos, pero lo que apega al territorio son las peñas», afirmó, y pidió fomentar que el público joven se acerque a ellas.",
     "<span class='howto'><b>33.º Concurso Nacional de Cante Flamenco.</b> Organizan: Peña Flamenca Soleá de Alcalá y Delegación de Cultura del Ayuntamiento. Final: sábado 28 de noviembre de 2026. Ganador: Juan Ruiz «El Juana» (Sevilla). Premio Manolito el de María: Julia Moreno «La Debla» (Lopera, Jaén). Premio Soleá de Alcalá: Pedro Cortés Cortés (San Roque, Cádiz).</span>"
    ],
    "seo": [
@@ -794,7 +933,8 @@ window.EP = {
      "Diego Benítez",
      "Christopher Rivas"
     ]
-   ]
+   ],
+   "actualizada": "2026-11-30T21:58"
   },
   {
    "id": "campo-beatas-corona-reyes-magos-estrella-ilusion-2027",
@@ -807,19 +947,21 @@ window.EP = {
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "title": "El Campo de las Beatas corona a Claudia Ruiz como Estrella de la Ilusión y a sus tres Reyes Magos de 2027",
-   "sub": "Francisco Aguilera será Melchor; Francisco José Chamorro, Gaspar, y Francisco Yeray de Heras, Baltasar, en la cabalgata del barrio",
+   "sub": "Francisco Aguilera será Melchor; Francisco José Chamorro, Gaspar, y Francisco Yeray de Heras, Baltasar; el cartel de 2027 es obra de Paco Peña",
    "caption": "La Estrella de la Ilusión y los Reyes Magos del Campo de las Beatas para 2027, junto a representantes municipales, tras la coronación.",
    "foto": "beatas-reyes-estrella-2027-of.jpg",
    "fotocredito": "Facebook de Ana Isabel Jiménez",
    "claves": [
     "La Cabalgata del Campo de las Beatas, en Alcalá de Guadaíra, coronó el domingo 29 de noviembre a sus Reyes Magos y a su Estrella de la Ilusión para 2027.",
     "Claudia Ruiz Gómez será la Estrella de la Ilusión; Francisco Aguilera Sibianes, Melchor; Francisco José Chamorro Jiménez, Gaspar, y Francisco Yeray de Heras Martín, Baltasar.",
+    "El cartel anunciador de la cabalgata de 2027, obra del alcalareño Paco Peña, se presentó en el mismo acto.",
     "La alcaldesa, Ana Isabel Jiménez, ha difundido los nombres en su perfil de Facebook."
    ],
    "body": [
     "La Cabalgata de Reyes Magos del Campo de las Beatas, en Alcalá de Guadaíra, coronó el domingo 29 de noviembre a quienes encarnarán a sus Reyes Magos y a su Estrella de la Ilusión en 2027. Los nombres los ha difundido la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook.",
     "La Estrella de la Ilusión será Claudia Ruiz Gómez. Francisco Aguilera Sibianes será el rey Melchor; Francisco José Chamorro Jiménez, Gaspar, y Francisco Yeray de Heras Martín, Baltasar.",
     "La coronación estaba prevista desde el mediodía en el restaurante Zambra, como <a href='#cabalgata-campo-beatas-coronacion-zambra-reyesilos-papeletas-beduinos'>anunció la organización la semana pasada</a>. Con ella, los cuatro protagonistas reciben las coronas que llevarán en el cortejo del barrio.",
+    "En el mismo acto, celebrado en el restaurante Zambra, la asociación presentó el cartel anunciador de su cabalgata de 2027, obra del artista alcalareño Paco Peña. El primer teniente de alcaldesa, Jesús Mora, asistió a la coronación y destacó en declaraciones a El Panadero que la cabalgata del barrio «va creciendo» y «va ganando en asociados» y en popularidad.",
     "## Un costalero de la Esperanza, Baltasar",
     "La Hermandad Servita de Jesús Cautivo ha felicitado en sus redes a Francisco Yeray de Heras, al que presenta como hermano de la corporación y costalero del paso de Nuestra Señora de la Esperanza, por su designación como rey Baltasar.",
     "En su publicación, la alcaldesa sitúa el recorrido de la cabalgata del Campo de las Beatas en la mañana del 6 de enero. La asociación ya repartió en noviembre las <a href='#cabalgatas-beduinos-campo-beatas-almuerzo-coronacion-reyesilos'>papeletas de sitio para sus beduinos</a>.",
@@ -838,7 +980,8 @@ window.EP = {
      "cabalgatas de Alcalá",
      "Hermandad del Cautivo"
     ]
-   ]
+   ],
+   "actualizada": "2026-11-30T21:58"
   },
   {
    "id": "calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones",
