@@ -3,7 +3,7 @@ window.EP = {
   "actualizado": "2026-11-30",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
-  "apertura": 3,
+  "apertura": 2,
   "destacado_historial": [
    {
     "id": "centenaria-libro-historias-contadas-50-anos",
@@ -196,6 +196,236 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "distrito-sur-adjudicacion-servicios-888870-euros",
+   "sec": "deportes",
+   "kicker": "Instalaciones deportivas",
+   "iso": "2026-11-30",
+   "hora": "21:58",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10040/el-complejo-deportivo-distrito-sur-refuerza-su-oferta-de-deporte-y-ocio-saludable",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá adjudica por 888.870 euros al año los servicios del Complejo Deportivo Distrito Sur",
+   "sub": "El contrato incluye mantenimiento, socorrismo, monitores y control de acceso, y prevé nuevos espacios deportivos y más de 60 horas de formación al año",
+   "caption": "Responsables municipales, durante una visita al pabellón polideportivo del Complejo Deportivo Distrito Sur.",
+   "foto": "distrito-sur-servicios-888870-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha adjudicado todos los servicios del Complejo Deportivo Urbano Distrito Sur con una inversión anual de 888.870 euros.",
+    "El contrato cubre el mantenimiento, el socorrismo, los monitores de actividades dirigidas, el control de acceso y los servicios auxiliares.",
+    "Según el delegado de Deportes, Pedro Gracia, la nueva prestación incorporará espacios deportivos interiores y al aire libre y el acondicionamiento de la sala de transferencia.",
+    "El Ayuntamiento no ha detallado qué empresa presta el servicio ni la duración del contrato."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha adjudicado todos los servicios necesarios para el funcionamiento del Complejo Deportivo Urbano Distrito Sur, una de las mayores instalaciones deportivas municipales, con una inversión anual de 888.870 euros, según ha informado el propio Ayuntamiento. El contrato incluye el mantenimiento, el socorrismo, los monitores de actividades dirigidas, el control de acceso y los servicios auxiliares.",
+    "El delegado municipal de Deportes, Pedro Gracia, ha explicado que con la nueva prestación de servicios se incorporarán nuevos espacios deportivos, tanto al aire libre como en el interior del complejo. El contrato prevé además el acondicionamiento de la sala de transferencia, uno de los espacios del centro, y más de 60 horas anuales de formación para personal municipal y para agentes deportivos locales.",
+    "La nota municipal no detalla qué empresa o empresas prestarán los servicios, cuánto dura el contrato ni qué nuevos espacios deportivos se construirán o habilitarán, ni en qué plazo.",
+    "## Un complejo abierto todo el año",
+    "El Distrito Sur abre durante todo el año. Cuenta con piscinas cubiertas, pabellón polideportivo, campo de fútbol, pistas de pádel, pista de vóley playa y salas de entrenamiento. Su oferta incluye cursos de natación para todas las edades, natación terapéutica y para embarazadas, aquagym, programas de ejercicio saludable, acondicionamiento físico, fisioterapia y readaptación deportiva, además del alquiler de pistas de pádel, del campo de fútbol y del pabellón.",
+    "El complejo alberga también una Unidad Activa de Ejercicio Físico (UAEF), que funciona en colaboración con los centros de salud de Alcalá para promover la actividad física como forma de mejorar la calidad de vida.",
+    "Gracia sostiene que la instalación da servicio a toda la ciudad, pero en especial a los vecinos de su entorno, una zona que, según el delegado, está creciendo con la construcción de cientos de viviendas en las proximidades del complejo. «Es una pieza fundamental para dar servicio de proximidad a todas las personas que las habitarán», afirmó.",
+    "## Sede de campus y competiciones",
+    "El Distrito Sur es una de las dos sedes, junto al complejo de Malasmañanas, del <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>campus deportivo de Navidad que organiza el Ayuntamiento</a> para niños de 4 a 14 años, y su pabellón acoge los partidos del CB Alcalá, que ganó allí <a href='#cb-alcala-gana-san-fernando-tercera-feb'>76-70 al CB San Fernando</a>. La ciudad tiene en obras otra gran instalación, el <a href='#cercadillos-centro-deportivo-obras-50-por-ciento'>Centro Deportivo Los Cercadillos</a>, que alcanzó el 50 % de ejecución en noviembre.",
+    "<span class='howto'><b>Complejo Deportivo Urbano Distrito Sur.</b> Gestión: Delegación de Deportes del Ayuntamiento de Alcalá de Guadaíra. Servicios adjudicados: mantenimiento, socorrismo, monitores, control de acceso y servicios auxiliares, por 888.870 euros al año. Instalaciones: piscinas cubiertas, pabellón, campo de fútbol, pádel, vóley playa y salas de entrenamiento. Abierto todo el año.</span>"
+   ],
+   "seo": [
+    "complejo-deportivo-distrito-sur-adjudicacion-servicios",
+    "Distrito Sur: servicios adjudicados por 888.870 € al año",
+    "El Ayuntamiento de Alcalá de Guadaíra adjudica mantenimiento, socorrismo y monitores del Complejo Deportivo Distrito Sur por 888.870 euros anuales.",
+    [
+     "Complejo Deportivo Distrito Sur",
+     "Pedro Gracia",
+     "Delegación de Deportes",
+     "instalaciones deportivas",
+     "contratos municipales",
+     "natación"
+    ]
+   ]
+  },
+  {
+   "id": "pena-ajedrecistica-oromana-subcampeona-espana-division-honor",
+   "sec": "deportes",
+   "kicker": "Ajedrez",
+   "iso": "2026-11-30",
+   "hora": "21:58",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8456/la-pena-ajedrecistica-oromana-se-proclama-subcampeona-de-espana-por-equipos-en-division-de-honor",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Peña Ajedrecística Oromana, subcampeona de España por equipos en División de Honor",
+   "sub": "El equipo alcalareño, que compite como Oromana CEN Solutions, terminó segundo en Marbella por detrás del aragonés Jaime Casas de Monzón",
+   "caption": "Jugadores y directivos del Oromana CEN Solutions, con la bandera de la Peña Ajedrecística Oromana, en el Campeonato de España de División de Honor en Marbella.",
+   "foto": "oromana-subcampeona-espana-division-honor-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "La Peña Ajedrecística Oromana, de Alcalá de Guadaíra, terminó segunda en el Campeonato de España por equipos de División de Honor, la máxima categoría del ajedrez nacional.",
+    "El torneo se jugó del 20 al 26 de noviembre de 2026 en Marbella (Málaga) con los ocho mejores clubes del país.",
+    "El campeón fue el equipo aragonés Jaime Casas de Monzón; el alcalareño mantuvo opciones de título hasta la última ronda."
+   ],
+   "body": [
+    "La Peña Ajedrecística Oromana, de Alcalá de Guadaíra, se ha proclamado subcampeona de España por equipos en la División de Honor, la máxima categoría del ajedrez nacional, en el campeonato disputado del 20 al 26 de noviembre en Marbella (Málaga), según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
+    "El equipo alcalareño, que compite con el nombre de Oromana CEN Solutions por su patrocinador principal, lideró la clasificación en distintos momentos del torneo y llegó a la última ronda con opciones de ganar el título. Terminó en segunda posición, solo por detrás del equipo aragonés Jaime Casas de Monzón, campeón de esta edición.",
+    "En el campeonato participaron los ocho mejores clubes de España. Antes de empezar, El Panadero contó que la peña <a href='#pena-ajedrecistica-oromana-division-honor-marbella-2026'>viajaba a Marbella con una plantilla de primer nivel</a> para competir en esta categoría.",
+    "## Una plantilla internacional",
+    "Entre los jugadores del Oromana CEN Solutions en Marbella figuraban Nodirbek Yakubboev, Parham Maghsoodloo, David Antón, Alan Pichot y Sara Khadem, a los que Alcalá+Deporte presenta como referentes del ajedrez nacional e internacional. El portal atribuye el resultado al nivel de la plantilla, a la cohesión del grupo y al respaldo del patrocinador.",
+    "La Delegación de Deportes del Ayuntamiento ha felicitado a todos los integrantes del equipo y a la peña por el resultado, que el portal municipal califica de histórico para el club.",
+    "## Más de siete décadas de ajedrez en Alcalá",
+    "La Peña Ajedrecística Oromana tiene más de 70 años de trayectoria. Además del equipo de élite, mantiene una escuela de formación, organiza torneos y desarrolla actividades para acercar el ajedrez a los jóvenes de Alcalá. Según el portal municipal, el subcampeonato consolida a la ciudad como referente del ajedrez andaluz y nacional.",
+    "<span class='howto'><b>Campeonato de España por equipos, División de Honor 2026.</b> Sede: Marbella (Málaga). Fechas: del 20 al 26 de noviembre. Participantes: ocho clubes. Campeón: Jaime Casas de Monzón (Aragón). Subcampeón: Oromana CEN Solutions (Peña Ajedrecística Oromana, Alcalá de Guadaíra).</span>"
+   ],
+   "seo": [
+    "pena-ajedrecistica-oromana-subcampeona-espana-division-honor",
+    "Oromana, subcampeona de España de ajedrez por equipos",
+    "La Peña Ajedrecística Oromana de Alcalá de Guadaíra termina segunda en la División de Honor jugada en Marbella, por detrás de Jaime Casas de Monzón.",
+    [
+     "Peña Ajedrecística Oromana",
+     "Oromana CEN Solutions",
+     "ajedrez",
+     "División de Honor",
+     "Marbella",
+     "Campeonato de España por equipos"
+    ]
+   ]
+  },
+  {
+   "id": "pepe-garcia-campeon-mutua-madrid-open-sub16-malaga",
+   "sec": "deportes",
+   "kicker": "Tenis",
+   "iso": "2026-11-30",
+   "hora": "21:58",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8455/el-alcalareno-pepe-garcia-se-proclama-campeon-del-mutua-madrid-open-sub-16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El alcalareño Pepe García gana en Málaga la prueba del Mutua Madrid Open sub-16 sin ceder un set",
+   "sub": "El título le da plaza en el Máster del circuito, que se jugará en abril de 2027 en la Caja Mágica de Madrid durante el Mutua Madrid Open",
+   "caption": "Pepe García, con el trofeo de campeón de la prueba de Málaga del circuito Mutua Madrid Open sub-16.",
+   "foto": "pepe-garcia-mutua-madrid-open-sub16-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "El tenista alcalareño Pepe García ganó la prueba de Málaga del circuito Mutua Madrid Open sub-16, disputada del 27 al 29 de noviembre de 2026.",
+    "En la final venció a Diego Ignacio Inostroza Alfaro por 6-3 y 7-5 y no perdió ningún set en todo el torneo.",
+    "Con el título se clasifica para el Máster del circuito, en abril de 2027 en la Caja Mágica de Madrid."
+   ],
+   "body": [
+    "El tenista alcalareño Pepe García ha ganado la prueba de Málaga del circuito Mutua Madrid Open sub-16, disputada del viernes 27 al domingo 29 de noviembre, sin ceder un solo set, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento de Alcalá de Guadaíra. El título le da plaza en el Máster del circuito.",
+    "García, que acudió al torneo con su entrenador, Agustín Boje, ganó sus cuatro partidos en dos sets. En primera ronda se impuso a Robert López Balak por 6-1 y 6-0; en segunda, a Artem Pandrak por 7-5 y 6-2, y en semifinales, a Alberto Hernández por 6-0 y 6-3.",
+    "En la final, el alcalareño derrotó a Diego Ignacio Inostroza Alfaro por 6-3 y 7-5. Ninguno de sus cuatro rivales le ganó un set.",
+    "## Al Máster de la Caja Mágica",
+    "Con esta victoria, Pepe García jugará el Máster del circuito sub-16, que se celebrará en abril de 2027 en la Caja Mágica de Madrid, a la vez que el Mutua Madrid Open profesional. Según el portal municipal, los tenistas del Máster comparten esos días instalaciones, vestuarios, comedor y pistas de entrenamiento con los profesionales del circuito internacional, como ocurre en el Trofeo Conde de Godó.",
+    "El portal deportivo del Ayuntamiento presenta el título como un paso más en la trayectoria del joven tenista, al que sitúa entre las promesas del tenis nacional.",
+    "## Tenis alcalareño en noviembre",
+    "El tenis base de Alcalá ya sumó otro podio este otoño: Irene Torres y Claudia Gavira, del Club de Tenis Oromana, fueron <a href='#tenis-oromana-subcampeonas-andalucia-dobles-sub13'>subcampeonas de Andalucía de dobles sub-13</a>.",
+    "<span class='howto'><b>Mutua Madrid Open sub-16, prueba de Málaga.</b> Fechas: del 27 al 29 de noviembre de 2026. Campeón: Pepe García (Alcalá de Guadaíra), entrenado por Agustín Boje. Final: 6-3 y 7-5 a Diego Ignacio Inostroza Alfaro. Premio: plaza en el Máster del circuito, en abril de 2027 en la Caja Mágica de Madrid.</span>"
+   ],
+   "seo": [
+    "pepe-garcia-campeon-mutua-madrid-open-sub16",
+    "Pepe García gana el Mutua Madrid Open sub-16 en Málaga",
+    "El tenista de Alcalá de Guadaíra Pepe García gana la prueba de Málaga del Mutua Madrid Open sub-16 sin perder un set y jugará el Máster de la Caja Mágica.",
+    [
+     "Pepe García",
+     "tenis",
+     "Mutua Madrid Open sub-16",
+     "Caja Mágica",
+     "Agustín Boje",
+     "tenis base"
+    ]
+   ]
+  },
+  {
+   "id": "amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades",
+   "sec": "hermandades",
+   "kicker": "Adviento",
+   "iso": "2026-11-30",
+   "hora": "06:55",
+   "src": "Hermandad de la Amargura (Facebook)",
+   "fuente_url": "https://www.facebook.com/1491046389785408/posts/1504685335088180",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Amargura presenta el cartel de la procesión del Niño Dios, que saldrá el 2 de enero en Alcalá",
+   "sub": "Las hermandades alcalareñas abren el Adviento con la corona del Santuario del Águila, la Soledad del Santo Entierro ataviada y la Divina Pastora vestida para la Inmaculada",
+   "caption": "Cartel anunciador de la salida procesional del Niño Dios de la Hermandad de la Amargura, el 2 de enero de 2027, con fotografía de Jacobo Díaz.",
+   "foto": "amargura-procesion-nino-dios-2-enero-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Amargura",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Amargura de Alcalá de Guadaíra presentó el domingo 29 de noviembre el cartel de la procesión del Niño Dios, que recorrerá las calles de su feligresía el sábado 2 de enero de 2027.",
+    "Los hermanos pueden acompañar al Niño Dios con varita, cirio o insignia, o salir de monaguillo; la música la pondrá la Banda de Cornetas y Tambores Juvenil de la Centuria Romana Macarena.",
+    "El Santuario de Nuestra Señora del Águila ya tiene su corona de Adviento y la Soledad del Santo Entierro y la Divina Pastora lucen ya los atuendos del nuevo tiempo litúrgico.",
+    "El calendario cofrade de diciembre incluye la ofrenda floral a la Inmaculada del lunes 7 a las 19.00 en la capilla del Santo Entierro."
+   ],
+   "body": [
+    "La Hermandad de la Amargura de Alcalá de Guadaíra presentó el domingo 29 de noviembre, primer domingo de Adviento, el cartel de la procesión del Niño Dios, que saldrá por su feligresía el sábado 2 de enero de 2027, víspera del Dulce Nombre de Jesús, según ha publicado en su perfil de Facebook.",
+    "El cartel muestra la imagen del Niño Dios sobre su paso, entre candelabros y ángeles, con el lema «Salida procesional | 2 de enero». La fotografía es de Jacobo Díaz Portillo, a quien la hermandad agradece su colaboración.",
+    "La corporación invita a formar parte del cortejo portando varita, cirio o insignia, o como monaguillo. El acompañamiento musical correrá a cargo, un año más, de la Banda de Cornetas y Tambores Juvenil de la Centuria Romana Macarena. La hermandad no ha publicado todavía la hora de salida ni el recorrido.",
+    "## El Adviento en las hermandades de Alcalá",
+    "El inicio del Adviento, el tiempo de cuatro semanas que prepara la Navidad y abre el año litúrgico, ha cambiado el aspecto de varios altares de la ciudad este fin de semana, según han contado las propias hermandades en sus redes sociales.",
+    "La Hermandad de Nuestra Señora del Águila, patrona de Alcalá, ha instalado en el Santuario la corona de Adviento. Según la hermandad, lleva tres velas moradas y una de tono rojizo, que se encenderá el tercer domingo, llamado Gaudete.",
+    "En su capilla, la Hermandad del Santo Entierro ha ataviado ya para el Adviento a Nuestra Señora de la Soledad. La Asociación Parroquial de Fieles de la Divina Pastora, por su parte, ha vestido a su titular para la solemnidad de la Inmaculada Concepción y las fiestas de Navidad, con fotografías de Miguel Carrasco.",
+    "El Consejo General de Hermandades y Cofradías ha concretado además la hora de la <a href='#ofrenda-inmaculada-2026-capilla-santo-entierro'>ofrenda floral de las hermandades a la Inmaculada</a>: será el lunes 7 de diciembre a las 19.00 en la capilla del Santo Entierro. Al día siguiente, el martes 8, el Dulce Nombre celebra a las 17.30 la <a href='#dulce-nombre-santiago-cano-exaltador-navidad-igualas-soledad-nino-dios'>exaltación de la Navidad a cargo de Santiago Cano</a> y la bendición de su belén.",
+    "Entre los jóvenes cofrades, la Hermandad Servita de Jesús Cautivo ha convocado la primera reunión del curso de su grupo joven el miércoles 2 de diciembre a las 19.00 en su casa de hermandad de la calle San Sebastián, 25, para organizar las actividades de los próximos meses.",
+    "<span class='howto'>Procesión del Niño Dios de la Amargura: sábado 2 de enero de 2027, por las calles de la feligresía (hora y recorrido, pendientes de publicar). Para salir en el cortejo con varita, cirio, insignia o de monaguillo, hay que dirigirse a la hermandad. Ofrenda floral a la Inmaculada: lunes 7 de diciembre, 19.00, capilla del Santo Entierro. Exaltación de la Navidad del Dulce Nombre: martes 8 de diciembre, 17.30.</span>"
+   ],
+   "seo": [
+    "procesion-nino-dios-amargura-alcala-2-enero-adviento",
+    "Procesión del Niño Dios de la Amargura en Alcalá: 2 de enero",
+    "La Hermandad de la Amargura de Alcalá de Guadaíra presenta el cartel del Niño Dios, que saldrá el 2 de enero, y las hermandades abren el Adviento.",
+    [
+     "Hermandad de la Amargura",
+     "Niño Dios",
+     "Adviento",
+     "Hermandad del Águila",
+     "Santo Entierro",
+     "Divina Pastora",
+     "Inmaculada"
+    ]
+   ]
+  },
+  {
+   "id": "zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint",
+   "sec": "alcala",
+   "kicker": "Inclusión",
+   "iso": "2026-11-30",
+   "hora": "06:55",
+   "src": "Asociación ZALO (Facebook)",
+   "fuente_url": "https://www.facebook.com/1094918843550115/posts/1109182862123713",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El alumnado de ZALO aprende a sublimar productos con la máquina que compró gracias a una ayuda municipal",
+   "sub": "La formación, dentro del programa de Transición a la Vida Adulta de la asociación alcalareña, la impartió la empresaria Sara Córdoba Gaitán, de Soluciones Gráficas Guadaprint",
+   "caption": "Un alumno de la Asociación ZALO maneja la máquina de sublimación durante la formación en la sede de la entidad, en Alcalá de Guadaíra.",
+   "foto": "zalo-formacion-sublimacion-vida-adulta-of.jpg",
+   "fotocredito": "Facebook de la Asociación ZALO",
+   "claves": [
+    "El alumnado del programa de Transición a la Vida Adulta de la Asociación ZALO, de Alcalá de Guadaíra, ha recibido una formación en sublimación, una técnica para estampar diseños en tejidos y objetos.",
+    "La asociación usó una máquina de sublimación 8 en 1 que compró con la subvención municipal para mejoras de las sedes de entidades sociales.",
+    "Impartió la formación Sara Córdoba Gaitán, de la empresa Soluciones Gráficas Guadaprint.",
+    "ZALO es una de las 11 entidades que forman la Mesa de las Capacidades de Alcalá junto a la Delegación municipal de Servicios Sociales."
+   ],
+   "body": [
+    "El alumnado del programa de Transición a la Vida Adulta de la Asociación ZALO, entidad de Alcalá de Guadaíra que trabaja con personas con discapacidad, ha recibido una formación en sublimación para adquirir nuevas competencias laborales, según ha publicado la asociación en su perfil de Facebook el domingo 29 de noviembre.",
+    "La sublimación es una técnica de estampación por calor que permite pasar un diseño a tejidos, tazas, gorras u otros objetos. Para el taller, la asociación usó una máquina de sublimación 8 en 1, que admite varias piezas intercambiables para estampar soportes distintos.",
+    "ZALO explica que compró esa máquina con la subvención del Ayuntamiento de Alcalá para mejoras de las sedes de las entidades. La asociación no precisa de qué convocatoria procede la ayuda. La línea municipal de ayudas para equipar sedes de entidades sociales abrió su convocatoria de 2026 el 13 de noviembre, con 63.400 euros, como <a href='#subvenciones-sedes-entidades-sociales-2026-63400'>publicó el Boletín Oficial de la Provincia</a>.",
+    "La formación la impartió Sara Córdoba Gaitán, de la empresa Soluciones Gráficas Guadaprint, a quien la entidad agradece haber compartido «sus conocimientos, su tiempo y su experiencia» para acercar a sus alumnos al oficio. Según ZALO, el objetivo era que adquirieran «nuevas habilidades ocupacionales», y la asociación vincula el taller a sus productos solidarios.",
+    "El programa de Transición a la Vida Adulta es la línea de ZALO que acompaña a sus usuarios en el paso a la etapa adulta, y la entidad lo presenta con el lema «Avanzamos juntos en tu transición a la vida adulta». Con este taller, según la asociación, el alumnado suma competencias laborales nuevas.",
+    "ZALO forma parte de la Mesa de las Capacidades, que agrupa a la Delegación municipal de Servicios Sociales y a 11 entidades de la ciudad que trabajan por la inclusión y que cumplió diez años este otoño con <a href='#mesa-capacidades-diez-anos-gala'>una gala en la que participaron usuarios y familias</a>.",
+    "<span class='howto'>Quién: Asociación ZALO, entidad de Alcalá de Guadaíra que integra la Mesa de las Capacidades. Qué: formación en sublimación del programa de Transición a la Vida Adulta. Con quién: Sara Córdoba Gaitán (Soluciones Gráficas Guadaprint). Equipo: máquina de sublimación 8 en 1, comprada con una ayuda municipal para sedes de entidades sociales.</span>"
+   ],
+   "seo": [
+    "zalo-formacion-sublimacion-transicion-vida-adulta-alcala",
+    "ZALO forma a su alumnado en sublimación en Alcalá",
+    "La Asociación ZALO de Alcalá de Guadaíra forma en sublimación a su alumnado de Transición a la Vida Adulta con una máquina pagada con una ayuda municipal.",
+    [
+     "Asociación ZALO",
+     "discapacidad",
+     "Mesa de las Capacidades",
+     "formación",
+     "Transición a la Vida Adulta",
+     "Guadaprint"
+    ]
+   ]
+  },
   {
    "id": "29n-escrutinio-directo",
    "sec": "politica",
@@ -512,236 +742,6 @@ window.EP = {
     "alcala-generales-secciones-2016-2023"
    ],
    "actualizada": "2026-11-30T00:40"
-  },
-  {
-   "id": "distrito-sur-adjudicacion-servicios-888870-euros",
-   "sec": "deportes",
-   "kicker": "Instalaciones deportivas",
-   "iso": "2026-11-30",
-   "hora": "21:58",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10040/el-complejo-deportivo-distrito-sur-refuerza-su-oferta-de-deporte-y-ocio-saludable",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá adjudica por 888.870 euros al año los servicios del Complejo Deportivo Distrito Sur",
-   "sub": "El contrato incluye mantenimiento, socorrismo, monitores y control de acceso, y prevé nuevos espacios deportivos y más de 60 horas de formación al año",
-   "caption": "Responsables municipales, durante una visita al pabellón polideportivo del Complejo Deportivo Distrito Sur.",
-   "foto": "distrito-sur-servicios-888870-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha adjudicado todos los servicios del Complejo Deportivo Urbano Distrito Sur con una inversión anual de 888.870 euros.",
-    "El contrato cubre el mantenimiento, el socorrismo, los monitores de actividades dirigidas, el control de acceso y los servicios auxiliares.",
-    "Según el delegado de Deportes, Pedro Gracia, la nueva prestación incorporará espacios deportivos interiores y al aire libre y el acondicionamiento de la sala de transferencia.",
-    "El Ayuntamiento no ha detallado qué empresa presta el servicio ni la duración del contrato."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha adjudicado todos los servicios necesarios para el funcionamiento del Complejo Deportivo Urbano Distrito Sur, una de las mayores instalaciones deportivas municipales, con una inversión anual de 888.870 euros, según ha informado el propio Ayuntamiento. El contrato incluye el mantenimiento, el socorrismo, los monitores de actividades dirigidas, el control de acceso y los servicios auxiliares.",
-    "El delegado municipal de Deportes, Pedro Gracia, ha explicado que con la nueva prestación de servicios se incorporarán nuevos espacios deportivos, tanto al aire libre como en el interior del complejo. El contrato prevé además el acondicionamiento de la sala de transferencia, uno de los espacios del centro, y más de 60 horas anuales de formación para personal municipal y para agentes deportivos locales.",
-    "La nota municipal no detalla qué empresa o empresas prestarán los servicios, cuánto dura el contrato ni qué nuevos espacios deportivos se construirán o habilitarán, ni en qué plazo.",
-    "## Un complejo abierto todo el año",
-    "El Distrito Sur abre durante todo el año. Cuenta con piscinas cubiertas, pabellón polideportivo, campo de fútbol, pistas de pádel, pista de vóley playa y salas de entrenamiento. Su oferta incluye cursos de natación para todas las edades, natación terapéutica y para embarazadas, aquagym, programas de ejercicio saludable, acondicionamiento físico, fisioterapia y readaptación deportiva, además del alquiler de pistas de pádel, del campo de fútbol y del pabellón.",
-    "El complejo alberga también una Unidad Activa de Ejercicio Físico (UAEF), que funciona en colaboración con los centros de salud de Alcalá para promover la actividad física como forma de mejorar la calidad de vida.",
-    "Gracia sostiene que la instalación da servicio a toda la ciudad, pero en especial a los vecinos de su entorno, una zona que, según el delegado, está creciendo con la construcción de cientos de viviendas en las proximidades del complejo. «Es una pieza fundamental para dar servicio de proximidad a todas las personas que las habitarán», afirmó.",
-    "## Sede de campus y competiciones",
-    "El Distrito Sur es una de las dos sedes, junto al complejo de Malasmañanas, del <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>campus deportivo de Navidad que organiza el Ayuntamiento</a> para niños de 4 a 14 años, y su pabellón acoge los partidos del CB Alcalá, que ganó allí <a href='#cb-alcala-gana-san-fernando-tercera-feb'>76-70 al CB San Fernando</a>. La ciudad tiene en obras otra gran instalación, el <a href='#cercadillos-centro-deportivo-obras-50-por-ciento'>Centro Deportivo Los Cercadillos</a>, que alcanzó el 50 % de ejecución en noviembre.",
-    "<span class='howto'><b>Complejo Deportivo Urbano Distrito Sur.</b> Gestión: Delegación de Deportes del Ayuntamiento de Alcalá de Guadaíra. Servicios adjudicados: mantenimiento, socorrismo, monitores, control de acceso y servicios auxiliares, por 888.870 euros al año. Instalaciones: piscinas cubiertas, pabellón, campo de fútbol, pádel, vóley playa y salas de entrenamiento. Abierto todo el año.</span>"
-   ],
-   "seo": [
-    "complejo-deportivo-distrito-sur-adjudicacion-servicios",
-    "Distrito Sur: servicios adjudicados por 888.870 € al año",
-    "El Ayuntamiento de Alcalá de Guadaíra adjudica mantenimiento, socorrismo y monitores del Complejo Deportivo Distrito Sur por 888.870 euros anuales.",
-    [
-     "Complejo Deportivo Distrito Sur",
-     "Pedro Gracia",
-     "Delegación de Deportes",
-     "instalaciones deportivas",
-     "contratos municipales",
-     "natación"
-    ]
-   ]
-  },
-  {
-   "id": "pena-ajedrecistica-oromana-subcampeona-espana-division-honor",
-   "sec": "deportes",
-   "kicker": "Ajedrez",
-   "iso": "2026-11-30",
-   "hora": "21:58",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8456/la-pena-ajedrecistica-oromana-se-proclama-subcampeona-de-espana-por-equipos-en-division-de-honor",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La Peña Ajedrecística Oromana, subcampeona de España por equipos en División de Honor",
-   "sub": "El equipo alcalareño, que compite como Oromana CEN Solutions, terminó segundo en Marbella por detrás del aragonés Jaime Casas de Monzón",
-   "caption": "Jugadores y directivos del Oromana CEN Solutions, con la bandera de la Peña Ajedrecística Oromana, en el Campeonato de España de División de Honor en Marbella.",
-   "foto": "oromana-subcampeona-espana-division-honor-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "La Peña Ajedrecística Oromana, de Alcalá de Guadaíra, terminó segunda en el Campeonato de España por equipos de División de Honor, la máxima categoría del ajedrez nacional.",
-    "El torneo se jugó del 20 al 26 de noviembre de 2026 en Marbella (Málaga) con los ocho mejores clubes del país.",
-    "El campeón fue el equipo aragonés Jaime Casas de Monzón; el alcalareño mantuvo opciones de título hasta la última ronda."
-   ],
-   "body": [
-    "La Peña Ajedrecística Oromana, de Alcalá de Guadaíra, se ha proclamado subcampeona de España por equipos en la División de Honor, la máxima categoría del ajedrez nacional, en el campeonato disputado del 20 al 26 de noviembre en Marbella (Málaga), según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
-    "El equipo alcalareño, que compite con el nombre de Oromana CEN Solutions por su patrocinador principal, lideró la clasificación en distintos momentos del torneo y llegó a la última ronda con opciones de ganar el título. Terminó en segunda posición, solo por detrás del equipo aragonés Jaime Casas de Monzón, campeón de esta edición.",
-    "En el campeonato participaron los ocho mejores clubes de España. Antes de empezar, El Panadero contó que la peña <a href='#pena-ajedrecistica-oromana-division-honor-marbella-2026'>viajaba a Marbella con una plantilla de primer nivel</a> para competir en esta categoría.",
-    "## Una plantilla internacional",
-    "Entre los jugadores del Oromana CEN Solutions en Marbella figuraban Nodirbek Yakubboev, Parham Maghsoodloo, David Antón, Alan Pichot y Sara Khadem, a los que Alcalá+Deporte presenta como referentes del ajedrez nacional e internacional. El portal atribuye el resultado al nivel de la plantilla, a la cohesión del grupo y al respaldo del patrocinador.",
-    "La Delegación de Deportes del Ayuntamiento ha felicitado a todos los integrantes del equipo y a la peña por el resultado, que el portal municipal califica de histórico para el club.",
-    "## Más de siete décadas de ajedrez en Alcalá",
-    "La Peña Ajedrecística Oromana tiene más de 70 años de trayectoria. Además del equipo de élite, mantiene una escuela de formación, organiza torneos y desarrolla actividades para acercar el ajedrez a los jóvenes de Alcalá. Según el portal municipal, el subcampeonato consolida a la ciudad como referente del ajedrez andaluz y nacional.",
-    "<span class='howto'><b>Campeonato de España por equipos, División de Honor 2026.</b> Sede: Marbella (Málaga). Fechas: del 20 al 26 de noviembre. Participantes: ocho clubes. Campeón: Jaime Casas de Monzón (Aragón). Subcampeón: Oromana CEN Solutions (Peña Ajedrecística Oromana, Alcalá de Guadaíra).</span>"
-   ],
-   "seo": [
-    "pena-ajedrecistica-oromana-subcampeona-espana-division-honor",
-    "Oromana, subcampeona de España de ajedrez por equipos",
-    "La Peña Ajedrecística Oromana de Alcalá de Guadaíra termina segunda en la División de Honor jugada en Marbella, por detrás de Jaime Casas de Monzón.",
-    [
-     "Peña Ajedrecística Oromana",
-     "Oromana CEN Solutions",
-     "ajedrez",
-     "División de Honor",
-     "Marbella",
-     "Campeonato de España por equipos"
-    ]
-   ]
-  },
-  {
-   "id": "pepe-garcia-campeon-mutua-madrid-open-sub16-malaga",
-   "sec": "deportes",
-   "kicker": "Tenis",
-   "iso": "2026-11-30",
-   "hora": "21:58",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8455/el-alcalareno-pepe-garcia-se-proclama-campeon-del-mutua-madrid-open-sub-16",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El alcalareño Pepe García gana en Málaga la prueba del Mutua Madrid Open sub-16 sin ceder un set",
-   "sub": "El título le da plaza en el Máster del circuito, que se jugará en abril de 2027 en la Caja Mágica de Madrid durante el Mutua Madrid Open",
-   "caption": "Pepe García, con el trofeo de campeón de la prueba de Málaga del circuito Mutua Madrid Open sub-16.",
-   "foto": "pepe-garcia-mutua-madrid-open-sub16-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "El tenista alcalareño Pepe García ganó la prueba de Málaga del circuito Mutua Madrid Open sub-16, disputada del 27 al 29 de noviembre de 2026.",
-    "En la final venció a Diego Ignacio Inostroza Alfaro por 6-3 y 7-5 y no perdió ningún set en todo el torneo.",
-    "Con el título se clasifica para el Máster del circuito, en abril de 2027 en la Caja Mágica de Madrid."
-   ],
-   "body": [
-    "El tenista alcalareño Pepe García ha ganado la prueba de Málaga del circuito Mutua Madrid Open sub-16, disputada del viernes 27 al domingo 29 de noviembre, sin ceder un solo set, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento de Alcalá de Guadaíra. El título le da plaza en el Máster del circuito.",
-    "García, que acudió al torneo con su entrenador, Agustín Boje, ganó sus cuatro partidos en dos sets. En primera ronda se impuso a Robert López Balak por 6-1 y 6-0; en segunda, a Artem Pandrak por 7-5 y 6-2, y en semifinales, a Alberto Hernández por 6-0 y 6-3.",
-    "En la final, el alcalareño derrotó a Diego Ignacio Inostroza Alfaro por 6-3 y 7-5. Ninguno de sus cuatro rivales le ganó un set.",
-    "## Al Máster de la Caja Mágica",
-    "Con esta victoria, Pepe García jugará el Máster del circuito sub-16, que se celebrará en abril de 2027 en la Caja Mágica de Madrid, a la vez que el Mutua Madrid Open profesional. Según el portal municipal, los tenistas del Máster comparten esos días instalaciones, vestuarios, comedor y pistas de entrenamiento con los profesionales del circuito internacional, como ocurre en el Trofeo Conde de Godó.",
-    "El portal deportivo del Ayuntamiento presenta el título como un paso más en la trayectoria del joven tenista, al que sitúa entre las promesas del tenis nacional.",
-    "## Tenis alcalareño en noviembre",
-    "El tenis base de Alcalá ya sumó otro podio este otoño: Irene Torres y Claudia Gavira, del Club de Tenis Oromana, fueron <a href='#tenis-oromana-subcampeonas-andalucia-dobles-sub13'>subcampeonas de Andalucía de dobles sub-13</a>.",
-    "<span class='howto'><b>Mutua Madrid Open sub-16, prueba de Málaga.</b> Fechas: del 27 al 29 de noviembre de 2026. Campeón: Pepe García (Alcalá de Guadaíra), entrenado por Agustín Boje. Final: 6-3 y 7-5 a Diego Ignacio Inostroza Alfaro. Premio: plaza en el Máster del circuito, en abril de 2027 en la Caja Mágica de Madrid.</span>"
-   ],
-   "seo": [
-    "pepe-garcia-campeon-mutua-madrid-open-sub16",
-    "Pepe García gana el Mutua Madrid Open sub-16 en Málaga",
-    "El tenista de Alcalá de Guadaíra Pepe García gana la prueba de Málaga del Mutua Madrid Open sub-16 sin perder un set y jugará el Máster de la Caja Mágica.",
-    [
-     "Pepe García",
-     "tenis",
-     "Mutua Madrid Open sub-16",
-     "Caja Mágica",
-     "Agustín Boje",
-     "tenis base"
-    ]
-   ]
-  },
-  {
-   "id": "amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades",
-   "sec": "hermandades",
-   "kicker": "Adviento",
-   "iso": "2026-11-30",
-   "hora": "06:55",
-   "src": "Hermandad de la Amargura (Facebook)",
-   "fuente_url": "https://www.facebook.com/1491046389785408/posts/1504685335088180",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La Amargura presenta el cartel de la procesión del Niño Dios, que saldrá el 2 de enero en Alcalá",
-   "sub": "Las hermandades alcalareñas abren el Adviento con la corona del Santuario del Águila, la Soledad del Santo Entierro ataviada y la Divina Pastora vestida para la Inmaculada",
-   "caption": "Cartel anunciador de la salida procesional del Niño Dios de la Hermandad de la Amargura, el 2 de enero de 2027, con fotografía de Jacobo Díaz.",
-   "foto": "amargura-procesion-nino-dios-2-enero-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Amargura",
-   "encuadre": "contain",
-   "claves": [
-    "La Hermandad de la Amargura de Alcalá de Guadaíra presentó el domingo 29 de noviembre el cartel de la procesión del Niño Dios, que recorrerá las calles de su feligresía el sábado 2 de enero de 2027.",
-    "Los hermanos pueden acompañar al Niño Dios con varita, cirio o insignia, o salir de monaguillo; la música la pondrá la Banda de Cornetas y Tambores Juvenil de la Centuria Romana Macarena.",
-    "El Santuario de Nuestra Señora del Águila ya tiene su corona de Adviento y la Soledad del Santo Entierro y la Divina Pastora lucen ya los atuendos del nuevo tiempo litúrgico.",
-    "El calendario cofrade de diciembre incluye la ofrenda floral a la Inmaculada del lunes 7 a las 19.00 en la capilla del Santo Entierro."
-   ],
-   "body": [
-    "La Hermandad de la Amargura de Alcalá de Guadaíra presentó el domingo 29 de noviembre, primer domingo de Adviento, el cartel de la procesión del Niño Dios, que saldrá por su feligresía el sábado 2 de enero de 2027, víspera del Dulce Nombre de Jesús, según ha publicado en su perfil de Facebook.",
-    "El cartel muestra la imagen del Niño Dios sobre su paso, entre candelabros y ángeles, con el lema «Salida procesional | 2 de enero». La fotografía es de Jacobo Díaz Portillo, a quien la hermandad agradece su colaboración.",
-    "La corporación invita a formar parte del cortejo portando varita, cirio o insignia, o como monaguillo. El acompañamiento musical correrá a cargo, un año más, de la Banda de Cornetas y Tambores Juvenil de la Centuria Romana Macarena. La hermandad no ha publicado todavía la hora de salida ni el recorrido.",
-    "## El Adviento en las hermandades de Alcalá",
-    "El inicio del Adviento, el tiempo de cuatro semanas que prepara la Navidad y abre el año litúrgico, ha cambiado el aspecto de varios altares de la ciudad este fin de semana, según han contado las propias hermandades en sus redes sociales.",
-    "La Hermandad de Nuestra Señora del Águila, patrona de Alcalá, ha instalado en el Santuario la corona de Adviento. Según la hermandad, lleva tres velas moradas y una de tono rojizo, que se encenderá el tercer domingo, llamado Gaudete.",
-    "En su capilla, la Hermandad del Santo Entierro ha ataviado ya para el Adviento a Nuestra Señora de la Soledad. La Asociación Parroquial de Fieles de la Divina Pastora, por su parte, ha vestido a su titular para la solemnidad de la Inmaculada Concepción y las fiestas de Navidad, con fotografías de Miguel Carrasco.",
-    "El Consejo General de Hermandades y Cofradías ha concretado además la hora de la <a href='#ofrenda-inmaculada-2026-capilla-santo-entierro'>ofrenda floral de las hermandades a la Inmaculada</a>: será el lunes 7 de diciembre a las 19.00 en la capilla del Santo Entierro. Al día siguiente, el martes 8, el Dulce Nombre celebra a las 17.30 la <a href='#dulce-nombre-santiago-cano-exaltador-navidad-igualas-soledad-nino-dios'>exaltación de la Navidad a cargo de Santiago Cano</a> y la bendición de su belén.",
-    "Entre los jóvenes cofrades, la Hermandad Servita de Jesús Cautivo ha convocado la primera reunión del curso de su grupo joven el miércoles 2 de diciembre a las 19.00 en su casa de hermandad de la calle San Sebastián, 25, para organizar las actividades de los próximos meses.",
-    "<span class='howto'>Procesión del Niño Dios de la Amargura: sábado 2 de enero de 2027, por las calles de la feligresía (hora y recorrido, pendientes de publicar). Para salir en el cortejo con varita, cirio, insignia o de monaguillo, hay que dirigirse a la hermandad. Ofrenda floral a la Inmaculada: lunes 7 de diciembre, 19.00, capilla del Santo Entierro. Exaltación de la Navidad del Dulce Nombre: martes 8 de diciembre, 17.30.</span>"
-   ],
-   "seo": [
-    "procesion-nino-dios-amargura-alcala-2-enero-adviento",
-    "Procesión del Niño Dios de la Amargura en Alcalá: 2 de enero",
-    "La Hermandad de la Amargura de Alcalá de Guadaíra presenta el cartel del Niño Dios, que saldrá el 2 de enero, y las hermandades abren el Adviento.",
-    [
-     "Hermandad de la Amargura",
-     "Niño Dios",
-     "Adviento",
-     "Hermandad del Águila",
-     "Santo Entierro",
-     "Divina Pastora",
-     "Inmaculada"
-    ]
-   ]
-  },
-  {
-   "id": "zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint",
-   "sec": "alcala",
-   "kicker": "Inclusión",
-   "iso": "2026-11-30",
-   "hora": "06:55",
-   "src": "Asociación ZALO (Facebook)",
-   "fuente_url": "https://www.facebook.com/1094918843550115/posts/1109182862123713",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El alumnado de ZALO aprende a sublimar productos con la máquina que compró gracias a una ayuda municipal",
-   "sub": "La formación, dentro del programa de Transición a la Vida Adulta de la asociación alcalareña, la impartió la empresaria Sara Córdoba Gaitán, de Soluciones Gráficas Guadaprint",
-   "caption": "Un alumno de la Asociación ZALO maneja la máquina de sublimación durante la formación en la sede de la entidad, en Alcalá de Guadaíra.",
-   "foto": "zalo-formacion-sublimacion-vida-adulta-of.jpg",
-   "fotocredito": "Facebook de la Asociación ZALO",
-   "claves": [
-    "El alumnado del programa de Transición a la Vida Adulta de la Asociación ZALO, de Alcalá de Guadaíra, ha recibido una formación en sublimación, una técnica para estampar diseños en tejidos y objetos.",
-    "La asociación usó una máquina de sublimación 8 en 1 que compró con la subvención municipal para mejoras de las sedes de entidades sociales.",
-    "Impartió la formación Sara Córdoba Gaitán, de la empresa Soluciones Gráficas Guadaprint.",
-    "ZALO es una de las 11 entidades que forman la Mesa de las Capacidades de Alcalá junto a la Delegación municipal de Servicios Sociales."
-   ],
-   "body": [
-    "El alumnado del programa de Transición a la Vida Adulta de la Asociación ZALO, entidad de Alcalá de Guadaíra que trabaja con personas con discapacidad, ha recibido una formación en sublimación para adquirir nuevas competencias laborales, según ha publicado la asociación en su perfil de Facebook el domingo 29 de noviembre.",
-    "La sublimación es una técnica de estampación por calor que permite pasar un diseño a tejidos, tazas, gorras u otros objetos. Para el taller, la asociación usó una máquina de sublimación 8 en 1, que admite varias piezas intercambiables para estampar soportes distintos.",
-    "ZALO explica que compró esa máquina con la subvención del Ayuntamiento de Alcalá para mejoras de las sedes de las entidades. La asociación no precisa de qué convocatoria procede la ayuda. La línea municipal de ayudas para equipar sedes de entidades sociales abrió su convocatoria de 2026 el 13 de noviembre, con 63.400 euros, como <a href='#subvenciones-sedes-entidades-sociales-2026-63400'>publicó el Boletín Oficial de la Provincia</a>.",
-    "La formación la impartió Sara Córdoba Gaitán, de la empresa Soluciones Gráficas Guadaprint, a quien la entidad agradece haber compartido «sus conocimientos, su tiempo y su experiencia» para acercar a sus alumnos al oficio. Según ZALO, el objetivo era que adquirieran «nuevas habilidades ocupacionales», y la asociación vincula el taller a sus productos solidarios.",
-    "El programa de Transición a la Vida Adulta es la línea de ZALO que acompaña a sus usuarios en el paso a la etapa adulta, y la entidad lo presenta con el lema «Avanzamos juntos en tu transición a la vida adulta». Con este taller, según la asociación, el alumnado suma competencias laborales nuevas.",
-    "ZALO forma parte de la Mesa de las Capacidades, que agrupa a la Delegación municipal de Servicios Sociales y a 11 entidades de la ciudad que trabajan por la inclusión y que cumplió diez años este otoño con <a href='#mesa-capacidades-diez-anos-gala'>una gala en la que participaron usuarios y familias</a>.",
-    "<span class='howto'>Quién: Asociación ZALO, entidad de Alcalá de Guadaíra que integra la Mesa de las Capacidades. Qué: formación en sublimación del programa de Transición a la Vida Adulta. Con quién: Sara Córdoba Gaitán (Soluciones Gráficas Guadaprint). Equipo: máquina de sublimación 8 en 1, comprada con una ayuda municipal para sedes de entidades sociales.</span>"
-   ],
-   "seo": [
-    "zalo-formacion-sublimacion-transicion-vida-adulta-alcala",
-    "ZALO forma a su alumnado en sublimación en Alcalá",
-    "La Asociación ZALO de Alcalá de Guadaíra forma en sublimación a su alumnado de Transición a la Vida Adulta con una máquina pagada con una ayuda municipal.",
-    [
-     "Asociación ZALO",
-     "discapacidad",
-     "Mesa de las Capacidades",
-     "formación",
-     "Transición a la Vida Adulta",
-     "Guadaprint"
-    ]
-   ]
   },
   {
    "id": "29n-participacion-alcala",
