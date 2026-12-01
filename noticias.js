@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-11-30",
+  "actualizado": "2026-12-01",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -32,6 +32,10 @@ window.EP = {
    {
     "id": "zambomba-solidaria-te-naces-caseta-municipal-navidad-inclusiva",
     "fecha": "2026-11-30"
+   },
+   {
+    "id": "zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint",
+    "fecha": "2026-12-01"
    }
   ]
  },
@@ -196,6 +200,99 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "espacios-municipales-ordenanza-anexos-29-edificios-aforos",
+   "sec": "alcala",
+   "kicker": "Equipamientos",
+   "iso": "2026-12-01",
+   "hora": "07:10",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796083217891-final-293170df.pdf",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá actualiza la lista de 29 edificios municipales que entidades y vecinos pueden pedir prestados",
+   "sub": "El BOP publica los aforos de cada sala, del Auditorio Riberas del Guadaíra a los molinos del río, y el nuevo modelo de solicitud",
+   "caption": "Fachada del Teatro Auditorio Riberas del Guadaíra, a los pies del castillo de Alcalá de Guadaíra, uno de los espacios del catálogo municipal.",
+   "foto": "espacios-municipales-ordenanza-anexos-riberas-of.jpg",
+   "fotocredito": "Zarateman / Wikimedia Commons (CC0)",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha publicado en el BOP de Sevilla del 1 de diciembre de 2026 los nuevos anexos I y II de la ordenanza sobre el uso de edificios, locales e instalaciones municipales.",
+    "El anexo I enumera 29 edificios e instalaciones, con el aforo máximo de cada sala según su disposición.",
+    "El Auditorio Riberas del Guadaíra figura con 634 plazas en el patio de butacas y 250 en el anfiteatro; el Teatro Gutiérrez de Alba, con 263 y 120.",
+    "El anexo II es el modelo de solicitud, en el que la persona o entidad declara que ni ella ni la actividad tienen ánimo de lucro."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha actualizado la relación de 29 edificios, locales e instalaciones municipales que pueden solicitar entidades y vecinos para sus actividades, con el aforo máximo de cada sala. El Boletín Oficial de la Provincia (BOP) de Sevilla lo publica este martes 1 de diciembre.",
+    "La actualización afecta a los anexos I y II de la ordenanza reguladora de la autorización del uso de edificios, locales e instalaciones municipales. La aprobó la concejala delegada de Modernización Administrativa y Servicio a la Ciudadanía, Mª de los Ángeles Ballesteros Núñez (PSOE), mediante la resolución 2026-6010, del 18 de noviembre. El <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796083217891-final-293170df.pdf'>anuncio del BOP</a> ocupa 21 páginas.",
+    "## Del Auditorio a los molinos",
+    "El anexo I recorre los centros cívicos y sociales de los distritos, la Casa de la Cultura y la Universidad Popular, la Biblioteca Pública Municipal Editor José Manuel Lara, el Centro de la Igualdad, el Centro de Servicios Sociales, el Centro de Turismo, el Parque Centro, el edificio El Madroño, La Procesadora, el Museo de la Ciudad y la Casa de la Juventud.",
+    "La lista incluye también el Castillo de Alcalá y su centro de interpretación, y seis molinos del Guadaíra: La Mina, La Tapada, El Algarrobo, San Juan, Benarrosa y La Aceña. De cada espacio se indica la sala, la forma de disponer al público (auditorio, escuela, en «U», de pie o cóctel) y el aforo máximo en cada caso.",
+    "Entre los espacios grandes, el Teatro Auditorio Riberas del Guadaíra tiene 634 plazas en el patio de butacas y 250 en el anfiteatro, y el Teatro Gutiérrez de Alba, 263 en el patio de butacas y 120 en el anfiteatro. La Caseta Municipal, pabellón multiusos del recinto ferial, figura con 846 plazas en disposición de auditorio en su sala principal.",
+    "En el edificio La Procesadora, la relación separa un apartado de alquiler para eventos empresariales, con salas como la multiusos del edificio A, de 100 plazas. El Auditorio Riberas del Guadaíra ha acogido este mes actos como el <a href='#concierto-santa-cecilia-auditorio-riberas-29-noviembre'>concierto de Santa Cecilia de la Asociación Musical del Águila</a>.",
+    "## Cómo se piden",
+    "El anexo II es el modelo de solicitud. En él se indican el espacio, el número de asistentes previsto, las fechas y las horas de inicio y fin, contando el montaje y el desmontaje. Quien firma declara que ni la persona o entidad solicitante ni la actividad tienen ánimo de lucro, y autoriza al Ayuntamiento a comprobar de oficio los datos.",
+    "El formulario pide adjuntar, si procede, el justificante de pago de los precios públicos vigentes. El anuncio no recoge las tarifas ni detalla qué cambia respecto a la versión anterior de los anexos.",
+    "<span class='howto'>Qué es: actualización de los anexos I (relación de edificios y aforos) y II (modelo de solicitud) de la ordenanza de uso de edificios, locales e instalaciones municipales. Dónde se publica: BOP de Sevilla número 232, del martes 1 de diciembre de 2026 (CVE BOP-SE-2026-232003). Quién la firma: resolución 2026-6010, del 18 de noviembre. Verificación del documento: sede electrónica del Ayuntamiento, ciudadalcala.sedelectronica.es.</span>"
+   ],
+   "seo": [
+    "espacios-municipales-alcala-aforos-ordenanza-solicitud",
+    "Espacios municipales de Alcalá: 29 edificios y sus aforos",
+    "El BOP publica la lista actualizada de 29 edificios municipales de Alcalá de Guadaíra que se pueden pedir, con aforos y el nuevo modelo de solicitud.",
+    [
+     "espacios municipales",
+     "Auditorio Riberas del Guadaíra",
+     "Teatro Gutiérrez de Alba",
+     "molinos del Guadaíra",
+     "La Procesadora",
+     "BOP de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "cordel-gandul-via-pecuaria-acceso-se-208-induplaver",
+   "sec": "alcala",
+   "kicker": "Medio ambiente",
+   "iso": "2026-12-01",
+   "hora": "07:10",
+   "src": "Junta de Andalucía",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796083281534-final-258e02d3.pdf",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Una empresa pide ocupar 200 m² del Cordel del Gandul para abrir un acceso desde una finca a la SE-208",
+   "sub": "La Junta somete a información pública durante un mes la solicitud de Induplaver Trading en el término de Alcalá de Guadaíra",
+   "caption": "El núcleo de Gandul, en el término de Alcalá de Guadaíra, visto desde el campo. Imagen de archivo.",
+   "foto": "cordel-gandul-via-pecuaria-acceso-se-208-of.jpg",
+   "fotocredito": "Javitour / Wikimedia Commons (CC0)",
+   "claves": [
+    "La Delegación Territorial en Sevilla de la Consejería de Sostenibilidad abre información pública sobre la ocupación de 200 metros cuadrados de la vía pecuaria Cordel del Gandul, en Alcalá de Guadaíra.",
+    "La ocupación es para ejecutar el acceso desde una finca a la carretera SE-208, ramal de la A-92 a El Gandul, en el punto kilométrico 0,100.",
+    "La promueve la empresa Induplaver Trading, S.L., según el anuncio publicado en el BOP de Sevilla del 1 de diciembre de 2026.",
+    "El expediente, VP/1515/2026, puede consultarse y recibir alegaciones durante un mes desde el día siguiente a la publicación."
+   ],
+   "body": [
+    "La Junta de Andalucía ha abierto un periodo de información pública de un mes sobre la petición de la empresa Induplaver Trading para ocupar 200 metros cuadrados de la vía pecuaria Cordel del Gandul, en Alcalá de Guadaíra, y construir un acceso desde una finca a la carretera provincial SE-208.",
+    "El anuncio se publica en el BOP de Sevilla del martes 1 de diciembre. El acuerdo lo firma la delegada territorial en Sevilla de la Consejería de Sostenibilidad, Inmaculada Gallardo Pinto. El expediente lleva el número VP/1515/2026 y su denominación es «ocupación para la ejecución del proyecto de acceso desde finca a la carretera de la Diputación Provincial de Sevilla», en el ramal de la A-92 a El Gandul, en el punto kilométrico 0,100.",
+    "Las vías pecuarias son caminos de titularidad pública de la Junta, destinados en origen al tránsito del ganado. La Delegación abre esta información pública conforme al artículo 48.1 del Reglamento de Vías Pecuarias de Andalucía, de 1998, dentro del procedimiento para autorizar la ocupación.",
+    "El anuncio no detalla el tipo de actividad de la finca ni la duración de la ocupación solicitada. Tampoco precisa si la carretera tendrá un nuevo cruce o solo un acceso directo desde la parcela.",
+    "## Cómo presentar alegaciones",
+    "El plazo de exposición pública es de un mes a contar desde el día siguiente a la publicación en el BOP. A las personas que reciban notificación directa se les da además un plazo de 15 días desde que la reciban. Las alegaciones se dirigen a la delegada territorial y se presentan por escrito en cualquier registro público, incluido el Registro Electrónico General de la Junta.",
+    "La documentación se puede consultar en la web de participación de la Consejería y en la Delegación Territorial, en la avenida de Grecia, 17 (edificio administrativo Los Bermejales, Sevilla), de 9.00 a 14.00 horas, de lunes a viernes y con cita previa.",
+    "<span class='howto'>Expediente: VP/1515/2026, ocupación de 200 m² del Cordel del Gandul (Alcalá de Guadaíra). Promotor: Induplaver Trading, S.L. Plazo: un mes desde el 2 de diciembre de 2026. Dónde consultar: juntadeandalucia.es/organismos/sostenibilidadymedioambiente/servicios/participacion/todos-documentos.html o en la Delegación Territorial (avenida de Grecia, 17, Sevilla; teléfono 955 121 144). Anuncio: <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796083281534-final-258e02d3.pdf'>BOP de Sevilla, CVE BOP-SE-2026-232040</a>.</span>"
+   ],
+   "seo": [
+    "cordel-gandul-via-pecuaria-ocupacion-acceso-se-208",
+    "Cordel del Gandul: piden ocupar 200 m² para un acceso",
+    "La Junta abre un mes de información pública sobre la ocupación de 200 m² del Cordel del Gandul, en Alcalá de Guadaíra, para un acceso a la SE-208.",
+    [
+     "Cordel del Gandul",
+     "vías pecuarias",
+     "Gandul",
+     "SE-208",
+     "Junta de Andalucía",
+     "información pública"
+    ]
+   ]
+  },
   {
    "id": "distrito-sur-adjudicacion-servicios-888870-euros",
    "sec": "deportes",
@@ -424,7 +521,8 @@ window.EP = {
      "Transición a la Vida Adulta",
      "Guadaprint"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "29n-escrutinio-directo",
@@ -1073,8 +1171,7 @@ window.EP = {
      "Rocío Bastida",
      "Recinto Ferial de San Juan"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "poomsae-bronce-arturo-regadera-isabel-cubero-shiaolin-osbo-campeonato-andalucia",
@@ -1925,7 +2022,7 @@ window.EP = {
     "## Premiada en Almagro",
     "Según la nota municipal, la propuesta mezcla locura, tragedia y comedia con momentos de improvisación. El cartel la presenta como ganadora del 14.º Certamen Barroco Infantil del Festival Internacional de Teatro Clásico de Almagro.",
     "El delegado de Cultura, Christopher Rivas, ha animado a los vecinos a acudir a esta versión «renovada y trepidante» de un clásico, en la que los tres intérpretes defienden maneras opuestas de abordar el texto, según recoge la nota del Ayuntamiento.",
-    "La función se suma a la <a href='#agenda-cultural-noviembre-2026'>agenda cultural de noviembre</a> en Alcalá. La nota municipal no detalla el precio de las entradas, que se consulta en la web de venta.",
+    "La función se suma a la agenda cultural de noviembre en Alcalá. La nota municipal no detalla el precio de las entradas, que se consulta en la web de venta.",
     "<span class='howto'><b>«Hamlet», de Guayominí Producciones.</b> Cuándo: viernes 27 de noviembre de 2026, 20.30. Dónde: Teatro Gutiérrez de Alba, Alcalá de Guadaíra. Entradas: entradas.alcaladeguadaira.es.</span>"
    ],
    "seo": [
@@ -6231,7 +6328,7 @@ window.EP = {
     "El musical «Cenicienta, la Leyenda» se representa el domingo 22 de noviembre de 2026, a las 12.00, en el Auditorio Riberas del Guadaíra, en una función familiar a beneficio de la obra social de la Cabalgata de Reyes Magos de Alcalá de Guadaíra.",
     "Así lo ha anunciado la Cabalgata en su perfil de Facebook, donde presenta el espectáculo como un musical con música y fantasía para disfrutar en familia y señala que es apto para todos los públicos. La asociación anima a los vecinos a acudir para colaborar con su labor solidaria.",
     "Las entradas se venden en la plataforma giglon.com. La Cabalgata no ha detallado en su publicación el precio de las localidades ni la compañía que pone en escena el musical.",
-    "La función ya figuraba en la <a href='#agenda-cultural-noviembre-2026'>programación de noviembre del Auditorio</a>, junto a los conciertos de Joana Jiménez y de Rancapino Chico. Lo que añade ahora la Cabalgata es el destino de la recaudación, que irá a su obra social.",
+    "La función ya figuraba en la programación de noviembre del Auditorio, junto a los conciertos de Joana Jiménez y de Rancapino Chico. Lo que añade ahora la Cabalgata es el destino de la recaudación, que irá a su obra social.",
     "## La Cabalgata suma apoyos",
     "Ese mismo lunes, la Cabalgata ha agradecido en sus redes al Club de Tenis Oromana que haya dedicado a la asociación la jornada de menores del XXII Torneo Ciudad de Alcalá, un gesto con el que, según la asociación, el club contribuye a mantener viva la ilusión de los niños.",
     "La asociación ya trabaja en la cabalgata de 2027. A comienzos de noviembre <a href='#cabalgata-reyes-2027-designacion-sorpresa-reyes-magos'>comunicó por sorpresa quiénes serán los Reyes Magos</a> de la próxima edición, que recorrerá la ciudad la tarde del 5 de enero.",
@@ -6325,7 +6422,7 @@ window.EP = {
     "La víspera, el viernes 13, la Peña Flamenca El Arrabal acogió la actuación de Gloria del Rosario, la cita alcalareña dentro del mismo ciclo.",
     "## Un ciclo provincial",
     "«Sevilla Flamenca» es la programación de la Diputación de Sevilla para el Día Internacional del Flamenco, que se celebra cada 16 de noviembre desde que la UNESCO declaró el flamenco Patrimonio Cultural Inmaterial de la Humanidad en 2010. El ciclo se impulsa a través de Prodetur, la sociedad de promoción de la Diputación, y en Alcalá ha contado con la participación de las delegaciones municipales de Cultura y de Turismo.",
-    "El delegado de Cultura, Christopher Rivas, había defendido en la presentación del programa el papel de las peñas como espacios para mantener vivo el flamenco. La agenda cultural de noviembre sigue en el Auditorio con <a href='#agenda-cultural-noviembre-2026'>otras citas</a> de música y artes escénicas."
+    "El delegado de Cultura, Christopher Rivas, había defendido en la presentación del programa el papel de las peñas como espacios para mantener vivo el flamenco. La agenda cultural de noviembre sigue en el Auditorio con otras citas de música y artes escénicas."
    ],
    "seo": [
     "dia-flamenco-alcala-2026-auditorio-lleno",
@@ -8006,7 +8103,7 @@ window.EP = {
     "La Hermandad del Rosario de Alcalá de Guadaíra celebrará su IV Zambomba el sábado 28 de noviembre, a las 13.00, en el patio del Colegio Salesianos, según el cartel que ha difundido la corporación. Actuarán Juan Tejero y el grupo Tirititrán, bajo el lema «Que suenen los villancicos y se encienda la Navidad».",
     "La entrada cuesta cinco euros e incluye una tapa de garbanzos. El cartel anuncia también un ambigú a precios populares y otras actuaciones, sin concretar cuáles. Las entradas <a href='https://www.giglon.com/todos?idEvent=zambomba-hermandad-del-rosario20261128'>ya están a la venta en la plataforma Giglon</a>.",
     "La hermandad había adelantado la venta de entradas en el programa Alcalá Cofrade, donde anunció además la entrega de su cuarto Olivo de Plata a Fernando Domínguez Troncoso, antiguo hermano mayor.",
-    "Es una de las zambombas de estas fechas en la ciudad. La <a href='#agenda-cultural-noviembre-2026'>agenda cultural de noviembre</a> incluye la del Coro de San Miguel el día 27, y la Hermandad del Dulce Nombre tiene la suya prevista para el 20 de diciembre.",
+    "Es una de las zambombas de estas fechas en la ciudad. La agenda cultural de noviembre incluye la del Coro de San Miguel el día 27, y la Hermandad del Dulce Nombre tiene la suya prevista para el 20 de diciembre.",
     "<span class='howto'>IV Zambomba del Rosario. Sábado 28 de noviembre, 13.00. Patio del Colegio Salesianos, Alcalá de Guadaíra. Entrada: 5 euros, con tapa de garbanzos. Venta en giglon.com.</span>"
    ],
    "seo": [
@@ -8112,105 +8209,6 @@ window.EP = {
      "baloncesto",
      "Pabellón Distrito Sur",
      "Alcalá de Guadaíra"
-    ]
-   ]
-  },
-  {
-   "id": "puente-rueda-prensa-urda-centro-control",
-   "sec": "politica",
-   "kicker": "Accidente de Urda",
-   "iso": "2026-10-31",
-   "src": "El Panadero",
-   "title": "Puente atribuye el choque de Urda a un fallo del centro de control de Adif y se niega a dimitir",
-   "sub": "El ministro de Transportes dice que en la sala de Atocha había 16 controladores, que el sistema LZB ha tenido 170 incidencias este año y que comparecerá el martes en el Congreso",
-   "caption": "Óscar Puente, en la reunión del centro de coordinación de la emergencia en Toledo, el jueves 29 de octubre.",
-   "foto": "urda-puente-comparecencia-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "rel": [
-    "accidente-tren-urda-ave-iryo",
-    "urda-audios-centro-control-adif"
-   ],
-   "claves": [
-    "El ministro de Transportes, Óscar Puente, atribuyó el 30 de octubre de 2026 el choque de trenes de Urda (Toledo) a un fallo del centro de control de Adif en Atocha y descartó dimitir.",
-    "Según Puente, en la sala de control había 16 controladores y el sistema LZB ha registrado 170 incidencias en 2026, dentro de lo habitual en Europa.",
-    "Puente comparecerá a petición propia el martes 3 de noviembre a las 17:00 ante la Diputación Permanente del Congreso.",
-    "El Gobierno de Castilla-La Mancha mantiene en 69 los muertos verificados, pero prevé que la cifra supere los 70."
-   ],
-   "body": [
-    "El ministro de Transportes, Óscar Puente, atribuyó el viernes 30 de octubre a un fallo en el centro de control de Adif en Madrid-Puerta de Atocha el choque de trenes de Urda (Toledo), que ha causado al menos 69 muertos, y descartó dimitir. Lo dijo en una rueda de prensa de casi dos horas en la sede del ministerio.",
-    "Según Puente, los indicios apuntan a que el accidente se debe a un fallo del centro de control, que asumió la gestión del tráfico después de la avería del sistema de seguridad LZB. El ministro explicó que los operadores sabían que el tren de Iryo seguía parado en la vía cuando el AVE de Renfe lo alcanzó, pero evitó culpar a un trabajador concreto: la investigación, dijo, examinará cada decisión, cada comunicación y cada fallo del sistema.",
-    "El ministro avisó de que, si se demuestran fallos de control o de organización, se exigirán responsabilidades individuales por los cauces que correspondan. Sobre Iryo, aseguró que no quiere culpar a la compañía.",
-    "## Dieciséis controladores y 170 incidencias",
-    "En la sala del centro de control de Atocha había 16 controladores en el momento del accidente, según Puente. El ministro afirmó que el LZB, el sistema que vigila desde la cabina la velocidad de los trenes y la distancia entre ellos, ha registrado 170 incidencias en lo que va de 2026, una cifra que situó dentro de lo habitual en las redes europeas.",
-    "El LZB se está sustituyendo por el sistema europeo ERTMS. En la línea Madrid-Sevilla la instalación está terminada, pero el nuevo sistema todavía no funciona porque tiene que superar las fases de pruebas, explicó el ministro. Puente abrió además la posibilidad de cortar temporalmente la línea Madrid-Barcelona para acelerar su modernización, una medida que está en estudio y no se ha decidido.",
-    "## «No me voy a esconder detrás de nadie»",
-    "Puente descartó dimitir. «No me voy a esconder detrás de nadie», dijo, y aseguró que seguirá adelante con el respaldo del presidente del Gobierno, Pedro Sánchez. Solo dejaría el cargo, explicó, si su continuidad perjudicara al proyecto político del Gobierno. Recordó que el PSOE no pidió la dimisión de la ministra de Fomento Ana Pastor tras el accidente de Angrois de 2013.",
-    "El ministro dijo que seguirá viajando en tren y expresó su «absoluta desolación» por la muerte de la exministra Fátima Báñez, que viajaba en el Iryo. Comparecerá a petición propia el martes 3 de noviembre a las 17:00 ante la Diputación Permanente del Congreso. Sus primeras explicaciones, del día del accidente, están en la pieza sobre la orden del centro de control.",
-    "## Más de 70 muertos, previsiblemente",
-    "El Gobierno de Castilla-La Mancha mantiene en 69 los muertos verificados, aunque su presidente, Emiliano García-Page, admitió el viernes que la cifra superará previsiblemente los 70. Hay 70 denuncias de desaparición y 31 bolsas con restos parciales pendientes de identificar. «Cuando hablamos de fallecidos estamos hablando de cuerpos completos», explicó. La emergencia ha bajado al nivel 1.",
-    "La alta velocidad entre Madrid y Andalucía, la que usan los vecinos de Alcalá de Guadaíra desde Sevilla-Santa Justa, sigue cortada sin fecha de reapertura. El balance y la situación en Alcalá están en la noticia principal del accidente, y las alternativas para viajar, en la guía para ir a Madrid sin AVE."
-   ],
-   "seo": [
-    "oscar-puente-rueda-prensa-urda-centro-control-adif",
-    "Puente culpa al control de Adif del choque de Urda",
-    "Óscar Puente atribuye el choque de trenes de Urda a un fallo del centro de control de Adif, descarta dimitir y comparecerá el martes en el Congreso.",
-    [
-     "Óscar Puente",
-     "accidente de Urda",
-     "Adif",
-     "centro de control de Atocha",
-     "sistema LZB",
-     "Congreso",
-     "AVE Madrid-Sevilla"
-    ]
-   ]
-  },
-  {
-   "id": "agenda-cultural-noviembre-2026",
-   "sec": "cultura",
-   "kicker": "Agenda cultural",
-   "iso": "2026-10-31",
-   "hora": "09:12",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/agenda",
-   "title": "Joana Jiménez, María Terremoto y Rancapino Chico, en la agenda cultural de noviembre en Alcalá",
-   "sub": "El auditorio Riberas del Guadaíra programa cinco espectáculos entre el 6 y el 28 de noviembre y el Centro San Miguel ofrece flamenco, poesía y teatro casi todos los fines de semana",
-   "caption": "Cartel del concierto de Joana Jiménez «Al compás de la Tercera Palabra», el 13 de noviembre en el auditorio Riberas del Guadaíra.",
-   "foto": "agenda-cultural-noviembre-2026-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "encuadre": "contain",
-   "claves": [
-    "La agenda municipal de Alcalá de Guadaíra para noviembre de 2026 incluye en el auditorio Riberas del Guadaíra a Joana Jiménez (13 de noviembre), la gala de clausura de Sevilla Flamenca (15), el musical «Cenicienta, la Leyenda» (22) y a Rancapino Chico (28).",
-    "La gala de Sevilla Flamenca, con María Terremoto, Emilio Caracafé, El Petete y Jóvenes de las 3000, es por invitación: se recogen desde el 5 de noviembre, dos por persona.",
-    "El Centro San Miguel programa del 7 al 28 de noviembre baile flamenco, cante, poesía, comedia y teatro, casi todo con entrada libre hasta completar aforo.",
-    "El luto oficial que suspendió los actos municipales termina a las 24.00 horas del sábado 31 de octubre."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha publicado en su agenda la programación cultural de noviembre, que reúne en el auditorio Riberas del Guadaíra a Joana Jiménez, Rancapino Chico y la gala de clausura del circuito Sevilla Flamenca. La oferta se reanuda tras el luto oficial por el accidente de Urda, que termina a las 24.00 horas del sábado 31 de octubre.",
-    "El luto obligó a suspender todos los actos municipales del 29 al 31 de octubre, entre ellos el PanarraFest y el PrePanarraFest, cuyas entradas se devuelven. La agenda de noviembre mantiene las fechas anunciadas para el resto del otoño.",
-    "## Cinco citas en el auditorio",
-    "Abre el mes el viernes 6 de noviembre, a las 20.30 horas, «Homenaje al Soul», con Kike Baeza y The Soul Makers. Es un concierto solidario por el 50 aniversario de la Asociación Alcalareña de Educación Especial, con entradas en la web municipal de venta.",
-    "El viernes 13 de noviembre, a las 21.00 horas, la cantante Joana Jiménez presenta «Al compás de la Tercera Palabra». Según la ficha municipal, M. José Alcalá y Jesús Navarro actuarán antes del concierto principal. Las entradas se venden en entradas.alcaladeguadaira.es.",
-    "El domingo 15 de noviembre, a las 13.00 horas, llega la gala de clausura del circuito Sevilla Flamenca, con María Terremoto, Emilio Caracafé, El Petete y Jóvenes de las 3000. La entrada es por invitación, que se reparte en el propio auditorio y en la Casa de la Cultura desde el 5 de noviembre, con un máximo de dos por persona.",
-    "Para el público familiar, el domingo 22 de noviembre a las 12.00 horas se representa el musical «Cenicienta, la Leyenda», con entradas en giglon.com. El sábado 28 de noviembre, a las 20.00 horas, Alonso Núñez «Rancapino Chico» trae «El cante por Navidad», un repertorio de villancicos adaptados a palos flamencos, con Antonio Higuero a la guitarra. Las entradas también están en giglon.com.",
-    "## El Centro San Miguel y las exposiciones",
-    "El Centro San Miguel tiene actividad del 7 al 28 de noviembre. El 7, a las 20.00 horas, la compañía de Verónica Nieto baila «La Roldana: la indómita escultora»; el 13, a las 21.00, hay recital de baile con Gloria del Rosario; el 20, a las 19.30, Luis Brenes ofrece un recital de poesía de homenaje a Alcalá, y el 21, a las 13.00, canta Elvira Ponce dentro del ciclo Otoño Flamenco en Sevilla. Los días 18 y 19 abre sus puertas por el Día Mundial del Flamenco.",
-    "El mismo centro acoge el 21 y el 22 un festival internacional de comedia del arte de la Asociación Cultural La Sala, con inscripción gratuita, la zambomba del Coro de San Miguel el 27 (entrada de 5 euros, con reserva) y el teatro «Rebelión», de la Escuela Dos Lunas, el 28. El resto de sus actividades son de entrada libre hasta completar aforo.",
-    "En las salas siguen abiertas la retrospectiva del escultor Antonio Cerero en el Museo de Alcalá, hasta el 8 de noviembre, y la exposición del XXIII Concurso de Pintura al Aire Libre Emilio Sánchez Perrier en la Casa de la Cultura, hasta el 15.",
-    "<span class='howto'>Auditorio Riberas del Guadaíra: Soul (6 de noviembre, 20.30), Joana Jiménez (13, 21.00), Sevilla Flamenca (15, 13.00, por invitación desde el 5), «Cenicienta, la Leyenda» (22, 12.00) y Rancapino Chico (28, 20.00). Jornadas de Narración y Educación: 14 y 15 de noviembre en la biblioteca Editor José Manuel Lara, con inscripción gratuita hasta el 6. Taller de gestión emocional: 20 de noviembre, 19.00, Distrito Norte, gratuito con reserva. Programación completa en alcaladeguadaira.es/agenda.</span>"
-   ],
-   "seo": [
-    "agenda-cultural-noviembre-alcala-joana-jimenez-rancapino",
-    "Agenda cultural de noviembre en Alcalá de Guadaíra",
-    "Joana Jiménez, María Terremoto con Sevilla Flamenca y Rancapino Chico encabezan la agenda de noviembre de Alcalá de Guadaíra en el auditorio y San Miguel.",
-    [
-     "agenda cultural",
-     "auditorio Riberas del Guadaíra",
-     "Joana Jiménez",
-     "Rancapino Chico",
-     "María Terremoto",
-     "Sevilla Flamenca",
-     "Centro San Miguel"
     ]
    ]
   },
