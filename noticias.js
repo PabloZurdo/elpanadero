@@ -201,6 +201,284 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones",
+   "sec": "alcala",
+   "kicker": "Vivienda",
+   "iso": "2026-12-01",
+   "hora": "22:08",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=ztOnBdKdqD8&t=134s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Salen las listas provisionales de las 107 viviendas protegidas de Mar Mediterráneo: cinco días para alegar",
+   "sub": "Las viviendas de dos dormitorios costarán 115.000 euros más 15.000 de garaje y trastero; el sorteo será ante notario cuando haya lista definitiva",
+   "caption": "La alcaldesa, Ana Isabel Jiménez, en la presentación de una promoción de VIVE Alcalá, en una imagen de archivo.",
+   "foto": "vpo-107-viviendas-listados-provisionales-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "VIVE Alcalá publicó el martes 1 de diciembre de 2026 las listas provisionales de participantes en el sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo.",
+    "Los interesados tienen cinco días desde el 1 de diciembre para presentar alegaciones en la sede electrónica de VIVE Alcalá.",
+    "Cada vivienda, de dos dormitorios, cuesta 115.000 euros, más 15.000 euros por el garaje y el trastero.",
+    "La fecha, el lugar y la hora del sorteo ante notario los fijará el Consejo de Administración de VIVE Alcalá tras aprobar la lista definitiva."
+   ],
+   "body": [
+    "La empresa municipal de vivienda de Alcalá de Guadaíra, VIVE Alcalá, publicó el martes 1 de diciembre de 2026 las listas provisionales de las personas que pueden participar en el sorteo de las 107 viviendas protegidas en compraventa de la avenida Mar Mediterráneo. Desde ese día hay cinco días para presentar alegaciones.",
+    "Las listas se pueden consultar en la web municipal y en el <a href='https://vivealcaladeguadaira.sedelectronica.es/transparency/73c56382-e827-42fd-adc8-bdf410b6f0ce/' target='_blank' rel='noopener'>portal de transparencia de VIVE Alcalá</a>. Quien detecte un error, por ejemplo que no aparece pese a haber presentado la solicitud, debe registrar la reclamación en la sede electrónica de la empresa pública. Hay además una lista específica para las personas con movilidad reducida que optan al cupo de viviendas adaptadas.",
+    "## Quién figura en las listas",
+    "Según la <a href='https://www.alcaladeguadaira.es/noticias/10045/publicados-los-listados-provisionales-de-participantes-en-el-proceso-de-seleccion-de-las-107-viviendas-protegidas-promovidas-por-vive-alcala' target='_blank' rel='noopener'>nota del Ayuntamiento</a>, en las listas aparecen quienes cumplen los requisitos de la convocatoria: estar empadronados en Alcalá, no tener una vivienda en propiedad y haber pedido la inscripción en el Registro de Demandantes de Vivienda antes del 31 de julio de 2026.",
+    "Todas las viviendas de la promoción tienen dos dormitorios. Su precio es de 115.000 euros, a los que se suman 15.000 euros por la plaza de garaje y el trastero, 130.000 euros en total.",
+    "Cuando termine el plazo de alegaciones, VIVE Alcalá emitirá un certificado con la lista definitiva. Después, su Consejo de Administración aprobará la fecha, el lugar y la hora del sorteo, que se hará en un espacio público con aforo suficiente y ante notario. El Ayuntamiento habla de «las próximas semanas», sin fecha concreta.",
+    "## Préstamo de 11 millones",
+    "La promoción se financia con el préstamo de 11 millones de euros que <a href='#pleno-noviembre-led-vive-piscina-cabeza-hermosa'>el Pleno aprobó el 17 de noviembre</a> para VIVE Alcalá. Según explicó entonces el gobierno municipal, el crédito hipotecario se subrogará a los compradores cuando firmen sus hipotecas.",
+    "La alcaldesa, Ana Isabel Jiménez, sostiene en la nota municipal que el objetivo es ofrecer viviendas protegidas «con precios realmente asequibles, por debajo de los valores del mercado, que estén al alcance de la mayoría de las familias alcalareñas». El precio de la vivienda en Alcalá subió un 18,5 % en un año en el tercer trimestre, según <a href='#precio-vivienda-alcala-sube-18-5-por-ciento-tercer-trimestre'>los datos que publicó El Panadero</a>.",
+    "<span class='howto'>Qué: listas provisionales del sorteo de 107 viviendas protegidas en compraventa en la avenida Mar Mediterráneo. Plazo de alegaciones: cinco días desde el martes 1 de diciembre de 2026. Dónde reclamar: sede electrónica de VIVE Alcalá (vivealcaladeguadaira.sedelectronica.es). Precio: 115.000 euros más 15.000 euros de garaje y trastero. Sorteo: ante notario, en fecha por anunciar.</span>"
+   ],
+   "seo": [
+    "listas-provisionales-107-viviendas-protegidas-mar-mediterraneo",
+    "107 viviendas protegidas en Alcalá: listas y alegaciones",
+    "VIVE Alcalá publica las listas provisionales del sorteo de 107 viviendas protegidas en Mar Mediterráneo, a 115.000 euros: cinco días para alegar.",
+    [
+     "VIVE Alcalá",
+     "vivienda protegida",
+     "avenida Mar Mediterráneo",
+     "sorteo de viviendas",
+     "Ana Isabel Jiménez",
+     "Registro de Demandantes"
+    ]
+   ]
+  },
+  {
+   "id": "hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion",
+   "sec": "economia",
+   "kicker": "Contratos",
+   "iso": "2026-12-01",
+   "hora": "22:08",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=ztOnBdKdqD8&t=357s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El tribunal de contratos de la Junta anula otra vez parte de los pliegos del Hotel Oromana",
+   "sub": "Es la segunda resolución contra la concesión de 40 años y casi 30 millones: el Ayuntamiento tendrá que corregir los criterios y abrir otro plazo",
+   "caption": "Entrada del Hotel Oromana, en el pinar de Oromana.",
+   "foto": "hotel-oromana-tarcja-segundo-recurso-pliegos-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El Tribunal Administrativo de Recursos Contractuales de Andalucía estimó en parte, en una resolución del 18 de noviembre de 2026, un segundo recurso contra los pliegos de la concesión del Hotel Oromana.",
+    "El tribunal anula dos apartados sobre la puntuación de las inversiones adicionales, ordena eliminar las mejoras libres y adaptar el pliego técnico al administrativo.",
+    "El procedimiento vuelve al momento anterior a la aprobación de los pliegos: el Ayuntamiento debe corregirlos, publicarlos de nuevo y abrir un plazo completo de solicitudes.",
+    "La concesión es por 40 años, con un valor estimado de casi 30 millones de euros, para rehabilitar el hotel y convertirlo en un cuatro estrellas."
+   ],
+   "body": [
+    "El Tribunal Administrativo de Recursos Contractuales de Andalucía ha estimado en parte un segundo recurso contra los pliegos de la concesión del Hotel Oromana, en Alcalá de Guadaíra. La resolución, del 18 de noviembre de 2026, obliga al Ayuntamiento a corregir de nuevo las condiciones y a abrir otro plazo para que las empresas presenten sus ofertas.",
+    "Es la segunda vez que el órgano de la Junta de Andalucía corrige esta licitación. El Ayuntamiento aprobó en octubre una nueva convocatoria para subsanar los defectos que el mismo tribunal había señalado al resolver un primer recurso. Con la nueva resolución, el procedimiento vuelve al punto anterior a la aprobación de los pliegos.",
+    "## Qué anula el tribunal",
+    "El tribunal anula dos apartados de los criterios de valoración, los que puntuaban las inversiones adicionales que pudieran comprometer los licitadores. Considera que no fijaban un método suficientemente claro para convertir esas cantidades de dinero en puntos.",
+    "La resolución ordena también eliminar las mejoras libres que las empresas podían proponer y adaptar el pliego de condiciones técnicas para que coincida con los criterios del pliego administrativo. No consta qué empresa o entidad presentó el recurso.",
+    "El Ayuntamiento tendrá que rehacer la documentación, publicarla otra vez y conceder un plazo íntegro para presentar candidaturas.",
+    "## Una concesión de 40 años",
+    "La concesión prevé la rehabilitación, la modernización y la posible ampliación del establecimiento, con el objetivo de convertirlo en un hotel de cuatro estrellas. El contrato tendría una duración de 40 años y un valor estimado de casi 30 millones de euros.",
+    "La licitación ya salió en el debate político de noviembre. Tras el Pleno, la concejala de Vox Carmen Loscertales dudó de que hubiera empresas interesadas por el coste de las reformas exigidas, y el delegado de Turismo, Christopher Rivas, defendió que los cambios en los pliegos habían sido técnicos, según <a href='#vox-tribuna-bomberos-san-rafael-autobus-hotel-oromana'>recogió El Panadero</a>. El plazo de candidaturas de la convocatoria de octubre terminaba el 27 de noviembre.",
+    "<span class='howto'>Qué ha pasado: segunda resolución del Tribunal Administrativo de Recursos Contractuales de Andalucía contra los pliegos de la concesión del Hotel Oromana (18 de noviembre de 2026). Consecuencia: el procedimiento se retrotrae a antes de la aprobación de los pliegos. Próximo paso: el Ayuntamiento debe publicar pliegos corregidos y un nuevo plazo de presentación de candidaturas, sin fecha anunciada.</span>"
+   ],
+   "seo": [
+    "hotel-oromana-tribunal-recursos-contractuales-pliegos-licitacion",
+    "Hotel Oromana: el tribunal anula otra vez parte del pliego",
+    "Un segundo recurso obliga al Ayuntamiento de Alcalá a corregir los pliegos de la concesión del Hotel Oromana, de 40 años y casi 30 millones de euros.",
+    [
+     "Hotel Oromana",
+     "Tribunal Administrativo de Recursos Contractuales de Andalucía",
+     "concesión",
+     "licitación",
+     "pinar de Oromana",
+     "turismo"
+    ]
+   ]
+  },
+  {
+   "id": "parque-cerro-de-la-era-obras-muros-rampas-abril-2027",
+   "sec": "alcala",
+   "kicker": "Medio ambiente",
+   "iso": "2026-12-01",
+   "hora": "22:08",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=ztOnBdKdqD8&t=759s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Las obras del nuevo parque del Cerro de la Era levantan ya los muros de las rampas y acabarán en abril",
+   "sub": "El Ayuntamiento invierte más de 600.000 euros en convertir un solar municipal sin uso junto al centro en una zona verde de 3.000 metros cuadrados",
+   "caption": "Máquinas y operarios en las obras del parque entre la calle Profesor Esteban Palacios y la plaza Maestro Francisco Rodríguez Cordero.",
+   "foto": "parque-cerro-era-obras-muros-rampas-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Las obras del parque del Cerro de la Era, entre la calle Profesor Esteban Palacios y la plaza Maestro Francisco Rodríguez Cordero, empezaron el 13 de octubre de 2026.",
+    "Estos días se levantan los muros interiores de hormigón de las rampas y los de contención junto a las escaleras laterales.",
+    "El proyecto supera los 600.000 euros y prevé terminar en abril de 2027, según el Ayuntamiento.",
+    "El parque tendrá unos 3.000 metros cuadrados, medio centenar de árboles, juegos infantiles, calistenia, zona canina y riego inteligente."
+   ],
+   "body": [
+    "Las obras del nuevo parque del Cerro de la Era, en Alcalá de Guadaíra, han llegado a la fase de muros. Los operarios levantan estos días los muros interiores de hormigón de las rampas de acceso y los de contención junto a las escaleras laterales. El Ayuntamiento prevé terminar en abril de 2027 una actuación de más de 600.000 euros.",
+    "El parque ocupa un solar municipal entre la calle Profesor Esteban Palacios y la plaza Maestro Francisco Rodríguez Cordero, junto al centro urbano. Según la <a href='https://www.alcaladeguadaira.es/noticias/10043/%E2%80%8Bavanzan-a-buen-ritmo-las-obras-del-nuevo-parque-junto-al-centro-de-alcala--%E2%80%8B' target='_blank' rel='noopener'>nota municipal</a>, el solar tiene 3.600 metros cuadrados y el parque, unos 3.000. Los trabajos empezaron el 13 de octubre.",
+    "La delegada de Monumento Natural, Medioambiente y Sostenibilidad, Luisa Campos, y el responsable del área de Identidad, Christopher Rivas, visitaron la obra el martes 1 de diciembre. Campos explicó a El Panadero que el terreno estaba abandonado desde los años 80 y que el proyecto responde a peticiones de los vecinos del barrio a su delegación.",
+    "## Qué tendrá el parque",
+    "El proyecto incluye itinerarios peatonales adaptados a la pendiente, zonas de descanso, superficies ajardinadas con alrededor de medio centenar de árboles, arbustos y parterres, y pérgolas para dar sombra. Habrá juegos infantiles, aparatos biosaludables y de calistenia y un espacio para perros.",
+    "El alumbrado será LED. El riego será inteligente y se instalará un sistema urbano de drenaje sostenible (SUDS) para recoger el agua de lluvia, que según la delegada servirá después para regar el propio parque. También se reordenará el aparcamiento de la calle, sin perder las plazas que había, según Campos.",
+    "## Sombra en verano",
+    "Rivas defendió que este tipo de parques sirven de «refugios climáticos» en los meses de calor. El Ayuntamiento sostiene que la plantación aumentará la masa forestal y reducirá el efecto isla de calor en la zona. El Cerro de la Era figura entre los puntos de <a href='#temporada-plantaciones-1200-arboles-plaza-lima'>la temporada de plantaciones de más de 1.200 árboles</a> que el Ayuntamiento anunció en noviembre.",
+    "El Ayuntamiento no ha detallado qué empresa ejecuta la obra ni el importe exacto de adjudicación.",
+    "<span class='howto'>Dónde: solar municipal entre la calle Profesor Esteban Palacios y la plaza Maestro Francisco Rodríguez Cordero (Cerro de la Era). Superficie: unos 3.000 metros cuadrados de parque. Inversión: más de 600.000 euros. Inicio: 13 de octubre de 2026. Final previsto: abril de 2027.</span>"
+   ],
+   "seo": [
+    "parque-cerro-de-la-era-obras-alcala",
+    "Parque del Cerro de la Era: obras hasta abril de 2027",
+    "El nuevo parque del Cerro de la Era, junto al centro de Alcalá, levanta sus muros: 3.000 m², 50 árboles y más de 600.000 euros, con final previsto en abril",
+    [
+     "Cerro de la Era",
+     "parques",
+     "zonas verdes",
+     "Luisa Campos",
+     "Christopher Rivas",
+     "refugios climáticos"
+    ]
+   ]
+  },
+  {
+   "id": "eracis-zona-norte-72-inserciones-laborales-217-participantes",
+   "sec": "economia",
+   "kicker": "Empleo",
+   "iso": "2026-12-01",
+   "hora": "22:08",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10046/eracis-alcala-ha-propiciado-la-insercion-laboral-de-72-personas-con-especial-dificultad-de-acceso-al-mercado-de-trabajo",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El programa Eracis+ de la zona norte de Alcalá suma 72 inserciones laborales y 217 participantes desde 2024",
+   "sub": "La comisión de seguimiento repasa un plan financiado en un 85 % por el Fondo Social Europeo que en 2026 ha abierto 86 itinerarios de formación",
+   "caption": "Participantes en la tercera Comisión Local de Impulso Comunitario de Eracis+ en Alcalá de Guadaíra.",
+   "foto": "eracis-72-inserciones-laborales-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Estrategia Regional Andaluza para la Cohesión e Inclusión Social (Eracis+) ha logrado 72 inserciones laborales en la zona norte de Alcalá de Guadaíra, según el Ayuntamiento.",
+    "Desde 2024 han participado 217 personas, 152 mujeres y 65 hombres.",
+    "En 2026 se han hecho 86 itinerarios personalizados de formación; el objetivo del programa es llegar a 280.",
+    "El programa lo financian el Fondo Social Europeo Plus (85 %) y la Junta de Andalucía (15 %) y tiene como horizonte 2028."
+   ],
+   "body": [
+    "El programa Eracis+ de la zona norte de Alcalá de Guadaíra ha conseguido que 72 personas con especial dificultad para encontrar trabajo hayan sido contratadas, según los datos presentados en la tercera Comisión Local de Impulso Comunitario del programa. Desde 2024 han pasado por él 217 participantes.",
+    "Eracis+ es la Estrategia Regional Andaluza para la Cohesión e Inclusión Social. En Alcalá se aplica en la zona norte del municipio y la coordina la Delegación de Servicios Sociales. Trabaja con itinerarios personalizados de formación y empleo, y también con actuaciones de educación, familia, convivencia vecinal y salud.",
+    "## Más mujeres que hombres",
+    "De los 217 participantes registrados desde 2024, 152 son mujeres y 65, hombres, según la <a href='https://www.alcaladeguadaira.es/noticias/10046/eracis-alcala-ha-propiciado-la-insercion-laboral-de-72-personas-con-especial-dificultad-de-acceso-al-mercado-de-trabajo' target='_blank' rel='noopener'>nota del Ayuntamiento</a>. En 2026 se han desarrollado 86 itinerarios personalizados de formación. El objetivo del programa es alcanzar los 280 itinerarios. El Ayuntamiento sostiene que el ritmo supera las exigencias del programa. ",
+    "La comisión es un órgano de seguimiento que se reúne una vez al año. Participan responsables municipales y de la Junta de Andalucía, el Servicio Andaluz de Empleo (SAE), los técnicos del programa y entidades como Cruz Roja, El Salto Adelante, CODENAF y la Federación de Asociaciones de Vecinos Alguadaíra.",
+    "## Talleres y mesas de empleo",
+    "Entre las actuaciones, el Ayuntamiento cita mesas de empleo, talleres de competencias profesionales en logística, atención domiciliaria, búsqueda de empleo y competencias digitales, y la coordinación con otros programas municipales como Relanza-T, Vives Emplea y GPS. También ha habido escuelas de familias, escuelas de verano, talleres de salud mental y gestión emocional y atención psicológica gratuita.",
+    "La delegada de Servicios Sociales, Rocío Bastida, destacó en la nota «la implicación activa de los agentes sociales de la zona» y el seguimiento coordinado de las actuaciones.",
+    "El programa tiene como horizonte 2028. Lo financian el Fondo Social Europeo Plus (FSE+), con el 85 %, y la Junta de Andalucía, con el 15 %. El Ayuntamiento no ha dado el presupuesto total.",
+    "<span class='howto'>Qué es: Eracis+, programa de inclusión social y empleo para vecinos de la zona norte de Alcalá de Guadaíra. Datos: 217 participantes desde 2024, 72 inserciones laborales y 86 itinerarios en 2026. Quién lo coordina: Delegación de Servicios Sociales del Ayuntamiento. Financiación: FSE+ (85 %) y Junta de Andalucía (15 %).</span>"
+   ],
+   "seo": [
+    "eracis-zona-norte-alcala-inserciones-laborales",
+    "Eracis+ en Alcalá: 72 inserciones laborales en la zona norte",
+    "El programa Eracis+ de la zona norte de Alcalá de Guadaíra suma 72 personas contratadas y 217 participantes desde 2024, con 86 itinerarios en 2026.",
+    [
+     "Eracis+",
+     "zona norte",
+     "empleo",
+     "inclusión social",
+     "Rocío Bastida",
+     "Fondo Social Europeo"
+    ]
+   ]
+  },
+  {
+   "id": "escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo",
+   "sec": "cultura",
+   "kicker": "Carnaval",
+   "iso": "2026-12-01",
+   "hora": "22:08",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=ztOnBdKdqD8&t=1050s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La cantera del Carnaval de Alcalá ensaya ya: la agrupación del colegio San Mateo pasa de chirigota a comparsa",
+   "sub": "Los monitores de la Escuela de Carnaval preparan a las agrupaciones infantiles y juveniles, que este año cantan todo el repertorio a dos voces",
+   "caption": "Ensayo de una agrupación infantil de la Escuela de Carnaval en el colegio San Mateo.",
+   "foto": "escuela-carnaval-cantera-ensayos-san-mateo-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Las agrupaciones infantiles de la Escuela de Carnaval de Alcalá de Guadaíra ensayan cada semana para el Carnaval de 2027.",
+    "La agrupación que ensaya en el colegio San Mateo, con componentes de 14 y 15 años, cambia este año la chirigota por la comparsa.",
+    "Los monitores, entre ellos Francisco Piña, destacan que el grupo canta este año todo el repertorio a dos voces.",
+    "El Carnaval de Alcalá 2027 empieza el 8 de enero y su gala infantil será el 22 de enero."
+   ],
+   "body": [
+    "La Escuela de Carnaval de Alcalá de Guadaíra prepara ya a sus agrupaciones infantiles para el Carnaval de 2027. En el colegio San Mateo ensaya cada semana una agrupación de chicos y chicas de 14 y 15 años que este año cambia de modalidad: deja la chirigota y sale como comparsa.",
+    "Muchos de sus componentes empezaron en la escuela con 7 u 8 años y llevan cinco temporadas en el mismo grupo. Los monitores cuentan que al principio hubo hasta 25 o 26 niños, que el grupo llegó a ser solo de chicas y que después dejó de tener esa etiqueta.",
+    "## A dos voces",
+    "Los monitores, entre ellos Francisco Piña, explicaron a El Panadero que el cambio a comparsa lo pidieron los propios componentes, porque se sienten «más comparsistas». Según los monitores, la principal novedad de este año es que todo el repertorio se canta a dos voces, algo que atribuye a la evolución de los chavales: el equipo los separa por voces según quién llega más bajo y quién más alto.",
+    "Ese cambio ha obligado también a los monitores a modificar la forma de ensayar y de escribir las letras. Insisten en que la mejora del grupo no viene de fichajes, sino del trabajo de los mismos componentes año tras año.",
+    "## La referencia de la comparsa juvenil",
+    "Los monitores ponen como modelo a la comparsa juvenil de Alcalá, que ya ha cantado en el Gran Teatro Falla de Cádiz. Reconocen que les queda mucho trabajo, pero dicen que de momento el grupo va bien. Detrás de cada actuación hay semanas para aprender letras, familiarizarse con las músicas y coordinarse en el escenario.",
+    "Las agrupaciones de la cantera tendrán su cita en la gala infantil del 22 de enero, dentro del <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>calendario del Carnaval de Alcalá 2027</a>, que arranca el 8 de enero con la merienda de la cantera. La Máscara de Oro de esta edición será para <a href='#mascara-oro-carnaval-2027-carlos-javier-garcia-pichon'>Carlos Javier García «Pichón»</a>.",
+    "<span class='howto'>Qué: ensayos de las agrupaciones infantiles de la Escuela de Carnaval de Alcalá de Guadaíra. Próximas citas de la cantera: merienda el 8 de enero y gala infantil con el concurso del cartel y el pregón infantil el 22 de enero de 2027. Información: Asociación Alcalareña de Carnaval.</span>"
+   ],
+   "seo": [
+    "escuela-carnaval-alcala-cantera-comparsa-san-mateo",
+    "Escuela de Carnaval de Alcalá: la cantera ensaya para 2027",
+    "Las agrupaciones infantiles de la Escuela de Carnaval de Alcalá ensayan para 2027: la del colegio San Mateo pasa de chirigota a comparsa a dos voces.",
+    [
+     "Carnaval de Alcalá",
+     "Escuela de Carnaval",
+     "comparsa",
+     "colegio San Mateo",
+     "cantera",
+     "Asociación Alcalareña de Carnaval"
+    ]
+   ]
+  },
+  {
+   "id": "vox-alcala-9079-votos-generales-objetivo-municipales-2027",
+   "sec": "politica",
+   "kicker": "Partidos",
+   "iso": "2026-12-01",
+   "hora": "22:08",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=ztOnBdKdqD8&t=257s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Vox agradece sus 9.079 votos en Alcalá en las generales y fija como próximo objetivo las municipales",
+   "sub": "El partido, tercera fuerza en el municipio el 29N, sumó 3.084 votos más que en 2023 y señala la seguridad, los impuestos y los barrios como prioridades",
+   "caption": "Material electoral de Vox en una mesa informativa durante la campaña del 29N.",
+   "foto": "vox-9079-votos-alcala-municipales-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Vox obtuvo 9.079 votos (18,84 %) en Alcalá de Guadaíra en las generales del 29 de noviembre de 2026, 3.084 más que en julio de 2023.",
+    "Su portavoz en Alcalá, Pedro Navarro, ha agradecido el apoyo en un comunicado y sitúa como próximo objetivo las elecciones municipales.",
+    "Vox señala la seguridad, los impuestos y la situación de los barrios como sus prioridades para Alcalá."
+   ],
+   "body": [
+    "Vox ha hecho balance de su resultado en Alcalá de Guadaíra en las elecciones generales del domingo 29 de noviembre de 2026 y mira ya a las municipales. Su portavoz en la ciudad, Pedro Navarro, ha agradecido en un comunicado los 9.079 votos obtenidos, 3.084 más que en las generales de julio de 2023.",
+    "Según el escrutinio provisional del Ministerio del Interior, Vox fue la tercera candidatura más votada en Alcalá, con el 18,84 % de los votos válidos. En 2023 obtuvo 5.995 votos, el 15,48 %. Sube 3,36 puntos y aumenta un 51 % su número de papeletas. Mantiene la tercera posición, por detrás del PP y del PSOE, como recoge <a href='#29n-resultados-alcala'>la pieza de resultados de Alcalá</a>.",
+    "## «Ahora a por Alcalá»",
+    "En el comunicado, Navarro da las gracias a los votantes y al trabajo de afiliados, apoderados, simpatizantes y colaboradores durante la campaña. El partido sostiene que ahora su objetivo es el Ayuntamiento y plantea «una nueva etapa» en la ciudad. Entre sus prioridades cita la seguridad, los impuestos y la situación de los barrios. El texto termina con el lema «Andalucía, España y ahora a por Alcalá».",
+    "Las próximas elecciones municipales están previstas para mayo de 2027. Vox tiene representación en el Pleno de Alcalá, donde su portavoz es Pedro Navarro.",
+    "## El resto de partidos",
+    "El PP fue la candidatura más votada en Alcalá en unas generales por primera vez, con 14.199 votos (29,47 %), por delante del PSOE, con 12.488 (25,92 %). Adelante Andalucía fue cuarta, con 8.169 votos (16,95 %). El reparto de escaños en la provincia está en <a href='#29n-resultados-provincia-sevilla'>la pieza de la circunscripción de Sevilla</a>, y el análisis de los municipios donde el PP relevó al PSOE, en <a href='#alcala-29n-pp-primera-fuerza-municipios-sevilla'>esta otra</a>.",
+    "<span class='howto'>Datos: resultados provisionales del Ministerio del Interior para el Congreso en Alcalá de Guadaíra (29 de noviembre de 2026) y de las generales del 23 de julio de 2023. Vox: 9.079 votos (18,84 %) en 2026 frente a 5.995 (15,48 %) en 2023. Próximas municipales: previstas para mayo de 2027.</span>"
+   ],
+   "seo": [
+    "vox-alcala-votos-generales-29n-municipales",
+    "Vox suma 9.079 votos en Alcalá y apunta a las municipales",
+    "Vox agradece los 9.079 votos logrados en Alcalá de Guadaíra el 29N, 3.084 más que en 2023, y fija como próximo objetivo las elecciones municipales.",
+    [
+     "Vox",
+     "Pedro Navarro",
+     "elecciones generales 29N",
+     "elecciones municipales 2027",
+     "resultados electorales",
+     "Pleno de Alcalá"
+    ]
+   ]
+  },
+  {
    "id": "espacios-municipales-ordenanza-anexos-29-edificios-aforos",
    "sec": "alcala",
    "kicker": "Equipamientos",
