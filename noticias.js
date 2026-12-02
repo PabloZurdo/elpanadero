@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-01",
+  "actualizado": "2026-12-02",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -36,24 +36,14 @@ window.EP = {
    {
     "id": "zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint",
     "fecha": "2026-12-01"
+   },
+   {
+    "id": "escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo",
+    "fecha": "2026-12-02"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "1 dic",
-   "que": "Charla del arcipreste José Antonio Martínez en el Foro de Formación del Consejo de Hermandades",
-   "donde": "Por confirmar",
-   "noticia": "jesus-paso-san-juan-cartel-semana-santa-foro-formacion",
-   "hasta": "2026-12-01"
-  },
-  {
-   "cuando": "Mar 1 dic",
-   "que": "Arranca el Foro de Formación del Consejo de Hermandades",
-   "donde": "Consejo de Hermandades",
-   "noticia": "agenda-cofrade-triduo-angeles-zambomba-rosario-foro-consejo",
-   "hasta": "2026-12-01"
-  },
   {
    "cuando": "Vie 4 dic, 20.30",
    "que": "Día de la Bandera: reconocimientos y concierto de Alba Molina (5 €)",
@@ -200,6 +190,53 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "cartel-navidad-compra-local-sofia-martin-tierno-galvan",
+   "sec": "economia",
+   "kicker": "Comercio local",
+   "iso": "2026-12-02",
+   "hora": "08:03",
+   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytoguadaira/posts/pfbid025xECzstMZezUNBNBPoF31rhV4bdB8v8TNH74c7kFuExnutjYZ5CZpNfH2AAF8bjGl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Una alumna del Tierno Galván firma el cartel de la campaña de Navidad para comprar en el comercio de Alcalá",
+   "sub": "Sofía Martín Bono, de 2.º de Bachillerato de Artes, ilustra el Castillo bajo el lema «Si quieres una Navidad especial, compra en comercio local»",
+   "caption": "Cartel de la campaña navideña de apoyo al comercio local de Alcalá de Guadaíra, obra de la alumna Sofía Martín Bono.",
+   "foto": "compra-local-navidad-cartel-sofia-martin-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "Sofía Martín Bono, alumna de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván, ha diseñado el cartel de la campaña navideña de comercio local.",
+    "El lema es «Si quieres una Navidad especial, compra en comercio local» y el cartel ilustra el Castillo de Alcalá.",
+    "Apoyan la campaña FICA, la Asociación de Hosteleros y las marcas Pan de Alcalá y Tortas de Alcalá, según los logotipos del cartel.",
+    "El alumbrado navideño se enciende el viernes 4 de diciembre a las 19.00 en la plaza de la Almazara."
+   ],
+   "body": [
+    "La alumna Sofía Martín Bono, de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván, es la autora del cartel con el que el Ayuntamiento de Alcalá de Guadaíra pide a los vecinos que hagan sus compras de Navidad en el comercio de la ciudad. El Ayuntamiento lo ha presentado en su perfil de Facebook.",
+    "El cartel lleva el lema «Si quieres una Navidad especial, compra en comercio local». Ilustra el Castillo de Alcalá con su caserío blanco, entre pinos con luces de colores, y una guirnalda navideña que cuelga sobre las letras. El Ayuntamiento ha felicitado a la estudiante por su trabajo.",
+    "## Comercio, hostelería y productos de Alcalá",
+    "Junto al escudo municipal, el cartel reúne los logotipos de la Federación de Industriales y Comerciantes de Alcalá (FICA), la Asociación de Hosteleros de Alcalá de Guadaíra, las marcas Pan de Alcalá y Tortas de Alcalá y el propio instituto de la autora.",
+    "Según el texto con el que el Ayuntamiento acompaña el cartel, comprar en los establecimientos de Alcalá ayuda a generar empleo, a mantener vivas las calles y a sostener la economía de la ciudad. La campaña se difunde con el lema «Esta Navidad, compra en Alcalá».",
+    "La campaña llega días después de la que FICA lanzó para el Black Friday, con la que la federación pidió <a href='#fica-black-friday-campana-comercio-local'>comprar en las tiendas de Alcalá</a> durante las semanas de descuentos. El Ayuntamiento no ha detallado si la campaña de Navidad incluye sorteos, descuentos u otras acciones además del cartel.",
+    "## El alumbrado, el viernes 4",
+    "La temporada de compras navideñas arranca oficialmente en Alcalá con el <a href='#alumbrado-navidad-4-diciembre-plaza-almazara-r-que-r'>encendido del alumbrado del viernes 4 de diciembre</a> en la plaza de la Almazara. Según el Ayuntamiento, 900.000 lámparas led y 345 motivos navideños decorarán calles y zonas comerciales, edificios públicos y rotondas.",
+    "<span class='howto'>Campaña «Esta Navidad, compra en Alcalá». Promueve: Ayuntamiento de Alcalá de Guadaíra. Cartel: Sofía Martín Bono, alumna de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván. Encendido del alumbrado: viernes 4 de diciembre, 19.00, plaza de la Almazara (fiesta desde las 16.30).</span>"
+   ],
+   "seo": [
+    "cartel-navidad-compra-local-alcala-tierno-galvan",
+    "Cartel de Navidad del comercio local de Alcalá",
+    "Sofía Martín Bono, alumna del IES Tierno Galván, firma el cartel de la campaña del Ayuntamiento para comprar en el comercio de Alcalá esta Navidad.",
+    [
+     "comercio local",
+     "Navidad 2026",
+     "IES Profesor Tierno Galván",
+     "FICA",
+     "Ayuntamiento de Alcalá de Guadaíra",
+     "campaña de Navidad"
+    ]
+   ]
+  },
   {
    "id": "vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones",
    "sec": "alcala",
@@ -432,7 +469,8 @@ window.EP = {
      "cantera",
      "Asociación Alcalareña de Carnaval"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "vox-alcala-9079-votos-generales-objetivo-municipales-2027",
@@ -601,7 +639,7 @@ window.EP = {
     "El complejo alberga también una Unidad Activa de Ejercicio Físico (UAEF), que funciona en colaboración con los centros de salud de Alcalá para promover la actividad física como forma de mejorar la calidad de vida.",
     "Gracia sostiene que la instalación da servicio a toda la ciudad, pero en especial a los vecinos de su entorno, una zona que, según el delegado, está creciendo con la construcción de cientos de viviendas en las proximidades del complejo. «Es una pieza fundamental para dar servicio de proximidad a todas las personas que las habitarán», afirmó.",
     "## Sede de campus y competiciones",
-    "El Distrito Sur es una de las dos sedes, junto al complejo de Malasmañanas, del <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>campus deportivo de Navidad que organiza el Ayuntamiento</a> para niños de 4 a 14 años, y su pabellón acoge los partidos del CB Alcalá, que ganó allí <a href='#cb-alcala-gana-san-fernando-tercera-feb'>76-70 al CB San Fernando</a>. La ciudad tiene en obras otra gran instalación, el <a href='#cercadillos-centro-deportivo-obras-50-por-ciento'>Centro Deportivo Los Cercadillos</a>, que alcanzó el 50 % de ejecución en noviembre.",
+    "El Distrito Sur es una de las dos sedes, junto al complejo de Malasmañanas, del <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>campus deportivo de Navidad que organiza el Ayuntamiento</a> para niños de 4 a 14 años, y su pabellón acoge los partidos del CB Alcalá, que ganó allí 76-70 al CB San Fernando. La ciudad tiene en obras otra gran instalación, el <a href='#cercadillos-centro-deportivo-obras-50-por-ciento'>Centro Deportivo Los Cercadillos</a>, que alcanzó el 50 % de ejecución en noviembre.",
     "<span class='howto'><b>Complejo Deportivo Urbano Distrito Sur.</b> Gestión: Delegación de Deportes del Ayuntamiento de Alcalá de Guadaíra. Servicios adjudicados: mantenimiento, socorrismo, monitores, control de acceso y servicios auxiliares, por 888.870 euros al año. Instalaciones: piscinas cubiertas, pabellón, campo de fútbol, pádel, vóley playa y salas de entrenamiento. Abierto todo el año.</span>"
    ],
    "seo": [
@@ -799,8 +837,7 @@ window.EP = {
      "Transición a la Vida Adulta",
      "Guadaprint"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "29n-escrutinio-directo",
@@ -7871,7 +7908,7 @@ window.EP = {
     "## El balance de las identificaciones",
     "El balance definitivo se mantiene en 69 fallecidos: 40 hombres y 29 mujeres, todos mayores de edad. De ellos, 54 tenían nacionalidad española y 15 eran extranjeros, procedentes de 10 países. La identificación se ha hecho con dos procedimientos: en 56 casos mediante huellas dactilares y en los 13 restantes con pruebas de ADN. En los trabajos forenses han participado más de 60 profesionales y, a estas horas, 55 de los cuerpos ya están a disposición de sus familiares.",
     "## El vecino de Alcalá",
-    "Iván Romano Ramos tenía 42 años, estaba destinado en Madrid y regresaba a Sevilla para pasar unos días con su familia. Viajaba en el vagón 8 del tren de alta velocidad siniestrado. Su muerte se confirmó el sábado 31 de octubre, después de varios días de búsqueda en los que su entorno había mantenido la esperanza de encontrarlo con vida. El Ayuntamiento confirmó su muerte, como recoge <a href='#ayuntamiento-confirma-muerte-ivan-romano-urda'>la información sobre el policía de Alcalá fallecido en Urda</a>.",
+    "Iván Romano Ramos tenía 42 años, estaba destinado en Madrid y regresaba a Sevilla para pasar unos días con su familia. Viajaba en el vagón 8 del tren de alta velocidad siniestrado. Su muerte se confirmó el sábado 31 de octubre, después de varios días de búsqueda en los que su entorno había mantenido la esperanza de encontrarlo con vida. El Ayuntamiento confirmó su muerte, como recoge la información sobre el policía de Alcalá fallecido en Urda.",
     "## Un Real Decreto con cuatro medidas",
     "El Consejo de Ministros ha abordado hoy un Real Decreto específico para los afectados, que toma como referencia las ayudas aprobadas tras el accidente de Adamuz. Según el paquete anunciado por el presidente del Gobierno, Pedro Sánchez, incluye cuatro medidas.",
     "La primera es duplicar las cuantías del seguro obligatorio de viajeros. La segunda, un mecanismo para anticipar las indemnizaciones, de modo que familias y heridos puedan recibir una primera compensación sin esperar a que terminen todos los procedimientos. La tercera, un procedimiento específico de incapacidad temporal con mejor cobertura para quienes sufrieron lesiones. La cuarta, la creación de oficinas de atención integral y personalizada en las delegaciones y subdelegaciones del Gobierno de las comunidades donde residan las víctimas. Los detalles definitivos sobre cuantías, requisitos y procedimientos se conocerán cuando se apruebe y se publique la norma.",
@@ -8399,96 +8436,6 @@ window.EP = {
    ],
    "iso": "2026-11-03",
    "hora": "07:41"
-  },
-  {
-   "id": "ayuntamiento-confirma-muerte-ivan-romano-urda",
-   "sec": "sucesos",
-   "hora": "08:35",
-   "kicker": "Accidente de Urda",
-   "iso": "2026-11-01",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Instagram)",
-   "fuente_url": "https://www.instagram.com/anaisabel_jc/p/DfLNGFsoADq/",
-   "title": "El Ayuntamiento confirma la muerte de Iván Romano, el policía de Alcalá que viajaba en el AVE de Urda",
-   "sub": "El Consistorio traslada el pésame a la familia del policía nacional alcalareño de 42 años, que viajaba en el coche 8 del tren de Renfe que chocó con un Iryo el 28 de octubre",
-   "caption": "Equipos de rescate sobre los restos de uno de los trenes accidentados en Urda (Toledo), en una imagen de archivo.",
-   "foto": "urda-policia-alcala-rescate-tv.jpg",
-   "fotocredito": "Guardia Civil (vía MiGuadaíraTV)",
-   "encuadre": "center 30%",
-   "rel": [
-    "policia-alcala-desaparecido-urda",
-    "accidente-tren-urda-ave-iryo"
-   ],
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha confirmado el fallecimiento de Iván Romano Ramos, vecino de la ciudad, en el accidente ferroviario de Urda (Toledo) del 28 de octubre.",
-    "Iván Romano, policía nacional de 42 años, viajaba en el coche 8 del AVE 2080 de Renfe, que alcanzó por detrás a un tren de Iryo en la línea Madrid-Sevilla.",
-    "El Consistorio ha trasladado el pésame a su familia y lo ha extendido a todas las víctimas del choque, en una publicación del sábado 31 de octubre en Instagram."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha confirmado el fallecimiento de Iván Romano Ramos, el policía nacional alcalareño de 42 años que viajaba en el AVE del choque de trenes de Urda (Toledo). Lo ha hecho en una publicación del sábado 31 de octubre en Instagram, compartida por el perfil del Ayuntamiento y por el de la alcaldesa, Ana Isabel Jiménez.",
-    "En ese mensaje, el Consistorio expresa su «profundo pesar» por la muerte de quien define como «vecino de nuestra ciudad» y traslada su pésame y su cariño a la familia, los amigos y los seres queridos. Extiende las condolencias a las familias de todas las personas fallecidas y desea una pronta recuperación a los heridos. «Alcalá de Guadaíra se une a su dolor y permanece a su lado», concluye la publicación.",
-    "Varios medios de la provincia han publicado también la confirmación de su muerte. La publicación municipal no detalla cuándo se produjo la identificación ni la fecha del sepelio.",
-    "## Cuatro días de espera",
-    "Iván Romano viajaba en el coche 8 del AVE 2080 de Renfe, que el miércoles 28 de octubre alcanzó por detrás a un tren de Iryo en el punto kilométrico 118 de la línea de alta velocidad Madrid-Sevilla, entre Los Yébenes y Urda. Volvía a Alcalá para pasar unos días con su familia.",
-    "Su entorno difundió el mismo miércoles en redes sociales un llamamiento para pedir información sobre su paradero, y el jueves la familia se desplazó a Toledo. El viernes 30, la Guardia Civil les comunicó que no figuraba entre los heridos hospitalizados, aunque entonces no había confirmación oficial de su fallecimiento.",
-    "La identificación de las víctimas del accidente la hacen los forenses de Toledo y Ciudad Real mediante huellas dactilares y cotejo de ADN con familiares directos. La Guardia Civil recuerda que las identificaciones se comunican siempre en persona, nunca por mensaje de texto ni por teléfono.",
-    "## Luto en Alcalá",
-    "El Ayuntamiento guardó un minuto de silencio el día del accidente y suspendió todos sus actos durante los tres días de luto oficial decretados por el Gobierno, del jueves 29 al sábado 31 de octubre. Por ese motivo se aplazaron, entre otros, los festivales PrePanarraFest y PanarraFest.",
-    "<span class='howto'>Renfe atiende a los familiares de los pasajeros en el teléfono gratuito 900 10 10 20 e Iryo, en el 900 001 403. Ante mensajes sospechosos que dicen venir de la Guardia Civil para comunicar identificaciones, llame al 062.</span>"
-   ],
-   "seo": [
-    "ayuntamiento-alcala-confirma-muerte-ivan-romano-accidente-urda",
-    "Confirmada la muerte de Iván Romano en el accidente de Urda",
-    "El Ayuntamiento de Alcalá de Guadaíra confirma la muerte de Iván Romano Ramos, policía nacional alcalareño que viajaba en el AVE del accidente de Urda.",
-    [
-     "Iván Romano",
-     "accidente de Urda",
-     "Alcalá de Guadaíra",
-     "policía nacional",
-     "AVE",
-     "Iryo",
-     "luto oficial"
-    ]
-   ]
-  },
-  {
-   "id": "cb-alcala-gana-san-fernando-tercera-feb",
-   "sec": "deportes",
-   "hora": "08:35",
-   "kicker": "Baloncesto",
-   "iso": "2026-11-01",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8425/el-cb-alcala-se-impone-al-cb-san-fernando-76-70-y-suma-una-nueva-victoria-en-tercera-feb",
-   "title": "El CB Alcalá gana 76-70 al CB San Fernando en el Pabellón Distrito Sur",
-   "sub": "El equipo sénior masculino alcalareño suma una nueva victoria en Tercera FEB en el partido disputado el sábado 31 de octubre",
-   "caption": "Los jugadores y el cuerpo técnico del CB Alcalá celebran la victoria ante el marcador del Pabellón Distrito Sur, que refleja el 76-70.",
-   "foto": "cb-alcala-san-fernando-tercera-feb-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "El CB Alcalá ganó 76-70 al CB San Fernando el sábado 31 de octubre en el Pabellón Distrito Sur, en partido de Tercera FEB.",
-    "Es una nueva victoria del equipo sénior masculino alcalareño en la competición nacional, según el portal deportivo municipal Alcalá+Deporte."
-   ],
-   "body": [
-    "El Club Baloncesto Alcalá ganó por 76-70 al CB San Fernando en el partido de Tercera FEB disputado el sábado 31 de octubre en el Pabellón Distrito Sur de Alcalá de Guadaíra, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
-    "El equipo sénior masculino alcalareño suma así una nueva victoria en la liga. El encuentro se decidió por seis puntos, con un rival que mantuvo el partido abierto hasta el final, y se jugó con el apoyo de la afición local en las gradas.",
-    "El marcador del pabellón reflejó al final 76 puntos para el equipo local y 70 para el visitante, con cuatro faltas por equipo en el último periodo.",
-    "## Una liga nacional",
-    "La Tercera FEB es una de las categorías nacionales del baloncesto español que organiza la Federación Española de Baloncesto. El CB Alcalá disputa sus partidos como local en el Pabellón Distrito Sur.",
-    "La información municipal no detalla la anotación individual ni la posición del equipo en la clasificación tras esta jornada.",
-    "<span class='howto'>El calendario y los resultados de los clubes alcalareños se publican en el portal municipal Alcalá+Deporte (alcalamasdeporte.com), que también recoge la agenda de las instalaciones deportivas de la ciudad.</span>"
-   ],
-   "seo": [
-    "cb-alcala-gana-cb-san-fernando-76-70-tercera-feb",
-    "El CB Alcalá gana 76-70 al CB San Fernando en Tercera FEB",
-    "El CB Alcalá vence 76-70 al CB San Fernando en el Pabellón Distrito Sur y suma una nueva victoria en Tercera FEB, la liga nacional de baloncesto.",
-    [
-     "CB Alcalá",
-     "CB San Fernando",
-     "Tercera FEB",
-     "baloncesto",
-     "Pabellón Distrito Sur",
-     "Alcalá de Guadaíra"
-    ]
-   ]
   },
   {
    "id": "opinion-pan-relevo",
