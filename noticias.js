@@ -191,6 +191,284 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista",
+   "sec": "alcala",
+   "kicker": "Patrimonio",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=442s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El túnel del tren de los panaderos reabre el sábado 5 de diciembre como paso para peatones y bicicletas",
+   "sub": "La galería de 1873, de unos 370 metros bajo el cerro de San Miguel, une el entorno del Auditorio Riberas del Guadaíra con la plaza del Perejil",
+   "caption": "Boca del túnel del antiguo tren de los panaderos, con el carril bici ya pintado, en Alcalá de Guadaíra.",
+   "foto": "tunel-tren-panaderos-reapertura-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El antiguo túnel ferroviario del tren de los panaderos, construido en 1873 bajo el cerro de San Miguel y el recinto fortificado, se abre al público el sábado 5 de diciembre de 2026.",
+    "La galería, de unos 370 metros, conecta el entorno del Auditorio Riberas del Guadaíra con la plaza del Perejil y tendrá espacios separados para peatones y ciclistas.",
+    "La rehabilitación incluye 90 proyectores, alumbrado de emergencia, cámaras, megafonía, sensores, un punto SOS y control remoto de los accesos.",
+    "El túnel forma parte de la vía ciclista del Guadaíra, de unos nueve kilómetros, que unirá Alcalá con la Universidad Pablo de Olavide y la red ciclista metropolitana."
+   ],
+   "body": [
+    "El antiguo túnel del tren de los panaderos de Alcalá de Guadaíra se abrirá al público el sábado 5 de diciembre de 2026, convertido en un paso para peatones y bicicletas. La galería, de 1873, llevaba décadas sin uso y se ha rehabilitado dentro del proyecto de la vía ciclista del Guadaíra.",
+    "Construido bajo el cerro de San Miguel y el recinto fortificado, el túnel formaba parte del trazado ferroviario que unía Alcalá con Sevilla. Por esa línea viajaban mercancías y, entre ellas, el pan alcalareño que se vendía en la capital, de ahí el nombre con el que se conoce el tren.",
+    "## Qué se ha hecho",
+    "Los trabajos han consistido en una rehabilitación integral del paso subterráneo: adecuación de la estructura, urbanización y mejoras de accesibilidad y seguridad. Sus aproximadamente 370 metros conectan la zona del Auditorio Riberas del Guadaíra con la plaza del Perejil, y el recorrido tendrá un espacio diferenciado para bicicletas y otro para peatones.",
+    "En el interior se han instalado 90 proyectores de iluminación, alumbrado autónomo de emergencia, cámaras de vigilancia, megafonía y sensores para detectar incidencias. Hay también un punto SOS para pedir asistencia y un sistema de control remoto de los accesos. La obra incluye además una nueva plaza de entrada desde el Perejil, con zonas ajardinadas y elementos de sombra.",
+    "## Parte de una vía de nueve kilómetros",
+    "La recuperación del túnel es una pieza de la vía ciclista del Guadaíra, un itinerario de unos nueve kilómetros que conectará Alcalá con la Universidad Pablo de Olavide y con la red ciclista metropolitana de Sevilla. El proyecto contempla también una pasarela nueva sobre el río Guadaíra, de 48 metros de longitud y cinco de anchura, y cuatro áreas de descanso con refugios climáticos, pérgolas y placas fotovoltaicas.",
+    "La apertura oficial será el sábado 5 a partir de las 13:30, en un acto público con representantes municipales, entidades ciudadanas y del deporte local. Tras el corte de cinta habrá un recorrido por el interior con puntos informativos sobre la historia del túnel y del tren que llevaba el pan de Alcalá a Sevilla.",
+    "<span class='howto'>Apertura: sábado 5 de diciembre de 2026, desde las 13:30. Recorrido: unos 370 metros entre el entorno del Auditorio Riberas del Guadaíra y la plaza del Perejil. Uso: peatones y ciclistas, con espacios separados. El acto incluye un recorrido con puntos informativos sobre la historia del túnel.</span>"
+   ],
+   "seo": [
+    "tunel-tren-panaderos-alcala-reapertura-via-ciclista-guadaira",
+    "Túnel del tren de los panaderos: reabre el 5 de diciembre",
+    "El túnel de 1873 del tren de los panaderos de Alcalá de Guadaíra abre el sábado 5 de diciembre como paso de 370 metros para peatones y bicicletas.",
+    [
+     "tren de los panaderos",
+     "túnel ferroviario",
+     "vía ciclista del Guadaíra",
+     "cerro de San Miguel",
+     "plaza del Perejil",
+     "patrimonio"
+    ]
+   ]
+  },
+  {
+   "id": "paro-noviembre-2026-alcala-5768",
+   "sec": "economia",
+   "kicker": "Empleo",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=156s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El paro baja en Alcalá a 5.768 personas en noviembre, 861 menos que hace un año",
+   "sub": "La ciudad suma 173 parados menos que en octubre; las mujeres concentran el 63 % del desempleo registrado",
+   "caption": "Evolución del paro registrado en Alcalá de Guadaíra: noviembre de 2025, octubre de 2026 y noviembre de 2026.",
+   "foto": "paro-noviembre-2026-alcala-5768-gfx.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "Alcalá de Guadaíra cerró noviembre de 2026 con 5.768 personas paradas registradas, 173 menos que en octubre (5.941), un descenso del 2,9 %.",
+    "Frente a noviembre de 2025, cuando había 6.629 parados, el paro ha bajado en 861 personas, casi un 13 %.",
+    "Hay 3.667 mujeres y 2.101 hombres en paro: ellas suman alrededor del 63 % del total.",
+    "La provincia de Sevilla bajó en el mes a 129.207 parados (−1,9 %) y Andalucía a 530.849 (−1,5 %)."
+   ],
+   "body": [
+    "Alcalá de Guadaíra terminó noviembre de 2026 con 5.768 personas paradas registradas, 173 menos que en octubre, cuando eran 5.941. Es un descenso mensual del 2,9 %. En comparación con noviembre de 2025, la ciudad tiene 861 parados menos, una reducción interanual de casi el 13 %.",
+    "La bajada de noviembre es mayor que la de octubre, cuando el paro apenas se redujo en cinco personas, según <a href='#paro-octubre-2026-alcala-5941'>publicó El Panadero con los datos de ese mes</a>.",
+    "## Las mujeres, casi dos de cada tres parados",
+    "Por sexos, hay 3.667 mujeres y 2.101 hombres en paro. El descenso del mes se ha concentrado sobre todo entre ellas: 152 mujeres han salido de las listas del paro, frente a 21 hombres. A pesar de esa evolución, las mujeres siguen representando alrededor del 63 % del desempleo registrado en la ciudad.",
+    "En el último año la reducción también ha sido mayor entre las mujeres. De las 861 personas paradas menos que en noviembre de 2025, 670 son mujeres y 191 son hombres.",
+    "## Demandantes que ya trabajan",
+    "Las estadísticas de noviembre recogen además 9.126 demandantes de empleo en Alcalá. De ellos, 2.712 ya tienen trabajo, pero buscan otro empleo o mejorar sus condiciones: 1.164 hombres y 1.548 mujeres. Los demandantes ocupados no cuentan como parados registrados.",
+    "## Sevilla y Andalucía",
+    "El paro también bajó en noviembre en el conjunto de la provincia y de la comunidad. La provincia de Sevilla cerró el mes con 129.207 personas desempleadas, 2.538 menos que en octubre, un 1,9 % menos. En Andalucía la cifra se situó en 530.849 personas, tras un descenso de 8.192, equivalente al 1,5 %. En términos mensuales, Alcalá bajó más que la provincia y que la comunidad.",
+    "El paro registrado cuenta a las personas inscritas como demandantes de empleo sin trabajo en las oficinas públicas de empleo. No es la tasa de paro de la Encuesta de Población Activa, que se calcula con una encuesta trimestral.",
+    "<span class='howto'>Noviembre de 2026 en Alcalá: 5.768 parados (octubre: 5.941; noviembre de 2025: 6.629). Mujeres: 3.667. Hombres: 2.101. Demandantes de empleo: 9.126, de ellos 2.712 con trabajo. Provincia de Sevilla: 129.207 parados. Andalucía: 530.849.</span>"
+   ],
+   "seo": [
+    "paro-noviembre-2026-alcala-de-guadaira",
+    "Paro en Alcalá: 5.768 personas en noviembre de 2026",
+    "El paro baja en Alcalá de Guadaíra a 5.768 personas en noviembre de 2026, 173 menos que en octubre y 861 menos que hace un año, casi un 13 % menos.",
+    [
+     "paro registrado",
+     "empleo",
+     "noviembre 2026",
+     "paro femenino",
+     "provincia de Sevilla",
+     "demandantes de empleo"
+    ]
+   ]
+  },
+  {
+   "id": "dia-personas-discapacidad-encuentro-intergeneracional-mesa-capacidades",
+   "sec": "alcala",
+   "kicker": "Inclusión",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10048/alcala-conmemora-el-dia-internacional-de-las-personas-con-discapacidad-bajo-el-lema-%E2%80%9Cla-diversidad-nos-une%E2%80%9D",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Mayores y niños se reúnen en el Luis Velázquez Peña por el Día de las Personas con Discapacidad",
+   "sub": "Las once entidades de la Mesa de las Capacidades organizan un encuentro intergeneracional bajo el lema «La diversidad nos une»",
+   "caption": "Asistentes al encuentro intergeneracional de la Mesa de las Capacidades en el Centro de Mayores Luis Velázquez Peña.",
+   "foto": "dia-discapacidad-encuentro-intergeneracional-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Alcalá de Guadaíra adelantó al miércoles 2 de diciembre de 2026 la conmemoración del Día Internacional de las Personas con Discapacidad, que se celebra el 3 de diciembre.",
+    "El acto fue un encuentro intergeneracional en el Centro de Mayores Luis Velázquez Peña, organizado por las entidades de la Mesa de las Capacidades con el lema «La diversidad nos une».",
+    "Mayores, niños y niñas compartieron juegos y actividades de sensibilización sobre la discapacidad.",
+    "Participaron la alcaldesa, Ana Isabel Jiménez, y la delegada de Servicios Sociales, Rocío Bastida."
+   ],
+   "body": [
+    "Alcalá de Guadaíra conmemoró este miércoles 2 de diciembre de 2026, un día antes de la fecha, el Día Internacional de las Personas con Discapacidad con un encuentro intergeneracional en el Centro de Mayores Luis Velázquez Peña. Lo organizaron las entidades de la Mesa de las Capacidades bajo el lema «La diversidad nos une».",
+    "Durante la jornada, personas mayores y niños y niñas compartieron juegos y actividades de sensibilización. Según el Ayuntamiento, el objetivo era educar en igualdad y por una sociedad inclusiva, con el diálogo entre generaciones en torno a la discapacidad como eje de la propuesta.",
+    "## Once entidades",
+    "La Mesa de las Capacidades reúne a once entidades que trabajan con personas con discapacidad en Alcalá: Paz y Bien, Asaenes, San Juan de Dios, Molinos del Guadaíra, Prolaya-Los Pinares, Autismo Sevilla, Planeta Propio, Te Naces, Fundación Centro Girasol, Asociación Zalo y la Asociación Alcalareña de Educación Especial. La Mesa <a href='#mesa-capacidades-diez-anos-gala'>cumplió diez años de trabajo en noviembre</a>.",
+    "Al encuentro asistieron la alcaldesa, Ana Isabel Jiménez, y la delegada de Servicios Sociales, Rocío Bastida. Jiménez defendió «la educación inclusiva, en el respeto y reconocimiento a necesidades particulares» y pidió poner el énfasis «no en los déficits, sino en las proyecciones de cada persona». «Con estas actividades pretendemos dar a conocer su realidad y favorecer su inclusión social», añadió, según la nota municipal.",
+    "El Ayuntamiento enmarca la jornada en su programa de participación activa en la ciudad. No ha detallado otras actividades para el propio 3 de diciembre.",
+    "## Entidades con actividad propia",
+    "Varias de las entidades de la Mesa mantienen proyectos en la ciudad durante todo el año. La Asociación Zalo ha puesto en marcha <a href='#zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint'>un taller de sublimación para la transición a la vida adulta</a> y Te Naces organiza <a href='#zambomba-solidaria-te-naces-caseta-municipal-navidad-inclusiva'>una zambomba solidaria en la caseta municipal</a> estas navidades.",
+    "<span class='howto'>Qué: encuentro intergeneracional por el Día Internacional de las Personas con Discapacidad (3 de diciembre). Cuándo: miércoles 2 de diciembre de 2026. Dónde: Centro de Mayores Luis Velázquez Peña. Organiza: Mesa de las Capacidades, con el Ayuntamiento de Alcalá de Guadaíra.</span>"
+   ],
+   "seo": [
+    "dia-personas-discapacidad-alcala-mesa-capacidades-encuentro",
+    "Alcalá celebra el Día de la Discapacidad con mayores y niños",
+    "La Mesa de las Capacidades reúne a mayores y niños en el Centro Luis Velázquez Peña de Alcalá de Guadaíra por el Día de las Personas con Discapacidad.",
+    [
+     "Mesa de las Capacidades",
+     "discapacidad",
+     "inclusión",
+     "Centro de Mayores Luis Velázquez Peña",
+     "Servicios Sociales",
+     "intergeneracional"
+    ]
+   ]
+  },
+  {
+   "id": "dia-bandera-andalucia-2026-documental-ellas-en-la-ciudad-ruta-blas-infante",
+   "sec": "cultura",
+   "kicker": "4 de diciembre",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10047/alcala-celebra-el-4-de-diciembre-con-un-programa-de-actividades-que-reafirman-su-compromiso-con-andalucia",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá celebra el 4 de diciembre con un documental, un concierto de Alba Molina y la ruta de Blas Infante",
+   "sub": "El programa empieza el jueves 3 con «Ellas en la ciudad», de Reyes Gallegos, y termina el sábado 5 con una ruta con reserva previa",
+   "caption": "Cartel del programa municipal del Día de la Bandera de Andalucía en Alcalá de Guadaíra.",
+   "foto": "dia-bandera-andalucia-2026-programa-cartel-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "El jueves 3 de diciembre de 2026, a las 18:00, la Casa de la Cultura de Alcalá proyecta el documental «Ellas en la ciudad», de la arquitecta y urbanista Reyes Gallegos.",
+    "El viernes 4, Día de la Bandera de Andalucía, a las 20:30, el Ayuntamiento entrega sus reconocimientos a la promoción de la identidad andaluza y después actúan Alba Molina y Álvaro Gandul, con entradas a 5 euros.",
+    "El sábado 5, a las 11:00, sale la ruta de Blas Infante, con reserva en entradas.alcaladeguadaira.es.",
+    "La exposición «Paseo Matemático Al-Ándalus» sigue en el Salón Talavera de la Casa de la Cultura hasta el martes 8."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha cerrado el programa con el que celebrará el 4 de diciembre, Día de la Bandera de Andalucía. Incluye un documental el jueves 3, un acto de reconocimientos y un concierto de Alba Molina y Álvaro Gandul el viernes 4 y la ruta de Blas Infante el sábado 5.",
+    "El delegado responsable del Área de Identidad, Christopher Rivas, ha explicado que la fecha «no debe quedarse en un acto institucional o en una conmemoración simbólica» y que el programa busca «acercar nuestra historia, nuestra cultura y nuestra identidad a la ciudadanía».",
+    "## Un documental sobre las vecinas de los barrios",
+    "El jueves 3 de diciembre, a las 18:00, la Casa de la Cultura proyecta «Ellas en la ciudad», dirigido por la arquitecta y urbanista sevillana Reyes Gallegos. La película recupera la historia de las mujeres que llegaron en los años setenta a los barrios populares de Sevilla y se organizaron para reclamar colegios, centros de salud, parques y servicios públicos.",
+    "## Reconocimientos y concierto el día 4",
+    "El viernes 4, a las 20:30, el Ayuntamiento celebrará el acto de reconocimiento a la «Promoción de la Identidad Andaluza». Después actuarán la cantante Alba Molina y el músico alcalareño Álvaro Gandul. Las entradas cuestan 5 euros y se venden en la web municipal de entradas. El concierto ya figuraba en la programación que <a href='#paseo-matematico-al-andalus-dia-bandera-alba-molina'>avanzó El Panadero en noviembre</a>.",
+    "El sábado 5, a las 11:00, saldrá la ruta de Blas Infante, abierta al público general. Para participar hay que reservar plaza en entradas.alcaladeguadaira.es. El Ayuntamiento no ha detallado el recorrido ni el punto de salida en su nota.",
+    "La programación se completa con la exposición «Paseo Matemático Al-Ándalus», de la Fundación Descubre, que puede verse hasta el martes 8 de diciembre en el Salón Talavera de la Casa de la Cultura. Sus 24 paneles explican cómo la geometría y la proporción están presentes en la Alhambra de Granada, la Mezquita de Córdoba o el Real Alcázar de Sevilla.",
+    "<span class='howto'>Jueves 3, 18:00: documental «Ellas en la ciudad», Casa de la Cultura. Viernes 4, 20:30: acto de reconocimientos y concierto de Alba Molina y Álvaro Gandul (5 euros, web municipal de entradas). Sábado 5, 11:00: ruta de Blas Infante (reserva en entradas.alcaladeguadaira.es). Hasta el martes 8: exposición «Paseo Matemático Al-Ándalus», Salón Talavera de la Casa de la Cultura.</span>"
+   ],
+   "seo": [
+    "dia-bandera-andalucia-alcala-2026-programa-alba-molina-blas-infante",
+    "4 de diciembre en Alcalá: Alba Molina y ruta de Blas Infante",
+    "Alcalá de Guadaíra celebra el Día de la Bandera de Andalucía con el documental «Ellas en la ciudad», un concierto de Alba Molina y la ruta de Blas Infante.",
+    [
+     "Día de la Bandera de Andalucía",
+     "4 de diciembre",
+     "Alba Molina",
+     "Álvaro Gandul",
+     "Blas Infante",
+     "Casa de la Cultura"
+    ]
+   ]
+  },
+  {
+   "id": "enfermeras-alcala-premio-pulseras-vacunacion-escolar",
+   "sec": "alcala",
+   "kicker": "Salud",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=715s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Cuatro enfermeras de Alcalá, premiadas por un sistema de pulseras que eleva un 60 % la vacunación escolar",
+   "sub": "El área sanitaria sur de Sevilla reconoce como mejor buena práctica un procedimiento de triple verificación aplicado en 20 colegios",
+   "caption": "Entrega del premio a la mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla.",
+   "foto": "enfermeras-premio-pulseras-vacunacion-escolar-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Cuatro enfermeras de Alcalá de Guadaíra han recibido el premio a la mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla.",
+    "Su proyecto usa pulseras identificativas y una triple verificación de familias, profesorado y personal sanitario antes de vacunar a los escolares.",
+    "El sistema se ha implantado en 20 colegios de Alcalá y ha elevado de 405 a 648 los escolares vacunados, un 60 % más, sin errores de identificación."
+   ],
+   "body": [
+    "Cuatro enfermeras de Alcalá de Guadaíra han recibido el premio a la mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla por un proyecto que mejora la seguridad de la vacunación infantil en los colegios. El sistema, basado en pulseras identificativas, se aplica en 20 centros educativos de la ciudad.",
+    "Su propuesta consiste en un sistema de triple verificación para evitar errores cuando se vacuna a los escolares en el propio centro.",
+    "## Tres comprobaciones antes de vacunar",
+    "El procedimiento implica a tres partes: las familias, el profesorado y el personal sanitario. Cada una comprueba la identidad del menor y que cuenta con la autorización correspondiente antes de que se le administre la vacuna. La pulsera identificativa permite hacer esa comprobación en el momento de la vacunación.",
+    "Según los datos del proyecto, el número de escolares vacunados ha pasado de 405 a 648 desde que se aplica el sistema, un aumento del 60 %. En ese tiempo no se ha registrado ninguna incidencia de identificación.",
+    "## La campaña de gripe infantil",
+    "El reconocimiento coincide con la campaña de vacunación contra la gripe 2026-2027. El Servicio Andaluz de Salud habilitó este miércoles 2 de diciembre una jornada sin cita previa para niños de entre seis meses y cinco años que aún no se habían vacunado. En Alcalá, el punto fue el centro de salud Nuestra Señora de la Oliva, de 11:00 a 19:00, uno de los 11 municipios de la provincia con esa jornada y uno de los 85 puntos de toda Andalucía.",
+    "Una de las novedades de esta campaña es la vacuna en pulverizador nasal para niños de determinadas edades, que evita el pinchazo. El plan de vacunación de Andalucía recuerda que la gripe suele alcanzar sus niveles más altos entre diciembre y enero.",
+    "<span class='howto'>Premio: mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla. Proyecto: pulseras identificativas y triple verificación (familia, profesorado y personal sanitario) en la vacunación escolar. Alcance: 20 colegios de Alcalá. Resultado: de 405 a 648 escolares vacunados, sin incidencias de identificación.</span>"
+   ],
+   "seo": [
+    "enfermeras-alcala-premio-pulseras-vacunacion-escolar",
+    "Premio a enfermeras de Alcalá por la vacunación escolar",
+    "Cuatro enfermeras de Alcalá de Guadaíra, premiadas por un sistema de pulseras y triple verificación que eleva de 405 a 648 los escolares vacunados.",
+    [
+     "vacunación escolar",
+     "enfermería",
+     "área sanitaria sur de Sevilla",
+     "buenas prácticas",
+     "gripe",
+     "colegios"
+    ]
+   ]
+  },
+  {
+   "id": "aira-segundo-ejercicio-practico-9-diciembre-14-plazas",
+   "sec": "economia",
+   "kicker": "Empleo público",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=776s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Aira fija para el miércoles 9 de diciembre la prueba práctica de sus 14 plazas de limpieza y recogida",
+   "sub": "La empresa municipal publicará en su sede electrónica la hora y el lugar junto a las notas definitivas del primer ejercicio",
+   "caption": "Un operario limpia con agua a presión una calle de Alcalá de Guadaíra.",
+   "foto": "aira-pruebas-practicas-9-diciembre-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Aira Gestión Ambiental, la empresa que presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá de Guadaíra, celebrará el miércoles 9 de diciembre de 2026 el segundo ejercicio, de carácter práctico, de sus procesos selectivos.",
+    "La convocatoria ofrece 14 plazas fijas discontinuas de acceso libre: ocho de oficial conductor y seis de operario especialista.",
+    "Los horarios y el lugar se publicarán en el tablón de la sede electrónica de Aira con las calificaciones definitivas del primer ejercicio."
+   ],
+   "body": [
+    "Aira Gestión Ambiental, la empresa que presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá de Guadaíra, celebrará el miércoles 9 de diciembre de 2026 el segundo ejercicio de sus procesos selectivos para cubrir plazas de operario especialista y de oficial conductor. Es una prueba práctica.",
+    "La empresa ha adelantado la fecha para que las personas aspirantes puedan organizarse ante los festivos de diciembre. Todavía quedan detalles por concretar: en los próximos días, junto con las calificaciones definitivas del primer ejercicio, Aira publicará la convocatoria oficial con los horarios y el lugar de la prueba.",
+    "Esa información se colgará en el tablón de anuncios de la sede electrónica de Aira, que conviene consultar en los días previos porque el lugar de la prueba no se conoce todavía. La empresa advierte de que el anuncio de la fecha tiene carácter informativo y que será la publicación oficial la que confirme todos los detalles de esta segunda fase.",
+    "## Catorce plazas fijas discontinuas",
+    "La convocatoria ofrece 14 plazas de acceso libre para reforzar los servicios de limpieza viaria y recogida de residuos: ocho de oficial conductor y seis de operario especialista. Todas son fijas discontinuas.",
+    "Los operarios tendrán un periodo de trabajo previsto de 150 días al año. En el caso de los oficiales, ese periodo oscilará entre 58 y 150 días según la categoría.",
+    "## Dos ejercicios",
+    "El proceso se resuelve por oposición libre y tiene dos ejercicios. El primero, de carácter teórico, ya se ha celebrado. El segundo es esta prueba práctica del día 9, que cerrará la fase de exámenes.",
+    "<span class='howto'>Prueba: segundo ejercicio (práctico) de los procesos selectivos de Aira Gestión Ambiental. Fecha: miércoles 9 de diciembre de 2026. Horario y lugar: se publicarán en el tablón de la sede electrónica de Aira junto a las notas definitivas del primer ejercicio. Plazas: 8 de oficial conductor y 6 de operario especialista, fijas discontinuas.</span>"
+   ],
+   "seo": [
+    "aira-gestion-ambiental-prueba-practica-9-diciembre-plazas",
+    "Aira: prueba práctica de sus 14 plazas el 9 de diciembre",
+    "Aira Gestión Ambiental fija el 9 de diciembre la prueba práctica de 14 plazas fijas discontinuas de limpieza y recogida de residuos en Alcalá de Guadaíra.",
+    [
+     "Aira Gestión Ambiental",
+     "oposiciones",
+     "empleo público",
+     "limpieza viaria",
+     "recogida de residuos",
+     "oficial conductor"
+    ]
+   ]
+  },
+  {
    "id": "cartel-navidad-compra-local-sofia-martin-tierno-galvan",
    "sec": "economia",
    "kicker": "Comercio local",
@@ -308,6 +586,7 @@ window.EP = {
    "body": [
     "El Tribunal Administrativo de Recursos Contractuales de Andalucía ha estimado en parte un segundo recurso contra los pliegos de la concesión del Hotel Oromana, en Alcalá de Guadaíra. La resolución, del 18 de noviembre de 2026, obliga al Ayuntamiento a corregir de nuevo las condiciones y a abrir otro plazo para que las empresas presenten sus ofertas.",
     "Es la segunda vez que el órgano de la Junta de Andalucía corrige esta licitación. El Ayuntamiento aprobó en octubre una nueva convocatoria para subsanar los defectos que el mismo tribunal había señalado al resolver un primer recurso. Con la nueva resolución, el procedimiento vuelve al punto anterior a la aprobación de los pliegos.",
+    "Vox ha criticado al gobierno municipal tras esta segunda anulación. Su portavoz en el Ayuntamiento, Pedro Navarro, ha calificado de «indecente» la gestión turística de la alcaldesa, Ana Isabel Jiménez, y del teniente de alcaldesa Christopher Rivas, responsable del expediente. Navarro sostiene que el nuevo revés perjudica la imagen de Alcalá como destino turístico y que la incertidumbre jurídica puede alejar a las empresas interesadas en invertir. También acusa al pacto de gobierno entre el PSOE y Andalucía por Sí de anteponer sus intereses políticos al desarrollo económico, y reclama responsabilidades.",
     "## Qué anula el tribunal",
     "El tribunal anula dos apartados de los criterios de valoración, los que puntuaban las inversiones adicionales que pudieran comprometer los licitadores. Considera que no fijaban un método suficientemente claro para convertir esas cantidades de dinero en puntos.",
     "La resolución ordena también eliminar las mejoras libres que las empresas podían proponer y adaptar el pliego de condiciones técnicas para que coincida con los criterios del pliego administrativo. No consta qué empresa o entidad presentó el recurso.",
@@ -329,7 +608,8 @@ window.EP = {
      "pinar de Oromana",
      "turismo"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-02T22:01"
   },
   {
    "id": "parque-cerro-de-la-era-obras-muros-rampas-abril-2027",
