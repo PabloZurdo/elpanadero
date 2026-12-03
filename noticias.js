@@ -124,6 +124,27 @@ window.EP = {
    "hasta": "2026-12-17"
   },
   {
+   "cuando": "Hasta 18 dic",
+   "que": "Recogida solidaria de productos infantiles del Club Natación Alcalá para el Ropero del Socorro",
+   "donde": "Club Natación Alcalá (a monitores y entrenadores)",
+   "noticia": "club-natacion-alcala-recogida-solidaria-ropero-socorro",
+   "hasta": "2026-12-18"
+  },
+  {
+   "cuando": "Vie 18 dic",
+   "que": "Concierto de Navidad de Cantores de Híspalis (gratuito, con invitación)",
+   "donde": "Auditorio Riberas del Guadaíra",
+   "noticia": "navidad-2026-programa-medio-centenar-actividades-gratuitas",
+   "hasta": "2026-12-18"
+  },
+  {
+   "cuando": "Sáb 19 dic, 21.00",
+   "que": "XXXIX recital de villancicos «Pavo, turrón y a cantar» del coro del Dulce Nombre",
+   "donde": "Parroquia de San Sebastián",
+   "noticia": "dulce-nombre-coro-recital-villancicos-pavo-turron-19-diciembre",
+   "hasta": "2026-12-19"
+  },
+  {
    "cuando": "20 dic",
    "que": "Zambomba de la Hermandad del Dulce Nombre",
    "donde": "Hermandad del Dulce Nombre",
@@ -208,6 +229,425 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "navidad-2026-programa-medio-centenar-actividades-gratuitas",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-03",
+   "hora": "22:03",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10050/alcala-vivira-la-navidad-con-mas-de-medio-centenar-de-actividades-gratuitas-para-todos-los-publicos",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá prepara más de 50 actividades gratuitas de Navidad que arrancan el día 4 con el árbol de la Almazara",
+   "sub": "La agenda municipal sigue hasta Reyes con las Precampanadas del 30 de diciembre, el concierto de Cantores de Híspalis el día 18 y zambombas en los barrios",
+   "caption": "El gran árbol de Navidad de la plaza de la Almazara, encendido ante el público, en una imagen de archivo.",
+   "foto": "navidad-2026-programa-arbol-almazara-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha programado más de medio centenar de actividades gratuitas para la Navidad de 2026.",
+    "La programación empieza el viernes 4 de diciembre con la fiesta del encendido del árbol de la plaza de la Almazara, a las 19.00.",
+    "Las Precampanadas serán el 30 de diciembre en la plaza del Duque y Cantores de Híspalis actuará el 18 de diciembre en el Auditorio.",
+    "El alumbrado suma 900.000 lámparas led en más de 30 calles, 345 motivos y 194 árboles iluminados, según el Ayuntamiento."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha preparado más de medio centenar de actividades gratuitas para la Navidad de 2026. La agenda arranca el viernes 4 de diciembre con la fiesta del encendido del gran árbol de la plaza de la Almazara y se alarga hasta los desfiles de Reyes del 4, 5 y 6 de enero.",
+    "La alcaldesa, Ana Isabel Jiménez, presentó el programa este jueves 3 de diciembre. Según explicó, el encendido coincide con la semana del Día Internacional de las Personas con Discapacidad y por eso los usuarios de la Asociación Prolaya serán los protagonistas del acto.",
+    "## El encendido del viernes",
+    "La fiesta de la Almazara empieza a las 16.30 con talleres familiares, música de animación y un pasacalles de la Banda del Cristo de la Bondad. A las 19.00 se encenderá el árbol, de 16 metros de altura y 40.000 lámparas, y después habrá actuaciones en directo y sorteos.",
+    "Según los datos municipales, el alumbrado de este año reparte 900.000 lámparas de tecnología led por más de 30 calles, con 345 motivos ornamentales y 194 árboles iluminados. El Ayuntamiento ya había avanzado <a href='#alumbrado-navidad-4-diciembre-plaza-almazara-r-que-r'>la fecha del encendido</a> a finales de noviembre.",
+    "## Las citas del mes",
+    "La delegada de Fiestas Mayores, Rocío Bastida, destacó entre las citas la fiesta de las Precampanadas del 30 de diciembre en la plaza del Duque y el Concierto de Navidad del 18 de diciembre en el Auditorio Riberas del Guadaíra, este año con Cantores de Híspalis. Las invitaciones para el concierto se podrán recoger en los próximos días, según el Ayuntamiento, que no ha dado aún la fecha.",
+    "El programa incluye también conciertos en la Casa de la Juventud y en la calle, el Roscón de Reyes Solidario en la Plazuela, el recital de villancicos «Pavo, turrón y a cantar», el Belén Viviente del Santuario del Águila, los conciertos de la Banda de Música y las zambombas y fiestas infantiles de asociaciones, cabalgatas y hermandades.",
+    "Bastida añadió que en estas fiestas se estrenarán dos espacios: el nuevo Centro Cívico Medina de Haro, en el Distrito Este, y la calle Malasmañanas renovada, cuyas <a href='#medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur'>fechas de apertura</a> ya se conocen. El sábado 5 de diciembre reabre además el <a href='#tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista'>túnel del tren de los panaderos</a>.",
+    "<span class='howto'>Encendido del árbol: viernes 4 de diciembre, plaza de la Almazara; actividades desde las 16.30 y encendido a las 19.00. Todas las actividades del programa son gratuitas. El Ayuntamiento ha editado un folleto con el programa completo, que difunde en sus redes sociales y en alcaladeguadaira.es.</span>"
+   ],
+   "seo": [
+    "navidad-alcala-guadaira-programa-actividades-gratuitas",
+    "Navidad en Alcalá: más de 50 actividades gratuitas",
+    "Alcalá de Guadaíra enciende su árbol de la Almazara el 4 de diciembre y suma más de 50 actividades gratuitas de Navidad hasta los desfiles de Reyes.",
+    [
+     "Navidad",
+     "alumbrado navideño",
+     "plaza de la Almazara",
+     "Precampanadas",
+     "Cantores de Híspalis",
+     "Rocío Bastida"
+    ]
+   ]
+  },
+  {
+   "id": "paula-fuster-listado-vpo-mar-mediterraneo-pide-exclusion",
+   "sec": "politica",
+   "kicker": "Vivienda",
+   "iso": "2026-12-03",
+   "hora": "22:03",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=8khfCruIUH0&t=380s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La delegada Paula Fuster pide salir del sorteo de las 107 VPO de Mar Mediterráneo tras aparecer en el listado",
+   "sub": "La concejala socialista sostiene que se inscribió como demandante de vivienda en 2022, antes de entrar en el Ayuntamiento y antes de que existiera Vive Alcalá",
+   "caption": "Paula Fuster, delegada de Comercio, Juventud y Empleo, en una imagen de archivo.",
+   "foto": "paula-fuster-vpo-mar-mediterraneo-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Paula Fuster, concejala del PSOE y delegada de Comercio, Juventud y Empleo, figura en el listado provisional del sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo.",
+    "Fuster afirma que se inscribió en el registro de demandantes el 5 de septiembre de 2022, antes de formar parte de la corporación.",
+    "La concejala ha presentado un escrito para que la excluyan de este sorteo y de las promociones futuras.",
+    "Aparecer en el listado provisional no supone tener adjudicada una vivienda."
+   ],
+   "body": [
+    "Paula Fuster, concejala del PSOE en el Ayuntamiento de Alcalá de Guadaíra y delegada de Comercio, Juventud y Empleo, ha pedido por escrito que la excluyan del sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo, después de que se conociera que su nombre figura en el listado provisional de participantes.",
+    "Los listados provisionales de esta promoción de la empresa municipal Vive Alcalá se publicaron el martes 1 de diciembre, como <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>informó El Panadero</a>, con un plazo de cinco días para presentar alegaciones antes del sorteo.",
+    "## La explicación de la concejala",
+    "Fuster ha difundido un comunicado para explicar su situación. Según su versión, se inscribió en el registro de demandantes de vivienda protegida el 5 de septiembre de 2022, cuando todavía no pertenecía a la corporación municipal y antes de que se creara Vive Alcalá.",
+    "La delegada sostiene que sus circunstancias personales han cambiado desde entonces y que no tiene intención de participar en ningún procedimiento de adjudicación de vivienda protegida. Por ese motivo, afirma, ha registrado un escrito en el que pide salir del listado provisional de Mar Mediterráneo y de todas las promociones futuras.",
+    "En el comunicado recuerda que aparecer en una relación provisional no significa haber obtenido una vivienda ni haber firmado un contrato. La concejala también rechaza lo que considera un señalamiento personal y político, y critica las informaciones que, a su juicio, presentan los hechos de forma interesada para cuestionar su trabajo como cargo público.",
+    "## Una promoción de 107 viviendas",
+    "La promoción de Mar Mediterráneo es una de las dos que tiene en marcha Vive Alcalá, junto a las 84 viviendas en alquiler. La presencia de una integrante del gobierno municipal en el listado ha abierto la polémica en la ciudad.",
+    "La exclusión que solicita Fuster tendrá que resolverse dentro del procedimiento de la promoción, antes de que se aprueben los listados definitivos y se celebre el sorteo. Vive Alcalá no ha informado todavía de la fecha del sorteo.",
+    "<span class='howto'>Los listados provisionales de las 107 viviendas protegidas de Mar Mediterráneo se publicaron el 1 de diciembre de 2026, con cinco días para presentar alegaciones. El detalle está en <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>la información sobre los listados</a>.</span>"
+   ],
+   "seo": [
+    "paula-fuster-sorteo-vpo-mar-mediterraneo-exclusion",
+    "Paula Fuster pide salir del sorteo de VPO en Alcalá",
+    "La delegada Paula Fuster pide su exclusión del sorteo de 107 viviendas protegidas de Mar Mediterráneo en Alcalá tras aparecer en el listado provisional.",
+    [
+     "Paula Fuster",
+     "Vive Alcalá",
+     "vivienda protegida",
+     "Mar Mediterráneo",
+     "PSOE de Alcalá",
+     "sorteo VPO"
+    ]
+   ]
+  },
+  {
+   "id": "museo-ampliacion-nueva-licitacion-1159331-euros",
+   "sec": "cultura",
+   "kicker": "Patrimonio",
+   "iso": "2026-12-03",
+   "hora": "22:03",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10049/publicada-la-nueva-licitacion-para-de-las-obras-de-ampliacion-del-museo",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Ayuntamiento licita de nuevo por 1,16 millones la ampliación del Museo, que duplicará su superficie",
+   "sub": "Las empresas tienen hasta el 8 de enero para presentar ofertas y la obra durará 12 meses desde la adjudicación",
+   "caption": "Recreación del proyecto de ampliación del Museo de la Ciudad con la nueva fachada a la plaza de la Almazara.",
+   "foto": "museo-ampliacion-nueva-licitacion-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha publicado una nueva licitación de las obras de ampliación del Museo de la Ciudad por 1.159.331,31 euros.",
+    "Las empresas pueden presentar ofertas hasta el 8 de enero en la Plataforma de Contratación del Sector Público.",
+    "La obra tiene un plazo de ejecución de 12 meses y el Museo superará los 1.000 metros cuadrados de espacio expositivo.",
+    "El proyecto recupera la nave de la plaza de la Almazara y la une al edificio actual con una construcción nueva."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha publicado una nueva licitación de las obras de ampliación del Museo de la Ciudad, con un presupuesto de 1.159.331,31 euros. Las empresas interesadas tienen hasta el 8 de enero para presentar sus ofertas y la obra durará 12 meses desde la adjudicación.",
+    "El procedimiento está abierto en la <a href='https://contrataciondelestado.es' target='_blank' rel='noopener'>Plataforma de Contratación del Sector Público</a>, donde se puede consultar toda la documentación. El Ayuntamiento presenta esta convocatoria como una nueva licitación con un presupuesto ampliado, pero no ha detallado qué ocurrió con el procedimiento anterior ni cuál era su importe.",
+    "## El doble de superficie",
+    "Según el delegado de Cultura, Patrimonio y Museos, Christopher Rivas, la ampliación permitirá que el Museo duplique su superficie actual hasta superar los 1.000 metros cuadrados de espacio expositivo. El recorrido nuevo tendrá como eje la historia de Alcalá y dará espacio a las Bellas Artes y a las colecciones de arqueología y paleontología.",
+    "Rivas explicó que, al terminar, el Museo «habrá multiplicado por dos su superficie» y tendrá nuevos accesos desde La Almazara y el Parque Centro. El delegado vinculó la obra a la remodelación del Parque Centro, con una nueva plaza del Museo que servirá de espacio expositivo al aire libre y de unión con la Casa de la Cultura.",
+    "## Dos edificios unidos",
+    "El proyecto recupera la nave industrial que ya existe en la plaza de la Almazara, que tendrá una fachada y un acceso nuevos al Museo. Dentro se crearán tres niveles: dos para la exposición de pintura y uno para exposiciones temporales.",
+    "Una construcción nueva unirá esa nave con el edificio actual. En ella irán la recepción, el núcleo de comunicaciones que conecta todas las plantas de los dos edificios, los aseos y la zona de administración.",
+    "El Museo de la Ciudad cumple este año dos décadas de vida. Su programación del 20.º aniversario cierra con la exposición dedicada a los paisajes de Ramón Gaya, abierta hasta el 17 de enero de 2027.",
+    "<span class='howto'>Licitación: obras de ampliación del Museo de Alcalá de Guadaíra. Presupuesto: 1.159.331,31 euros. Plazo de ofertas: hasta el 8 de enero. Ejecución: 12 meses desde la adjudicación. Documentación en la Plataforma de Contratación del Sector Público.</span>"
+   ],
+   "seo": [
+    "ampliacion-museo-alcala-licitacion-obras",
+    "Ampliación del Museo de Alcalá: nueva licitación",
+    "El Ayuntamiento de Alcalá de Guadaíra licita por 1.159.331 euros la ampliación del Museo, con ofertas hasta el 8 de enero y doce meses de obra.",
+    [
+     "Museo de Alcalá",
+     "Christopher Rivas",
+     "plaza de la Almazara",
+     "Parque Centro",
+     "licitación",
+     "patrimonio"
+    ]
+   ]
+  },
+  {
+   "id": "presupuestos-2027-psoe-ballesteros-presentacion-diciembre",
+   "sec": "politica",
+   "kicker": "Presupuestos",
+   "iso": "2026-12-03",
+   "hora": "22:03",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=8khfCruIUH0&t=112s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El gobierno de Alcalá presentará en diciembre los presupuestos de 2027, con pocos cambios sobre los de 2026",
+   "sub": "La portavoz socialista, Ángeles Ballesteros, defiende el uso de préstamos para invertir y asegura que las ordenanzas fiscales de 2027 no suben impuestos",
+   "caption": "Sesión plenaria del Ayuntamiento de Alcalá de Guadaíra, en una imagen de archivo.",
+   "foto": "presupuestos-2027-pleno-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El gobierno municipal de Alcalá de Guadaíra ultima los presupuestos de 2027 y prevé presentarlos antes de que acabe diciembre.",
+    "La portavoz del PSOE, Ángeles Ballesteros, los define como un presupuesto de culminación de mandato, con pocas variaciones respecto a los de 2026.",
+    "Ballesteros defiende el uso de préstamos para financiar inversiones como la vivienda protegida, que critica la oposición.",
+    "Según la portavoz, las ordenanzas fiscales de 2027 no contemplan subidas de impuestos."
+   ],
+   "body": [
+    "El gobierno municipal de Alcalá de Guadaíra ultima los presupuestos de 2027 y prevé presentarlos antes de que termine diciembre. Así lo explicó la portavoz del grupo socialista, Ángeles Ballesteros, en el programa La Tribuna, donde los definió como unas cuentas de «culminación de mandato», a pocos meses de las municipales de 2027.",
+    "Según Ballesteros, el documento está en la fase final de elaboración y tendrá pocas variaciones respecto a los presupuestos de 2026. La portavoz explicó a El Panadero que su objetivo es garantizar que se terminan los proyectos que ya están en marcha y que se cumplen los compromisos con los que el PSOE concurrió a las últimas elecciones municipales.",
+    "«Más importante es un presupuesto de culminación de mandato, porque tiene que contemplar no ya cosas nuevas, sino que da garantía de que vamos a poder terminar y concluir todo aquello que tenemos en marcha», afirmó.",
+    "## Préstamos e impuestos",
+    "Frente a las críticas de la oposición al endeudamiento, Ballesteros defendió el uso de préstamos para financiar inversiones, entre ellas la construcción de viviendas protegidas, y sostuvo que el Ayuntamiento mantiene margen para seguir invirtiendo. También aseguró que las ordenanzas fiscales de 2027 no contemplan una subida de impuestos.",
+    "En el mismo programa, la portavoz avanzó la adjudicación del último tramo de la Ronda Sur por unos 2,1 millones de euros y con cuatro meses de obra, un anuncio que el gobierno municipal hizo junto a las <a href='#medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur'>fechas de apertura del Centro Cívico Medina de Haro y de la calle Malasmañanas</a>.",
+    "## Lo que queda",
+    "Los presupuestos tienen que pasar por el Pleno para su aprobación inicial. Después se publican en el Boletín Oficial de la Provincia de Sevilla y se abre un plazo de 15 días hábiles para que vecinos y entidades presenten reclamaciones antes de la aprobación definitiva.",
+    "El gobierno municipal no ha dado todavía la cifra total de ingresos y gastos que tendrán las cuentas de 2027 ni la fecha del Pleno en el que se debatirán.",
+    "<span class='howto'>Los presupuestos municipales, una vez aprobados inicialmente, se exponen al público durante 15 días hábiles desde su anuncio en el BOP de Sevilla. Las reclamaciones se presentan en el registro del Ayuntamiento o en su sede electrónica.</span>"
+   ],
+   "seo": [
+    "presupuestos-2027-alcala-guadaira-diciembre",
+    "Presupuestos 2027 de Alcalá: se presentarán en diciembre",
+    "El gobierno de Alcalá de Guadaíra presentará en diciembre los presupuestos de 2027, con pocos cambios, según la portavoz socialista Ángeles Ballesteros.",
+    [
+     "presupuestos municipales",
+     "Ángeles Ballesteros",
+     "PSOE de Alcalá",
+     "ordenanzas fiscales",
+     "La Tribuna",
+     "Ronda Sur"
+    ]
+   ]
+  },
+  {
+   "id": "policia-local-patinete-electrico-sesiones-institutos-cristobal-monroy",
+   "sec": "alcala",
+   "kicker": "Seguridad vial",
+   "iso": "2026-12-03",
+   "hora": "22:03",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10051/la-policia-local-de-alcala-comienza-las-sesiones-informativas-para-el-uso-del-patinete-electrico",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Policía Local lleva a los institutos de Alcalá las clases sobre el uso del patinete eléctrico",
+   "sub": "Los agentes explican la normativa en vigor desde octubre, con casco y seguro de responsabilidad civil obligatorios, y la campaña llegará a los seis institutos",
+   "caption": "Agentes de la Policía Local durante una sesión sobre el patinete eléctrico en el IES Cristóbal de Monroy.",
+   "foto": "patinete-institutos-cristobal-monroy-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La Policía Local de Alcalá de Guadaíra ha empezado a dar sesiones sobre el uso seguro del patinete eléctrico en el IES Cristóbal de Monroy.",
+    "La formación llegará a los cinco institutos públicos de la ciudad y al concertado, según el delegado de Educación, Pablo Chain.",
+    "La normativa en vigor desde octubre obliga a llevar casco homologado y a tener seguro de responsabilidad civil.",
+    "Los patinetes deben inscribirse en el registro de la DGT y llevar la etiqueta identificativa."
+   ],
+   "body": [
+    "La Policía Local de Alcalá de Guadaíra ha empezado a dar clases sobre el uso responsable del patinete eléctrico en los institutos. El primero ha sido el IES Cristóbal de Monroy, donde agentes municipales explicaron este jueves 3 de diciembre a alumnos de secundaria la normativa que rige desde octubre para estos vehículos de movilidad personal (VMP).",
+    "Las sesiones duran alrededor de una hora. Los agentes muestran gráficos, datos y casos reales de accidentes y repasan las obligaciones: casco homologado, seguro de responsabilidad civil e inscripción del vehículo en el registro de la Dirección General de Tráfico (DGT).",
+    "El delegado de Educación, Pablo Chain, anunció que la campaña llegará a los cinco institutos públicos de la ciudad y al concertado. «Queremos que tanto ellos como sus padres tomen conciencia de la necesidad de hacer un uso responsable de estos vehículos», afirmó.",
+    "## Aviso a las familias antes de Reyes",
+    "Uno de los agentes que dio la charla explicó a El Panadero que la Policía Local ha aplicado un periodo transitorio para dar a conocer la norma antes de sancionar, y que ese plazo está terminando. También pidió a los padres que se informen antes de regalar un patinete en Reyes, porque los menores de 15 años no pueden conducirlo y el vehículo necesita seguro.",
+    "El delegado de Gobernación, Pedro Gracia, asistió al inicio de la jornada y agradeció a la Policía Local el trabajo de identificación de patinetes que no cumplen la normativa. La campaña empezó en otoño con <a href='#policia-local-formacion-patinetes-vmp'>la formación de los propios agentes</a> y siguió con anuncios en medios y autobuses.",
+    "## Qué dice la norma",
+    "Los patinetes eléctricos no pueden circular por aceras ni zonas peatonales, ni llevar a más de una persona. Está prohibido usar el móvil o auriculares y conducir bajo los efectos del alcohol u otras drogas. Deben llevar luz delantera y trasera, timbre, catadióptricos y matrícula, y el conductor, chaleco reflectante con poca visibilidad. No pueden circular por travesías, vías interurbanas, autovías ni túneles urbanos.",
+    "<span class='howto'>El registro del patinete se hace en la sede electrónica de la DGT, que genera la etiqueta identificativa. Dudas: DGT, teléfono 060; Policía Local de Alcalá, 092.</span>"
+   ],
+   "seo": [
+    "patinete-electrico-policia-local-institutos-alcala",
+    "Patinete eléctrico: la Policía Local va a los institutos",
+    "La Policía Local de Alcalá de Guadaíra explica en los institutos la norma del patinete eléctrico: casco, seguro y registro en la DGT obligatorios.",
+    [
+     "patinete eléctrico",
+     "Policía Local",
+     "IES Cristóbal de Monroy",
+     "Pablo Chain",
+     "Pedro Gracia",
+     "seguridad vial"
+    ]
+   ]
+  },
+  {
+   "id": "juan-manuel-mantecon-premio-lorca-banda-sonora-ganivet",
+   "sec": "cultura",
+   "kicker": "Música",
+   "iso": "2026-12-03",
+   "hora": "22:03",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=8khfCruIUH0&t=883s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El alcalareño Juan Manuel Mantecón gana el Premio Lorca a la mejor banda sonora por «Ganivet»",
+   "sub": "El galardón se entregó el 28 de noviembre en el Festival Internacional de Cine de Granada y la misma música opta a los Premios Carmen",
+   "caption": "Entrega del Premio Lorca a la mejor banda sonora original en la gala de clausura del Festival Internacional de Cine de Granada.",
+   "foto": "mantecon-premio-lorca-ganivet-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Juan Manuel Mantecón, compositor y productor musical de Alcalá de Guadaíra, ha ganado el Premio Lorca a la mejor banda sonora original.",
+    "El premio reconoce su música para «Ganivet», documental de José Luis Hernández Arango sobre el escritor granadino Ángel Ganivet.",
+    "Se entregó el 28 de noviembre en la gala de clausura de la séptima edición del Festival Internacional de Cine de Granada.",
+    "La banda sonora opta también al premio a la mejor música original de los Premios Carmen de la Academia de Cine de Andalucía."
+   ],
+   "body": [
+    "El compositor y productor musical alcalareño Juan Manuel Mantecón ha ganado el Premio Lorca a la mejor banda sonora original por su trabajo en «Ganivet», el documental dirigido por José Luis Hernández Arango. El galardón se entregó el sábado 28 de noviembre en la gala de clausura del Festival Internacional de Cine de Granada.",
+    "En esta séptima edición del festival compitieron 89 producciones audiovisuales de 14 países. Los Premios Lorca son los galardones del certamen granadino.",
+    "## Un documental sobre Ángel Ganivet",
+    "«Ganivet» recupera la figura de Ángel Ganivet, escritor, pensador y diplomático granadino del siglo XIX. Para componer la música, Mantecón dedicó unos dos meses a investigar sobre el escritor y sobre la identidad musical que debía tener la película.",
+    "De ese trabajo salieron tres sesiones de improvisación compositiva, de las que surgieron alrededor de 80 minutos de música. La partitura combina la música de cine con raíces andaluzas y del norte de Europa, y cuenta con clarinete, violín y guitarra flamenca.",
+    "## Más de 30 años de oficio",
+    "Mantecón, natural de Alcalá de Guadaíra, suma más de tres décadas de trayectoria como compositor, productor musical y orquestador. La banda sonora de «Ganivet» opta además al premio a la mejor música original en los Premios Carmen, que concede la Academia de Cine de Andalucía.",
+    "La Academia de Cine de Andalucía no ha anunciado todavía los ganadores de los Premios Carmen, en los que se decidirá si la música de Mantecón suma un segundo galardón.",
+    "<span class='howto'>Premio: Premio Lorca a la mejor banda sonora original. Obra: documental «Ganivet», de José Luis Hernández Arango. Festival: VII Festival Internacional de Cine de Granada, gala de clausura del 28 de noviembre de 2026.</span>"
+   ],
+   "seo": [
+    "juan-manuel-mantecon-premio-lorca-banda-sonora",
+    "Mantecón gana el Premio Lorca a la mejor banda sonora",
+    "El compositor de Alcalá de Guadaíra Juan Manuel Mantecón gana el Premio Lorca a la mejor banda sonora por el documental «Ganivet» en Granada.",
+    [
+     "Juan Manuel Mantecón",
+     "Premio Lorca",
+     "Ganivet",
+     "Festival de Cine de Granada",
+     "Premios Carmen",
+     "banda sonora"
+    ]
+   ]
+  },
+  {
+   "id": "dulce-nombre-coro-recital-villancicos-pavo-turron-19-diciembre",
+   "sec": "hermandades",
+   "kicker": "Navidad",
+   "iso": "2026-12-03",
+   "hora": "22:03",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=8khfCruIUH0&t=1140s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El coro del Dulce Nombre celebra el 19 de diciembre su 39.º recital de villancicos en San Sebastián",
+   "sub": "«Pavo, turrón y a cantar» será a las 21.00 en la parroquia, con entrada libre hasta completar el aforo",
+   "caption": "Cartel del XXXIX recital de villancicos «Pavo, turrón y a cantar» del coro de la Hermandad del Dulce Nombre.",
+   "foto": "dulce-nombre-villancicos-pavo-turron-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Dulce Nombre",
+   "encuadre": "contain",
+   "claves": [
+    "El coro de la Hermandad del Dulce Nombre de Alcalá de Guadaíra celebra la 39.ª edición de su recital de villancicos.",
+    "El recital, titulado «Pavo, turrón y a cantar», será el sábado 19 de diciembre a las 21.00 en la parroquia de San Sebastián.",
+    "La entrada es libre hasta completar el aforo.",
+    "La cita forma parte de la programación de Navidad que recoge el folleto municipal."
+   ],
+   "body": [
+    "El coro de la Hermandad del Dulce Nombre de Alcalá de Guadaíra celebra el sábado 19 de diciembre la 39.ª edición de su recital de villancicos, «Pavo, turrón y a cantar». Será a las 21.00 en la parroquia de San Sebastián, con entrada libre hasta completar el aforo.",
+    "El recital es una de las citas fijas de la Navidad alcalareña y el Ayuntamiento lo ha incluido en el <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa municipal de Navidad</a>, que suma más de medio centenar de actividades gratuitas. El coro de la hermandad ofrecerá un repertorio de villancicos y canciones propias de estas fechas.",
+    "La organización invita a vecinos y visitantes a sumarse a la noche de música. Como la entrada es libre y el aforo del templo es limitado, conviene llegar con antelación.",
+    "## Un diciembre cargado en la hermandad",
+    "El recital se suma a otras citas navideñas del Dulce Nombre. La hermandad ha organizado una <a href='#dulce-nombre-zambomba-antonio-canales-20-diciembre-belen'>zambomba el 20 de diciembre</a>, un día después del recital, y la exaltación de la Navidad del 8 de diciembre, que este año pronuncia <a href='#dulce-nombre-santiago-cano-exaltador-navidad-igualas-soledad-nino-dios'>Santiago Cano González</a>, seguida de la bendición del belén artístico de la Casa de la Virgen.",
+    "La hermandad mantiene también abierta una campaña de Navidad para colaborar con los Reyes Magos, con el lema «Ningún niño sin ilusión», según ha difundido en sus redes sociales.",
+    "El Dulce Nombre prepara además el <a href='#dulce-nombre-75-aniversario-programa-2027'>programa de su 75.º aniversario</a>, que celebrará en 2027.",
+    "<span class='howto'>XXXIX recital de villancicos «Pavo, turrón y a cantar». Coro de la Hermandad del Dulce Nombre. Sábado 19 de diciembre, 21.00. Parroquia de San Sebastián, Alcalá de Guadaíra. Entrada libre hasta completar el aforo.</span>"
+   ],
+   "seo": [
+    "dulce-nombre-recital-villancicos-pavo-turron",
+    "Villancicos del Dulce Nombre: 19 de diciembre en Alcalá",
+    "El coro del Dulce Nombre de Alcalá de Guadaíra celebra el 19 de diciembre su 39.º recital de villancicos en San Sebastián, con entrada libre.",
+    [
+     "Hermandad del Dulce Nombre",
+     "villancicos",
+     "parroquia de San Sebastián",
+     "Pavo, turrón y a cantar",
+     "Navidad",
+     "coro"
+    ]
+   ]
+  },
+  {
+   "id": "club-natacion-alcala-recogida-solidaria-ropero-socorro",
+   "sec": "deportes",
+   "kicker": "Natación",
+   "iso": "2026-12-03",
+   "hora": "22:03",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=8khfCruIUH0&t=1188s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Club Natación Alcalá recoge productos infantiles para el Ropero del Socorro hasta el 18 de diciembre",
+   "sub": "La campaña de Navidad del club ayuda a familias con niños de hasta cinco años a través de la obra social de la Hermandad de Jesús",
+   "caption": "Cartel de la campaña de recogida solidaria del Club Natación Alcalá para el Ropero del Socorro.",
+   "foto": "club-natacion-recogida-ropero-cartel-of.jpg",
+   "fotocredito": "Facebook del Club Natación Alcalá",
+   "encuadre": "contain",
+   "claves": [
+    "El Club Natación Alcalá ha puesto en marcha una campaña solidaria de Navidad para el Ropero del Socorro de la Hermandad de Jesús.",
+    "La recogida es para familias con niños de cero a cinco años y estará abierta del 1 al 18 de diciembre.",
+    "Se piden pañales, toallitas, leche, cereales, potitos, biberones y productos de higiene infantil.",
+    "Las donaciones se entregan de lunes a viernes a los monitores o entrenadores del club."
+   ],
+   "body": [
+    "El Club Natación Alcalá ha puesto en marcha una campaña especial de Navidad para recoger productos infantiles destinados al Ropero del Socorro, el centro de recursos infantiles de la Hermandad de Jesús de Alcalá de Guadaíra. La recogida estará abierta hasta el viernes 18 de diciembre.",
+    "La campaña, que el club ha difundido en sus redes sociales, está pensada para familias con niños de hasta cinco años. Lo recaudado se entregará al Ropero del Socorro, la obra social infantil de la archicofradía, que atiende a familias con menos recursos.",
+    "## Qué se puede donar",
+    "El club pide productos de primera necesidad para bebés y niños pequeños: pañales y toallitas; leche y leche en polvo; cereales, galletas y potitos; biberones y chupetes, y productos de higiene como gel, champú o crema hidratante.",
+    "Las donaciones se pueden entregar de lunes a viernes a los monitores o entrenadores del club. El cartel de la campaña agradece la ayuda de quienes colaboren y resume la lista de productos y el calendario de entrega.",
+    "## Deporte y obra social",
+    "No es la única iniciativa solidaria de estas fechas en la ciudad. El <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa de Navidad del Ayuntamiento</a> incluye el Roscón de Reyes Solidario en la Plazuela, y la Hermandad del Dulce Nombre ha abierto su campaña «Ningún niño sin ilusión» para colaborar con los Reyes Magos.",
+    "Según el club, la campaña busca contribuir a la labor social del Ropero del Socorro y ayudar a las familias que más lo necesitan en estas fechas, en las que se concentra buena parte de la recogida de productos infantiles.",
+    "<span class='howto'>Recogida solidaria del Club Natación Alcalá para el Ropero del Socorro de la Hermandad de Jesús. Del 1 al 18 de diciembre, de lunes a viernes. Entrega: a los monitores o entrenadores del club. Productos: pañales, toallitas, leche, cereales, potitos, biberones, chupetes e higiene infantil.</span>"
+   ],
+   "seo": [
+    "club-natacion-alcala-recogida-solidaria-ropero",
+    "Club Natación Alcalá: recogida para el Ropero del Socorro",
+    "El Club Natación Alcalá recoge hasta el 18 de diciembre pañales, leche y productos infantiles para el Ropero del Socorro de la Hermandad de Jesús.",
+    [
+     "Club Natación Alcalá",
+     "Ropero del Socorro",
+     "Hermandad de Jesús",
+     "recogida solidaria",
+     "Navidad",
+     "natación"
+    ]
+   ]
+  },
+  {
+   "id": "andalucia-por-si-plazuela-christopher-en-tu-barrio-peatonal",
+   "sec": "politica",
+   "kicker": "Partidos",
+   "iso": "2026-12-03",
+   "hora": "22:03",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=8khfCruIUH0&t=740s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Andalucía por Sí lleva a La Plazuela su campaña de barrios y pide menos coches en el centro",
+   "sub": "La formación recoge demandas vecinales dentro de su iniciativa «Christopher, en tu barrio», de cara a las municipales de 2027",
+   "caption": "Carpa de Andalucía por Sí en La Plazuela durante su campaña de encuentros con vecinos.",
+   "foto": "axsi-plazuela-christopher-en-tu-barrio-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Andalucía por Sí ha instalado esta semana su carpa en La Plazuela dentro de la campaña «Christopher, en tu barrio».",
+    "La formación defiende reducir los coches y ampliar las zonas peatonales del centro de Alcalá de Guadaíra.",
+    "Los andalucistas recuerdan que las ayudas municipales a comercios contemplan las dificultades causadas por las obras.",
+    "La campaña forma parte de la preparación de su programa para las elecciones municipales de 2027."
+   ],
+   "body": [
+    "Andalucía por Sí ha llevado esta semana a La Plazuela, en el centro de Alcalá de Guadaíra, su campaña «Christopher, en tu barrio», con la que recorre distintas zonas de la ciudad para recoger demandas vecinales. La movilidad, las calles peatonales y la situación del comercio durante las obras centraron los encuentros.",
+    "La campaña lleva el nombre de Christopher Rivas, teniente de alcaldesa y delegado de Cultura, Patrimonio y Museos en el gobierno municipal. La formación instaló una carpa en la plaza y repartió entre los vecinos unas fichas para que anotaran qué problemas encuentran en su barrio y qué le falta.",
+    "## Movilidad en el centro",
+    "En materia de tráfico, Andalucía por Sí defiende una planificación que tenga en cuenta tanto a los vecinos del centro como a quienes llegan a él desde otros barrios. La formación mantiene su propuesta de reducir la presencia de coches y seguir ampliando las zonas peatonales, frente a medidas que, según sostiene, meterían más vehículos en el corazón de la ciudad.",
+    "## Comercio y obras",
+    "Los andalucistas pusieron también el foco en el efecto de las obras sobre los negocios del centro, por la caída del paso de clientes y los problemas de acceso a los locales. Recordaron que las ayudas municipales para pymes, comercios y autónomos tienen en cuenta esas dificultades.",
+    "La formación enmarca esta campaña en el trabajo para su proyecto de ciudad de cara a las elecciones municipales de 2027 y asegura que seguirá recorriendo los barrios en las próximas semanas. En la campaña de las generales del 29 de noviembre, <a href='#campana-29n-adelante-tranvia-pp-moreno-vox-plazuela'>La Plazuela fue también escenario de actos de otros partidos</a>.",
+    "Andalucía por Sí no ha detallado todavía el calendario de las próximas paradas de la campaña ni los barrios que visitará.",
+    "<span class='howto'>Las ayudas municipales para pymes, comercios y autónomos afectados por obras se tramitan en el Ayuntamiento de Alcalá de Guadaíra y su sede electrónica.</span>"
+   ],
+   "seo": [
+    "andalucia-por-si-plazuela-christopher-en-tu-barrio",
+    "Andalucía por Sí pide más calles peatonales en el centro",
+    "Andalucía por Sí lleva a La Plazuela de Alcalá de Guadaíra su campaña «Christopher, en tu barrio» y defiende menos coches y más zonas peatonales.",
+    [
+     "Andalucía por Sí",
+     "Christopher Rivas",
+     "La Plazuela",
+     "peatonalización",
+     "comercio local",
+     "municipales 2027"
+    ]
+   ]
+  },
   {
    "id": "medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur",
    "sec": "alcala",
