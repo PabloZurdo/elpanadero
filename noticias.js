@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-03",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -40,6 +40,10 @@ window.EP = {
    {
     "id": "escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo",
     "fecha": "2026-12-02"
+   },
+   {
+    "id": "tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista",
+    "fecha": "2026-12-03"
    }
   ]
  },
@@ -87,10 +91,24 @@ window.EP = {
    "hasta": "2026-12-08"
   },
   {
+   "cuando": "Mar 8 dic",
+   "que": "La calle Malas Mañanas abre entera al tráfico y a los peatones",
+   "donde": "Calle Malas Mañanas",
+   "noticia": "medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur",
+   "hasta": "2026-12-08"
+  },
+  {
    "cuando": "9 dic",
    "que": "Obra del grupo de teatro de la Asociación Alcalareña de Educación Especial",
    "donde": "Teatro Gutiérrez de Alba",
    "hasta": "2026-12-09"
+  },
+  {
+   "cuando": "Jue 10 dic, 17.00",
+   "que": "Inauguración del Centro Cívico Medina de Haro",
+   "donde": "Avenida Santa Lucía",
+   "noticia": "medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur",
+   "hasta": "2026-12-10"
   },
   {
    "cuando": "16 dic, 19.00",
@@ -191,6 +209,186 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur",
+   "sec": "alcala",
+   "kicker": "Obras",
+   "iso": "2026-12-03",
+   "hora": "07:05",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=nCGgh5n2YWs&t=620s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Centro Cívico Medina de Haro se inaugura el 10 de diciembre y la calle Malas Mañanas abre entera el día 8",
+   "sub": "El gobierno municipal da por adjudicado, por unos 2,1 millones de euros, el último tramo de la Ronda Sur, con cuatro meses de obra",
+   "caption": "Fachada del Centro Cívico Medina de Haro, en la avenida Santa Lucía de Alcalá de Guadaíra.",
+   "foto": "medina-de-haro-malas-mananas-inauguraciones-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra inaugurará el Centro Cívico Medina de Haro, en la avenida Santa Lucía, el jueves 10 de diciembre de 2026 a las 17:00.",
+    "El edificio, antiguo colegio Reina Fabiola, tendrá una oficina de registro y atención a la ciudadanía y dos puestos de trabajadores sociales.",
+    "La calle Malas Mañanas se abrirá completa al tráfico y a los peatones el martes 8 de diciembre, tras unas obras hechas en tres tramos.",
+    "Según el gobierno municipal, el último tramo de la Ronda Sur está adjudicado por unos 2,1 millones de euros y tiene un plazo de ejecución de cuatro meses."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra inaugurará el jueves 10 de diciembre de 2026 el Centro Cívico Medina de Haro y abrirá entera la calle Malas Mañanas el martes 8. Lo anunciaron en el programa La Tribuna la concejala de Recursos Humanos y Participación Ciudadana, Teresa García (PSOE), y la segunda teniente de alcaldesa y delegada de Hacienda, Ángeles Ballesteros (PSOE).",
+    "Las dos citas se suman a la apertura del <a href='#tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista'>túnel del tren de los panaderos</a>, prevista para el sábado 5. Según explicaron en el programa, el gobierno municipal retoma ahora las inauguraciones que había dejado para después de las elecciones generales.",
+    "## Un centro cívico para el Distrito Este",
+    "El Centro Cívico Medina de Haro ocupa el edificio del antiguo colegio Reina Fabiola, que después se usó como sede de distrito. García, que es también responsable del Distrito Este, contó que los vecinos llevaban tiempo pidiendo su rehabilitación. El Ayuntamiento <a href='#medina-de-haro-mobiliario-equipamiento-adjudicado'>adjudicó en noviembre el mobiliario y el equipamiento</a>, el último trámite que faltaba para abrirlo.",
+    "El edificio está en la avenida Santa Lucía. El acto será a las 17:00 en la plaza que hay frente a él, ya renovada. Según la concejala, el centro tendrá una oficina de atención a la ciudadanía en la que se podrá registrar documentación dirigida al Ayuntamiento o a otras administraciones, y dos puestos de trabajadores sociales para atender a la zona. Ese día se pondrá en uso también un parque infantil junto al edificio. En el mismo entorno se construye la nueva Jefatura de la Policía Local.",
+    "## Malas Mañanas y Nuestra Señora del Águila",
+    "La calle Malas Mañanas se ha reformado en tres tramos para no cortar todo el acceso a la vez, según García. Ahora se termina el tercero, y a partir del martes 8 la calle quedará abierta entera a vehículos, peatones y comercios.",
+    "En la calle Nuestra Señora del Águila los trabajos se han intensificado para acabar el solado y los accesos antes de Navidad. Ballesteros explicó que la calle y su plaza se abrirán al paso aunque queden pendientes el mobiliario, la vegetación y otros remates, que se completarán más adelante.",
+    "## El último tramo de la Ronda Sur",
+    "Ballesteros dio por adjudicadas las obras del último tramo de la Ronda Sur, que estaban paralizadas, por unos 2.147.000 euros y con un plazo de ejecución de cuatro meses. No detalló la empresa adjudicataria ni la fecha de inicio. Según la teniente de alcaldesa, la vía permitirá sacar tráfico del centro y mejorar las salidas del Distrito Sur, la zona donde más crece la ciudad. Lo presentó como «otra cuestión que quedará zanjada en este mandato».",
+    "<span class='howto'>Inauguraciones anunciadas: túnel del tren de los panaderos, sábado 5 de diciembre desde las 13:30; calle Malas Mañanas, abierta entera desde el martes 8; Centro Cívico Medina de Haro (avenida Santa Lucía), jueves 10 a las 17:00, con acto abierto en la plaza del edificio.</span>"
+   ],
+   "seo": [
+    "centro-civico-medina-de-haro-malas-mananas-ronda-sur",
+    "Medina de Haro abre el 10 y Malas Mañanas el 8 en Alcalá",
+    "Alcalá inaugura el Centro Cívico Medina de Haro el 10 de diciembre y abre la calle Malas Mañanas el 8; la Ronda Sur, adjudicada por unos 2,1 millones.",
+    [
+     "Centro Cívico Medina de Haro",
+     "calle Malas Mañanas",
+     "Ronda Sur",
+     "Distrito Este",
+     "obras municipales",
+     "Teresa García",
+     "Ángeles Ballesteros"
+    ]
+   ]
+  },
+  {
+   "id": "estafa-correos-universidad-sevilla-350-euros-estudiantes",
+   "sec": "sucesos",
+   "kicker": "Fraude",
+   "iso": "2026-12-03",
+   "hora": "07:05",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=940s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alerta por correos falsos que suplantan a la Universidad de Sevilla y piden 350 euros a sus estudiantes",
+   "sub": "Se han enviado al menos 20.000 mensajes a cuentas institucionales del alumnado; la universidad ha denunciado ante la Policía Nacional",
+   "caption": "Edificio del Rectorado de la Universidad de Sevilla, en una imagen de archivo.",
+   "foto": "estafa-universidad-sevilla-correos-350-euros-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Una campaña de correos fraudulentos suplanta a la Universidad de Sevilla y exige a sus estudiantes una transferencia urgente de 350 euros a una cuenta extranjera.",
+    "Se han enviado al menos 20.000 mensajes a las direcciones institucionales que la universidad da al alumnado al matricularse.",
+    "La Universidad de Sevilla ha denunciado los hechos ante la Policía Nacional y pide no pagar, no responder y no abrir enlaces ni adjuntos.",
+    "Los pagos académicos solo se gestionan a través de la sede electrónica de la universidad, nunca por correos que pidan transferencias."
+   ],
+   "body": [
+    "Una campaña masiva de correos electrónicos fraudulentos suplanta a la Universidad de Sevilla y reclama 350 euros a sus estudiantes. Se han enviado al menos 20.000 mensajes. El aviso afecta también a los jóvenes de Alcalá de Guadaíra que estudian en la universidad hispalense, que pueden estar entre los destinatarios.",
+    "Los correos llegan con el asunto «Pago pendiente de tarifa administrativa obligatoria» e incluyen una factura falsa en PDF con el logotipo de la universidad. En ella se exige una transferencia urgente de 350 euros a una cuenta bancaria en el extranjero.",
+    "Los mensajes se han enviado a las direcciones institucionales que la Universidad de Sevilla asigna a sus estudiantes cuando formalizan la matrícula. La institución tiene alrededor de 65.000 alumnos.",
+    "## Denuncia ante la Policía Nacional",
+    "La universidad ha presentado una denuncia ante la Policía Nacional por suplantación de identidad y comunicará lo ocurrido a los organismos de protección de datos. La investigación preliminar no ha detectado por ahora que los datos se obtuvieran directamente de los sistemas informáticos de la institución.",
+    "La Universidad de Sevilla insiste en que no se debe hacer ningún pago ni responder a estos mensajes, y en que no hay que abrir sus enlaces ni sus archivos adjuntos. Recomienda ignorarlos y borrarlos.",
+    "También recuerda que cualquier comunicación sobre pagos académicos pendientes se hace solo a través de su sede electrónica, nunca mediante correos que pidan transferencias.",
+    "<span class='howto'>Qué hacer si recibe el correo: no pague, no responda y no abra enlaces ni adjuntos. Bórrelo. Para comprobar si tiene algún pago pendiente con la Universidad de Sevilla, entre directamente en la sede electrónica de la universidad, sin usar enlaces del mensaje. Si ya ha pagado, guarde el justificante, avise a su banco y denuncie ante la Policía Nacional.</span>"
+   ],
+   "seo": [
+    "estafa-correo-universidad-sevilla-350-euros",
+    "Estafa por correo a estudiantes de la Universidad de Sevilla",
+    "Correos falsos que suplantan a la Universidad de Sevilla piden 350 euros a sus estudiantes, también de Alcalá: ya hay al menos 20.000 mensajes enviados.",
+    [
+     "Universidad de Sevilla",
+     "estafa",
+     "phishing",
+     "suplantación de identidad",
+     "Policía Nacional",
+     "estudiantes"
+    ]
+   ]
+  },
+  {
+   "id": "ies-hienipa-seis-grupos-finalistas-concurso-videos-igualdad",
+   "sec": "alcala",
+   "kicker": "Educación",
+   "iso": "2026-12-03",
+   "hora": "07:05",
+   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytoguadaira/posts/pfbid0DPB1tJFQ2Ae8Sqwn9bT1jifrhHzpaZaUKfPdLwpYEMQ5M11oVWW1HUbbdBPaUAPHl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Seis grupos del IES Hienipa, entre los doce finalistas del concurso de vídeos contra la violencia machista",
+   "sub": "El certamen «Y tú, ¿cómo lo ves?», en su tercera edición, invita a estudiantes de Secundaria y universitarios de Sevilla a contar en vídeo su mirada sobre la violencia machista",
+   "caption": "Estudiantes finalistas del concurso audiovisual «Y tú, ¿cómo lo ves?» posan con sus diplomas.",
+   "foto": "ies-hienipa-finalistas-concurso-videos-igualdad-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Seis grupos de estudiantes del IES Hienipa de Alcalá de Guadaíra han quedado entre los doce finalistas de la tercera edición del concurso de vídeos «Y tú, ¿cómo lo ves?».",
+    "El concurso lo impulsa la Subdelegación del Gobierno en Sevilla y se dirige al alumnado de Secundaria de la provincia y de las universidades de Sevilla y Pablo de Olavide.",
+    "Los delegados municipales de Igualdad, Abril Castillo, y de Educación, Pablo Chain, han felicitado a los estudiantes."
+   ],
+   "body": [
+    "Seis grupos de estudiantes del IES Hienipa de Alcalá de Guadaíra han quedado entre los doce finalistas de la tercera edición del concurso de vídeos por la Igualdad «Y tú, ¿cómo lo ves?», que impulsa la Subdelegación del Gobierno en Sevilla. Lo ha informado el Ayuntamiento en su perfil de Facebook.",
+    "El instituto alcalareño copa así la mitad de los puestos de la final. Los delegados municipales de Igualdad, Abril Castillo Sarmiento (PSOE), y de Educación y Formación Profesional, Pablo Chain (PSOE), han trasladado su felicitación a los alumnos, según la publicación municipal.",
+    "## Vídeos contra la violencia machista",
+    "El concurso audiovisual invita a los jóvenes de la provincia a contar con vídeos creativos cómo ven las violencias machistas y cómo se pueden combatir. Está dirigido al alumnado de Educación Secundaria de la provincia de Sevilla y a los estudiantes de la Universidad de Sevilla y de la Universidad Pablo de Olavide.",
+    "Según el Ayuntamiento, la iniciativa busca que los participantes reflexionen sobre las distintas formas de violencia contra las mujeres: en la pareja, sexual, económica, la trata con fines de explotación sexual y la violencia vicaria.",
+    "La publicación municipal no detalla los títulos de los trabajos del Hienipa ni si alguno de ellos ha obtenido premio. La foto difundida muestra a los finalistas con sus diplomas.",
+    "El IES Hienipa es uno de los institutos públicos de Alcalá. La Junta adjudicó a finales de noviembre <a href='#ies-hienipa-bioclimatizacion-fotovoltaica-adjudicacion-392341-euros'>la refrigeración y la ampliación solar del centro</a> por 392.341 euros.",
+    "<span class='howto'>Concurso «Y tú, ¿cómo lo ves?»: tercera edición, organizada por la Subdelegación del Gobierno en Sevilla. Participantes: alumnado de Secundaria de la provincia y estudiantes de las universidades de Sevilla y Pablo de Olavide. Finalistas: 12 trabajos, seis de ellos del IES Hienipa de Alcalá de Guadaíra.</span>"
+   ],
+   "seo": [
+    "ies-hienipa-finalistas-concurso-videos-igualdad",
+    "IES Hienipa, finalista en el concurso de vídeos de Igualdad",
+    "Seis grupos del IES Hienipa de Alcalá están entre los doce finalistas del concurso «Y tú, ¿cómo lo ves?» de la Subdelegación del Gobierno en Sevilla.",
+    [
+     "IES Hienipa",
+     "igualdad",
+     "violencia de género",
+     "Subdelegación del Gobierno en Sevilla",
+     "concurso audiovisual",
+     "educación"
+    ]
+   ]
+  },
+  {
+   "id": "incendio-puente-grua-nave-hacienda-dolores-bomberos",
+   "sec": "sucesos",
+   "kicker": "Incendio",
+   "iso": "2026-12-03",
+   "hora": "07:05",
+   "src": "El Panadero",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Los bomberos de Alcalá apagan un incendio en un puente grúa de una nave de la calle Hacienda Dolores Dos",
+   "sub": "El fuego afectó a los cuadros eléctricos de la parte superior de la grúa; el aviso lo dio el servicio de vigilancia de la instalación",
+   "caption": "Dos bomberos de Alcalá de Guadaíra ante el parque de bomberos, en una imagen de archivo.",
+   "foto": "bomberos-alcala-parque-plantilla-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Los bomberos del parque de Alcalá de Guadaíra intervinieron la tarde del miércoles 2 de diciembre de 2026 en un incendio en un puente grúa de una instalación industrial.",
+    "La instalación está en la calle Hacienda Dolores Dos. El fuego afectó a los cuadros eléctricos de la parte superior de la grúa.",
+    "El aviso lo dio el servicio de vigilancia y la emergencia se gestionó desde el Centro de Coordinación Operativa (Cecop)."
+   ],
+   "body": [
+    "Los bomberos del parque de Alcalá de Guadaíra intervinieron la tarde del miércoles 2 de diciembre de 2026 en un incendio declarado en un puente grúa de una instalación industrial de la calle Hacienda Dolores Dos. El fuego afectó a los cuadros eléctricos situados en la parte superior de la grúa.",
+    "El aviso lo dio el servicio de vigilancia de la propia instalación. La emergencia se gestionó desde la sala del Centro de Coordinación Operativa (Cecop), que movilizó a los efectivos del parque de bomberos de la localidad.",
+    "## Revisión de la instalación",
+    "Al llegar, los bomberos comprobaron que el incendio estaba en los cuadros eléctricos del puente grúa, la estructura elevada que mueve cargas pesadas dentro de las naves. Hicieron las labores necesarias para controlar la situación y revisaron después que la instalación quedaba en condiciones de seguridad.",
+    "La intervención terminó esa misma tarde. No se han dado a conocer las causas del fuego ni el alcance de los daños en la nave.",
+    "El parque de Alcalá atiende las emergencias del municipio. Su plantilla está en proceso de ampliación: el Ayuntamiento convocó cinco plazas de bombero, cuya <a href='#bomberos-oposicion-cinco-plazas-primera-prueba-2-diciembre'>primera prueba estaba fijada para el mismo 2 de diciembre</a>, y los propios bomberos <a href='#bomberos-alcala-denuncian-falta-plantilla-vehiculo-altura'>habían pedido en noviembre más efectivos</a> y un vehículo de altura.",
+    "<span class='howto'>En caso de incendio o de cualquier emergencia, llame al 112. El teléfono funciona las 24 horas y coordina a bomberos, sanitarios y policía.</span>"
+   ],
+   "seo": [
+    "incendio-puente-grua-hacienda-dolores-alcala",
+    "Incendio en un puente grúa en Hacienda Dolores, Alcalá",
+    "Los bomberos de Alcalá de Guadaíra apagaron el 2 de diciembre un incendio en los cuadros eléctricos de un puente grúa de una nave de Hacienda Dolores Dos.",
+    [
+     "incendio",
+     "bomberos de Alcalá",
+     "Hacienda Dolores",
+     "Cecop",
+     "polígono industrial",
+     "sucesos"
+    ]
+   ]
+  },
+  {
    "id": "tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista",
    "sec": "alcala",
    "kicker": "Patrimonio",
@@ -234,7 +432,8 @@ window.EP = {
      "plaza del Perejil",
      "patrimonio"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "paro-noviembre-2026-alcala-5768",
@@ -749,8 +948,7 @@ window.EP = {
      "cantera",
      "Asociación Alcalareña de Carnaval"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "vox-alcala-9079-votos-generales-objetivo-municipales-2027",
