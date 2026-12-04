@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-04",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -44,6 +44,10 @@ window.EP = {
    {
     "id": "tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista",
     "fecha": "2026-12-03"
+   },
+   {
+    "id": "juan-manuel-mantecon-premio-lorca-banda-sonora-ganivet",
+    "fecha": "2026-12-04"
    }
   ]
  },
@@ -229,6 +233,52 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "consejo-felicitacion-navidad-miguel-caiceo-tortas-foro-formacion",
+   "sec": "hermandades",
+   "kicker": "Consejo de Hermandades",
+   "iso": "2026-12-04",
+   "hora": "06:57",
+   "src": "Consejo de Hermandades de Alcalá",
+   "fuente_url": "https://www.consejohermandadesalcala.es/2026/12/03/miguel-caiceo-presento-la-felicitacion-de-navidad/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Miguel Caiceo firma la felicitación navideña del Consejo de Hermandades: niños que ofrecen tortas de Alcalá",
+   "sub": "El artista sevillano presentó la obra, de pintura y collage, el 1 de diciembre, el mismo día en que el arcipreste abrió el Foro de Formación",
+   "caption": "Miguel Caiceo, junto a la obra de la felicitación de Navidad del Consejo de Hermandades, en la sede de la institución.",
+   "foto": "consejo-felicitacion-navidad-caiceo-of.jpg",
+   "fotocredito": "Consejo de Hermandades de Alcalá",
+   "claves": [
+    "El artista sevillano Miguel Caiceo presentó el 1 de diciembre la felicitación de Navidad del Consejo General de Hermandades y Cofradías de Alcalá de Guadaíra.",
+    "La obra se titula «Los niños ofrecen tortas de Alcalá al Niño Dios» y combina pintura y collage.",
+    "El Consejo la está editando y la enviará en las próximas semanas a personas e instituciones con las que mantiene una relación especial.",
+    "Ese mismo día, el arcipreste José Antonio Martínez Jiménez abrió la nueva sesión del Foro de Formación del Consejo."
+   ],
+   "body": [
+    "El artista sevillano Miguel Caiceo presentó el martes 1 de diciembre, en la sede del Consejo General de Hermandades y Cofradías de Alcalá de Guadaíra, la felicitación navideña de la institución: una obra que combina pintura y collage y que lleva por título «Los niños ofrecen tortas de Alcalá al Niño Dios».",
+    "El Consejo lo ha contado el jueves 3 de diciembre en su web. Según su nota, la obra se encuentra ahora en fase de edición y llegará en las próximas semanas a los domicilios de las personas e instituciones con las que el Consejo mantiene una relación especial.",
+    "En la imagen difundida por el Consejo, Caiceo posa junto a la obra enmarcada y colocada en un caballete. La composición reúne a un grupo de niños en torno a una escena del Niño Dios, con una fuente de tortas en primer plano, sobre un fondo de piezas de colores y triángulos rojos recortados.",
+    "El motivo une la Navidad con las tortas de Alcalá, uno de los dulces tradicionales de la ciudad. La nota del Consejo no detalla la técnica de cada parte de la obra ni el número de ejemplares que se editarán.",
+    "## Arranca el Foro de Formación",
+    "El mismo martes 1 de diciembre, el Consejo celebró una nueva sesión de su Foro de Formación, que <a href='#agenda-cofrade-triduo-angeles-zambomba-rosario-foro-consejo'>había anunciado a finales de noviembre</a>. La abrió José Antonio Martínez Jiménez, arcipreste de la ciudad y director espiritual del Consejo, con la ponencia «El desafío de evangelizar hoy desde nuestras Hermandades a la luz de la visita del Papa a España».",
+    "Según la crónica publicada por el Consejo en su web el miércoles 2 de diciembre, el ponente centró su reflexión en la misión evangelizadora e invitó a las hermandades a profundizar en su compromiso eclesial y en el testimonio de sus hermanos.",
+    "La próxima cita del Consejo con todas las hermandades es la <a href='#ofrenda-inmaculada-2026-capilla-santo-entierro'>ofrenda floral a la Inmaculada</a>, que este año se celebra en la capilla del Santo Entierro.",
+    "<span class='howto'><b>Agenda del Consejo.</b> Ofrenda floral de las hermandades a la Inmaculada: lunes 7 de diciembre, 19.00, capilla del Santo Entierro. La felicitación de Navidad se envía por correo a las personas e instituciones que elige el Consejo; no se ha anunciado su venta ni su exposición pública.</span>"
+   ],
+   "seo": [
+    "felicitacion-navidad-consejo-hermandades-alcala-miguel-caiceo",
+    "Miguel Caiceo firma la felicitación del Consejo de Alcalá",
+    "El artista Miguel Caiceo presentó la felicitación de Navidad del Consejo de Hermandades de Alcalá de Guadaíra, con niños que ofrecen tortas al Niño Dios.",
+    [
+     "Consejo de Hermandades de Alcalá",
+     "Miguel Caiceo",
+     "Navidad",
+     "tortas de Alcalá",
+     "Foro de Formación",
+     "José Antonio Martínez Jiménez"
+    ]
+   ]
+  },
   {
    "id": "navidad-2026-programa-medio-centenar-actividades-gratuitas",
    "sec": "cultura",
@@ -444,7 +494,7 @@ window.EP = {
     "El delegado de Educación, Pablo Chain, anunció que la campaña llegará a los cinco institutos públicos de la ciudad y al concertado. «Queremos que tanto ellos como sus padres tomen conciencia de la necesidad de hacer un uso responsable de estos vehículos», afirmó.",
     "## Aviso a las familias antes de Reyes",
     "Uno de los agentes que dio la charla explicó a El Panadero que la Policía Local ha aplicado un periodo transitorio para dar a conocer la norma antes de sancionar, y que ese plazo está terminando. También pidió a los padres que se informen antes de regalar un patinete en Reyes, porque los menores de 15 años no pueden conducirlo y el vehículo necesita seguro.",
-    "El delegado de Gobernación, Pedro Gracia, asistió al inicio de la jornada y agradeció a la Policía Local el trabajo de identificación de patinetes que no cumplen la normativa. La campaña empezó en otoño con <a href='#policia-local-formacion-patinetes-vmp'>la formación de los propios agentes</a> y siguió con anuncios en medios y autobuses.",
+    "El delegado de Gobernación, Pedro Gracia, asistió al inicio de la jornada y agradeció a la Policía Local el trabajo de identificación de patinetes que no cumplen la normativa. La campaña empezó en otoño con la formación de los propios agentes y siguió con anuncios en medios y autobuses.",
     "## Qué dice la norma",
     "Los patinetes eléctricos no pueden circular por aceras ni zonas peatonales, ni llevar a más de una persona. Está prohibido usar el móvil o auriculares y conducir bajo los efectos del alcohol u otras drogas. Deben llevar luz delantera y trasera, timbre, catadióptricos y matrícula, y el conductor, chaleco reflectante con poca visibilidad. No pueden circular por travesías, vías interurbanas, autovías ni túneles urbanos.",
     "<span class='howto'>El registro del patinete se hace en la sede electrónica de la DGT, que genera la etiqueta identificativa. Dudas: DGT, teléfono 060; Policía Local de Alcalá, 092.</span>"
@@ -507,7 +557,8 @@ window.EP = {
      "Premios Carmen",
      "banda sonora"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "dulce-nombre-coro-recital-villancicos-pavo-turron-19-diciembre",
@@ -872,8 +923,7 @@ window.EP = {
      "plaza del Perejil",
      "patrimonio"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "paro-noviembre-2026-alcala-5768",
@@ -2887,7 +2937,7 @@ window.EP = {
     "La Junta de Gobierno Local de Alcalá de Guadaíra ha autorizado a la Junta de Andalucía a instalar en terrenos municipales la línea de alta tensión que necesita el tranvía. Es una de las obras pendientes para completar las instalaciones eléctricas del futuro servicio, que la Junta construye en la ciudad.",
     "El acuerdo forma parte de los aprobados en la última sesión del órgano de gobierno municipal, que la alcaldesa, Ana Isabel Jiménez, ha resumido en su perfil de Facebook y ha fechado el 20 de noviembre. Ni ese resumen ni la información municipal difundida hasta ahora detallan el trazado de la línea, los terrenos afectados ni el plazo de los trabajos.",
     "## Tranvía, mantenimiento y sanciones",
-    "El tranvía de Alcalá es una infraestructura de la Junta de Andalucía. Su calendario ha estado presente en la campaña de las generales del 29 de noviembre: el presidente andaluz, Juanma Moreno, <a href='#moreno-mitin-pp-alcala-tranvia-2027-29n'>situó en 2027 su puesta en servicio en un mitin en la ciudad</a>, y el proyecto de presupuesto autonómico para 2027 <a href='#tranvia-presupuesto-junta-2027-25-millones'>le reserva 25,9 millones de euros</a>.",
+    "El tranvía de Alcalá es una infraestructura de la Junta de Andalucía. Su calendario ha estado presente en la campaña de las generales del 29 de noviembre: el presidente andaluz, Juanma Moreno, <a href='#moreno-mitin-pp-alcala-tranvia-2027-29n'>situó en 2027 su puesta en servicio en un mitin en la ciudad</a>, y el proyecto de presupuesto autonómico para 2027 le reserva 25,9 millones de euros.",
     "La Junta de Gobierno aprobó además los servicios de mantenimiento general y de control de accesos del Complejo Ideal-La Procesadora, con el objetivo de atender el funcionamiento y la conservación de estas instalaciones municipales. El acuerdo publicado no recoge el importe ni la duración de esos servicios.",
     "En materia de convivencia y espacio público, el órgano dio luz verde a sanciones propuestas por la Policía Local por la ocupación indebida de la vía pública y por incumplimientos de la Ordenanza de Limpieza Viaria. No se ha informado del número de expedientes ni de la cuantía de las multas.",
     "## Ayuda a los talleres del Carnaval",
@@ -3950,7 +4000,7 @@ window.EP = {
     "La Hermandad de la Tercera Palabra de Alcalá de Guadaíra celebra del miércoles 25 al viernes 27 de noviembre, a las 20.30, el triduo a la Madre de Dios de los Ángeles. La función principal será el domingo 29 a las 11.00 y terminará con devoto besamanos, según ha publicado la hermandad en su perfil de Facebook.",
     "La cofradía ha abierto además un horario para fotógrafos y devotos que quieran fotografiar a la dolorosa: de 19.00 a 20.00 los días del triduo.",
     "## Zambomba del Rosario",
-    "La Hermandad del Rosario, que ya <a href='#zambomba-rosario-salesianos-28-noviembre'>anunció a primeros de mes</a> su IV Zambomba en el patio del Colegio Salesianos el sábado 28 de noviembre, ha publicado en Facebook el orden de actuaciones. El programa empieza a las 16.30 con la zambomba de Juan Tejero; a las 18.30 actúa el grupo flamenco Tiritrán y a las 20.00, DJ Alejandroff. La hermandad vende también adornos navideños con sus titulares a beneficio de su bolsa de caridad, a 3 euros la unidad y 5 la pareja.",
+    "La Hermandad del Rosario, que ya anunció a primeros de mes su IV Zambomba en el patio del Colegio Salesianos el sábado 28 de noviembre, ha publicado en Facebook el orden de actuaciones. El programa empieza a las 16.30 con la zambomba de Juan Tejero; a las 18.30 actúa el grupo flamenco Tiritrán y a las 20.00, DJ Alejandroff. La hermandad vende también adornos navideños con sus titulares a beneficio de su bolsa de caridad, a 3 euros la unidad y 5 la pareja.",
     "La entrada cuesta 5 euros e incluye una consumición, un plato de garbanzos, según explicó la hermandad a El Panadero. Se vende en la casa hermandad, a través de los miembros de la junta y en línea. La jornada lleva por lema «Que suenen los villancicos y se encienda la Navidad», tendrá ambigú a precios populares y lo recaudado ayuda a financiar la bolsa de caridad, la restauración de enseres y los estrenos de la cofradía.",
     "Ese mismo sábado, a las 17.30, la Hermandad de la Borriquita celebra su retiro de Adviento en la parroquia de San Agustín, dirigido por el párroco, José Antonio Martínez Jiménez.",
     "## Foro de Formación",
@@ -4462,7 +4512,7 @@ window.EP = {
    "body": [
     "El presidente de la Junta de Andalucía y del PP andaluz, Juanma Moreno, afirmó el domingo 22 de noviembre de 2026 en Alcalá de Guadaíra que el tranvía de la ciudad entrará en servicio en 2027. Lo dijo en un acto de campaña del PP para las elecciones generales del domingo 29 de noviembre, en Celebraciones Zambra.",
     "El tranvía unirá Alcalá con el Metro de Sevilla en Montequinto. Moreno responsabilizó de la paralización del proyecto a los anteriores gobiernos socialistas de la Junta y aseguró que tuvo que negociar en Bruselas para recuperar los fondos europeos de la obra. Según sus cifras, la inversión total supera los 300 millones de euros.",
-    "La fecha llega en plena discusión sobre los retrasos de la obra. El <a href='#tranvia-presupuesto-junta-2027-25-millones'>proyecto de presupuestos de la Junta para 2027</a> reserva una partida para terminarla y ponerla en marcha, y Adelante Andalucía <a href='#campana-29n-adelante-tranvia-pp-moreno-vox-plazuela'>criticó el viernes en Alcalá</a> que se hable de inauguraciones de un tranvía que los vecinos todavía no pueden usar.",
+    "La fecha llega en plena discusión sobre los retrasos de la obra. El proyecto de presupuestos de la Junta para 2027 reserva una partida para terminarla y ponerla en marcha, y Adelante Andalucía <a href='#campana-29n-adelante-tranvia-pp-moreno-vox-plazuela'>criticó el viernes en Alcalá</a> que se hable de inauguraciones de un tranvía que los vecinos todavía no pueden usar.",
     "## Críticas al urbanismo municipal",
     "Moreno defendió el potencial económico de Alcalá, que según dijo cuenta con más de 30 polígonos industriales y podría duplicar esa cifra. También criticó lo que considera desorden urbanístico en la ciudad, gobernada por el PSOE, y pidió apoyo para la candidata del PP a la Alcaldía y presidenta del partido en Alcalá, Sandra González.",
     "En el acto participaron además los cabezas de lista del PP por la provincia de Sevilla al Congreso y al Senado, Juan Bravo y Juan Ávila, según ha publicado el PP de Alcalá en su perfil de Facebook. Moreno pidió a los asistentes que se movilicen para que Alberto Núñez Feijóo llegue a la Presidencia del Gobierno.",
@@ -4770,7 +4820,7 @@ window.EP = {
    ],
    "body": [
     "El PSOE fue el partido más votado en Alcalá de Guadaíra en las cuatro elecciones generales celebradas entre 2016 y 2023, pero el mapa por secciones cambió. En julio de 2023 el PP fue primero en 12 de las 49 secciones censales, según los resultados por mesa del Ministerio del Interior analizados por El Panadero.",
-    "El análisis llega a seis días de las <a href='#mesas-electorales-sorteo-pleno-29-noviembre'>generales del domingo 29 de noviembre</a>. Una sección censal es la unidad mínima del censo electoral: agrupa a unos pocos miles de electores de unas calles concretas y vota en una o varias mesas. Alcalá tenía 47 secciones en 2016, 48 en las dos elecciones de 2019 y 49 en 2023.",
+    "El análisis llega a seis días de las generales del domingo 29 de noviembre. Una sección censal es la unidad mínima del censo electoral: agrupa a unos pocos miles de electores de unas calles concretas y vota en una o varias mesas. Alcalá tenía 47 secciones en 2016, 48 en las dos elecciones de 2019 y 49 en 2023.",
     "## Cuatro generales en el conjunto de Alcalá",
     "En 2016 el PSOE obtuvo el 32,5 % del voto válido en Alcalá, por delante del PP (25,1 %), la candidatura de Podemos e IU (22,3 %) y Ciudadanos (15,6 %). En abril de 2019 subió al 35,0 %, con Ciudadanos (18,1 %) como segunda fuerza. En noviembre de 2019 logró el 33,5 % y Vox fue segundo con el 19,6 %.",
     "En 2023 el PSOE alcanzó el 36,1 %, su mejor resultado de las cuatro citas, y el PP pasó al 30,5 %, frente al 15,0 % de noviembre de 2019. Vox se quedó en el 15,5 % y Sumar, en el 14,4 %. Ciudadanos no se presentó.",
@@ -4925,7 +4975,7 @@ window.EP = {
     "El Ayuntamiento publica la misma relación en su tablón de anuncios y en el portal de transparencia, a través de la sede electrónica municipal.",
     "## Una plantilla que pide refuerzos",
     "La convocatoria llega en plena reclamación de los bomberos de la ciudad. La plantilla explicó el jueves 19 de noviembre a El Panadero que el parque cuenta con 31 bomberos operativos, tres de ellos interinos, y que <a href='#bomberos-alcala-denuncian-falta-plantilla-vehiculo-altura'>pide al menos nueve efectivos más</a>, además del pago de los servicios de refuerzo que asegura que se le adeudan. Según su versión, los procesos selectivos en marcha tardarán al menos año y medio en dar bomberos operativos.",
-    "El Sindicato Andaluz de Bomberos había pedido a principios de mes que <a href='#bomberos-alcala-sindicato-pide-mas-plantilla-oep-2027'>la oferta de empleo de 2027 aumente la plantilla</a>. Por parte del gobierno municipal, la delegada de Hacienda, Mª de los Ángeles Ballesteros, sostuvo a finales de octubre que el parque ha incorporado cinco bomberos en 2026 y que habrá nuevas plazas de bombero en 2027, sin concretar cuántas.",
+    "El Sindicato Andaluz de Bomberos había pedido a principios de mes que la oferta de empleo de 2027 aumente la plantilla. Por parte del gobierno municipal, la delegada de Hacienda, Mª de los Ángeles Ballesteros, sostuvo a finales de octubre que el parque ha incorporado cinco bomberos en 2026 y que habrá nuevas plazas de bombero en 2027, sin concretar cuántas.",
     "<span class='howto'><b>Oposición a bombero (cinco plazas, turno libre).</b> Primera prueba: miércoles 2 de diciembre de 2026, a las 16.00. Lugar: IES Albero, avenida del Tren de los Panaderos, 13, Alcalá de Guadaíra. Lista definitiva de admitidos y excluidos: BOP de Sevilla núm. 226, del 23 de noviembre, y sede electrónica del Ayuntamiento (ciudadalcala.sedelectronica.es).</span>"
    ],
    "seo": [
@@ -5840,7 +5890,7 @@ window.EP = {
     "## Vehículo de altura y segunda actividad",
     "En cuanto a los medios, la plantilla explica que en noviembre de 2025 llegó al parque un vehículo de altura de 17 o 18 años que solo duró dos meses en servicio, y que desde entonces están prácticamente sin él. Hoy tardan unos cinco minutos en llegar a un incendio en el término municipal; si tiene que acudir un vehículo de Sanlúcar la Mayor o de Dos Hermanas, el tiempo sube a unos 15 minutos, advierten.",
     "Piden también la segunda actividad, que permite a los bomberos mayores de 55 años pasar a funciones no operativas. En el parque hay cinco en esa situación. Y reclaman la reclasificación profesional al grupo C1, recogida en la modificación de la normativa andaluza de emergencias, que según la plantilla debe aplicarse antes de marzo de 2027 y sigue sin fecha.",
-    "Las reclamaciones coinciden con las que el <a href='#bomberos-alcala-sindicato-pide-mas-plantilla-oep-2027'>Sindicato Andaluz de Bomberos trasladó al Ayuntamiento a principios de noviembre</a> y con las que <a href='#vox-tribuna-bomberos-san-rafael-autobus-hotel-oromana'>Vox planteó el miércoles en el programa La Tribuna</a>. El Ayuntamiento no ha detallado cuántas plazas de bombero incluirá la oferta de empleo de 2027."
+    "Las reclamaciones coinciden con las que el Sindicato Andaluz de Bomberos trasladó al Ayuntamiento a principios de noviembre y con las que <a href='#vox-tribuna-bomberos-san-rafael-autobus-hotel-oromana'>Vox planteó el miércoles en el programa La Tribuna</a>. El Ayuntamiento no ha detallado cuántas plazas de bombero incluirá la oferta de empleo de 2027."
    ],
    "seo": [
     "bomberos-alcala-plantilla-vehiculo-altura-horas-extra",
@@ -6062,7 +6112,7 @@ window.EP = {
     "La campaña ha llevado esta semana a Alcalá a candidatos del PSOE y del PP. El PSOE reunió el miércoles 18 en su sede a militantes y simpatizantes con la presencia de Francisco Toscano, candidato socialista al Congreso por Sevilla, de Carmen Castilla y de la alcaldesa y secretaria general del partido en la ciudad, Ana Isabel Jiménez.",
     "Toscano pidió el voto a jóvenes, pensionistas, inquilinos y pequeños propietarios y acusó a la oposición de querer desmovilizar al electorado: «No es casual que pongan en cuestión el voto por correo», dijo. Jiménez defendió el modelo de su partido frente al que llamó «el retroceso» de los recortes y advirtió de un gobierno de la derecha con la ultraderecha. Los socialistas anunciaron presencia en plazas, barrios y domicilios hasta el día de la votación.",
     "El PP, por su parte, recorrió el mismo miércoles la ciudad con Rafael Belmonte, su candidato al Congreso por Sevilla, según ha publicado en su perfil de Facebook. Los populares explican que siguen visitando Alcalá «barrio a barrio, calle a calle, negocio a negocio» para pedir el voto a Alberto Núñez Feijóo bajo el lema «El cambio necesario».",
-    "Las mesas electorales de la ciudad <a href='#mesas-electorales-sorteo-pleno-29-noviembre'>se sortearon en un pleno extraordinario el 30 de octubre</a>."
+    "Las mesas electorales de la ciudad se sortearon en un pleno extraordinario el 30 de octubre."
    ],
    "seo": [
     "junta-electoral-pp-carteles-calle-arahal-alcala",
@@ -6286,7 +6336,7 @@ window.EP = {
     "El grupo municipal de Vox en Alcalá de Guadaíra reclamó el miércoles 18 de noviembre más personal y medios para el Servicio de Bomberos y un autobús urbano para la barriada de San Rafael. Su portavoz, Pedro Navarro, y la concejala Carmen Loscertales repasaron en el programa La Tribuna el Pleno del día anterior y otros asuntos de la ciudad.",
     "Loscertales volvió sobre el endeudamiento, el asunto que centró <a href='#pleno-noviembre-led-vive-piscina-cabeza-hermosa'>el Pleno de noviembre</a>. Vox no cuestiona el cambio del alumbrado a LED, dijo, pero sí que se financie con más deuda cuando el Ayuntamiento ya tuvo que aprobar un plan económico-financiero por incumplir la regla de gasto. Sobre VIVE Alcalá, sostuvo que la sociedad municipal se acerca a los 20 millones de euros de deuda sin haber empezado ninguna vivienda y aludió a un sobrecoste de casi 500.000 euros en la cimentación de una de sus promociones. En el Pleno, el gobierno defendió que el préstamo de las 107 viviendas se subrogará a los compradores.",
     "## Bomberos y San Rafael",
-    "Sobre los bomberos, Loscertales afirmó que el colectivo lleva años pidiendo más efectivos y que la falta de plantilla obliga a pagar horas extra, que a su juicio se abonan con retraso, y provoca cansancio en el servicio. Es la misma reclamación que el <a href='#bomberos-alcala-sindicato-pide-mas-plantilla-oep-2027'>Sindicato Andaluz de Bomberos dirigió al Ayuntamiento a principios de noviembre</a>. El gobierno municipal ha anunciado nuevas plazas para 2027, sin concretar cuántas.",
+    "Sobre los bomberos, Loscertales afirmó que el colectivo lleva años pidiendo más efectivos y que la falta de plantilla obliga a pagar horas extra, que a su juicio se abonan con retraso, y provoca cansancio en el servicio. Es la misma reclamación que el Sindicato Andaluz de Bomberos dirigió al Ayuntamiento a principios de noviembre. El gobierno municipal ha anunciado nuevas plazas para 2027, sin concretar cuántas.",
     "Navarro describió San Rafael como un barrio con carencias de alumbrado, limpieza y mobiliario urbano, con árboles caídos y una sede vecinal en mal estado. Trasladó además la petición de los vecinos de un autobús urbano diario que los conecte con el centro y con los servicios municipales. Según el portavoz, el gobierno argumenta que esa línea sería deficitaria; Vox sostiene que es un servicio público que debe prestarse igualmente.",
     "## Obras, hotel y Casa Ibarra",
     "El portavoz criticó los retrasos de las obras del centro y de Malas Mañanas, que atribuyó al calendario electoral, y se refirió de nuevo a la <a href='#vox-tala-arboles-castillo-ayuntamiento-88-ejemplares'>tala de árboles en el entorno del Castillo</a>. Loscertales dudó de que haya empresas interesadas en la nueva licitación del Hotel Oromana por el coste de las reformas exigidas; el delegado de Turismo, Christopher Rivas, ha defendido que los cambios en los pliegos fueron técnicos. El plazo para presentar candidaturas termina el 27 de noviembre.",
@@ -6334,7 +6384,7 @@ window.EP = {
     "Según la publicación, la decisión la ha tomado la Junta de Gobierno, que desea al cartelista acierto en el encargo y pide a su titular, Nuestra Señora del Dulce Nombre de María, que guíe su trabajo para anunciar la efeméride.",
     "## Una efeméride por delante",
     "La corporación no ha detallado aún cuándo se presentará el cartel ni qué actos prepara para conmemorar sus 75 años de historia.",
-    "La hermandad mantiene estas semanas su actividad habitual. Su coro, el de Nuestra Señora del Dulce Nombre de María, pondrá la música en los <a href='#cautivo-triduo-cristo-rey-19-22-noviembre'>cultos de Cristo Rey que la Hermandad del Cautivo celebra en San Sebastián</a> del 19 al 22 de noviembre. Además, la hermandad tiene prevista su zambomba para el 20 de diciembre, según recogió El Panadero en la información sobre <a href='#zambomba-rosario-salesianos-28-noviembre'>las zambombas de estas fechas</a>.",
+    "La hermandad mantiene estas semanas su actividad habitual. Su coro, el de Nuestra Señora del Dulce Nombre de María, pondrá la música en los <a href='#cautivo-triduo-cristo-rey-19-22-noviembre'>cultos de Cristo Rey que la Hermandad del Cautivo celebra en San Sebastián</a> del 19 al 22 de noviembre. Además, la hermandad tiene prevista su zambomba para el 20 de diciembre, según recogió El Panadero en la información sobre las zambombas de estas fechas.",
     "<span class='howto'><b>Hermandad del Dulce Nombre.</b> Cartelista del LXXV aniversario fundacional: José Cabrera Lasso de la Vega. Fecha de presentación del cartel: pendiente de anunciar por la hermandad.</span>"
    ],
    "seo": [
@@ -6602,7 +6652,7 @@ window.EP = {
     "Torres se abrió paso hasta la final y terminó entre las dos mejores de su categoría. El portal municipal no ha detallado dónde se disputó el torneo ni el resultado del partido decisivo.",
     "Es el segundo resultado destacado de la jugadora en pocos días: con su compañera de club Claudia Gavira fue <a href='#tenis-oromana-subcampeonas-andalucia-dobles-sub13'>subcampeona de Andalucía de dobles Sub-13</a> en el campeonato autonómico celebrado en Córdoba.",
     "## Tenis internacional en Oromana",
-    "Mientras, el propio Club de Tenis Oromana es estos días escenario del XVI Senior International Champion MT200, que <a href='#tenis-senior-mt200-oromana-noviembre'>arrancó el lunes 16 de noviembre</a> y se prolonga hasta el sábado 21. Es una prueba del circuito internacional de veteranos de la Federación Internacional de Tenis (ITF), organizada por Senior Tennis Events, y reúne a jugadores de distintas nacionalidades en categorías que van de los 30 a los 85 años.",
+    "Mientras, el propio Club de Tenis Oromana es estos días escenario del XVI Senior International Champion MT200, que arrancó el lunes 16 de noviembre y se prolonga hasta el sábado 21. Es una prueba del circuito internacional de veteranos de la Federación Internacional de Tenis (ITF), organizada por Senior Tennis Events, y reúne a jugadores de distintas nacionalidades en categorías que van de los 30 a los 85 años.",
     "El campeonato incluye pruebas individuales y de dobles masculinos, femeninos y mixtos. Los partidos se juegan preferentemente por la mañana, para que los participantes puedan conocer por la tarde el Castillo, el centro histórico o el parque de Oromana. En ediciones anteriores participaron jugadores de Canadá, Suiza, Alemania, Portugal e Inglaterra. La organización invita a los aficionados y al público en general a acercarse al club para seguir los partidos.",
     "<span class='howto'><b>XVI Senior International Champion MT200.</b> Club de Tenis Oromana, Alcalá de Guadaíra. Hasta el sábado 21 de noviembre, con partidos sobre todo por la mañana. Categorías de 30 a 85 años, individuales y dobles. La organización invita al público a asistir.</span>"
    ],
@@ -7156,7 +7206,7 @@ window.EP = {
     "Las tenistas Irene Torres Gómez y Claudia Gavira Pecino, jugadoras del Club de Tenis Oromana de Alcalá de Guadaíra, se han proclamado subcampeonas de Andalucía de dobles en la categoría sub-13, en el campeonato autonómico disputado en Córdoba. Lo ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento, este martes 17 de noviembre.",
     "La pareja alcalareña alcanzó la final del torneo y se hizo con el segundo puesto de Andalucía en su categoría. El portal municipal destaca el resultado como un reconocimiento al trabajo de cantera que desarrolla el club de Oromana.",
     "## Una semana intensa en Oromana",
-    "El éxito llega en una semana de mucha actividad para el Club de Tenis Oromana, que acoge del 16 al 21 de noviembre <a href='#tenis-senior-mt200-oromana-noviembre'>el XVI Senior International Champion MT200</a>, una prueba del circuito internacional de veteranos de la Federación Internacional de Tenis (ITF).",
+    "El éxito llega en una semana de mucha actividad para el Club de Tenis Oromana, que acoge del 16 al 21 de noviembre el XVI Senior International Champion MT200, una prueba del circuito internacional de veteranos de la Federación Internacional de Tenis (ITF).",
     "El club dedicó además la jornada de menores del XXII Torneo Ciudad de Alcalá a la Cabalgata de Reyes Magos, según ha agradecido la propia Cabalgata en su perfil de Facebook.",
     "El tenis de base suma así otro resultado a una temporada de buenos datos para el deporte femenino alcalareño, después de que <a href='#cp-aguila-femenino-campeon-espana-petanca-2026'>el equipo femenino del C.P. Águila se proclamara campeón de España de petanca</a> y de que <a href='#milu-luchas-olimpicas-subcampeon-liga-iberdrola-2026'>el Club de Luchas Olímpicas Milu cerrara la temporada como subcampeón de la Liga Iberdrola</a>."
    ],
@@ -7253,7 +7303,7 @@ window.EP = {
     "## Qué hace el Ayuntamiento",
     "El gobierno municipal tiene en marcha dos promociones públicas a través de la empresa VIVE Alcalá: las 84 viviendas de alquiler de la Cornisa del Zacatín, a 350 euros al mes, cuyo <a href='#zacatin-84-viviendas-alquiler-adjudicacion-31-diciembre'>proceso de adjudicación está abierto hasta el 31 de diciembre</a>, y las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo, que se sortearán próximamente.",
     "Begoña Iza ya llevó a la agenda de la formación otro asunto alcalareño este mes, cuando <a href='#adelante-andalucia-tranvia-retraso-explicaciones'>pidió a la Junta una fecha definitiva para el tranvía</a>.",
-    "<span class='howto'><b>Elecciones generales.</b> Domingo 29 de noviembre. Los integrantes de las mesas electorales de Alcalá <a href='#mesas-electorales-sorteo-pleno-29-noviembre'>se sortearon en el pleno del 30 de octubre</a>.</span>"
+    "<span class='howto'><b>Elecciones generales.</b> Domingo 29 de noviembre. Los integrantes de las mesas electorales de Alcalá se sortearon en el pleno del 30 de octubre.</span>"
    ],
    "seo": [
     "adelante-andalucia-vivienda-protegida-santa-lucia",
@@ -8175,7 +8225,7 @@ window.EP = {
     "Adelante Andalucía ha pedido a la Junta de Andalucía explicaciones y una fecha definitiva para la puesta en marcha del tranvía de Alcalá de Guadaíra, una obra para la que el proyecto de presupuestos andaluces de 2027 todavía reserva unos 25,9 millones de euros.",
     "La diputada de la formación Begoña Iza sostiene que el proyecto acumula un nuevo retraso, porque el Gobierno andaluz que preside Juanma Moreno anunció que el tranvía estaría funcionando en 2026 y sus presupuestos para 2027 siguen reservando dinero para terminarlo.",
     "Iza reclama a la Junta transparencia y responsabilidades por los retrasos. En concreto, pide a la Junta un informe sobre el grado de ejecución de los trabajos, las obras que quedan pendientes, el destino de las partidas presupuestarias y un calendario actualizado con la fecha en la que el tranvía empezará a dar servicio. La diputada acusa además al Gobierno andaluz de usar el tranvía como herramienta de propaganda política.",
-    "Las críticas se apoyan en el proyecto de presupuestos de la Junta para 2027, que, como publicó El Panadero, <a href='#tranvia-presupuesto-junta-2027-25-millones'>reserva más de 25,9 millones de euros para el tranvía de Alcalá</a>. De esa cantidad, 15,7 millones son para terminar los talleres y cocheras y para el material rodante, y 10,25 millones, para la puesta en marcha del servicio.",
+    "Las críticas se apoyan en el proyecto de presupuestos de la Junta para 2027, que, como publicó El Panadero, reserva más de 25,9 millones de euros para el tranvía de Alcalá. De esa cantidad, 15,7 millones son para terminar los talleres y cocheras y para el material rodante, y 10,25 millones, para la puesta en marcha del servicio.",
     "El desglose provincial de las cuentas no fija una fecha para el primer viaje con pasajeros. En agosto, durante una visita a las obras de los talleres y cocheras, la Junta situaba los trabajos pendientes en el 75 % de ejecución, dentro de unas obras de 178 millones de euros. El proyecto de presupuestos debe pasar todavía por el Parlamento de Andalucía."
    ],
    "seo": [
@@ -8788,7 +8838,7 @@ window.EP = {
     "## Dos músicos al frente de las sesiones",
     "La programación contará con profesionales como Patricio Jiménez, músico alcalareño que ha participado en el musical homenaje a Mecano «Hoy no me puedo levantar», y el Juan Galiardo Quintet, formación de jazz.",
     "Fuster sostiene que el ciclo busca «alternativas atractivas para el sector juvenil» y unir el ocio y la cultura con la música como hilo conductor. A su juicio, la música puede servir como medio de comunicación y expresión y facilitar el desarrollo de la autoestima y la socialización de muchos jóvenes. La delegada añade que se pretende animarlos a crear grupos y a experimentar con la música, no solo escucharla.",
-    "El programa, subraya el Ayuntamiento, está abierto a todo el mundo. La semana de arranque coincide con otra cita musical municipal: el <a href='#panarra-session-viernes-6-noviembre-auditorio'>Panarra Session</a>, que reúne a seis DJ el viernes 6 de noviembre en la explanada del Auditorio Riberas del Guadaíra.",
+    "El programa, subraya el Ayuntamiento, está abierto a todo el mundo. La semana de arranque coincide con otra cita musical municipal: el Panarra Session, que reúne a seis DJ el viernes 6 de noviembre en la explanada del Auditorio Riberas del Guadaíra.",
     "<span class='howto'><b>Encuentros con la Música.</b> Dónde: Casa de la Juventud, Alcalá de Guadaíra. Cuándo: lunes y jueves, de 17.00 a 21.00 horas, desde el 9 de noviembre de 2026 hasta abril de 2027. Masterclass y jam sessions: domingos 15 y 22 de noviembre. Precio: gratuito.</span>"
    ],
    "seo": [
@@ -8804,556 +8854,6 @@ window.EP = {
      "jam sessions"
     ]
    ]
-  },
-  {
-   "id": "urda-69-victimas-identificadas-decreto-ayudas",
-   "sec": "alcala",
-   "kicker": "Accidente de Urda",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=aQYFNup7wN8&t=141s",
-   "title": "Identificadas las 69 víctimas de Urda, entre ellas el policía alcalareño Iván Romano",
-   "sub": "El Consejo de Ministros ha abordado un Real Decreto que duplicará las cuantías del seguro obligatorio de viajeros y permitirá anticipar indemnizaciones",
-   "caption": "Operarios de emergencias junto a los vagones siniestrados en el accidente ferroviario de Urda.",
-   "foto": "urda-69-identificadas-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Las 69 personas fallecidas en el accidente de Urda están identificadas y todas las familias han recibido la comunicación oficial, según el Centro Integrado de Datos.",
-    "Entre las víctimas figura Iván Romano Ramos, policía nacional de 42 años y vecino de Alcalá, cuyo fallecimiento se confirmó el sábado 31 de octubre.",
-    "El Gobierno ha anunciado un Real Decreto con cuatro medidas, entre ellas duplicar las cuantías del seguro obligatorio de viajeros; las cuantías concretas se conocerán cuando se publique la norma."
-   ],
-   "body": [
-    "Las 69 personas fallecidas en el accidente ferroviario de Urda están identificadas, entre ellas el policía nacional alcalareño Iván Romano Ramos. El Centro Integrado de Datos ha confirmado este martes 3 de noviembre que todas las familias han recibido la comunicación oficial. El Gobierno ha anunciado ayudas.",
-    "## El balance de las identificaciones",
-    "El balance definitivo se mantiene en 69 fallecidos: 40 hombres y 29 mujeres, todos mayores de edad. De ellos, 54 tenían nacionalidad española y 15 eran extranjeros, procedentes de 10 países. La identificación se ha hecho con dos procedimientos: en 56 casos mediante huellas dactilares y en los 13 restantes con pruebas de ADN. En los trabajos forenses han participado más de 60 profesionales y, a estas horas, 55 de los cuerpos ya están a disposición de sus familiares.",
-    "## El vecino de Alcalá",
-    "Iván Romano Ramos tenía 42 años, estaba destinado en Madrid y regresaba a Sevilla para pasar unos días con su familia. Viajaba en el vagón 8 del tren de alta velocidad siniestrado. Su muerte se confirmó el sábado 31 de octubre, después de varios días de búsqueda en los que su entorno había mantenido la esperanza de encontrarlo con vida. El Ayuntamiento confirmó su muerte, como recoge la información sobre el policía de Alcalá fallecido en Urda.",
-    "## Un Real Decreto con cuatro medidas",
-    "El Consejo de Ministros ha abordado hoy un Real Decreto específico para los afectados, que toma como referencia las ayudas aprobadas tras el accidente de Adamuz. Según el paquete anunciado por el presidente del Gobierno, Pedro Sánchez, incluye cuatro medidas.",
-    "La primera es duplicar las cuantías del seguro obligatorio de viajeros. La segunda, un mecanismo para anticipar las indemnizaciones, de modo que familias y heridos puedan recibir una primera compensación sin esperar a que terminen todos los procedimientos. La tercera, un procedimiento específico de incapacidad temporal con mejor cobertura para quienes sufrieron lesiones. La cuarta, la creación de oficinas de atención integral y personalizada en las delegaciones y subdelegaciones del Gobierno de las comunidades donde residan las víctimas. Los detalles definitivos sobre cuantías, requisitos y procedimientos se conocerán cuando se apruebe y se publique la norma.",
-    "## La investigación sigue abierta",
-    "Con las 69 víctimas identificadas se cierra una etapa para las familias, pero la investigación judicial continúa para esclarecer las causas del accidente, como se detalla en el secreto de sumario decretado por la jueza de Orgaz. Para el resto de la cronología del suceso, la crónica de los dos primeros días recoge la evolución desde los primeros días."
-   ],
-   "seo": [
-    "urda-69-victimas-identificadas-decreto-ayudas",
-    "Urda: 69 víctimas identificadas y decreto de ayudas",
-    "Identificadas las 69 víctimas de Urda, entre ellas el policía alcalareño Iván Romano. El Gobierno prepara un decreto de ayudas para los afectados.",
-    [
-     "Urda",
-     "accidente ferroviario",
-     "Iván Romano",
-     "Real Decreto",
-     "ayudas víctimas",
-     "seguro obligatorio de viajeros",
-     "Alcalá de Guadaíra"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "22:10"
-  },
-  {
-   "id": "ies-leonor-guzman-ciclo-superior-industria-alimentaria",
-   "sec": "alcala",
-   "kicker": "Educación",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9957/apoyo-municipal-al-ies-leonor-de-guzman-para-la-concesion-del-ciclo-superior-de-procesos-y-calidad-en-la-industria-alimentaria",
-   "title": "El Ayuntamiento respalda que el IES Doña Leonor de Guzmán imparta el ciclo superior de Industria Alimentaria",
-   "sub": "El centro, que ya forma a unos veinte alumnos en panadería y repostería, ha pedido el Grado Superior; la alcaldesa lo vincula al relevo generacional del sector",
-   "caption": "La alcaldesa, Ana Isabel Jiménez, durante su visita al taller de panadería del IES Doña Leonor de Guzmán.",
-   "foto": "ies-leonor-ciclo-superior-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El IES Doña Leonor de Guzmán ha pedido el Ciclo de Grado Superior de Procesos y Calidad en la Industria Alimentaria y el Ayuntamiento ha anunciado su apoyo.",
-    "El centro imparte desde hace ocho años el Grado Medio de Panadería, Repostería y Confitería en formación dual, con unos veinte alumnos, y desde 2022-2023 un Ciclo Básico de 8 plazas.",
-    "La alcaldesa sostiene que el ciclo ayudaría a cubrir la demanda de personal cualificado de las empresas panaderas y confiteras locales."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra apoya la petición del IES Doña Leonor de Guzmán para impartir el Ciclo de Grado Superior de Procesos y Calidad en la Industria Alimentaria. La alcaldesa, Ana Isabel Jiménez, y el delegado de Educación, Pablo Chain, visitaron el centro este martes 3 de noviembre, según el Consistorio.",
-    "## Lo que ofrece hoy el instituto",
-    "El Grado Medio se imparte en formación dual, con parte teórica y parte práctica en empresas. Comenzó hace ocho años, tiene una veintena de alumnos y recibe estudiantes de Alcalá y de otros municipios de la comarca, porque la oferta de este ciclo es escasa en Andalucía, según el Consistorio. Desde el curso 2022-2023 el centro suma un Ciclo Básico de esta misma rama con 8 plazas, dirigido a alumnado con necesidades especiales.",
-    "## El argumento municipal",
-    "Jiménez destacó la «trascendencia» del ciclo y sostuvo que la panadería y la confitería son una seña de identidad de la ciudad, por el Pan de Alcalá y las Tortas de Alcalá, y también «muy especialmente» un motor económico. A su juicio, una mano de obra cualificada propicia la creación de empleo, en buena parte juvenil, y ayuda a mantener los negocios tradicionales y a ampliar mercados. El Ayuntamiento afirma que prestará «todo el apoyo posible». El Gobierno municipal subraya que, dado el éxito del ciclo medio, llega el momento de aumentar la cualificación de estos profesionales, que tienen en su mano el relevo generacional del sector artesanal.",
-    "## El papel del sector",
-    "Según el Ayuntamiento, los empresarios panaderos y confiteros, a través de la Federación de Industriales y Comerciantes de Alcalá (FICA) y de las asociaciones de panaderos y de productores de tortas, llevan años promocionando estos productos con colaboración municipal. Las empresas de panadería y repostería de la localidad también se han comprometido a ofrecer formación práctica al alumnado.",
-    "## Otras peticiones del centro",
-    "La alcaldesa se interesó asimismo por otras líneas educativas que demanda el instituto, como el Ciclo Superior de Técnico en Igualdad. La concesión de los ciclos depende de la administración educativa competente: el Ayuntamiento no ha detallado en qué fase está la solicitud ni cuándo se resolvería."
-   ],
-   "seo": [
-    "ies-leonor-guzman-ciclo-superior-industria-alimentaria",
-    "El Ayuntamiento apoya el ciclo superior de panadería",
-    "El Ayuntamiento respalda que el IES Doña Leonor de Guzmán obtenga el Grado Superior de Industria Alimentaria, que daría relevo al sector panadero.",
-    [
-     "IES Doña Leonor de Guzmán",
-     "panadería",
-     "formación profesional",
-     "Industria Alimentaria",
-     "FICA",
-     "Pan de Alcalá",
-     "Ana Isabel Jiménez"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "22:10"
-  },
-  {
-   "id": "mesas-electorales-sorteo-pleno-29-noviembre",
-   "sec": "politica",
-   "kicker": "Elecciones generales",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=aQYFNup7wN8&t=476s",
-   "title": "Alcalá sortea en pleno las mesas electorales de las elecciones generales del 29 de noviembre",
-   "sub": "Los elegidos como presidentes, vocales y suplentes recibirán la notificación oficial en su domicilio con las instrucciones para el día de la votación",
-   "caption": "Cabinas de votación en un colegio electoral, en una imagen de archivo.",
-   "foto": "mesas-electorales-29n-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Pleno del Ayuntamiento celebró el viernes 30 de octubre una sesión extraordinaria con un único punto: el sorteo de las mesas electorales.",
-    "El sorteo designa presidentes y vocales, titulares y suplentes, de los colegios del municipio para las elecciones generales del 29 de noviembre.",
-    "Los designados recibirán una notificación oficial en su domicilio con las instrucciones."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ya ha sorteado quiénes formarán las mesas electorales de las elecciones generales del próximo 29 de noviembre. El sorteo se celebró el viernes 30 de octubre en un pleno extraordinario cuyo único punto del orden del día era la designación de los integrantes de las mesas.",
-    "## Qué se decidió en el pleno",
-    "El procedimiento determina quiénes ejercerán como presidentes y vocales, tanto titulares como suplentes, en los colegios electorales del municipio. Las personas seleccionadas recibirán la correspondiente notificación oficial en sus domicilios, donde se les comunicará su designación y las instrucciones para desempeñar esta responsabilidad durante la jornada electoral.",
-    "## Qué prevé la ley para los elegidos",
-    "Con carácter general, la ley electoral establece que cada mesa la forman un presidente y dos vocales, con dos suplentes para cada puesto. La designación es obligatoria y el incumplimiento puede acarrear sanciones. Quien reciba la notificación puede presentar alegaciones ante la junta electoral de zona, con su causa y la documentación que la acredite, en los siete días siguientes a recibirla. La presentación de alegaciones no exime por sí sola de ejercer el cargo: decide la junta.",
-    "<span class='howto'><b>Si le llega la notificación:</b> compruebe el colegio y la mesa que le corresponden, la hora de constitución que figura en la carta y el plazo de siete días para alegar una causa justificada, si fuera su caso.</span>",
-    "## El contexto de la cita con las urnas",
-    "Los comicios generales se celebrarán el domingo 29 de noviembre. La campaña llega marcada por el accidente ferroviario de Urda, que llevó a varios partidos a suspender sus actos, como recoge la información sobre las reacciones de PP, PSOE y Vox. El Ayuntamiento no ha detallado cuántas mesas ni cuántas personas se han designado en el sorteo."
-   ],
-   "seo": [
-    "mesas-electorales-sorteo-pleno-alcala-29-noviembre",
-    "Alcalá sortea las mesas electorales del 29 de noviembre",
-    "El Pleno de Alcalá sorteó el 30 de octubre las mesas electorales de las elecciones generales del 29 de noviembre. Qué hacer si le toca ser vocal.",
-    [
-     "mesas electorales",
-     "elecciones generales",
-     "29 de noviembre",
-     "pleno extraordinario",
-     "Alcalá de Guadaíra",
-     "sorteo"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "22:10"
-  },
-  {
-   "id": "bomberos-alcala-sindicato-pide-mas-plantilla-oep-2027",
-   "sec": "alcala",
-   "kicker": "Servicios públicos",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=aQYFNup7wN8&t=941s",
-   "title": "El Sindicato Andaluz de Bomberos pide más plantilla para el parque de Alcalá en la oferta de empleo de 2027",
-   "sub": "El colectivo asegura que lleva tres años reclamando más personal y denuncia que los servicios extraordinarios se cobran con meses de retraso",
-   "caption": "Bomberos de Alcalá junto a un camión del parque, en una imagen de archivo.",
-   "foto": "bomberos-alcala-plantilla-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Sindicato Andaluz de Bomberos pide al Ayuntamiento que la oferta de empleo público de 2027 incluya más efectivos para el servicio de extinción de incendios de Alcalá.",
-    "Afirma que lleva tres años reclamando más personal para cubrir las contingencias y las jubilaciones previstas.",
-    "Denuncia que los servicios extraordinarios tardan en ocasiones varios meses en pagarse."
-   ],
-   "body": [
-    "El Sindicato Andaluz de Bomberos ha pedido al Ayuntamiento de Alcalá de Guadaíra que la oferta de empleo público de 2027 contemple un aumento de la plantilla del Servicio de Extinción de Incendios y Salvamento. Lo hace en una nota informativa difundida este martes 3 de noviembre, en la que asegura que lleva tres años reclamando más personal.",
-    "## Lo que denuncia el sindicato",
-    "Según el comunicado, hace falta más gente para cubrir las contingencias, las jubilaciones previstas y las necesidades reales del municipio. El colectivo sostiene que la falta de efectivos obliga a los bomberos a asumir servicios extraordinarios y refuerzos dentro de sus propios turnos para mantener la operatividad del servicio. Esa situación, afirma, supone un importante esfuerzo personal y profesional y no puede mantenerse de forma permanente. El sindicato alerta también de los retrasos en el cobro de esos servicios extraordinarios, que en ocasiones, según su comunicado, tardan varios meses en abonarse.",
-    "## Qué pide",
-    "El colectivo solicita que la próxima oferta de empleo público incluya un incremento de plantilla y medidas que garanticen condiciones de trabajo seguras y una respuesta eficaz ante las emergencias. Los bomberos insisten en que reforzar el servicio es también una cuestión de prevención y seguridad para la ciudadanía de Alcalá.",
-    "## Lo que dijo el gobierno municipal",
-    "La petición llega pocos días después de que la portavoz del PSOE y delegada de Hacienda, Mª de los Ángeles Ballesteros, explicara en el programa La Tribuna que el parque ha incorporado cinco bomberos con la oferta de empleo público de 2026 y que habrá nuevas plazas de policía y de bomberos en 2027, sin concretar cuántas, según recoge la información sobre las plazas de Policía Local y bomberos. El Servicio de Extinción de Incendios estrenó además en octubre un camión ligero para las salidas por el casco urbano."
-   ],
-   "seo": [
-    "bomberos-alcala-sindicato-pide-mas-plantilla-oferta-empleo-2027",
-    "Bomberos de Alcalá piden más plantilla en la OEP de 2027",
-    "El Sindicato Andaluz de Bomberos pide más efectivos en la oferta de empleo de 2027 de Alcalá y denuncia retrasos en el pago de servicios extraordinarios.",
-    [
-     "bomberos de Alcalá",
-     "Sindicato Andaluz de Bomberos",
-     "oferta de empleo público 2027",
-     "plantilla",
-     "Ayuntamiento de Alcalá"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "22:10"
-  },
-  {
-   "id": "fica-puente-aereo-sevilla-madrid-urda",
-   "sec": "economia",
-   "kicker": "Economía local",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=aQYFNup7wN8&t=350s",
-   "title": "FICA pide un puente aéreo urgente entre Sevilla y Madrid mientras sigue cortada la alta velocidad tras Urda",
-   "sub": "La federación se suma a la Cámara de Comercio de Sevilla y reclama además mejoras en las infraestructuras y los sistemas de seguridad ferroviarios",
-   "caption": "Vagones siniestrados en el accidente ferroviario de Urda, que ha interrumpido la alta velocidad entre Andalucía y Madrid.",
-   "foto": "fica-puente-aereo-urda-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Federación de Industriales y Comerciantes de Alcalá (FICA) respalda la petición de la Cámara de Comercio de Sevilla de un puente aéreo urgente con Madrid.",
-    "Las previsiones de ocupación hotelera en Sevilla para el puente de Todos los Santos han caído del 90 % al 50 %, según datos del Ayuntamiento sevillano.",
-    "FICA pide también intervenir sin demora en las infraestructuras ferroviarias y sus sistemas de seguridad."
-   ],
-   "body": [
-    "La Federación de Industriales y Comerciantes de Alcalá (FICA) se ha sumado a la petición de la Cámara de Comercio de Sevilla de un puente aéreo urgente entre Sevilla y Madrid. La entidad lo plantea como medida de contingencia tras el accidente de Urda, que interrumpió las conexiones de alta velocidad.",
-    "## Qué pide FICA",
-    "La federación comparte la preocupación por los perjuicios para los usuarios y el tejido empresarial y considera urgente disponer de una alternativa que garantice la conexión con Madrid. Su reivindicación, sin embargo, va más allá de una solución temporal: reclama también que se intervenga sin demora en la mejora de las infraestructuras ferroviarias y de sus sistemas de seguridad. Con ello, FICA pide una respuesta rápida que permita recuperar la conectividad y reducir el impacto económico de la interrupción. Según FICA, la situación ya tiene consecuencias en la actividad económica y turística.",
-    "## El impacto en el turismo sevillano",
-    "En Sevilla, las previsiones de ocupación hotelera para el puente de Todos los Santos han pasado del 90 % al 50 %. Según los datos trasladados por el Ayuntamiento sevillano, la patronal hotelera había previsto inicialmente una ocupación media del 84 % para las tres noches festivas. Los hoteleros han alertado además de cancelaciones y cambios de reservas y de una posible pérdida de entre 3.000 y 4.200 pernoctaciones diarias mientras siga interrumpida la conexión ferroviaria.",
-    "## El corte ferroviario",
-    "El plan alternativo de Renfe, las limitaciones de los vuelos y la previsión de tráfico por carretera para el puente se detallan en la información sobre cómo viajar entre Sevilla y Madrid sin AVE. El Gobierno ha anunciado hoy ayudas para los afectados por el accidente, como recoge <a href='#urda-69-victimas-identificadas-decreto-ayudas'>la información sobre las víctimas identificadas y el decreto</a>."
-   ],
-   "seo": [
-    "fica-puente-aereo-sevilla-madrid-urda",
-    "FICA pide un puente aéreo Sevilla-Madrid tras Urda",
-    "FICA respalda la petición de la Cámara de Comercio de Sevilla de un puente aéreo urgente con Madrid mientras sigue cortada la alta velocidad por Urda.",
-    [
-     "FICA",
-     "puente aéreo",
-     "Sevilla-Madrid",
-     "Urda",
-     "Cámara de Comercio de Sevilla",
-     "alta velocidad",
-     "turismo"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "22:10"
-  },
-  {
-   "id": "panarra-session-viernes-6-noviembre-auditorio",
-   "sec": "cultura",
-   "kicker": "Música",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9966/javi-torres-lospicy--oscar-herrera-dj-yanyo-luis-jimenez-y-josan-fame-animaran-este-viernes-6-el-festival-panarra-session",
-   "title": "El Panarra Session reúne a seis DJ el viernes 6 en el Auditorio, con entrada libre hasta completar aforo",
-   "sub": "La jornada de música electrónica, que había sido aplazada, abre puertas a las 17.00 y comienza a las 18.00; los menores sin acompañante necesitan autorización firmada",
-   "caption": "El delegado de Cultura, Christopher Rivas, junto al cartel del Panarra Session.",
-   "foto": "panarra-session-cartel-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Panarra Session se celebra el viernes 6 de noviembre en la explanada del Auditorio Riberas del Guadaíra, con puertas a las 17.00 y comienzo a las 18.00.",
-    "Actúan Javi Torres, LosPicy, Óscar Herrera, DJ Yanyo, Luis Jiménez y Josan Fame.",
-    "La entrada es libre y gratuita hasta completar aforo; los menores que acudan sin acompañante deben presentar una autorización firmada."
-   ],
-   "body": [
-    "La explanada del Auditorio Riberas del Guadaíra acogerá este viernes 6 de noviembre el Panarra Session, una jornada de DJ con entrada libre y gratuita hasta completar el aforo. Las puertas se abrirán a las 17.00 y el comienzo está fijado a las 18.00, según ha anunciado la Delegación de Cultura del Ayuntamiento.",
-    "## El cartel",
-    "El delegado de Cultura, Christopher Rivas, explicó que actuarán seis artistas. Javi Torres es un DJ y productor sevillano que destaca, según el Ayuntamiento, por sus sesiones de música electrónica, afrohouse y ritmos latinos, acompañadas de percusión en directo. LosPicy trabajan con música electrónica, reggaetón y éxitos comerciales. Completan el cartel Óscar Herrera, DJ Yanyo, Luis Jiménez y Josan Fame. El cartel anuncia además regalos, sorteos y otras sorpresas.",
-    "## Una cita que había sido aplazada",
-    "Rivas explicó que la jornada de DJ «tuvo que ser aplazada». El Ayuntamiento suspendió el PanarraFest y el PrePanarraFest por el luto oficial decretado tras el accidente de Urda, como se recoge en esta información. El delegado dijo que la idea es que Alcalá disfrute de una jornada con propuestas que puedan interesar a distintas generaciones. «Queremos que la cultura llegue a públicos diversos, que cada persona encuentre su espacio y que la música en directo siga formando parte de la vida de nuestra ciudad», afirmó.",
-    "Sobre el espacio, Rivas recordó que la explanada del Auditorio Riberas del Guadaíra permite celebrar grandes eventos musicales en un entorno muy reconocible de Alcalá, «desde el flamenco al rock, el pop, el reggaetón», y que ha reunido ya a miles de personas.",
-    "<span class='howto'><b>Cómo asistir:</b> viernes 6 de noviembre, explanada del Auditorio Riberas del Guadaíra. Puertas a las 17.00, comienzo a las 18.00. Entrada libre y gratuita hasta completar aforo. Los menores que vayan sin acompañante deben llevar firmada la autorización de acceso, que se exigirá en la entrada. El Ayuntamiento ofrece el documento en PDF para descargarlo junto a su nota de prensa.</span>"
-   ],
-   "seo": [
-    "panarra-session-6-noviembre-auditorio-riberas-alcala",
-    "Panarra Session: seis DJ el 6 de noviembre en Alcalá",
-    "Seis DJ actúan el viernes 6 de noviembre en la explanada del Auditorio Riberas del Guadaíra. Entrada libre hasta completar aforo; puertas a las 17.00.",
-    [
-     "Panarra Session",
-     "Auditorio Riberas del Guadaíra",
-     "DJ",
-     "Christopher Rivas",
-     "música en Alcalá",
-     "entrada libre"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "22:10"
-  },
-  {
-   "id": "tranvia-presupuesto-junta-2027-25-millones",
-   "sec": "alcala",
-   "kicker": "Transporte",
-   "src": "Junta de Andalucía",
-   "fuente_url": "https://www.juntadeandalucia.es/organismos/economiahaciendayfondoseuropeos/servicios/actualidad/noticias/detalle/690883.html",
-   "title": "La Junta reserva 25,9 millones en 2027 para terminar y poner en marcha el tranvía de Alcalá de Guadaíra",
-   "sub": "El proyecto aprobado por el Consejo de Gobierno destina 15,7 millones a talleres, cocheras y trenes y 10,25 millones a arrancar el servicio",
-   "caption": "El consejero de Fomento, Mario Muñoz-Atanet, en el centro con chaleco, durante la visita a las obras de los talleres y cocheras del tranvía en agosto, en una imagen de archivo.",
-   "foto": "tranvia-junta-presupuesto-2027-of.jpg",
-   "fotocredito": "Junta de Andalucía",
-   "claves": [
-    "El proyecto de Presupuestos de la Junta de Andalucía para 2027 destina más de 25,9 millones de euros al tranvía de Alcalá de Guadaíra.",
-    "De esa cantidad, 15,7 millones son para terminar los talleres y cocheras y para el material rodante, y 10,25 millones para la puesta en marcha del servicio.",
-    "En agosto, la Junta situaba las obras pendientes en el 75 % de ejecución, dentro de unos trabajos de 178 millones de euros.",
-    "Las cuentas deben pasar por el Parlamento de Andalucía; la Junta prevé que entren en vigor el 1 de enero de 2027."
-   ],
-   "body": [
-    "La Junta de Andalucía prevé destinar en 2027 más de 25,9 millones de euros al tranvía de Alcalá de Guadaíra, según el desglose provincial del Proyecto de Ley de Presupuestos que aprobó el Consejo de Gobierno el viernes 30 de octubre. El dinero se reparte entre terminar las obras pendientes y poner en marcha el servicio.",
-    "La partida se divide en dos bloques: 15,7 millones de euros para finalizar las obras de los talleres y cocheras, junto con el material rodante, y 10,25 millones para la puesta en marcha. El desglose no fija una fecha para el primer viaje con pasajeros.",
-    "El tranvía aparece entre los proyectos citados en la <a href='https://www.juntadeandalucia.es/organismos/economiahaciendayfondoseuropeos/servicios/actualidad/noticias/detalle/690883.html'>nota de la Junta sobre las cuentas de 2027</a> para la Consejería de Fomento y Movilidad, que tendrá 1.332,6 millones de euros, un 12,8 % más que en 2026. Toda la provincia de Sevilla recibe 905.447.897 euros de inversión en el proyecto.",
-    "## Las obras, al 75 % en agosto",
-    "La última actualización oficial del estado de los trabajos es del 28 de agosto. Ese día, el consejero de Fomento y Movilidad, Mario Muñoz-Atanet, <a href='https://www.juntadeandalucia.es/organismos/fomentoymovilidad/servicios/actualidad/noticias/detalle/681283.html'>visitó las obras y las situó en el 75 % de ejecución</a>. Se refería a los trabajos que faltan para poner la línea en servicio, que suman 178 millones de euros, cofinanciados con fondos europeos Feder y Next Generation.",
-    "Según aquella nota, la catenaria estaba instalada casi por completo, los ramales técnicos de los talleres estaban terminados y el edificio principal, con el taller de mantenimiento y el puesto de control, tenía un estado de avance alto. La flota será de seis trenes. Las dos primeras unidades, guardadas en ese recinto, hicieron las primeras pruebas dinámicas en primavera.",
-    "La línea discurre <a href='https://www.juntadeandalucia.es/boja/2026/177/38.html'>entre la Universidad Pablo de Olavide y Montecarmelo</a>. La Junta recuerda que en 2019 ya se habían invertido 113 millones de euros y sostiene que entonces las obras estaban paralizadas y sin los fondos europeos necesarios para acabarlas. Una de las próximas promociones de VIVE Alcalá, la de Monte Carmelo, se prevé junto a una de sus paradas.",
-    "## Otras partidas de transporte",
-    "En el mismo capítulo, la Consejería de Fomento y Movilidad asigna en la provincia 250 millones de euros a la Línea 3 Norte del Metro de Sevilla, más de 70 millones a mejorar la Línea 1, con la que enlazará el tranvía, y 14 millones al inicio de la primera fase del Área Logística de Majarabique.",
-    "Las cifras son las del proyecto de ley, de modo que aún pueden cambiar en su tramitación. La Junta prevé que el Parlamento de Andalucía lo apruebe antes de que acabe el año, para que entre en vigor el 1 de enero de 2027."
-   ],
-   "seo": [
-    "tranvia-alcala-presupuestos-junta-2027",
-    "Tranvía de Alcalá: 25,9 millones en Presupuestos de 2027",
-    "La Junta destina más de 25,9 millones en 2027 al tranvía de Alcalá de Guadaíra: 15,7 para talleres, cocheras y trenes y 10,25 para arrancar el servicio.",
-    [
-     "tranvía de Alcalá de Guadaíra",
-     "Presupuestos Junta de Andalucía 2027",
-     "Consejería de Fomento y Movilidad",
-     "Mario Muñoz-Atanet",
-     "transporte metropolitano Sevilla",
-     "Metro de Sevilla"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "07:41"
-  },
-  {
-   "id": "ampa-ies-albero-vallado-objetos-patio",
-   "sec": "alcala",
-   "kicker": "Educación",
-   "src": "AMPA Alberica (Instagram)",
-   "fuente_url": "https://www.instagram.com/ampaalberica/p/Ddl7wAFNgRE/",
-   "title": "El AMPA del IES Albero pide medidas para frenar el lanzamiento de objetos al patio además del nuevo vallado",
-   "sub": "Las familias sostienen que la actuación en parte de la valla no basta y reclaman una solución integral al Ayuntamiento",
-   "caption": "Cartel «Diario de obra» con el que el AMPA Alberica sigue los trabajos del vallado del IES Albero, en Alcalá de Guadaíra.",
-   "foto": "ies-albero-vallado-ampa-of.jpg",
-   "fotocredito": "Instagram de AMPA Alberica",
-   "encuadre": "contain",
-   "claves": [
-    "El AMPA Alberica del IES Albero, en Alcalá de Guadaíra, denuncia el lanzamiento de objetos desde el exterior al patio del instituto.",
-    "La asociación afirma que el Ayuntamiento se comprometió el pasado septiembre a terminar en un mes las obras del vallado.",
-    "Las familias reclaman además medidas de refuerzo que impidan que los objetos sigan llegando al patio, y una reunión con la Delegación de Hábitat Urbano."
-   ],
-   "body": [
-    "La Asociación de Madres y Padres (AMPA) Alberica del IES Albero, en Alcalá de Guadaíra, ha denunciado públicamente el lanzamiento de objetos al patio del instituto desde la zona exterior próxima a su perímetro. Considera insuficiente la actuación sobre parte de la valla y pide una solución integral para un centro con más de 1.000 alumnos, según sus datos.",
-    "La asociación sigue el asunto en su perfil de Instagram con una serie gráfica titulada «Diario de una obra». En la primera entrega, del 22 de septiembre, escribió que los trabajos debían terminar en un mes y que ese era el compromiso del Ayuntamiento. También enumeró algunos de los objetos que, según las familias, llegan al patio: sartenes, cacerolas, palos y piedras.",
-    "## Pendientes de una reunión",
-    "En esa misma publicación, el AMPA explicaba que esperaba reunirse con el delegado de Hábitat Urbano, David Delgado, para conocer las medidas de refuerzo del vallado. Dos días después, en la tercera entrega, informó de que había recibido por fin una propuesta de cita tras meses de espera: un martes a las 10.30. La asociación se quejaba de que esa franja es imposible para sus integrantes por motivos de trabajo.",
-    "En ese texto, el AMPA defiende el papel de estas asociaciones y sostiene que asumen gastos que corresponden a las administraciones, además de organizar a las familias de un centro de ese tamaño. Es la posición de la asociación.",
-    "El Ayuntamiento no ha detallado públicamente qué medidas de refuerzo adoptará. La última publicación del AMPA sobre el instituto en Instagram es del 27 de octubre.",
-    "<span class='howto'>Qué se pide: que el nuevo cerramiento del IES Albero incluya medidas que impidan lanzar objetos al patio desde el exterior. Quién lo pide: el AMPA Alberica, en su perfil de Instagram @ampaalberica. Plazo que cita: un mes desde el 22 de septiembre, según el compromiso que atribuye al Ayuntamiento.</span>"
-   ],
-   "seo": [
-    "ampa-ies-albero-vallado-lanzamiento-objetos-patio",
-    "AMPA del IES Albero: objetos al patio y nuevo vallado",
-    "El AMPA Alberica del IES Albero de Alcalá de Guadaíra denuncia el lanzamiento de objetos al patio y pide medidas de refuerzo además del nuevo vallado.",
-    [
-     "IES Albero",
-     "AMPA Alberica",
-     "Alcalá de Guadaíra",
-     "David Delgado",
-     "Delegación de Hábitat Urbano",
-     "centros educativos"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "07:41"
-  },
-  {
-   "id": "policia-local-formacion-patinetes-vmp",
-   "sec": "alcala",
-   "kicker": "Seguridad vial",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9962/la-policia-local-refuerza-la-formacion-de-sus-agentes-en-la-normativa-y-el-control-de-los-vmp",
-   "title": "La Policía Local de Alcalá forma a sus agentes en las nuevas normas y el control de los patinetes eléctricos",
-   "sub": "El programa aborda la reforma del Reglamento de Circulación y los requisitos técnicos, y se suma a la vigilancia en el casco urbano y su entorno",
-   "caption": "Coches patrulla de la Policía Local de Alcalá de Guadaíra, en una imagen de archivo.",
-   "foto": "policia-local-vehiculos.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Policía Local de Alcalá de Guadaíra está completando un programa de formación sobre la normativa y el control de los vehículos de movilidad personal, como los patinetes.",
-    "Según el delegado de Gobernación, Pedro Gracia, el curso aborda las últimas reformas legales, los nuevos requisitos técnicos y las directrices de la Dirección General de Tráfico.",
-    "El Ayuntamiento no ha informado de cuántos agentes participan en el programa ni de cuándo terminará."
-   ],
-   "body": [
-    "La Policía Local de Alcalá de Guadaíra está completando un programa de formación sobre la normativa y el control de los vehículos de movilidad personal (VMP), como los patinetes eléctricos, ha informado el Ayuntamiento este lunes 2 de noviembre. El Consistorio lo justifica por la creciente presencia de estos vehículos en las calles de la ciudad.",
-    "Según la nota municipal, la formación actualiza los conocimientos de los agentes sobre la regulación de estos vehículos y sus herramientas de intervención y vigilancia. El delegado de Gobernación, Pedro Gracia, ha señalado que aborda «las recientes reformas legislativas» y que incluye los nuevos requisitos técnicos y las directrices de la Dirección General de Tráfico (DGT).",
-    "Gracia añade que la preparación se completa con vigilancia activa en el casco urbano y en su entorno, con atención a las conductas que puedan poner en riesgo a las personas o afectar a la convivencia. El Ayuntamiento no ha detallado cuántos agentes participan, cuántas horas dura el programa ni cuándo terminará.",
-    "## Una norma en vigor desde octubre",
-    "El curso llega un mes después de la entrada en vigor de los cambios del Reglamento General de Circulación, aprobados por el Real Decreto 518/2026, que se aplican desde el 1 de octubre. La Policía Local ya había puesto en marcha una campaña informativa con un folleto sobre la nueva normativa para patinetes, bicicletas, motos y ciclomotores, autocaravanas y peatones.",
-    "Como publicó este periódico entonces, usar un patinete exige ahora una edad mínima de 15 años y casco. Estos vehículos no pueden circular por las aceras, ni por autopistas, autovías o travesías, y deben llevar el alumbrado encendido.",
-    "<span class='howto'>Dónde informarse: el folleto de la Policía Local con las modificaciones del Reglamento General de Circulación se puede descargar en la agenda de la web municipal, alcaladeguadaira.es. Teléfono del Ayuntamiento: 955 796 000.</span>"
-   ],
-   "seo": [
-    "policia-local-alcala-formacion-patinetes-vmp",
-    "Policía Local de Alcalá: formación sobre patinetes",
-    "La Policía Local de Alcalá de Guadaíra completa un programa de formación sobre normas y control de patinetes tras la reforma del Reglamento de Circulación.",
-    [
-     "Policía Local de Alcalá",
-     "patinetes eléctricos",
-     "vehículos de movilidad personal",
-     "Pedro Gracia",
-     "Reglamento General de Circulación",
-     "Real Decreto 518/2026"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "07:41"
-  },
-  {
-   "id": "museo-mochilas-familias-misiones",
-   "sec": "cultura",
-   "kicker": "Museo de Alcalá",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9963/el-museo-de-alcala-propone-a-las-familias-experiencias-divertidas-de-misiones-didacticas-con-un-%E2%80%98kit%E2%80%99-especial",
-   "title": "El Museo de Alcalá presta 30 mochilas gratuitas con misiones para que las familias recorran sus colecciones",
-   "sub": "Pensadas para niños de 6 a 12 años, se recogen en recepción sin reserva e incluyen tarjetas con retos, bloc, lápices y un marco de observación",
-   "caption": "El delegado de Patrimonio y Museos, Christopher Rivas, y Cecilia Rivera, impulsora de la idea, con una de las mochilas en el Museo de Alcalá.",
-   "foto": "museo-mochilas-familias-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Museo de Alcalá de Guadaíra presta gratis una treintena de mochilas con actividades para visitar sus colecciones en familia.",
-    "Están recomendadas para familias con niños de 6 a 12 años, se recogen en recepción sin reserva previa y se devuelven al terminar la visita.",
-    "Las misiones parten de las colecciones del museo: los paisajes, las piezas arqueológicas, el arte religioso y el esqueleto de la ballena de Alcalá."
-   ],
-   "body": [
-    "El Museo de Alcalá de Guadaíra presta desde ahora una treintena de mochilas gratuitas con misiones y material de dibujo para que las familias recorran sus colecciones a su ritmo. Las ha presentado el delegado de Patrimonio y Museos, Christopher Rivas, junto a Cecilia Rivera, impulsora de la idea, según ha informado el Ayuntamiento este lunes 2 de noviembre.",
-    "Las mochilas están recomendadas para familias con menores de entre 6 y 12 años. Se recogen en la recepción del museo durante su horario de apertura y no hace falta reservar. No hay un horario cerrado ni un recorrido obligatorio, de modo que cada familia adapta las actividades al tiempo que tenga. Al acabar, la mochila y los materiales se devuelven en recepción para que los use otra familia.",
-    "## Qué lleva cada mochila",
-    "Cada una incluye tarjetas con pequeñas misiones, un bloc para dibujar y tomar notas, lápices de colores, lápiz de grafito, goma y un marco de observación para fijarse en detalles concretos de las piezas.",
-    "Las misiones se apoyan en las colecciones. Las familias pueden comparar cómo distintos artistas han pintado un mismo paisaje y explorar con preguntas y retos las piezas arqueológicas y el arte religioso. Una de las pruebas se centra en la ballena de Alcalá: los niños tienen que localizar partes de su esqueleto y calcular su longitud aproximada contando sus propios pasos.",
-    "«No queremos que los niños y niñas se limiten a mirar las piezas o a leer información, sino que puedan investigar, buscar, comparar, dibujar y descubrir por sí mismos», ha explicado Rivas, que defiende que la visita en familia permite compartir ese descubrimiento entre generaciones.",
-    "La iniciativa se suma a las visitas guiadas, conferencias, talleres infantiles y actividades con escolares del museo. Entre su programación actual está la retrospectiva del escultor Antonio Cerero, abierta hasta el 8 de noviembre, y el II Ciclo de Conservación Preventiva, organizado con el Consejo de Hermandades.",
-    "<span class='howto'>Mochilas del Museo de Alcalá: gratuitas, sin reserva, unas 30 disponibles. Recomendadas para familias con niños de 6 a 12 años. Se piden en recepción durante el horario de apertura y se devuelven al terminar la visita.</span>"
-   ],
-   "seo": [
-    "museo-alcala-mochilas-gratuitas-familias-misiones",
-    "Museo de Alcalá: mochilas gratis para visitar en familia",
-    "El Museo de Alcalá de Guadaíra presta 30 mochilas gratuitas con misiones y material de dibujo a familias con niños de 6 a 12 años, sin reserva previa.",
-    [
-     "Museo de Alcalá",
-     "Christopher Rivas",
-     "Cecilia Rivera",
-     "actividades para familias",
-     "ballena de Alcalá",
-     "planes con niños"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "07:41"
-  },
-  {
-   "id": "director-area-identidad-ayuntamiento-bop",
-   "sec": "economia",
-   "kicker": "Empleo público",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-libre-designacion-en-movilidad-interadministrativa-del-puesto-de-trabajo-de-Director-de-Identidad/",
-   "title": "Alcalá busca por libre designación un director del Área de Identidad con 45.122 euros de complemento",
-   "sub": "El puesto, abierto a funcionarios del grupo A1 de cualquier administración, dirigirá Turismo, Monumento Natural, Medio Ambiente, Cultura y Museos",
-   "caption": "Datos principales de la convocatoria del puesto de director o directora del Área de Identidad, publicada en el BOP de Sevilla.",
-   "foto": "director-area-identidad-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "El BOP de Sevilla publica el 3 de noviembre de 2026 las bases para cubrir el puesto de director o directora de Identidad del Ayuntamiento de Alcalá de Guadaíra.",
-    "Se cubrirá por libre designación entre funcionarios de carrera del subgrupo A1 de cualquier administración, con nivel 27 y un complemento específico de 45.122,14 euros.",
-    "El plazo será de 15 días hábiles desde que la convocatoria se publique en el BOE, donde aún no figura en el sumario del 3 de noviembre."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha convocado por libre designación el puesto de director o directora del Área de Identidad, según las <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-de-la-convocatoria-para-la-provision-por-libre-designacion-en-movilidad-interadministrativa-del-puesto-de-trabajo-de-Director-de-Identidad/'>bases publicadas este martes 3 de noviembre en el BOP de Sevilla</a>. Las aprobó la Junta de Gobierno Local el 23 de octubre. El puesto dirigirá las delegaciones de Turismo, Monumento Natural, Medio Ambiente, Cultura y Museos.",
-    "Pueden optar funcionarios de carrera de la Administración del Estado, de las comunidades autónomas y de la administración local, en servicio activo, del subgrupo A1 y con licenciatura o grado. Es lo que se llama movilidad interadministrativa: la plaza no se reserva a personal del propio Ayuntamiento.",
-    "## Condiciones del puesto",
-    "Se trata del puesto número 1.3.155.7 de la Relación de Puestos de Trabajo. Tiene complemento de destino de nivel 27 y un complemento específico de 45.122,14 euros, además del resto de retribuciones de su categoría, con jornada de plena disponibilidad. Las bases no recogen la retribución total.",
-    "Según el anexo de funciones, quien lo ocupe dirigirá las delegaciones de Turismo, Monumento Natural, Medio Ambiente y Sostenibilidad, Memoria Democrática e Identidad Andaluza y Cultura, y Patrimonio y Museos. También coordinará sus unidades administrativas y su personal, y se ocupará de la programación de artistas, exposiciones y actividades, de la logística de espacios, transportes, seguros y montajes, y de las relaciones con otros organismos públicos.",
-    "## Cómo se elige",
-    "Los méritos que se valoran incluyen la experiencia en puestos de responsabilidad de la administración local, en planificación estratégica, en dirección de equipos y en la gestión de servicios culturales, turísticos, patrimoniales, ambientales o museísticos, además de la formación en esas materias. Las candidaturas admitidas pasarán por una entrevista, y la inasistencia sin justificar supone la exclusión.",
-    "La convocatoria puede quedar desierta si ninguna candidatura se ajusta al perfil. El nombramiento debe hacerse en un máximo de dos meses desde que acabe el plazo de solicitudes, prorrogable un mes más.",
-    "<span class='howto'>Plazo: 15 días hábiles desde el día siguiente a la publicación de la convocatoria en el Boletín Oficial del Estado, que todavía no figura en el sumario del 3 de noviembre. Dónde: Registro General del Ayuntamiento (plaza del Duque), registros auxiliares o por las vías de la Ley 39/2015, con el modelo del anexo II y el currículum. Bases completas en el BOP de Sevilla n.º 212 y en la sede electrónica municipal.</span>"
-   ],
-   "seo": [
-    "director-area-identidad-ayuntamiento-alcala-libre-designacion",
-    "Alcalá convoca el puesto de director del Área de Identidad",
-    "El Ayuntamiento de Alcalá de Guadaíra convoca por libre designación el puesto de director de Identidad, con 45.122 euros de complemento específico.",
-    [
-     "Ayuntamiento de Alcalá de Guadaíra",
-     "empleo público",
-     "libre designación",
-     "Área de Identidad",
-     "BOP de Sevilla",
-     "funcionarios A1"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "07:41"
-  },
-  {
-   "id": "tenis-senior-mt200-oromana-noviembre",
-   "sec": "deportes",
-   "kicker": "Tenis",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8423/alcala-de-guadaira-volvera-a-ser-sede-del-tenis-internacional-con-el-xvi-senior-international-champion-mt200",
-   "title": "El Club de Tenis Oromana acoge del 16 al 21 de noviembre el XVI Senior International Champion MT200",
-   "sub": "El torneo del circuito internacional de veteranos de la ITF reunirá en Alcalá a jugadores de distintas nacionalidades en individuales, dobles y dobles mixtos",
-   "caption": "Cartel del XVI Senior International Champion MT200, que se disputa en el Club de Tenis Oromana.",
-   "foto": "tenis-senior-mt200-oromana-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "encuadre": "contain",
-   "claves": [
-    "El XVI Senior International Champion MT200 se juega del 16 al 21 de noviembre de 2026 en el Club de Tenis Oromana, en Alcalá de Guadaíra.",
-    "Forma parte del circuito internacional de veteranos de la Federación Internacional de Tenis (ITF) y tiene al Ayuntamiento como patrocinador principal.",
-    "Hay modalidades individuales, dobles masculinos, dobles femeninos y dobles mixtos, y las inscripciones se hacen en la web de la ITF."
-   ],
-   "body": [
-    "El Club de Tenis Oromana, en Alcalá de Guadaíra, acoge del 16 al 21 de noviembre el XVI Senior International Champion MT200, un torneo del circuito internacional de veteranos de la Federación Internacional de Tenis (ITF), ha informado Alcalá+Deporte. El Ayuntamiento es su patrocinador principal, aunque no se ha publicado el importe de esa aportación.",
-    "Se juega en las modalidades de individuales, dobles masculinos, dobles femeninos y dobles mixtos. La nota sitúa las categorías de edad entre los +30 y los +85 años, mientras que el cartel del torneo las sitúa entre los +35 y los +85, una diferencia que los organizadores no aclaran. El cartel cita como organizador a Senior Tennis Events.",
-    "## Partidos por la mañana",
-    "En ediciones anteriores han participado jugadores de países como Canadá, Suiza, Alemania, Portugal e Inglaterra. La organización prevé jugar preferentemente por la mañana, para que los participantes puedan visitar por la tarde lugares como el Castillo de Alcalá, el centro histórico o el parque de Oromana. El club ofrecerá también servicios especiales de restauración durante esos días.",
-    "La organización invita a aficionados y público en general a acercarse a las instalaciones del club para ver los partidos. La nota no indica que haya que pagar entrada.",
-    "En octubre, las pistas de Oromana acogieron el VI Torneo Ciudad de Alcalá, que ganó Matías Ponce.",
-    "<span class='howto'>XVI Senior International Champion MT200. Del 16 al 21 de noviembre de 2026 en el Club de Tenis Oromana. Horarios y cuadros: en la web del club. Inscripciones: en la página de la ITF, ipin.itftennis.com, según el cartel.</span>"
-   ],
-   "seo": [
-    "tenis-senior-international-champion-mt200-oromana",
-    "Torneo MT200 de tenis sénior en Oromana, en noviembre",
-    "El Club de Tenis Oromana de Alcalá acoge del 16 al 21 de noviembre el XVI Senior International Champion MT200, del circuito de veteranos de la ITF.",
-    [
-     "Club de Tenis Oromana",
-     "tenis veteranos",
-     "ITF",
-     "Senior International Champion MT200",
-     "Senior Tennis Events",
-     "deporte Alcalá"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "07:41"
-  },
-  {
-   "id": "zambomba-rosario-salesianos-28-noviembre",
-   "sec": "hermandades",
-   "kicker": "Hermandad del Rosario",
-   "src": "Hermandad del Rosario",
-   "fuente_url": "https://www.giglon.com/todos?idEvent=zambomba-hermandad-del-rosario20261128",
-   "title": "La Hermandad del Rosario celebra su IV Zambomba el 28 de noviembre en el patio de los Salesianos de Alcalá",
-   "sub": "Juan Tejero y el grupo Tirititrán encabezan el cartel de la cita, a las 13.00, con entrada de cinco euros y tapa de garbanzos incluida",
-   "caption": "Cartel de la IV Zambomba del Rosario, organizada por la Hermandad del Rosario en el patio del Colegio Salesianos.",
-   "foto": "zambomba-rosario-cartel-of.jpg",
-   "fotocredito": "Hermandad del Rosario (vía Giglon)",
-   "encuadre": "contain",
-   "claves": [
-    "La Hermandad del Rosario de Alcalá de Guadaíra celebra su IV Zambomba el sábado 28 de noviembre, a las 13.00, en el patio del Colegio Salesianos.",
-    "Actúan Juan Tejero y el grupo Tirititrán, y el cartel anuncia otras actuaciones que no detalla.",
-    "La entrada cuesta cinco euros e incluye una tapa de garbanzos; se vende en la plataforma Giglon."
-   ],
-   "body": [
-    "La Hermandad del Rosario de Alcalá de Guadaíra celebrará su IV Zambomba el sábado 28 de noviembre, a las 13.00, en el patio del Colegio Salesianos, según el cartel que ha difundido la corporación. Actuarán Juan Tejero y el grupo Tirititrán, bajo el lema «Que suenen los villancicos y se encienda la Navidad».",
-    "La entrada cuesta cinco euros e incluye una tapa de garbanzos. El cartel anuncia también un ambigú a precios populares y otras actuaciones, sin concretar cuáles. Las entradas <a href='https://www.giglon.com/todos?idEvent=zambomba-hermandad-del-rosario20261128'>ya están a la venta en la plataforma Giglon</a>.",
-    "La hermandad había adelantado la venta de entradas en el programa Alcalá Cofrade, donde anunció además la entrega de su cuarto Olivo de Plata a Fernando Domínguez Troncoso, antiguo hermano mayor.",
-    "Es una de las zambombas de estas fechas en la ciudad. La agenda cultural de noviembre incluye la del Coro de San Miguel el día 27, y la Hermandad del Dulce Nombre tiene la suya prevista para el 20 de diciembre.",
-    "<span class='howto'>IV Zambomba del Rosario. Sábado 28 de noviembre, 13.00. Patio del Colegio Salesianos, Alcalá de Guadaíra. Entrada: 5 euros, con tapa de garbanzos. Venta en giglon.com.</span>"
-   ],
-   "seo": [
-    "zambomba-hermandad-rosario-salesianos-alcala",
-    "IV Zambomba del Rosario en Salesianos: 28 de noviembre",
-    "La Hermandad del Rosario de Alcalá celebra su IV Zambomba el 28 de noviembre en Salesianos con Juan Tejero y Tirititrán. Entrada de cinco euros con tapa.",
-    [
-     "Hermandad del Rosario",
-     "zambomba",
-     "Colegio Salesianos",
-     "Juan Tejero",
-     "Tirititrán",
-     "Navidad en Alcalá"
-    ]
-   ],
-   "iso": "2026-11-03",
-   "hora": "07:41"
   },
   {
    "id": "opinion-pan-relevo",
