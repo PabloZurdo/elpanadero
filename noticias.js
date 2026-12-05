@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-04",
+  "actualizado": "2026-12-05",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -48,31 +48,14 @@ window.EP = {
    {
     "id": "juan-manuel-mantecon-premio-lorca-banda-sonora-ganivet",
     "fecha": "2026-12-04"
+   },
+   {
+    "id": "encendido-alumbrado-navidad-2026-almazara-prolaya",
+    "fecha": "2026-12-05"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "Vie 4 dic, 20.30",
-   "que": "Día de la Bandera: reconocimientos y concierto de Alba Molina (5 €)",
-   "donde": "Auditorio Riberas del Guadaíra",
-   "noticia": "paseo-matematico-al-andalus-dia-bandera-alba-molina",
-   "hasta": "2026-12-04"
-  },
-  {
-   "cuando": "Vie 4 dic",
-   "que": "Zambomba de la Hermandad del Soberano Poder con Cáritas parroquial de San Mateo",
-   "donde": "Parroquia de San Mateo",
-   "noticia": "soberano-poder-antonio-leon-hermano-mayor-via-crucis-consejo-reglas",
-   "hasta": "2026-12-04"
-  },
-  {
-   "cuando": "Vie 4 dic, 16.30",
-   "que": "Alumbrado de Navidad: talleres, pasacalles, encendido a las 19.00 y concierto de R que R",
-   "donde": "Plaza de La Almazara",
-   "noticia": "alumbrado-navidad-4-diciembre-plaza-almazara-r-que-r",
-   "hasta": "2026-12-04"
-  },
   {
    "cuando": "Sáb 5 dic, 11.00",
    "que": "Ruta de Blas Infante (reserva en el portal municipal)",
@@ -173,7 +156,6 @@ window.EP = {
    "cuando": "27 dic, 10.00",
    "que": "I San Silvestre Solidaria de Alcalá (5 km)",
    "donde": "Club de Tenis Oromana",
-   "noticia": "san-silvestre-solidaria-alcala-27-diciembre-oromana",
    "hasta": "2026-12-27"
   },
   {
@@ -233,6 +215,327 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "taxis-alcala-28-de-46-licencias-operativas-fica-hosteleros",
+   "sec": "economia",
+   "kicker": "Movilidad",
+   "iso": "2026-12-05",
+   "hora": "09:15",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=ECaY1fbfNEo&t=320s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "FICA y los hosteleros denuncian que solo 28 de las 46 licencias de taxi de Alcalá están en servicio",
+   "sub": "Las dos entidades piden al Ayuntamiento medidas urgentes porque la falta de coches perjudica a los vecinos y a la hostelería",
+   "caption": "Vecinos junto a una parada del autobús urbano en una calle de Alcalá de Guadaíra.",
+   "foto": "taxis-falta-licencias-fica-hosteleros-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La Federación de Industriales y Comerciantes de Alcalá (FICA) y la Asociación de Hosteleros han pedido al Ayuntamiento soluciones urgentes para el servicio de taxi.",
+    "Según las dos entidades, de las 46 licencias de taxi concedidas en Alcalá de Guadaíra solo 28 están operativas.",
+    "La diferencia, 18 licencias sin servicio, afecta según ellas a los desplazamientos de los vecinos y a la actividad de bares y restaurantes.",
+    "Las asociaciones recuerdan que la concesión de licencias es competencia municipal."
+   ],
+   "body": [
+    "La Federación de Industriales y Comerciantes de Alcalá (FICA) y la Asociación de Hosteleros han trasladado al Ayuntamiento de Alcalá de Guadaíra una reclamación por la falta de taxis en la ciudad. Según sus datos, de las 46 licencias concedidas en el municipio solo 28 están operativas, y piden medidas urgentes.",
+    "La diferencia entre las licencias concedidas y las que prestan servicio es de 18. Las dos entidades sostienen que ese hueco se nota en los desplazamientos de los vecinos y en la actividad económica de la ciudad.",
+    "## La hostelería, el sector que más lo nota",
+    "Las asociaciones señalan sobre todo a la hostelería. Según su planteamiento, cuando clientes y visitantes no encuentran un taxi para volver a casa o para llegar a un establecimiento, el negocio se resiente, en especial en los momentos de más actividad, como los fines de semana y las fechas festivas.",
+    "La reclamación llega al inicio del puente de la Constitución y la Inmaculada y de la programación de Navidad, con más de medio centenar de actividades en la calle, como recoge <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>el programa municipal de estas fiestas</a>.",
+    "FICA y los hosteleros recuerdan que la concesión de las licencias de taxi corresponde a la administración municipal. Por eso piden al Ayuntamiento que adopte las medidas necesarias para adecuar el servicio a las necesidades actuales de Alcalá y garantizar una movilidad acorde con su actividad social y económica.",
+    "## Qué piden y qué falta por saber",
+    "Las entidades no han detallado públicamente qué medidas concretas proponen, más allá de reclamar que el servicio se ajuste al tamaño y a la actividad de la ciudad.",
+    "El Ayuntamiento no ha respondido todavía en público a la reclamación ni ha explicado por qué 18 de las licencias concedidas no están en servicio.",
+    "<span class='howto'>Las licencias de taxi de Alcalá de Guadaíra las concede el Ayuntamiento. Según FICA y la Asociación de Hosteleros, hay 46 licencias concedidas y 28 en servicio. Los vecinos pueden trasladar quejas o sugerencias sobre el servicio a través del Buzón ciudadano de la web municipal o en la Oficina de Atención Ciudadana (centralita 955 796 000).</span>"
+   ],
+   "seo": [
+    "taxis-alcala-licencias-fica-hosteleros",
+    "Taxis en Alcalá: solo 28 de 46 licencias en servicio",
+    "FICA y la Asociación de Hosteleros de Alcalá de Guadaíra piden al Ayuntamiento medidas urgentes: de las 46 licencias de taxi solo 28 están operativas.",
+    [
+     "taxi",
+     "FICA",
+     "Asociación de Hosteleros",
+     "movilidad",
+     "licencias de taxi",
+     "Ayuntamiento de Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "hacienda-la-boticaria-reabre-17-marzo-2027-azz-hoteles",
+   "sec": "economia",
+   "kicker": "Turismo",
+   "iso": "2026-12-05",
+   "hora": "09:15",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=ECaY1fbfNEo&t=776s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Hacienda La Boticaria reabrirá como hotel el 17 de marzo de 2027 tras catorce años cerrada",
+   "sub": "La cadena andaluza AZZ Hoteles ya admite reservas para sus 130 habitaciones y suites, con capacidad para 267 huéspedes",
+   "caption": "Patio con palmeras de la Hacienda La Boticaria, en Alcalá de Guadaíra, en una imagen de archivo.",
+   "foto": "hacienda-boticaria-reapertura-azz-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La Hacienda La Boticaria, en Alcalá de Guadaíra, volverá a funcionar como hotel el 17 de marzo de 2027.",
+    "La gestionará la cadena andaluza AZZ Hoteles, que ya ha abierto las reservas.",
+    "El complejo tiene 130 habitaciones y suites con capacidad para 267 huéspedes y está cerrado desde enero de 2012.",
+    "La finca, junto al río Guadaíra, ocupa 100 hectáreas e incluye spa, piscinas, instalaciones ecuestres, jardines botánicos y un museo de carruajes."
+   ],
+   "body": [
+    "La Hacienda La Boticaria, el complejo hotelero situado junto al río Guadaíra en Alcalá de Guadaíra, reabrirá sus puertas el 17 de marzo de 2027 de la mano de la cadena andaluza AZZ Hoteles. El establecimiento lleva cerrado desde enero de 2012.",
+    "La cadena ha anunciado la fecha de apertura y ya ha habilitado las reservas. El hotel contará con 130 habitaciones y suites, con capacidad para 267 huéspedes, y se orientará tanto al alojamiento como a la celebración de eventos.",
+    "## Una finca de 100 hectáreas",
+    "El complejo ocupa una finca de 100 hectáreas junto al Guadaíra. Entre sus instalaciones figuran un spa, piscinas, espacios ecuestres, jardines botánicos y un museo de carruajes y patios porticados.",
+    "La reapertura llega catorce años después del cierre, en enero de 2012. Durante ese tiempo el complejo ha permanecido sin actividad hotelera.",
+    "## Turismo y empleo",
+    "Con 267 plazas, La Boticaria suma capacidad de alojamiento y de celebración de eventos a la oferta turística de Alcalá. AZZ Hoteles no ha detallado por ahora cuántos empleos generará la reapertura ni la inversión realizada para poner el edificio de nuevo en marcha.",
+    "La noticia coincide con otros movimientos en el sector hotelero de la ciudad, como el procedimiento abierto para el <a href='#hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion'>Hotel Oromana</a>, de titularidad municipal, cuyos pliegos de concesión ha vuelto a anular en parte el tribunal de contratos de la Junta.",
+    "<span class='howto'>Hacienda La Boticaria: reapertura prevista el 17 de marzo de 2027, gestionada por AZZ Hoteles. 130 habitaciones y suites, capacidad para 267 huéspedes. Las reservas ya están abiertas a través de la cadena hotelera.</span>"
+   ],
+   "seo": [
+    "hacienda-la-boticaria-reapertura-azz-hoteles",
+    "Hacienda La Boticaria reabre en marzo de 2027",
+    "La Hacienda La Boticaria de Alcalá de Guadaíra reabrirá como hotel el 17 de marzo de 2027 con AZZ Hoteles, tras catorce años cerrada, con 130 habitaciones.",
+    [
+     "Hacienda La Boticaria",
+     "AZZ Hoteles",
+     "turismo",
+     "hoteles",
+     "río Guadaíra",
+     "economía local"
+    ]
+   ]
+  },
+  {
+   "id": "alcala-nos-importa-presupuesto-alternativo-2027-145-millones",
+   "sec": "politica",
+   "kicker": "Presupuestos",
+   "iso": "2026-12-05",
+   "hora": "09:15",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=ECaY1fbfNEo&t=504s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá Nos Importa presenta un presupuesto alternativo para 2027 de 145 millones de euros",
+   "sub": "El grupo municipal plantea 950 líneas de gasto, 192 compromisos y cero préstamos nuevos, y anuncia que lo llevará al Pleno del 15 de diciembre",
+   "caption": "Cartel del presupuesto alternativo para 2027 presentado por Alcalá Nos Importa.",
+   "foto": "alcala-nos-importa-presupuesto-alternativo-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Alcalá Nos Importa ha presentado un presupuesto general alternativo para 2027 con un gasto consolidado de 145 millones de euros.",
+    "El documento tiene 122 páginas, 950 líneas de gasto, 192 compromisos, 24 ejes estratégicos y ocho grandes proyectos, y se registró el 1 de diciembre.",
+    "Según el grupo, prevé 117 millones de gasto municipal, 9 millones para Aira y 34 millones para Vive, sin préstamos nuevos ni uso del remanente.",
+    "Su portavoz, José Luis Roldán, anuncia que lo llevará al Pleno del 15 de diciembre."
+   ],
+   "body": [
+    "El grupo municipal Alcalá Nos Importa ha presentado un presupuesto general alternativo para el Ayuntamiento de Alcalá de Guadaíra en 2027, con un gasto consolidado de 145 millones de euros. El documento, de 122 páginas, se registró el 1 de diciembre y el grupo anuncia que lo llevará al Pleno del 15 de diciembre.",
+    "La propuesta, que el grupo titula «Cada euro cuenta», recoge 950 líneas de gasto, 192 compromisos, 24 ejes estratégicos y ocho grandes proyectos. Según su portavoz, José Luis Roldán, es fruto de varias semanas de trabajo y del análisis de la documentación económica municipal.",
+    "## Las cifras del documento",
+    "Según explicó Roldán en declaraciones a El Panadero, el presupuesto prevé unos ingresos de 145,9 millones de euros, una inversión real de casi 31 millones y un saldo positivo de casi 900.000 euros. El gasto se reparte en 117 millones para el Ayuntamiento, 9 millones para la empresa municipal Aira y 34 millones para la sociedad municipal de vivienda Vive.",
+    "El grupo plantea cero euros de préstamos nuevos y no utilizar el remanente de tesorería. También reserva 2 millones para el fondo de contingencia, que según el portavoz no se destinaría a pagar horas extraordinarias ni subidas de sueldo, un uso que atribuye al actual equipo de gobierno.",
+    "Roldán recordó que, si se aprueba un presupuesto en 2027, el gobierno actual, formado por PSOE y Andalucía por Sí, gestionará los primeros seis meses del año, hasta las elecciones municipales de mayo. «Hasta el último céntimo está controlado», afirmó sobre el documento.",
+    "## El presupuesto del gobierno",
+    "El gobierno municipal tiene previsto presentar su propio proyecto de presupuestos para 2027 este mes de diciembre, como <a href='#presupuestos-2027-psoe-ballesteros-presentacion-diciembre'>anunció el PSOE</a>. El documento de Alcalá Nos Importa es una propuesta de un grupo de la oposición y no tiene validez si no la aprueba el Pleno.",
+    "El grupo ha habilitado un código QR para que cualquier vecino pueda consultar el documento completo.",
+    "<span class='howto'>El presupuesto alternativo de Alcalá Nos Importa para 2027 se registró el 1 de diciembre de 2026 y el grupo anuncia que lo defenderá en el Pleno del 15 de diciembre. El documento completo se puede consultar mediante el código QR que ha difundido la formación.</span>"
+   ],
+   "seo": [
+    "alcala-nos-importa-presupuesto-alternativo-2027",
+    "Alcalá Nos Importa: presupuesto alternativo de 145 M€",
+    "Alcalá Nos Importa presenta un presupuesto alternativo de 145 millones para el Ayuntamiento de Alcalá de Guadaíra en 2027, con 950 líneas de gasto.",
+    [
+     "Alcalá Nos Importa",
+     "José Luis Roldán",
+     "presupuestos 2027",
+     "Pleno municipal",
+     "Aira",
+     "Vive Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "encendido-alumbrado-navidad-2026-almazara-prolaya",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-05",
+   "hora": "09:15",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10057/alcala-da-la-bienvenida-a-la-navidad-con-una-gran-fiesta-familiar-y-el-encendido-de-su-alumbrado",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Los jóvenes de Prolaya encienden el árbol de 16 metros que abre la Navidad en Alcalá",
+   "sub": "La fiesta familiar de la plaza de la Almazara reunió a cientos de personas y dio paso al alumbrado de 900.000 lámparas LED en más de 40 calles",
+   "caption": "Usuarios de la Asociación Prolaya, en el escenario de la plaza de la Almazara durante el encendido del alumbrado navideño.",
+   "foto": "encendido-alumbrado-navidad-2026-almazara-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Alcalá de Guadaíra encendió el viernes 4 de diciembre su alumbrado navideño con una fiesta familiar en la plaza de la Almazara.",
+    "Los encargados de encender el árbol de 16 metros y 40.000 lámparas fueron los chicos y chicas de la Asociación Prolaya.",
+    "Según el Ayuntamiento, la ciudad luce esta Navidad 900.000 lámparas LED en más de 40 calles y 345 motivos ornamentales.",
+    "Con el encendido comienza la programación navideña municipal."
+   ],
+   "body": [
+    "Alcalá de Guadaíra encendió el viernes 4 de diciembre su alumbrado de Navidad con una fiesta familiar en la plaza de la Almazara que, según el Ayuntamiento, reunió a cientos de personas. Los chicos y chicas de la Asociación Prolaya fueron los encargados de encender el gran árbol de 16 metros.",
+    "La fiesta empezó a las 16.30 con talleres infantiles, personajes y regalos. Actuaron en directo el Grupo R que R y Hits Kids, hubo lluvia de confeti y la Banda de Música del Cristo de la Bondad recorrió las calles en pasacalles antes del encendido.",
+    "## Prolaya, protagonista de la cuenta atrás",
+    "La alcaldesa, Ana Isabel Jiménez, presidió con miembros del equipo de gobierno la cuenta atrás. El encendido coincidió con la semana del Día Internacional de las Personas con Discapacidad, y el Ayuntamiento <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>había anunciado</a> que esta vez el protagonismo sería para los usuarios de Prolaya.",
+    "El árbol, de 16 metros de altura, tiene 40.000 lámparas. Con él se encendieron también los arcos y motivos instalados en calles, paseos y rotondas de los cuatro distritos, con especial presencia en las zonas comerciales de los barrios.",
+    "## 900.000 lámparas LED",
+    "Según los datos municipales, Alcalá luce esta Navidad 900.000 lámparas LED repartidas por más de 40 calles, además de 345 motivos ornamentales y árboles iluminados en distintos puntos del municipio. En la presentación del programa se había hablado de más de 30 calles; la cifra que da ahora el Ayuntamiento es de más de 40.",
+    "«Queremos que Alcalá se llene de luz, alegría y actividades para todos, y que estas fiestas se vivan en nuestras calles y espacios públicos», afirmó la alcaldesa, que animó a participar en la programación navideña.",
+    "El alumbrado se completa con el exorno floral de más de 8.000 plantas que el Ayuntamiento ha colocado en plazas y avenidas, como recoge <a href='#exorno-floral-navidad-8100-plantas-alcala'>la información sobre la decoración vegetal</a>.",
+    "<span class='howto'>Con el encendido comienza la programación de Navidad, que incluye conciertos, zambombas, musicales, talleres y espectáculos infantiles. El programa completo está en el tríptico municipal, en la Agenda de Alcalá y en alcaladeguadaira.es. Este fin de semana hay zambomba de la Asociación de Hosteleros en la plaza del Duque (sábado 5, 16.00) y concierto de la Banda de Música en La Plazuela (domingo 6, 12.30).</span>"
+   ],
+   "seo": [
+    "encendido-alumbrado-navidad-alcala-almazara-prolaya",
+    "Encendido de la Navidad en Alcalá con Prolaya",
+    "Los jóvenes de Prolaya encendieron el árbol de 16 metros de la plaza de la Almazara, que abre la Navidad en Alcalá de Guadaíra con 900.000 lámparas LED.",
+    [
+     "Navidad 2026",
+     "alumbrado navideño",
+     "Prolaya",
+     "plaza de la Almazara",
+     "Ana Isabel Jiménez",
+     "Grupo R que R"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "exorno-floral-navidad-8100-plantas-alcala",
+   "sec": "alcala",
+   "kicker": "Medio ambiente",
+   "iso": "2026-12-05",
+   "hora": "09:15",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10055/alcala-se-engalana-con-mas-de-8000-plantas-para-la-navidad",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Ayuntamiento de Alcalá planta más de 8.100 flores y arbustos para decorar la ciudad en Navidad",
+   "sub": "El exorno incluye 6.453 ciclámenes y 817 flores de Pascua repartidos por plazas, avenidas y edificios públicos",
+   "caption": "Parterre con ciclámenes rojos en una plaza del centro de Alcalá de Guadaíra, decorada para la Navidad.",
+   "foto": "exorno-floral-navidad-8000-plantas-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha colocado más de 8.100 plantas para decorar la ciudad en Navidad.",
+    "Entre ellas hay 6.453 ciclámenes rojos y blancos y 817 flores de Pascua.",
+    "Las actuaciones alcanzan plazas como La Plazuela, El Duque o El Derribo y avenidas como 28 de Febrero, Utrera, La Constitución y Santa Lucía."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha colocado más de 8.100 plantas en calles, plazas y edificios públicos para decorar la ciudad durante la Navidad y Reyes. Entre ellas destacan 6.453 ciclámenes rojos y blancos y 817 flores de Pascua, según ha detallado la delegada de Monumento Natural, Medio Ambiente y Sostenibilidad, Luisa Campos.",
+    "El suministro incluye además una amplia variedad de plantas ornamentales y arbustivas: lavandas, romeros, tomillos, santolinas, esparragueras, euonymus, tuyas, laureles piramidales, viburnos, kalanchoes y rosales, entre otras especies, y ejemplares de mayor porte como cedros y jacarandas.",
+    "## Dónde se ha plantado",
+    "Las actuaciones se han hecho en las plazas de La Plazuela, El Paraíso, El Duque, El Derribo, El Barrero y Cervantes, y en las avenidas 28 de Febrero, Utrera, La Constitución y Santa Lucía. También se han decorado edificios públicos como el Ayuntamiento, el Centro de la Igualdad y el Auditorio Riberas del Guadaíra.",
+    "Los trabajos incluyen la plantación de especies de temporada en parterres, alcorques y jardineras, y la adecuación del mobiliario urbano y de las zonas verdes de esos espacios.",
+    "Campos ha explicado que el objetivo es «engalanar la ciudad para la Navidad y Reyes» y complementar la iluminación extraordinaria que ya luce en numerosas calles. Según la delegada, el cuidado de las zonas verdes contribuye también a dinamizar los espacios comerciales.",
+    "El exorno floral acompaña al alumbrado navideño, que se encendió el viernes 4 de diciembre, como cuenta <a href='#encendido-alumbrado-navidad-2026-almazara-prolaya'>la crónica del encendido en la plaza de la Almazara</a>. Es una actuación que el Ayuntamiento repite cada año por estas fechas. La nota municipal no detalla el coste del suministro de las plantas.",
+    "<span class='howto'>Plazas con exorno navideño: La Plazuela, El Paraíso, El Duque, El Derribo, El Barrero y Cervantes. Avenidas: 28 de Febrero, Utrera, La Constitución y Santa Lucía. Edificios: Ayuntamiento, Centro de la Igualdad y Auditorio Riberas del Guadaíra.</span>"
+   ],
+   "seo": [
+    "plantas-navidad-alcala-ciclamenes-flores-pascua",
+    "Alcalá planta 8.100 flores para la Navidad",
+    "El Ayuntamiento de Alcalá de Guadaíra coloca más de 8.100 plantas por Navidad, con 6.453 ciclámenes y 817 flores de Pascua en plazas y avenidas.",
+    [
+     "Navidad 2026",
+     "Luisa Campos",
+     "jardinería",
+     "flores de Pascua",
+     "La Plazuela",
+     "medio ambiente"
+    ]
+   ]
+  },
+  {
+   "id": "foro-8000-dias-gutierrez-de-alba-carmena-piqueras",
+   "sec": "alcala",
+   "kicker": "Mayores",
+   "iso": "2026-12-05",
+   "hora": "09:15",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10052/la-alcaldesa-de-la-ciudad-ana-isabel-jimenez-participa-en-el-foro-8000-dias--para-reflexionar-sobre-la-vida-despues-de-los-60",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Manuela Carmena y Pedro Piqueras debaten en Alcalá sobre la vida después de los 60 en el foro «8.000 días»",
+   "sub": "El Teatro Gutiérrez de Alba acogió el encuentro de la Cadena SER, con la colaboración del Ayuntamiento y el patrocinio de la Diputación y la Fundación Unicaja",
+   "caption": "Participantes en el foro «8.000 días», entre ellos Manuela Carmena, Pedro Piqueras y la alcaldesa, Ana Isabel Jiménez, en el Teatro Gutiérrez de Alba.",
+   "foto": "foro-8000-dias-alcaldesa-carmena-piqueras-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "center 22%",
+   "claves": [
+    "El Teatro Gutiérrez de Alba de Alcalá de Guadaíra acogió el jueves 3 de diciembre el foro «8.000 días», de la Cadena SER, sobre la madurez y el envejecimiento activo.",
+    "Participaron la exalcaldesa de Madrid Manuela Carmena, el médico Fernando Fabiani y el periodista Pedro Piqueras, con la catedrática Yolanda de la Fuente como coordinadora.",
+    "La alcaldesa, Ana Isabel Jiménez, citó el programa municipal «Vida activa», en el que participan 500 personas.",
+    "Según Jiménez, la provincia de Sevilla tiene unos 371.000 mayores de 65 años."
+   ],
+   "body": [
+    "El Teatro Gutiérrez de Alba de Alcalá de Guadaíra acogió el jueves 3 de diciembre el foro «8.000 días», un encuentro de la Cadena SER sobre la madurez y el envejecimiento activo. Participaron la exalcaldesa de Madrid Manuela Carmena, el médico y divulgador Fernando Fabiani y el periodista Pedro Piqueras.",
+    "La catedrática de Trabajo Social y Servicios Sociales de la Universidad de Jaén Yolanda de la Fuente coordinó los diálogos. El foro se organizó con la colaboración del Ayuntamiento de Alcalá y el patrocinio de la Diputación de Sevilla y la Fundación Unicaja.",
+    "## Los programas de Alcalá",
+    "La alcaldesa, Ana Isabel Jiménez, que es también vicepresidenta segunda de la Diputación, intervino en el acto. Como ejemplo de políticas municipales de envejecimiento activo citó el programa «Vida activa», en el que participan 500 personas, el Mes del Mayor, la Universidad Popular, el programa «En verano sigue activo» y la actividad del Centro de Mayores Luis Velázquez Peña.",
+    "Jiménez dio también datos de la Diputación: según explicó, la institución destina en 2026 un total de 92,2 millones de euros a cuidados y Ayuda a Domicilio, 10,4 millones más que el año anterior, y atiende a 13.624 personas con ese servicio. La Diputación desarrolla además programas de envejecimiento activo en 57 municipios y apoya 98 proyectos contra la soledad no deseada en 79 localidades.",
+    "## Una provincia que envejece",
+    "Según los datos que expuso la alcaldesa, en la provincia de Sevilla viven unas 371.000 personas mayores de 65 años y más de 400.000 mayores de 60, casi 10.000 más que hace un año. Las proyecciones para Andalucía apuntan a que los mayores de 65 pasarán del 19,1 % al 30,2 % de la población entre 2025 y 2050.",
+    "«Está llegando una generación de transición que sigue trabajando, aportando y con planes propios», afirmó Jiménez, que defendió que las administraciones planifiquen ese cambio.",
+    "En el debate se habló también de la llamada economía plateada: según los datos presentados, las personas mayores de 55 años concentran el 39,3 % del consumo en España, con un gasto medio anual de 16.406 euros por persona.",
+    "<span class='howto'>El foro «8.000 días» de la Cadena SER se celebró el jueves 3 de diciembre de 2026 en el Teatro Gutiérrez de Alba. Los mayores de Alcalá pueden informarse sobre el programa «Vida activa» y el resto de actividades en el Centro de Mayores Luis Velázquez Peña.</span>"
+   ],
+   "seo": [
+    "foro-8000-dias-alcala-carmena-piqueras-mayores",
+    "Foro «8.000 días» en Alcalá con Carmena y Piqueras",
+    "Manuela Carmena, Pedro Piqueras y Fernando Fabiani debatieron en el Teatro Gutiérrez de Alba de Alcalá de Guadaíra sobre la vida después de los 60 años.",
+    [
+     "8.000 días",
+     "Manuela Carmena",
+     "Pedro Piqueras",
+     "envejecimiento activo",
+     "Teatro Gutiérrez de Alba",
+     "Ana Isabel Jiménez"
+    ]
+   ]
+  },
+  {
+   "id": "club-natacion-alcala-nueva-equipacion-temporada-2026-2027",
+   "sec": "deportes",
+   "kicker": "Natación",
+   "iso": "2026-12-05",
+   "hora": "09:15",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8457/el-club-natacion-alcala-presenta-su-nueva-equipacion-deportiva-para-la-temporada-20262027",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Club Natación Alcalá presenta su equipación para la temporada 2026/2027 y reconoce a sus nadadores",
+   "sub": "La Casa de la Juventud acogió el acto, con entrega de camisetas a todas las categorías y un homenaje a los deportistas con resultados en Andalucía y España",
+   "caption": "Trofeos de agradecimiento del Club Natación Alcalá para la temporada 2026/27, en la Casa de la Juventud.",
+   "foto": "club-natacion-alcala-equipacion-2026-2027-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "El Club Natación Alcalá presentó el jueves 3 de diciembre su nueva equipación para la temporada 2026/2027 en la Casa de la Juventud.",
+    "El club entregó las nuevas camisetas a los nadadores de todas las categorías.",
+    "Hubo un reconocimiento a los deportistas con resultados destacados en campeonatos de Andalucía y de España."
+   ],
+   "body": [
+    "El Club Natación Alcalá presentó el jueves 3 de diciembre en la Casa de la Juventud de Alcalá de Guadaíra su nueva equipación para la temporada 2026/2027. En el acto entregó las nuevas camisetas a los nadadores de las distintas categorías y dio a conocer su imagen y su proyecto deportivo para el curso.",
+    "## Reconocimiento a los nadadores",
+    "La cita incluyó un reconocimiento especial a los deportistas del club que han logrado resultados destacados en campeonatos de Andalucía y de España. El acto sirvió también para destacar la colaboración de los patrocinadores, a los que el club atribuye parte de su crecimiento.",
+    "Según Alcalá+Deporte, el portal deportivo municipal, estaba prevista la presencia de representantes del Ayuntamiento de Alcalá de Guadaíra, de la Federación Andaluza de Natación y del club portugués Louletano DC.",
+    "El club, que <a href='#club-natacion-alcala-recogida-solidaria-ropero-socorro'>recoge hasta el 18 de diciembre productos infantiles para el Ropero del Socorro</a>, planteó el acto como una jornada de convivencia entre nadadores, equipo técnico y familias.",
+    "<span class='howto'>El Club Natación Alcalá entrena en las instalaciones deportivas municipales. La información sobre clubes y escuelas deportivas de la ciudad está en alcalamasdeporte.com.</span>"
+   ],
+   "seo": [
+    "club-natacion-alcala-equipacion-2026-2027",
+    "Club Natación Alcalá estrena equipación 2026/27",
+    "El Club Natación Alcalá presentó en la Casa de la Juventud su equipación para la temporada 2026/2027 y reconoció a sus nadadores con resultados destacados.",
+    [
+     "Club Natación Alcalá",
+     "natación",
+     "Casa de la Juventud",
+     "Federación Andaluza de Natación",
+     "deporte base"
+    ]
+   ]
+  },
   {
    "id": "consejo-felicitacion-navidad-miguel-caiceo-tortas-foro-formacion",
    "sec": "hermandades",
@@ -333,11 +636,11 @@ window.EP = {
    "iso": "2026-12-03",
    "hora": "22:03",
    "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=8khfCruIUH0&t=380s",
+   "fuente_url": "https://www.youtube.com/watch?v=ECaY1fbfNEo&t=163s",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "title": "La delegada Paula Fuster pide salir del sorteo de las 107 VPO de Mar Mediterráneo tras aparecer en el listado",
-   "sub": "La concejala socialista sostiene que se inscribió como demandante de vivienda en 2022, antes de entrar en el Ayuntamiento y antes de que existiera Vive Alcalá",
+   "sub": "La concejala socialista sostiene que se inscribió como demandante en 2022, antes de entrar en el Ayuntamiento; PP y Vox piden explicaciones a la alcaldesa",
    "caption": "Paula Fuster, delegada de Comercio, Juventud y Empleo, en una imagen de archivo.",
    "foto": "paula-fuster-vpo-mar-mediterraneo-tv.jpg",
    "fotocredito": "MiGuadaíraTV",
@@ -345,7 +648,7 @@ window.EP = {
     "Paula Fuster, concejala del PSOE y delegada de Comercio, Juventud y Empleo, figura en el listado provisional del sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo.",
     "Fuster afirma que se inscribió en el registro de demandantes el 5 de septiembre de 2022, antes de formar parte de la corporación.",
     "La concejala ha presentado un escrito para que la excluyan de este sorteo y de las promociones futuras.",
-    "Aparecer en el listado provisional no supone tener adjudicada una vivienda."
+    "El PP y Vox han pedido explicaciones a la alcaldesa, Ana Isabel Jiménez; el PP afirma que la inscripción se renovó en septiembre de 2025, con Fuster ya en el gobierno."
    ],
    "body": [
     "Paula Fuster, concejala del PSOE en el Ayuntamiento de Alcalá de Guadaíra y delegada de Comercio, Juventud y Empleo, ha pedido por escrito que la excluyan del sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo, después de que se conociera que su nombre figura en el listado provisional de participantes.",
@@ -354,6 +657,10 @@ window.EP = {
     "Fuster ha difundido un comunicado para explicar su situación. Según su versión, se inscribió en el registro de demandantes de vivienda protegida el 5 de septiembre de 2022, cuando todavía no pertenecía a la corporación municipal y antes de que se creara Vive Alcalá.",
     "La delegada sostiene que sus circunstancias personales han cambiado desde entonces y que no tiene intención de participar en ningún procedimiento de adjudicación de vivienda protegida. Por ese motivo, afirma, ha registrado un escrito en el que pide salir del listado provisional de Mar Mediterráneo y de todas las promociones futuras.",
     "En el comunicado recuerda que aparecer en una relación provisional no significa haber obtenido una vivienda ni haber firmado un contrato. La concejala también rechaza lo que considera un señalamiento personal y político, y critica las informaciones que, a su juicio, presentan los hechos de forma interesada para cuestionar su trabajo como cargo público.",
+    "## PP y Vox piden explicaciones",
+    "El Partido Popular y Vox han reclamado explicaciones a la alcaldesa, Ana Isabel Jiménez. La presidenta local del PP y candidata a la alcaldía, Sandra González, ha exigido una explicación urgente. Los populares cuestionan que una integrante del gobierno municipal participe en un procedimiento de este tipo y sostienen que la concejala percibe cerca de 3.800 euros al mes.",
+    "El PP añade otro dato: según su comunicado, la inscripción de Fuster como demandante se renovó el 2 de septiembre de 2025, cuando ya formaba parte del gobierno municipal, y esa renovación la firmó y aprobó el primer teniente de alcaldesa, Jesús Mora. Ni el Ayuntamiento ni la concejala se han pronunciado en público sobre esa fecha.",
+    "Vox, a través de su portavoz municipal, Pedro Navarro, también ha pedido la intervención de la alcaldesa. Navarro califica la situación de «escándalo», cuestiona que una concejala con un sueldo público de más de 45.000 euros anuales figure entre los aspirantes y sostiene que Fuster formó parte del gobierno que impulsó la sociedad municipal promotora.",
     "## Una promoción de 107 viviendas",
     "La promoción de Mar Mediterráneo es una de las dos que tiene en marcha Vive Alcalá, junto a las 84 viviendas en alquiler. La presencia de una integrante del gobierno municipal en el listado ha abierto la polémica en la ciudad.",
     "La exclusión que solicita Fuster tendrá que resolverse dentro del procedimiento de la promoción, antes de que se aprueben los listados definitivos y se celebre el sorteo. Vive Alcalá no ha informado todavía de la fecha del sorteo.",
@@ -371,7 +678,8 @@ window.EP = {
      "PSOE de Alcalá",
      "sorteo VPO"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-05T09:15"
   },
   {
    "id": "museo-ampliacion-nueva-licitacion-1159331-euros",
@@ -557,8 +865,7 @@ window.EP = {
      "Premios Carmen",
      "banda sonora"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "dulce-nombre-coro-recital-villancicos-pavo-turron-19-diciembre",
@@ -949,7 +1256,7 @@ window.EP = {
    ],
    "body": [
     "Alcalá de Guadaíra terminó noviembre de 2026 con 5.768 personas paradas registradas, 173 menos que en octubre, cuando eran 5.941. Es un descenso mensual del 2,9 %. En comparación con noviembre de 2025, la ciudad tiene 861 parados menos, una reducción interanual de casi el 13 %.",
-    "La bajada de noviembre es mayor que la de octubre, cuando el paro apenas se redujo en cinco personas, según <a href='#paro-octubre-2026-alcala-5941'>publicó El Panadero con los datos de ese mes</a>.",
+    "La bajada de noviembre es mayor que la de octubre, cuando el paro apenas se redujo en cinco personas, según publicó El Panadero con los datos de ese mes.",
     "## Las mujeres, casi dos de cada tres parados",
     "Por sexos, hay 3.667 mujeres y 2.101 hombres en paro. El descenso del mes se ha concentrado sobre todo entre ellas: 152 mujeres han salido de las listas del paro, frente a 21 hombres. A pesar de esa evolución, las mujeres siguen representando alrededor del 63 % del desempleo registrado en la ciudad.",
     "En el último año la reducción también ha sido mayor entre las mujeres. De las 861 personas paradas menos que en noviembre de 2025, 670 son mujeres y 191 son hombres.",
@@ -5378,7 +5685,7 @@ window.EP = {
     "Según la descripción de la propia asociación, la imagen recoge una escena que reconoce cualquier vecino: niños pequeños recogiendo los caramelos que han dejado a su paso los Reyes Magos. Al fondo aparecen las siluetas de Melchor, Gaspar y Baltasar, una estrella que ilumina el camino y la luz cálida de una farola. La asociación la define como «una estampa llena de nostalgia y ternura» que transmite la Navidad «sin necesidad de mostrar demasiado».",
     "En su publicación, la entidad agradece también a Bodega Góngora su colaboración con la cabalgata, que mantiene un año más. La Hermandad de San Mateo, de la que el autor es hermano, lo ha felicitado en sus redes junto a la asociación por una obra que, a juicio de la hermandad, «representa la ilusión de los niños».",
     "## Las próximas citas de la cabalgata",
-    "El cartel llega después de que la asociación <a href='#cabalgata-reyes-2027-designacion-sorpresa-reyes-magos'>comunicara a principios de noviembre, con visitas por sorpresa a sus casas, quiénes serán Melchor, Gaspar y Baltasar</a>. Su siguiente cita es el domingo 22 de noviembre, cuando representa en el Auditorio Riberas del Guadaíra <a href='#cenicienta-musical-solidario-cabalgata-22-noviembre'>un musical solidario de «La Cenicienta»</a> para recaudar fondos para su obra social. Las entradas cuestan 15 euros y se venden en la plataforma Giglon y en la taquilla del auditorio el mismo día.",
+    "El cartel llega después de que la asociación comunicara a principios de noviembre, con visitas por sorpresa a sus casas, quiénes serán Melchor, Gaspar y Baltasar. Su siguiente cita es el domingo 22 de noviembre, cuando representa en el Auditorio Riberas del Guadaíra <a href='#cenicienta-musical-solidario-cabalgata-22-noviembre'>un musical solidario de «La Cenicienta»</a> para recaudar fondos para su obra social. Las entradas cuestan 15 euros y se venden en la plataforma Giglon y en la taquilla del auditorio el mismo día.",
     "Las cabalgatas de barrio también avanzan en sus preparativos. La de Silos, ReyeSilos, celebra este sábado 21 de noviembre su almuerzo de coronación en la Hacienda La Caridad, y la del Campo de las Beatas <a href='#cabalgatas-beduinos-campo-beatas-almuerzo-coronacion-reyesilos'>repartió esta semana las papeletas de sitio para sus beduinos</a>. La asociación no ha detallado si el original del cartel se expondrá al público.",
     "<span class='howto'><b>Cabalgata de Reyes Magos de Alcalá de Guadaíra 2027.</b> Desfile: tarde del martes 5 de enero de 2027. Cartel: obra de Mariano Fernández Goncer. Próxima cita: musical solidario «La Cenicienta», domingo 22 de noviembre, Auditorio Riberas del Guadaíra; entradas a 15 euros en Giglon y en taquilla.</span>"
    ],
@@ -5802,7 +6109,7 @@ window.EP = {
     "El salario mínimo se cuenta solo en dinero: el pago en especie no puede rebajarlo. Los sueldos que en su conjunto y en cómputo anual ya superan esa cantidad no cambian, porque el decreto permite compensar la subida con los complementos que el trabajador ya cobra.",
     "## Ayudas que usan el SMI como referencia",
     "El decreto no actualiza las normas autonómicas y municipales que usan el salario mínimo para fijar el nivel de renta de una ayuda o el acceso a un servicio público. En ellas seguirá valiendo durante 2027 la cuantía anterior, salvo que la Junta de Andalucía o el propio Ayuntamiento decidan aplicar la nueva. Lo mismo ocurre con los contratos privados que toman el SMI como referencia, salvo que las partes acuerden otra cosa.",
-    "Según el preámbulo de la norma, la subida tiene en cuenta el informe que presentó el 3 de noviembre la Comisión Asesora para el Análisis del Salario Mínimo Interprofesional y busca que el SMI alcance el 60 % del salario medio. En Alcalá, <a href='#paro-octubre-2026-alcala-5941'>el paro registrado bajó en octubre a 5.941 personas</a>.",
+    "Según el preámbulo de la norma, la subida tiene en cuenta el informe que presentó el 3 de noviembre la Comisión Asesora para el Análisis del Salario Mínimo Interprofesional y busca que el SMI alcance el 60 % del salario medio. En Alcalá, el paro registrado bajó en octubre a 5.941 personas.",
     "<span class='howto'><b>Salario mínimo 2027.</b> 1.286 euros al mes o 42,87 euros al día. Mínimo anual: 18.004 euros. Eventuales de hasta 120 días: 60,88 euros por jornada. Empleo de hogar por horas: 10,06 euros la hora. En vigor del 1 de enero al 31 de diciembre de 2027. Texto completo en el <a href='https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189'>BOE</a>.</span>"
    ],
    "seo": [
@@ -6154,7 +6461,7 @@ window.EP = {
     "La papeleta cuesta 30 euros, a los que se suma una fianza de otros 30 euros que la asociación devuelve cuando se entrega el traje después del desfile.",
     "## ReyeSilos corona a sus Reyes",
     "La Cabalgata ReyeSilos, la del barrio de Silos, coronó el sábado 21 de noviembre a sus Reyes Magos y a su Estrella para 2027, en un acto en el que los monarcas salientes les entregaron las coronas, según ha informado el Ayuntamiento en sus redes sociales. Al acto asistieron representantes de la Corporación municipal, encabezados por la alcaldesa, Ana Isabel Jiménez. David Martínez Naranjo será el rey Melchor; Álvaro Gómez García, Gaspar, y Diego Fuentes Cruz, Baltasar. La Estrella de Oriente será Ángela Harana Sánchez. La asociación había anunciado que el almuerzo de coronación sería en la Hacienda Caridad, y atiende a sus socios todos los miércoles, de 18.00 a 20.00, en su sede de la calle Cabalgata ReyeSilos.",
-    "Las cabalgatas de barrio completan en Alcalá el desfile principal de la tarde del 5 de enero, el que organiza la Asociación de la Cabalgata de Reyes, que <a href='#cabalgata-reyes-2027-designacion-sorpresa-reyes-magos'>comunicó a principios de noviembre quiénes serán Melchor, Gaspar y Baltasar</a>. Esa asociación representa además el domingo 22 de noviembre <a href='#cenicienta-musical-solidario-cabalgata-22-noviembre'>un musical solidario de «La Cenicienta»</a> para recaudar fondos.",
+    "Las cabalgatas de barrio completan en Alcalá el desfile principal de la tarde del 5 de enero, el que organiza la Asociación de la Cabalgata de Reyes, que comunicó a principios de noviembre quiénes serán Melchor, Gaspar y Baltasar. Esa asociación representa además el domingo 22 de noviembre <a href='#cenicienta-musical-solidario-cabalgata-22-noviembre'>un musical solidario de «La Cenicienta»</a> para recaudar fondos.",
     "Otras entidades preparan también la noche de Reyes: el Grupo Joven de la Hermandad del Perdón <a href='#perdon-reyes-magos-visitan-casas-5-enero-2027'>organiza visitas de los Reyes Magos a domicilio</a> el 5 de enero.",
     "<span class='howto'><b>Papeletas de beduino de la Cabalgata del Campo de las Beatas.</b> Jueves 19 y viernes 20 de noviembre, de 17.00 a 19.30. Local de la calle Rápida, 33. Precio: 30 euros más 30 euros de fianza, que se devuelven al entregar el traje.</span>"
    ],
@@ -7255,7 +7562,7 @@ window.EP = {
     "La portavoz del gobierno municipal precisó al dar cuenta de los acuerdos de la Junta de Gobierno Local que el suministro se ha adjudicado por algo más de 67.000 euros e incluye mobiliario para puestos de trabajo y aulas de formación, además de elementos de ajardinamiento para el interior y el exterior del edificio. Esta compra completa un proyecto global de casi dos millones de euros cofinanciado con fondos europeos Next Generation.",
     "Según explicó, el centro y la nueva Jefatura de la Policía Local abrirán «en breve», con atención a la ciudadanía, registro y espacios para formación y actividades, aunque el Ayuntamiento no ha fijado todavía la fecha de inauguración ni ha detallado las empresas adjudicatarias.",
     "## Un entorno en obras",
-    "El centro cívico forma parte de una transformación más amplia de esta zona del Distrito Este. En el mismo entorno se construye la nueva Jefatura de la Policía Local, que el gobierno municipal prevé poner en servicio en el primer trimestre de 2027. La plaza junto al centro estrenó además una nueva área de juegos infantiles dentro del plan municipal de renovación de parques, el mismo que ahora llega a <a href='#juegos-la-paz-211000-euros-cuatro-meses'>la barriada de La Paz</a>.",
+    "El centro cívico forma parte de una transformación más amplia de esta zona del Distrito Este. En el mismo entorno se construye la nueva Jefatura de la Policía Local, que el gobierno municipal prevé poner en servicio en el primer trimestre de 2027. La plaza junto al centro estrenó además una nueva área de juegos infantiles dentro del plan municipal de renovación de parques, el mismo que ahora llega a la barriada de La Paz.",
     "La Jefatura de Medina de Haro figura entre las inversiones que el gobierno municipal quiere terminar con el presupuesto de 2027, el último del mandato.",
     "<span class='howto'><b>Centro Cívico Medina de Haro.</b> Distrito Este de Alcalá de Guadaíra. Uso previsto: servicios administrativos y actividades sociales y vecinales. Fecha de apertura: pendiente de anunciar por el Ayuntamiento.</span>"
    ],
@@ -7435,7 +7742,7 @@ window.EP = {
     "La hermandad no ha detallado en su anuncio si la visita tiene coste, cuántas citas puede atender ni en qué zonas de la ciudad se realiza, detalles para los que remite a esos teléfonos.",
     "## Una hermandad franciscana",
     "La Hermandad Franciscana del Perdón y Sacramental de la Inmaculada da culto al Santísimo Cristo del Perdón y a Nuestra Señora de las Angustias. Su Grupo Joven reúne a los hermanos más jóvenes de la corporación, que mantienen esta actividad navideña desde hace década y media.",
-    "La visita a domicilio se suma a otras citas que preparan la Navidad en Alcalá. La Asociación de la Cabalgata de Reyes ya <a href='#cabalgata-reyes-2027-designacion-sorpresa-reyes-magos'>comunicó a principios de mes quiénes serán Melchor, Gaspar y Baltasar</a> en el desfile del 5 de enero, y recauda fondos para su obra social con el <a href='#cenicienta-musical-solidario-cabalgata-22-noviembre'>musical «Cenicienta, la Leyenda»</a>, que se representa el domingo 22 de noviembre en el Auditorio Riberas del Guadaíra.",
+    "La visita a domicilio se suma a otras citas que preparan la Navidad en Alcalá. La Asociación de la Cabalgata de Reyes ya comunicó a principios de mes quiénes serán Melchor, Gaspar y Baltasar en el desfile del 5 de enero, y recauda fondos para su obra social con el <a href='#cenicienta-musical-solidario-cabalgata-22-noviembre'>musical «Cenicienta, la Leyenda»</a>, que se representa el domingo 22 de noviembre en el Auditorio Riberas del Guadaíra.",
     "<span class='howto'><b>Visita de los Reyes Magos a domicilio.</b> Noche del martes 5 de enero de 2027. Organiza: Grupo Joven de la Hermandad del Perdón. Información y citas: 619 33 21 47 y 667 89 17 07.</span>"
    ],
    "seo": [
@@ -7614,7 +7921,7 @@ window.EP = {
     "La función ya figuraba en la programación de noviembre del Auditorio, junto a los conciertos de Joana Jiménez y de Rancapino Chico. Lo que añade ahora la Cabalgata es el destino de la recaudación, que irá a su obra social.",
     "## La Cabalgata suma apoyos",
     "Ese mismo lunes, la Cabalgata ha agradecido en sus redes al Club de Tenis Oromana que haya dedicado a la asociación la jornada de menores del XXII Torneo Ciudad de Alcalá, un gesto con el que, según la asociación, el club contribuye a mantener viva la ilusión de los niños.",
-    "La asociación ya trabaja en la cabalgata de 2027. A comienzos de noviembre <a href='#cabalgata-reyes-2027-designacion-sorpresa-reyes-magos'>comunicó por sorpresa quiénes serán los Reyes Magos</a> de la próxima edición, que recorrerá la ciudad la tarde del 5 de enero.",
+    "La asociación ya trabaja en la cabalgata de 2027. A comienzos de noviembre comunicó por sorpresa quiénes serán los Reyes Magos de la próxima edición, que recorrerá la ciudad la tarde del 5 de enero.",
     "<span class='howto'>«Cenicienta, la Leyenda»: domingo 22 de noviembre de 2026, 12.00. Lugar: Auditorio Riberas del Guadaíra. Público: todos los públicos. Entradas: giglon.com. A beneficio de la obra social de la Cabalgata de Reyes Magos de Alcalá de Guadaíra.</span>"
    ],
    "seo": [
@@ -7700,7 +8007,7 @@ window.EP = {
     "Alcalá de Guadaíra celebró el domingo 15 de noviembre el Día Internacional del Flamenco con el Auditorio Riberas del Guadaíra completamente lleno, según ha publicado el Ayuntamiento en su perfil de Facebook. Sobre el escenario actuaron María Terremoto, Emilio Caracafé, El Petete y Jóvenes de las 3.000, en la gala que cerró el ciclo «Sevilla Flamenca» de la Diputación de Sevilla.",
     "La jornada sirvió también para celebrar el Encuentro Provincial de Peñas, que organiza la Federación Provincial de Entidades Flamencas y que este año ha terminado en Alcalá. Representantes de peñas de distintos municipios sevillanos pasaron el día en la ciudad. El Ayuntamiento no ha facilitado una cifra de asistentes.",
     "## Cómo fue el día",
-    "Tal y como <a href='#dia-flamenco-15-noviembre-maria-terremoto-caracafe'>anunció El Panadero</a>, el programa empezó a las 10.00 horas con la recepción de las entidades flamencas, cuyos representantes hicieron una visita turístico-cultural guiada por la ciudad. La gala comenzó a las 13.00 horas, con entrada mediante invitación gratuita, que se repartió desde el 5 de noviembre.",
+    "Tal y como anunció El Panadero, el programa empezó a las 10.00 horas con la recepción de las entidades flamencas, cuyos representantes hicieron una visita turístico-cultural guiada por la ciudad. La gala comenzó a las 13.00 horas, con entrada mediante invitación gratuita, que se repartió desde el 5 de noviembre.",
     "El cartel unió a artistas consagrados con una formación joven. María Terremoto, cantaora jerezana de la saga de los Terremoto, encabezó la gala junto al cantaor Emilio Caracafé y El Petete. Jóvenes de las 3.000 completó el programa.",
     "La víspera, el viernes 13, la Peña Flamenca El Arrabal acogió la actuación de Gloria del Rosario, la cita alcalareña dentro del mismo ciclo.",
     "## Un ciclo provincial",
@@ -7796,7 +8103,7 @@ window.EP = {
     "AFAR es una asociación con sede en Alcalá que trabaja con personas en situación de vulnerabilidad. Durante el mismo fin de semana, según ha publicado la entidad en Facebook, su equipo y personas usuarias de sus distintos recursos participaron como voluntarios en la Gran Recogida de Alimentos, la campaña anual a beneficio del Banco de Alimentos.",
     "El Ayuntamiento no ha facilitado la cantidad recaudada en el almuerzo ni el número de asistentes.",
     "## Otras citas solidarias",
-    "El almuerzo de AFAR se suma a otras iniciativas solidarias de estas semanas en la ciudad, como la <a href='#san-silvestre-solidaria-alcala-27-diciembre-oromana'>primera San Silvestre Solidaria</a>, prevista para el 27 de diciembre, y la convocatoria municipal de <a href='#subvenciones-sedes-entidades-sociales-2026-63400'>ayudas para equipar las sedes de las entidades sociales</a>, dotada con 63.400 euros, cuyo plazo sigue abierto hasta el 26 de noviembre, según ha recordado el Ayuntamiento."
+    "El almuerzo de AFAR se suma a otras iniciativas solidarias de estas semanas en la ciudad, como la primera San Silvestre Solidaria, prevista para el 27 de diciembre, y la convocatoria municipal de <a href='#subvenciones-sedes-entidades-sociales-2026-63400'>ayudas para equipar las sedes de las entidades sociales</a>, dotada con 63.400 euros, cuyo plazo sigue abierto hasta el 26 de noviembre, según ha recordado el Ayuntamiento."
    ],
    "seo": [
     "afar-almuerzo-benefico-alcala-2026",
@@ -8410,448 +8717,6 @@ window.EP = {
      "Auditorio Riberas del Guadaíra",
      "Fondo Social Europeo Plus",
      "formación para el empleo"
-    ]
-   ]
-  },
-  {
-   "id": "juegos-la-paz-211000-euros-cuatro-meses",
-   "sec": "alcala",
-   "kicker": "Hábitat Urbano",
-   "hora": "22:20",
-   "iso": "2026-11-04",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=v7p_hxeczsU&t=560s",
-   "title": "El Ayuntamiento renueva los juegos infantiles de La Paz con una inversión de 211.000 euros",
-   "sub": "La zona junto a la calle Doctor Marañón estrena juegos accesibles, nuevo cerramiento y suelo de caucho continuo; abrirá «en pocos días», según el gobierno municipal",
-   "caption": "Zona de juegos infantiles renovada en la barriada de La Paz, junto a la calle Doctor Marañón.",
-   "foto": "juegos-la-paz-obras-2026.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha renovado el área de juegos infantiles de la barriada de La Paz, junto a la calle Doctor Marañón.",
-    "El proyecto cuenta con una inversión de 211.000 euros y un plazo de ejecución previsto de cuatro meses.",
-    "La obra incluye nuevos juegos, entre ellos elementos accesibles, nuevo cerramiento y pavimento de caucho continuo en las zonas de impacto.",
-    "El Ayuntamiento prevé abrir la zona a los vecinos en pocos días, cuando terminen los últimos detalles y se certifique la instalación."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha renovado el área de juegos infantiles de la barriada de La Paz, situada junto a la calle Doctor Marañón, con una inversión de 211.000 euros y un plazo de ejecución previsto de cuatro meses. La alcaldesa, Ana Isabel Jiménez, ha visitado las instalaciones, según informó el Ayuntamiento el 4 de noviembre de 2026; el gobierno municipal prevé abrirlas «en pocos días».",
-    "La visita contó también con el delegado de Hábitat Urbano, David Delgado, y la delegada responsable del Distrito Norte, Abril Castillo. Según el Ayuntamiento, los trabajos terminan estos días y falta ultimar detalles y certificar la instalación para comprobar que cumple la normativa específica de seguridad de las áreas de juego.",
-    "## Qué se ha hecho en la zona",
-    "La actuación ha consistido en desmontar los elementos de juego y el cerramiento anteriores, renovar el pavimento, que estaba deteriorado, e instalar juegos nuevos y un cerramiento nuevo. Las zonas de impacto, donde puede haber caídas, se rematan con pavimento continuo de caucho, una superficie pensada para amortiguar los golpes. Entre los juegos hay elementos accesibles, que permiten que niños con distintas capacidades puedan usarlos.",
-    "El espacio incluye además una zona verde con áreas de césped. Según explicó el Ayuntamiento durante la visita, el proyecto se planteó consultando antes a los vecinos del entorno sobre qué necesidades tenían, y se buscó un espacio que pudiera usarse a todas las edades en una barriada donde viven muchas personas mayores, jóvenes y niños.",
-    "## Parte de un plan en los cuatro distritos",
-    "La renovación de La Paz se enmarca en el plan municipal de renovación de las áreas infantiles, que el Ayuntamiento presentó con una inversión total de 400.000 euros repartida en 49 espacios de ocio de los cuatro distritos de la ciudad. El Ayuntamiento no ha detallado cuánto se destina a cada una de las demás zonas.",
-    "La alcaldesa defendió que estas actuaciones responden al trabajo «en pro del bienestar, la cohesión social, la convivencia familiar y vecinal» y a las peticiones de los vecinos sobre sus barrios. También sostuvo que las zonas de juegos tienen «un elevado contenido lúdico» y están diseñadas para estimular la imaginación infantil y contribuir al desarrollo físico y mental de los niños.",
-    "La renovación de La Paz sigue a otras ya realizadas con el mismo plan, como la nueva área de juegos de la plaza junto al Centro Cívico Medina de Haro o la ampliación de elementos infantiles en la Plaza del Rey, según comunicó el propio Ayuntamiento.",
-    "<span class='howto'>Dónde y cuándo: área de juegos de la barriada de La Paz, junto a la calle Doctor Marañón. El Ayuntamiento prevé abrirla en los próximos días; no ha dado una fecha concreta.</span>"
-   ],
-   "seo": [
-    "juegos-infantiles-la-paz-alcala-renovacion",
-    "Juegos infantiles de La Paz, Alcalá: 211.000 € de obra",
-    "El Ayuntamiento de Alcalá de Guadaíra renueva el parque infantil de La Paz, junto a Doctor Marañón, con 211.000 euros de inversión y cuatro meses de plazo.",
-    [
-     "La Paz",
-     "juegos infantiles",
-     "Hábitat Urbano",
-     "Ana Isabel Jiménez",
-     "David Delgado",
-     "Distrito Norte"
-    ]
-   ]
-  },
-  {
-   "id": "paro-octubre-2026-alcala-5941",
-   "sec": "economia",
-   "kicker": "Empleo",
-   "hora": "22:20",
-   "iso": "2026-11-04",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=v7p_hxeczsU&t=128s",
-   "title": "El paro baja en octubre en Alcalá a 5.941 personas, un 11,8 % menos que hace un año",
-   "sub": "La ciudad registra cinco parados menos que en septiembre y 798 menos que en octubre de 2025; las mujeres suman el 64 % del desempleo",
-   "caption": "Viandantes junto a un comercio de Alcalá de Guadaíra, en una imagen de archivo.",
-   "foto": "paro-octubre-2026-alcala-5941-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Alcalá de Guadaíra cerró octubre de 2026 con 5.941 personas paradas registradas, cinco menos que en septiembre (5.946).",
-    "En un año el paro ha bajado en 798 personas, un 11,8 %, desde las 6.739 de octubre de 2025.",
-    "Las mujeres suman 3.819 paradas frente a 2.122 hombres, algo más del 64 % del total.",
-    "El descenso interanual de Alcalá supera el de la provincia de Sevilla (9,8 %) y el de Andalucía (10,5 %)."
-   ],
-   "body": [
-    "Alcalá de Guadaíra terminó octubre de 2026 con 5.941 personas paradas registradas, cinco menos que en septiembre, cuando la cifra era de 5.946. En comparación con octubre de 2025, el paro ha bajado en 798 personas, un 11,8 %, desde las 6.739 de hace un año. El descenso supera al de la provincia de Sevilla y al de Andalucía.",
-    "El dato mensual es un descenso muy leve. Pesa más la comparación anual: en los últimos doce meses el desempleo de la ciudad se ha reducido a un ritmo superior al de su entorno, según las cifras de paro registrado de octubre.",
-    "## Más paro femenino que masculino",
-    "Por sexos, el desempleo sigue afectando más a las mujeres. En octubre había 3.819 mujeres paradas frente a 2.122 hombres, lo que significa que ellas representan algo más del 64 % del total, casi dos de cada tres personas desempleadas.",
-    "## Evolución a lo largo del año",
-    "Desde enero de 2026, cuando Alcalá contaba con 6.711 personas paradas, el paro ha bajado en 770 personas, aproximadamente un 11,5 %. La cifra más baja de este periodo se registró en julio, con 5.919 personas. Después hubo un ligero repunte en agosto y septiembre, y en octubre volvió a bajar. El Panadero ya informó a finales de octubre de que la ciudad se mantenía por debajo de los 6.000 parados.",
-    "Las estadísticas recogen además 9.208 demandantes de empleo en octubre. De ellos, 6.520 son demandantes no ocupados, es decir, personas que buscan trabajo y no tienen empleo. La cifra de demandantes es superior a la de parados registrados.",
-    "## Comparación con Sevilla y Andalucía",
-    "En la provincia de Sevilla hay 131.745 personas paradas, 14.340 menos que hace un año, lo que supone un descenso del 9,8 %. En el conjunto de Andalucía son 539.041 desempleados frente a los 602.262 de octubre de 2025: 63.221 menos, un 10,5 % de reducción. Con un 11,8 %, Alcalá mejora la evolución de ambos territorios en el último año.",
-    "<span class='howto'>Resumen de octubre de 2026 en Alcalá: 5.941 parados (septiembre: 5.946; octubre de 2025: 6.739); 3.819 mujeres y 2.122 hombres; 9.208 demandantes de empleo, 6.520 de ellos no ocupados.</span>"
-   ],
-   "seo": [
-    "paro-octubre-2026-alcala-de-guadaira",
-    "Paro en Alcalá: 5.941 personas en octubre de 2026",
-    "El paro baja en Alcalá de Guadaíra a 5.941 personas en octubre de 2026, 798 menos que hace un año (-11,8 %), por encima de la caída de Sevilla y Andalucía.",
-    [
-     "paro registrado",
-     "Alcalá de Guadaíra",
-     "empleo",
-     "octubre 2026",
-     "paro femenino",
-     "Andalucía"
-    ]
-   ]
-  },
-  {
-   "id": "oromana-vandalismo-iluminacion-camino",
-   "sec": "alcala",
-   "kicker": "Medio Ambiente",
-   "hora": "22:20",
-   "iso": "2026-11-04",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9972/medio-ambiente-denuncia-danos-por-vandalismo-en-el-nuevo-sistema-de-iluminacion-del-camino-de-oromana",
-   "title": "Medio Ambiente denuncia destrozos en las luces a ras de suelo del Camino de Oromana",
-   "sub": "El Ayuntamiento ha dado traslado a la Policía Local para investigar la autoría y estudia instalar videovigilancia en el parque de ribera",
-   "caption": "Una de las balizas de iluminación dañadas en el Camino de Oromana.",
-   "foto": "oromana-vandalismo-iluminacion-camino-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "La Delegación de Medio Ambiente denuncia destrozos en varios báculos de luz a ras de suelo del sendero entre la Pasarela de San Juan y la Casa del Guarda.",
-    "El Ayuntamiento ha trasladado a la Policía Local el informe de daños para que investigue la autoría y refuerce la vigilancia.",
-    "Según el Ayuntamiento, repondrá los elementos dañados «a la mayor brevedad».",
-    "El gobierno municipal se plantea instalar un sistema de videovigilancia y reforzar la vigilancia con el dron de la Policía Local."
-   ],
-   "body": [
-    "La Delegación de Monumento Natural, Medio Ambiente y Sostenibilidad del Ayuntamiento de Alcalá de Guadaíra ha denunciado este miércoles 4 de noviembre de 2026 actos vandálicos en el nuevo sistema de iluminación del Camino de Oromana. Los destrozos afectan a pequeños báculos instalados a ras de suelo que iluminan el sendero desde la Pasarela de San Juan.",
-    "La delegada, María Luisa Campos, ha trasladado el informe completo de daños a la Policía Local para que se investigue quién los ha causado y se refuerce la vigilancia en esta zona del parque de ribera. El Ayuntamiento no ha detallado cuántos báculos están dañados ni el coste de la reparación.",
-    "## Un alumbrado estrenado este verano",
-    "Según el Ayuntamiento, los destrozos han afectado a varios de los soportes de luminarias que dan luz al sendero desde la Pasarela hasta la Casa del Guarda. Este sistema se puso en funcionamiento este verano para facilitar las visitas nocturnas a esta parte del Monumento Natural, que por primera vez puede visitarse de noche gracias a esta dotación, según la delegación.",
-    "## Qué va a hacer el Ayuntamiento",
-    "Campos ha explicado que los elementos dañados se repondrán «a la mayor brevedad» para mantener un alumbrado que, según la delegada, da seguridad y hace más accesible este punto del Monumento Natural. «No tiene sentido y, por supuesto, no vamos a consentir que estos destrozos queden indemnes», ha afirmado la concejala.",
-    "Para prevenir nuevos actos vandálicos, la delegación se plantea instalar un sistema de videovigilancia, aunque no ha dado plazos, y reforzar la presencia de la Policía Local con todos los recursos disponibles, entre ellos el dron de vigilancia.",
-    "La delegada ha llamado además a «respetar y a defender» el Monumento Natural de las Riberas del Guadaíra, al que el Ayuntamiento atribuye miles de visitas de personas de Alcalá y de ciudades vecinas. El Ayuntamiento pide la colaboración ciudadana para comunicar cualquier comportamiento incívico o situación que ponga en riesgo el patrimonio o el mobiliario público.",
-    "<span class='howto'>Ayuntamiento de Alcalá de Guadaíra: centralita 955 796 000. La Policía Local investiga la autoría de los daños.</span>"
-   ],
-   "seo": [
-    "vandalismo-iluminacion-camino-oromana-alcala",
-    "Vandalismo en la luz del Camino de Oromana, Alcalá",
-    "Medio Ambiente denuncia destrozos en los báculos a ras de suelo entre la Pasarela de San Juan y la Casa del Guarda y pide colaboración ciudadana.",
-    [
-     "Camino de Oromana",
-     "vandalismo",
-     "Monumento Natural",
-     "María Luisa Campos",
-     "Policía Local",
-     "iluminación"
-    ]
-   ]
-  },
-  {
-   "id": "dia-flamenco-15-noviembre-maria-terremoto-caracafe",
-   "sec": "cultura",
-   "kicker": "Flamenco",
-   "hora": "22:20",
-   "iso": "2026-11-04",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9971/alcala-de-guadaira-celebrara-el-dia-internacional-del-flamenco-con-maria-terremoto-caracafe-petete-y-los-jovenes-de-las-3000",
-   "title": "María Terremoto, Caracafé y El Petete actuarán el 15 de noviembre en el Auditorio por el Día del Flamenco",
-   "sub": "La gala cierra el ciclo «Sevilla Flamenca» de la Diputación y acoge el Encuentro Provincial de Peñas; las invitaciones gratuitas se recogen desde el 5 de noviembre",
-   "caption": "Presentación de la gala del Día Internacional del Flamenco, con el cartel de la clausura de «Sevilla Flamenca» en Alcalá.",
-   "foto": "dia-flamenco-2026-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "encuadre": "contain",
-   "claves": [
-    "La gala de clausura de «Sevilla Flamenca» será el domingo 15 de noviembre de 2026 en el Auditorio Riberas del Guadaíra, con apertura de puertas a las 12:00 y comienzo a las 13:00.",
-    "Actúan María Terremoto, Emilio Caracafé, El Petete y Jóvenes de las 3.000.",
-    "Las invitaciones son gratuitas, con un máximo de dos por persona, y se recogen desde el 5 de noviembre en el Auditorio y en la Casa de la Cultura.",
-    "El viernes 13 de noviembre, a las 21:00, Gloria del Rosario actúa en la Peña Flamenca El Arrabal."
-   ],
-   "body": [
-    "Alcalá de Guadaíra celebrará el domingo 15 de noviembre de 2026 el Día Internacional del Flamenco con una gala en el Auditorio Riberas del Guadaíra en la que actuarán María Terremoto, Emilio Caracafé, El Petete y Jóvenes de las 3.000. La cita cierra el ciclo «Sevilla Flamenca» de la Diputación de Sevilla, impulsado a través de Prodetur.",
-    "La programación coincide con el Encuentro Provincial de Peñas, que organiza la Federación Provincial de Entidades Flamencas y que, según el Ayuntamiento, recorre 14 peñas flamencas de la provincia y termina en Alcalá. La Delegación de Cultura y la de Turismo del Ayuntamiento participan en la organización.",
-    "## Programa del 13 al 15 de noviembre",
-    "El viernes 13 de noviembre, a las 21:00 horas, Gloria del Rosario actuará en la Peña Flamenca El Arrabal, la presencia alcalareña dentro del ciclo. El domingo 15 comenzará a las 10:00 con el encuentro de las entidades flamencas, cuyos representantes harán una visita turístico-cultural guiada por Alcalá.",
-    "La gala de clausura empezará a las 13:00 en el Auditorio Riberas del Guadaíra, con apertura de puertas a las 12:00. El cartel reúne, según el Ayuntamiento, artistas con una trayectoria reconocida y jóvenes que están encontrando en el flamenco una forma de expresión.",
-    "## Qué dice el Ayuntamiento",
-    "El delegado de Cultura, Christopher Rivas, ha afirmado que las peñas «son mucho más que lugares donde se organizan recitales» y que son «espacios fundamentales para mantener vivo el flamenco». Según Rivas, el encuentro permite reunir a esas entidades, reconocer su trabajo y reforzar la conexión entre el tejido flamenco de los distintos municipios de la provincia.",
-    "El delegado ha explicado también que, desde el Área de Identidad, el Ayuntamiento quiere que Alcalá siga teniendo presencia en este tipo de iniciativas, y ha agradecido su trabajo a la Diputación, a la Federación Provincial de Entidades Flamencas, a las peñas y a los artistas.",
-    "Estaba programado que el ciclo hiciera escala en la peña alcalareña el 24 de octubre, con el baile de Lucía la Piñona, según había anunciado el Ayuntamiento.",
-    "<span class='howto'>Invitaciones: gratuitas, máximo dos por persona, desde el 5 de noviembre en el Auditorio Riberas del Guadaíra y en la Casa de la Cultura. Gala: domingo 15 de noviembre, puertas a las 12:00 y comienzo a las 13:00 en el Auditorio. Gloria del Rosario: viernes 13, 21:00, Peña Flamenca El Arrabal.</span>"
-   ],
-   "seo": [
-    "dia-flamenco-alcala-gala-15-noviembre",
-    "Día del Flamenco en Alcalá: gala el 15 de noviembre",
-    "María Terremoto, Caracafé y El Petete actúan el 15 de noviembre en el Auditorio Riberas del Guadaíra. Invitaciones gratuitas desde el 5 de noviembre.",
-    [
-     "Día del Flamenco",
-     "María Terremoto",
-     "Emilio Caracafé",
-     "Sevilla Flamenca",
-     "Auditorio Riberas del Guadaíra",
-     "peñas flamencas"
-    ]
-   ]
-  },
-  {
-   "id": "mg-saavedra-premio-andalucia-excelente-2026",
-   "sec": "economia",
-   "kicker": "Empresas",
-   "hora": "22:20",
-   "iso": "2026-11-04",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=v7p_hxeczsU&t=821s",
-   "title": "La empresa alcalareña M.G. Saavedra recibe el premio Andalucía Excelente 2026 a los servicios de calidad",
-   "sub": "Los galardones, que llegan a su 14.ª edición, reconocen la trayectoria de una compañía fundada en 1928 y dedicada a materiales de construcción, saneamiento y servicios de grúa",
-   "caption": "Entrega de los premios Andalucía Excelente 2026, con la mención a M.G. Saavedra en pantalla.",
-   "foto": "mg-saavedra-andalucia-excelente-2026.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La empresa alcalareña M.G. Saavedra ha recibido el premio Andalucía Excelente 2026 en la categoría de servicios de calidad.",
-    "Es la 14.ª edición de unos premios que organiza la publicación El Suplemento.",
-    "La empresa, fundada en 1928, comercializa materiales de construcción y saneamiento y ofrece transporte y servicios de grúa.",
-    "La alcaldesa, Ana Isabel Jiménez, ha felicitado a la empresa en su perfil de Instagram."
-   ],
-   "body": [
-    "La empresa alcalareña M.G. Saavedra ha recibido el premio Andalucía Excelente 2026 en la categoría de servicios de calidad. El galardón forma parte de la 14.ª edición de unos premios que distinguen cada año a empresas, instituciones y profesionales andaluces por su trayectoria, su capacidad de innovación y su contribución al desarrollo económico, social y cultural de la comunidad.",
-    "La compañía se dedica a la comercialización de materiales de construcción y saneamiento, así como al transporte y a los servicios de grúa. Su actividad arrancó en Alcalá de Guadaíra en 1928, y desde entonces ha ampliado sus instalaciones y sus servicios sin salir de la ciudad. Atiende tanto a profesionales de la construcción como a particulares.",
-    "## El reconocimiento del jurado",
-    "Según los datos de la entrega, el jurado de los premios Andalucía Excelente reconoce con este galardón la apuesta de la empresa por la calidad del servicio y la atención al cliente. M.G. Saavedra comparte esta edición con otras empresas y profesionales andaluces distinguidos en ámbitos como la innovación, la tecnología, la construcción, el turismo y la cultura.",
-    "## La felicitación de la alcaldesa",
-    "La alcaldesa, Ana Isabel Jiménez, ha trasladado su enhorabuena a la empresa en su perfil de Instagram. En su mensaje destaca que la trayectoria de M.G. Saavedra comenzó en 1928 y que, generación tras generación, la compañía ha mantenido, a su juicio, su «compromiso con la profesionalidad, la cercanía y la atención al cliente». Jiménez añade que es una satisfacción que empresas de Alcalá lleven el nombre de la ciudad y sean reconocidas.",
-    "La información disponible no detalla el número de empleados de la empresa ni su facturación.",
-    "<span class='howto'>Premios Andalucía Excelente 2026 (14.ª edición): categoría de servicios de calidad. Empresa premiada: M.G. Saavedra, Alcalá de Guadaíra.</span>"
-   ],
-   "seo": [
-    "mg-saavedra-premio-andalucia-excelente-alcala",
-    "M.G. Saavedra, premio Andalucía Excelente 2026 en Alcalá",
-    "La empresa alcalareña M.G. Saavedra, fundada en 1928 en la ciudad, recibe el premio Andalucía Excelente 2026 en la categoría de servicios de calidad.",
-    [
-     "M.G. Saavedra",
-     "Andalucía Excelente",
-     "empresas de Alcalá",
-     "servicios de calidad",
-     "materiales de construcción",
-     "Ana Isabel Jiménez"
-    ]
-   ]
-  },
-  {
-   "id": "cabalgata-reyes-2027-designacion-sorpresa-reyes-magos",
-   "sec": "cultura",
-   "kicker": "Cabalgata de Reyes",
-   "hora": "22:20",
-   "iso": "2026-11-04",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=v7p_hxeczsU&t=1127s",
-   "title": "La Cabalgata de Reyes comunica esta noche por sorpresa quiénes serán Melchor, Gaspar y Baltasar",
-   "sub": "Los elegidos y la estrella de la ilusión conocerán la designación en sus casas; la asociación la hará pública después en sus redes sociales",
-   "caption": "Una carroza de la Cabalgata de Reyes Magos de Alcalá, en una imagen de archivo.",
-   "foto": "cabalgata-reyes-2027-designacion-sorpresa-reyes-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Asociación de la Cabalgata de Reyes de Alcalá comunica esta noche, miércoles 4 de noviembre, quiénes serán Melchor, Gaspar y Baltasar.",
-    "Los elegidos no lo saben antes: la comitiva de la asociación va a sus domicilios para darles la noticia por sorpresa.",
-    "Después, la asociación hará públicos los nombres en sus perfiles de redes sociales.",
-    "La programación sigue el viernes con una fiesta infantil y el sábado con el guiso de las 1000 pesetas, ambos en la sede de la asociación."
-   ],
-   "body": [
-    "La Asociación de la Cabalgata de Reyes de Alcalá de Guadaíra comunica esta noche, miércoles 4 de noviembre de 2026, quiénes serán los Reyes Magos de la próxima cabalgata, la que recorrerá la ciudad la tarde del 5 de enero. Los elegidos, que no lo saben de antemano, recibirán la noticia en sus casas, donde acudirá la comitiva de la asociación.",
-    "Además de Melchor, Gaspar y Baltasar, la designación incluye a la estrella de la ilusión. Según la tradición de la cabalgata, el nombramiento no se hace en un acto público: la asociación visita por sorpresa los domicilios de cada uno. Una vez hechas las visitas, dará a conocer oficialmente las identidades a través de sus perfiles en redes sociales.",
-    "## Un paso hacia la cabalgata de 2027",
-    "La designación marca uno de los primeros pasos de la preparación de la cabalgata, un momento que cada año se vive con especial emoción, tanto por los protagonistas como por sus familias. El Panadero ya contó en octubre cómo la cabalgata rindió homenaje a Isidoro Villalba tras casi cuarenta años diseñando el cortejo.",
-    "La asociación no ha adelantado nombres ni ha detallado cómo se hará el anuncio en redes, más allá de que se producirá tras las visitas de esta noche.",
-    "## Los próximos actos de la asociación",
-    "La programación de la asociación continúa este viernes 6 de noviembre con una fiesta infantil en su sede. El sábado 7 de noviembre se celebra el tradicional guiso de las 1000 pesetas, también en la sede de la asociación, situada en la calle Escultor Duque Cornejo.",
-    "Estos actos forman parte de las actividades con las que la asociación se prepara para la cabalgata del 5 de enero. El 13 de octubre la asociación también organizó una campaña de donación de sangre en su sede.",
-    "<span class='howto'>Fiesta infantil: viernes 6 de noviembre, en la sede de la Asociación de la Cabalgata de Reyes (calle Escultor Duque Cornejo). Guiso de las 1000 pesetas: sábado 7 de noviembre, en la misma sede. La asociación no ha comunicado los horarios en la información disponible.</span>"
-   ],
-   "seo": [
-    "cabalgata-reyes-alcala-designacion-reyes-magos",
-    "Cabalgata de Reyes de Alcalá: designación de los Reyes",
-    "La Asociación de la Cabalgata comunica esta noche por sorpresa quiénes serán Melchor, Gaspar y Baltasar para el 5 de enero en Alcalá de Guadaíra.",
-    [
-     "Cabalgata de Reyes",
-     "Reyes Magos",
-     "Alcalá de Guadaíra",
-     "Escultor Duque Cornejo",
-     "estrella de la ilusión"
-    ]
-   ]
-  },
-  {
-   "id": "corte-pepe-corzo-jueves-5-noviembre-paso-elevado",
-   "sec": "alcala",
-   "kicker": "Tráfico",
-   "hora": "22:20",
-   "iso": "2026-11-04",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=v7p_hxeczsU&t=1209s",
-   "title": "Corte total de la calle Pepe Corzo el jueves 5 de noviembre para instalar un paso de peatones elevado",
-   "sub": "La Oficina Técnica de Tráfico avisa de que no se podrá circular entre las 9:30 y las 15:00 por el tramo entre Matrona y Antón de Medellín",
-   "caption": "Calle Pepe Corzo de Alcalá de Guadaíra, donde se instalará un paso de peatones elevado.",
-   "foto": "corte-pepe-corzo-paso-elevado-2026.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La calle Pepe Corzo estará cortada al tráfico el jueves 5 de noviembre de 2026, de 9:30 a 15:00 horas.",
-    "El corte afecta al tramo comprendido entre las calles Matrona, Isabel Selma y Antón de Medellín.",
-    "El motivo es la instalación de un paso de peatones elevado, que también servirá como reductor de velocidad.",
-    "El aviso lo ha dado la Oficina Técnica de Tráfico del Ayuntamiento."
-   ],
-   "body": [
-    "La calle Pepe Corzo de Alcalá de Guadaíra permanecerá cortada al tráfico de forma total el jueves 5 de noviembre de 2026, entre las 9:30 y las 15:00 horas, en el tramo comprendido entre las calles Matrona, Isabel Selma y Antón de Medellín. Lo ha informado la Oficina Técnica de Tráfico del Ayuntamiento.",
-    "El motivo del corte es la instalación de un paso de peatones elevado. Esta infraestructura, además de facilitar el cruce a los viandantes, funciona como reductor de velocidad para los vehículos que circulan por la calle.",
-    "## Qué conviene saber antes de salir",
-    "Durante las cinco horas y media que dura el corte no se podrá circular por ese tramo, por lo que los conductores que habitualmente pasan por Pepe Corzo tendrán que buscar rutas alternativas por las calles del entorno. El aviso no detalla qué itinerarios alternativos propone el Ayuntamiento ni si habrá desvíos señalizados.",
-    "Tampoco informa de cómo afectará el corte al acceso de vehículos de residentes o a los comercios del tramo, ni de si habrá personal para ordenar la circulación. Conviene consultar la señalización de la zona y la información de tráfico del Ayuntamiento antes de salir.",
-    "## Una obra de seguridad vial",
-    "Los pasos de peatones elevados se instalan para reducir la velocidad de los coches en puntos donde cruzan personas a pie, ya que obligan a frenar al llegar a ellos. El Ayuntamiento no ha explicado en este aviso por qué se ha elegido este punto de Pepe Corzo ni el coste de la actuación.",
-    "<span class='howto'>Corte total: jueves 5 de noviembre, de 9:30 a 15:00 horas. Calle Pepe Corzo, entre Matrona, Isabel Selma y Antón de Medellín. Motivo: instalación de un paso de peatones elevado. Información de tráfico del Ayuntamiento: 955 796 000.</span>"
-   ],
-   "seo": [
-    "corte-trafico-pepe-corzo-5-noviembre-alcala",
-    "Corte de tráfico en Pepe Corzo, Alcalá, el 5 de noviembre",
-    "La calle Pepe Corzo estará cortada el jueves 5 de noviembre de 9:30 a 15:00, entre Matrona y Antón de Medellín, por la instalación de un paso elevado.",
-    [
-     "Pepe Corzo",
-     "corte de tráfico",
-     "paso de peatones elevado",
-     "Oficina Técnica de Tráfico",
-     "Alcalá de Guadaíra"
-    ]
-   ]
-  },
-  {
-   "id": "rosa-rodriguez-del-tronco-conferencia-5-noviembre-auditorio",
-   "sec": "cultura",
-   "kicker": "Conferencias",
-   "hora": "22:20",
-   "iso": "2026-11-04",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9970/la-conferencia-de-rosa-rodriguez-del-tronco-%E2%80%9Cla-vida-que-queremos-habitar%E2%80%9D-protagoniza-manana-el-ciclo-%E2%80%9Cconversaciones-de-vida-elige-ser-feliz%E2%80%9D",
-   "title": "Rosa Rodríguez del Tronco da el jueves 5 la penúltima charla del ciclo «Conversaciones de vida»",
-   "sub": "La conferencia «La vida que queremos habitar» es a las 19:00 en el Auditorio Riberas del Guadaíra; la última será el 16 de diciembre",
-   "caption": "Cartel de la conferencia de Rosa Rodríguez del Tronco en el ciclo «Conversaciones de vida. Elige ser feliz».",
-   "foto": "rosa-rodriguez-conferencia-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "encuadre": "contain",
-   "claves": [
-    "Rosa Rodríguez del Tronco ofrece el jueves 5 de noviembre de 2026, a las 19:00, la conferencia «La vida que queremos habitar» en el Auditorio Riberas del Guadaíra.",
-    "La apertura de puertas es a las 18:00 y las entradas están disponibles en la web municipal.",
-    "Es una nueva sesión del ciclo «Conversaciones de vida. Elige ser feliz», que la organiza el Ayuntamiento.",
-    "La última conferencia de esta edición será el 16 de diciembre con Isabel Rojas y «Conocerte cambia todo»."
-   ],
-   "body": [
-    "La conferencia «La vida que queremos habitar», de Rosa Rodríguez del Tronco, se celebra el jueves 5 de noviembre de 2026 a las 19:00 en el Auditorio Riberas del Guadaíra, dentro del ciclo «Conversaciones de vida. Elige ser feliz» del Ayuntamiento de Alcalá de Guadaíra. Las puertas abrirán a las 18:00 y las entradas están disponibles en la web municipal.",
-    "## Quién es la ponente",
-    "Según el Ayuntamiento, Rodríguez del Tronco es psicóloga, consultora, formadora y conferenciante, y lleva más de veinte años acompañando a personas y organizaciones en procesos de desarrollo, liderazgo, comunicación y bienestar emocional. Es consejera delegada de DICTEA, especialista en desarrollo personal y organizacional, y coautora de «Smart Feedback», una obra que trata de cómo las conversaciones pueden contribuir al crecimiento de las personas y los equipos.",
-    "## De qué hablará",
-    "El Ayuntamiento describe su trabajo como una conexión entre la psicología y situaciones frecuentes en la vida cotidiana: el miedo al error, la dificultad para afrontar cambios, las relaciones profesionales y las conversaciones que pueden ayudar a avanzar o terminar desgastando. Con «La vida que queremos habitar», la ponente invitará a los asistentes a pensar cómo quieren vivir, relacionarse y construir su bienestar más allá de las exigencias del día a día.",
-    "## El ciclo, hasta diciembre",
-    "«Conversaciones de vida. Elige ser feliz» se anunció este año como un ciclo de siete conferencias, del 17 de septiembre al 5 de noviembre, aunque el Ayuntamiento ha indicado que la edición se cerrará con una última charla el 16 de diciembre, a cargo de Isabel Rojas y titulada «Conocerte cambia todo». El ciclo ha contado con ponentes como Pedro García Aguado, Anne Igartiburu, Luis Galindo, Alba Cardalda y Juan José Martín «Sabas».",
-    "El Ayuntamiento no ha detallado el precio de las entradas en la información publicada: remite a la página de venta de entradas de la web municipal.",
-    "<span class='howto'>Cuándo y dónde: jueves 5 de noviembre, 19:00, Auditorio Riberas del Guadaíra (puertas a las 18:00). Entradas: web municipal, entradas.alcaladeguadaira.es. Próxima y última charla: 16 de diciembre, Isabel Rojas.</span>"
-   ],
-   "seo": [
-    "rosa-rodriguez-del-tronco-conferencia-alcala",
-    "Rosa Rodríguez del Tronco, el 5 nov en el Auditorio",
-    "La psicóloga Rosa Rodríguez del Tronco ofrece «La vida que queremos habitar» el 5 de noviembre a las 19:00 en el Auditorio Riberas del Guadaíra.",
-    [
-     "Rosa Rodríguez del Tronco",
-     "Conversaciones de vida",
-     "Auditorio Riberas del Guadaíra",
-     "conferencia",
-     "Alcalá de Guadaíra"
-    ]
-   ]
-  },
-  {
-   "id": "san-silvestre-solidaria-alcala-27-diciembre-oromana",
-   "sec": "deportes",
-   "kicker": "Carreras",
-   "hora": "22:20",
-   "iso": "2026-11-04",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8427/alcala-de-guadaira-celebrara-su-i-san-silvestre-solidaria-el-proximo-27-de-diciembre",
-   "title": "Alcalá celebrará su primera San Silvestre Solidaria el 27 de diciembre, con salida en el Club de Tenis Oromana",
-   "sub": "La carrera de cinco kilómetros recaudará fondos para una escuela de alfabetización de la ONGD Mundo Orenda en Angola; las inscripciones abrirán «muy pronto»",
-   "caption": "Cartel de la I San Silvestre Solidaria Alcalá, el 27 de diciembre de 2026.",
-   "foto": "san-silvestre-solidaria-2026-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "encuadre": "contain",
-   "claves": [
-    "La I San Silvestre Solidaria de Alcalá de Guadaíra será el domingo 27 de diciembre de 2026, con salida y meta en el Club de Tenis Oromana.",
-    "La carrera tiene cinco kilómetros y la organizan el Club de Tenis Oromana y la ONGD Mundo Orenda, con el Ayuntamiento como colaborador.",
-    "La recaudación apoya la construcción de la Escuelita de Alfabetización Soñando Alto en Angola, que tiene 184 alumnos registrados.",
-    "Según el cartel, el dorsal solidario cuesta 5 euros; las inscripciones aún no se han abierto."
-   ],
-   "body": [
-    "Alcalá de Guadaíra celebrará el domingo 27 de diciembre de 2026 su I San Silvestre Solidaria, una carrera de cinco kilómetros con salida y meta en las instalaciones del Club de Tenis Oromana. La organizan el propio club y la ONGD Mundo Orenda, con la colaboración del Ayuntamiento y su Delegación de Deportes, según informa Alcalá+Deporte.",
-    "La prueba empieza a las 10:00 horas. El cartel de la carrera indica que la salida de corredores es a las 10:00 y la salida general a las 11:00, y que el dorsal solidario cuesta 5 euros para adultos e infantil. Las inscripciones todavía no están abiertas: la organización indica que se abrirán «próximamente».",
-    "## El recorrido",
-    "El recorrido parte del Club de Tenis Oromana y pasa por Hacienda La Perdida, la zona de Toboganes, el camino junto al río, la Casa del Guarda, la subida a San Roque y el entorno del Hotel Oromana, para terminar de nuevo en el club. Allí se habilitará una zona de convivencia tras la carrera.",
-    "## A qué se destina la recaudación",
-    "La recaudación de esta primera edición se destinará a apoyar la construcción de la Escuelita de Alfabetización Soñando Alto, un proyecto educativo impulsado por la ONGD Mundo Orenda en Angola. Según la organización, la iniciativa comenzó en 2021 bajo un árbol de mangos y cuenta ahora con cinco profesores y 184 alumnos registrados. Su objetivo es ofrecer a niños y niñas un espacio educativo digno y estable.",
-    "Los organizadores presentan la carrera como una cita que une deporte, convivencia familiar y solidaridad en Navidad, y quieren que se consolide como una nueva fecha del calendario deportivo y solidario de la ciudad. Invitan a deportistas, familias, clubes, empresas y ciudadanía a sumarse, participando o colaborando con el proyecto.",
-    "No se ha detallado cuánto se espera recaudar ni el límite de participantes.",
-    "<span class='howto'>I San Silvestre Solidaria Alcalá: domingo 27 de diciembre de 2026, 10:00 h. Salida y meta: Club de Tenis Oromana. Distancia: 5 km. Dorsal solidario: 5 euros, según el cartel. Inscripciones: próximamente. Finalidad: proyecto Soñando Alto, en Angola.</span>"
-   ],
-   "seo": [
-    "san-silvestre-solidaria-alcala-27-diciembre",
-    "I San Silvestre Solidaria de Alcalá: 27 de diciembre",
-    "Alcalá celebra su I San Silvestre Solidaria el 27 de diciembre: 5 km con salida en el Club de Tenis Oromana y fines benéficos para una escuela en Angola.",
-    [
-     "San Silvestre Solidaria",
-     "Club de Tenis Oromana",
-     "Mundo Orenda",
-     "carreras",
-     "Alcalá de Guadaíra",
-     "Angola"
-    ]
-   ]
-  },
-  {
-   "id": "encuentros-musica-juventud-casa-juventud-2026",
-   "sec": "cultura",
-   "kicker": "Juventud",
-   "hora": "07:15",
-   "iso": "2026-11-04",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9964/%E2%80%8Bvuelven-los-%E2%80%98encuentros-con-la-musica%E2%80%99-de-juventud-con-talleres-masterclass-jam-sessions-y-conciertos",
-   "title": "«Encuentros con la Música» vuelve a la Casa de la Juventud con talleres gratuitos hasta abril de 2027",
-   "sub": "Los talleres serán los lunes y jueves de 17.00 a 21.00 horas desde el 9 de noviembre, con masterclass y jam sessions los domingos 15 y 22",
-   "caption": "Imagen de la presentación del programa, facilitada por el Ayuntamiento.",
-   "foto": "encuentros-musica-juventud-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El programa «Encuentros con la Música» se celebra en la Casa de la Juventud de Alcalá de Guadaíra desde el 9 de noviembre de 2026 hasta abril de 2027.",
-    "Los talleres son gratuitos y tienen lugar los lunes y los jueves, de 17.00 a 21.00 horas.",
-    "Los domingos 15 y 22 de noviembre habrá masterclass y jam sessions.",
-    "Será una programación anual, según la delegada de Juventud, Paula Fuster, tras el éxito de la edición del pasado verano."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra retoma el programa «Encuentros con la Música», una propuesta gratuita de la Delegación de Juventud con talleres, masterclass, jam sessions y conciertos. Empieza el lunes 9 de noviembre de 2026 en la Casa de la Juventud y se prolongará hasta abril de 2027.",
-    "La delegada de Juventud, Paula Fuster, ha presentado el programa y ha explicado que se convierte en anual tras el éxito de la edición del pasado verano. Según el Ayuntamiento, el objetivo es acercar a los jóvenes a la música de la mano de profesionales, formarlos e impulsar su talento.",
-    "## Talleres los lunes y los jueves",
-    "Los talleres se celebrarán los lunes y los jueves, de 17.00 a 21.00 horas, en la Casa de la Juventud, y arrancan el lunes 9 de noviembre. Según el Ayuntamiento, combinarán varios instrumentos a la vez y adaptarán la formación a las preferencias de los participantes, con una metodología activa.",
-    "El domingo 15 y el domingo 22 de noviembre habrá además masterclass y jam sessions. El Ayuntamiento no ha detallado, por ahora, el horario ni el lugar de esas dos jornadas, ni el calendario de los conciertos que anuncia el programa.",
-    "## Dos músicos al frente de las sesiones",
-    "La programación contará con profesionales como Patricio Jiménez, músico alcalareño que ha participado en el musical homenaje a Mecano «Hoy no me puedo levantar», y el Juan Galiardo Quintet, formación de jazz.",
-    "Fuster sostiene que el ciclo busca «alternativas atractivas para el sector juvenil» y unir el ocio y la cultura con la música como hilo conductor. A su juicio, la música puede servir como medio de comunicación y expresión y facilitar el desarrollo de la autoestima y la socialización de muchos jóvenes. La delegada añade que se pretende animarlos a crear grupos y a experimentar con la música, no solo escucharla.",
-    "El programa, subraya el Ayuntamiento, está abierto a todo el mundo. La semana de arranque coincide con otra cita musical municipal: el Panarra Session, que reúne a seis DJ el viernes 6 de noviembre en la explanada del Auditorio Riberas del Guadaíra.",
-    "<span class='howto'><b>Encuentros con la Música.</b> Dónde: Casa de la Juventud, Alcalá de Guadaíra. Cuándo: lunes y jueves, de 17.00 a 21.00 horas, desde el 9 de noviembre de 2026 hasta abril de 2027. Masterclass y jam sessions: domingos 15 y 22 de noviembre. Precio: gratuito.</span>"
-   ],
-   "seo": [
-    "encuentros-musica-casa-juventud-alcala",
-    "Encuentros con la Música: talleres gratis en Alcalá",
-    "Talleres gratuitos de música para jóvenes en la Casa de la Juventud de Alcalá de Guadaíra desde el 9 de noviembre, con masterclass y jam sessions.",
-    [
-     "Encuentros con la Música",
-     "Casa de la Juventud",
-     "Paula Fuster",
-     "Delegación de Juventud",
-     "talleres de música",
-     "jam sessions"
     ]
    ]
   },
