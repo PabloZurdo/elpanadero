@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-05",
+  "actualizado": "2026-12-06",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -56,13 +56,6 @@ window.EP = {
   ]
  },
  "agenda": [
-  {
-   "cuando": "Sáb 5 dic, 11.00",
-   "que": "Ruta de Blas Infante (reserva en el portal municipal)",
-   "donde": "Alcalá de Guadaíra",
-   "noticia": "paseo-matematico-al-andalus-dia-bandera-alba-molina",
-   "hasta": "2026-12-05"
-  },
   {
    "cuando": "Lun 7 dic, 19.00",
    "que": "Ofrenda floral de las hermandades a la Inmaculada",
@@ -215,6 +208,102 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "tunel-tren-panaderos-inaugurado-paso-peatonal-ciclista-carril-bici-upo",
+   "sec": "alcala",
+   "kicker": "Patrimonio",
+   "iso": "2026-12-06",
+   "hora": "21:54",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10058/alcala-recupera-el-antiguo-tunel-del-tren-de-los-panaderos-como-via-peatonal-y-ciclista",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá abre el túnel del tren de los panaderos como paso para peatones y bicicletas",
+   "sub": "La galería de 1873 es el inicio del carril bici de nueve kilómetros hasta la Universidad Pablo de Olavide, cuyas obras suman 5,3 millones de euros en cinco lotes",
+   "caption": "Dos vecinos descubren la placa conmemorativa del túnel del tren de los panaderos durante la inauguración del sábado 5 de diciembre en Alcalá de Guadaíra.",
+   "foto": "tunel-tren-panaderos-inauguracion-placa-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El antiguo túnel del tren de los panaderos de Alcalá de Guadaíra se inauguró el sábado 5 de diciembre de 2026 como paso para peatones y ciclistas.",
+    "El túnel mide 370 metros y une la zona del Auditorio Riberas del Guadaíra con la plaza del Perejil, donde se ha creado un espacio ajardinado con sombra.",
+    "Es el punto de partida del carril bici del Guadaíra, de nueve kilómetros hasta la Universidad Pablo de Olavide, dividido en cinco lotes que suman 5,3 millones de euros.",
+    "Las adjudicatarias de los lotes son Martín Casillas, Azvi, Majoi y Grupo Sice, según el Ayuntamiento."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra inauguró el sábado 5 de diciembre de 2026 el antiguo túnel del tren de los panaderos, rehabilitado como paso para peatones y bicicletas. Según el Ayuntamiento, varios cientos de vecinos asistieron al acto, que incluyó una recreación teatral dentro de la galería y música en directo a la salida.",
+    "El túnel se construyó en 1873 para el ferrocarril que unía Alcalá con Sevilla. En su discurso, la alcaldesa, Ana Isabel Jiménez, recordó que el 31 de julio de 1962 fue el último día en que los panaderos viajaron en ese tren con su carga hacia la capital y que la línea dejó de funcionar en 1975. Jiménez describió la galería como «una monumental obra de ingeniería» que habla «del trabajo diario de los panaderos» y de la vocación de Alcalá de abrirse a su entorno.",
+    "## Una recreación por dentro del túnel",
+    "Tras el acto institucional, los asistentes recorrieron la galería con la recreación «El Latido de la Harina: Un Viaje a los Orígenes», ambientada a principios del siglo XX, que contaba la historia de la industria panadera y del ferrocarril entre Alcalá y Sevilla. La jornada terminó en el aparcamiento del auditorio con música en directo.",
+    "El túnel mide 370 metros y va desde la zona del Auditorio Riberas del Guadaíra hasta la plaza del Perejil, donde la obra ha creado un espacio público ajardinado y con elementos de sombra. El paso tiene carril bici y zonas para peatones, y se ilumina con 90 proyectores colocados en la clave de la bóveda a 4,5 metros de altura, cada ocho metros, además de luces de emergencia con señalización.",
+    "La gestión se integrará en la plataforma ADG Smart City del Ayuntamiento. El sistema incluye cámaras, megafonía, sensores ópticos para detectar situaciones anómalas, paneles de información en los accesos, pilonas y barreras que se manejan a distancia para dejar pasar a vehículos de emergencia o cerrar el paso a los peatones, y un punto SOS para pedir ayuda.",
+    "## El inicio del carril bici hasta la UPO",
+    "El túnel es el primer tramo del carril bici del Guadaíra, que está en obras y llegará hasta la Universidad Pablo de Olavide (UPO). Tendrá nueve kilómetros e incluye una pasarela metálica nueva sobre el río, de 48 metros de largo y cinco de ancho, a la altura del canal del Bajo Guadalquivir. El proyecto prevé 2.700 arbustos, 600 puntos de luz y cuatro áreas de descanso, entre ellas la del Realaje, con pérgolas y placas solares que alimentarán el alumbrado y permitirán recargar bicicletas eléctricas.",
+    "La obra se ha dividido en cinco lotes con un importe total de 5,3 millones de euros, cofinanciados por el Gobierno de España, con fondos europeos a través del Ministerio de Transportes y Movilidad Sostenible, y el Ayuntamiento. Las empresas adjudicatarias son Martín Casillas, Azvi, Majoi y Grupo Sice. El Ayuntamiento calcula que la vía evitará la emisión de 1.564 toneladas de CO2 al año y no ha dado fecha para el final de los trabajos del carril bici.",
+    "El Panadero <a href='#tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista'>adelantó la apertura del túnel y los detalles de la obra</a> el 2 de diciembre.",
+    "<span class='howto'>Dónde: el túnel une la zona del Auditorio Riberas del Guadaíra con la plaza del Perejil. Uso: paso para peatones y carril bici. Longitud: 370 metros. Ayuda: punto SOS en el interior.</span>"
+   ],
+   "seo": [
+    "tunel-tren-panaderos-inauguracion-carril-bici-upo",
+    "Túnel del tren de los panaderos abre en Alcalá",
+    "El túnel de 1873 del tren de los panaderos de Alcalá de Guadaíra abre como paso peatonal y ciclista, inicio del carril bici de 9 km hasta la UPO.",
+    [
+     "Tren de los Panaderos",
+     "carril bici",
+     "Universidad Pablo de Olavide",
+     "patrimonio",
+     "Ana Isabel Jiménez",
+     "plaza del Perejil",
+     "fondos europeos"
+    ]
+   ]
+  },
+  {
+   "id": "comparsa-el-patriota-reconocimiento-identidad-andaluza-ruta-blas-infante",
+   "sec": "cultura",
+   "kicker": "4 de diciembre",
+   "iso": "2026-12-06",
+   "hora": "21:54",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10059/alcala-reconoce-por-el-4-de-diciembre-a-la-comparsa-de-alcala-por-su-defensa-de-la-identidad-andaluza-con-%E2%80%98el-patriota%E2%80%99",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Ayuntamiento reconoce a la comparsa de «El Patriota» por llevar a Blas Infante al Carnaval",
+   "sub": "La agrupación alcalareña recibió una réplica del busto de Blas Infante el día 4, y la ruta por los lugares del andalucismo en la ciudad cerró el sábado los actos del Día de la Bandera",
+   "caption": "Componentes de la comparsa alcalareña de «El Patriota», con la réplica del busto de Blas Infante, en el escenario del acto de reconocimiento del 4 de diciembre.",
+   "foto": "comparsa-el-patriota-reconocimiento-4-diciembre-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra entregó el 4 de diciembre de 2026 su reconocimiento a la Promoción de la Identidad Andaluza a la comparsa alcalareña que cantó «El Patriota» en el Carnaval de 2026.",
+    "Según el Ayuntamiento, la comparsa ganó ese año el primer premio en Alcalá y en Carmona y el tercero en Cádiz con un repertorio sobre Blas Infante.",
+    "El premio es una réplica del busto de Blas Infante hecha por la escultora alcalareña Mercedes Casado.",
+    "La ruta de Blas Infante cerró el sábado 5 la programación municipal del Día de la Bandera; Alcalá se sumó hace un año a ese itinerario, que comparten 10 municipios andaluces."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra entregó el viernes 4 de diciembre de 2026, Día de la Bandera de Andalucía, su reconocimiento a la Promoción de la Identidad Andaluza a la comparsa alcalareña que llevó al Carnaval de 2026 el repertorio «El Patriota», dedicado a Blas Infante. El acto precedió al concierto de Alba Molina y Álvaro Gandul en el Auditorio Riberas del Guadaíra.",
+    "Según el Ayuntamiento, la comparsa consiguió con ese repertorio el primer premio en los concursos de Alcalá de Guadaíra y de Carmona y el tercer premio en Cádiz, entre otros. El reconocimiento consiste en una réplica del busto de Blas Infante realizada por la escultora alcalareña Mercedes Casado. Lo recogió Jesús Díaz en nombre de un grupo numeroso de componentes, que agradecieron la distinción.",
+    "El delegado responsable del Área de Identidad, Christopher Rivas, justificó la elección porque la agrupación ha hecho que Blas Infante «llegue a nuevas generaciones a través del arte y la emoción». «Han sabido contarnos la historia de Blas Infante haciéndonos sentir la lucha por nuestra tierra en escenarios de toda Andalucía», añadió.",
+    "El acto terminó con el Himno de Andalucía al piano, interpretado por Álvaro Gandul, que abrió el concierto de Alba Molina. El Panadero publicó el <a href='#dia-bandera-andalucia-2026-documental-ellas-en-la-ciudad-ruta-blas-infante'>programa completo del 4 de diciembre</a>, que incluía también la proyección del documental «Ellas en la ciudad» el jueves 3.",
+    "## La ruta de Blas Infante cierra los actos",
+    "La programación municipal terminó el sábado 5 con la ruta de Blas Infante, abierta al público. Alcalá se adhirió hace un año a esta ruta, que reúne a 10 municipios andaluces y señala lugares relacionados con la historia del andalucismo. En Alcalá, el itinerario relaciona la ciudad con la arquitectura regionalista de Juan Talavera y Aníbal González, con el escritor Mario Méndez Bejarano y con Blas Infante.",
+    "El recorrido subió por la calle José Lafita hasta la plaza del Derribo, con paradas ante la cuesta de Santa María, la iglesia de Santiago y la antigua Casa Cuartel, y un recuerdo al médico Pedro Vallina. Siguió por las calles Herreros y Nuestra Señora del Águila hasta el Teatro Gutiérrez de Alba y la calle Méndez Bejarano, intelectual vinculado a Blas Infante cuyos restos están en el cementerio de Alcalá.",
+    "La ruta pasó después por La Plazuela, por su arquitectura regionalista, y terminó en el Parque Centro, junto al Museo y la Casa de la Cultura, ante el busto de Blas Infante del parque que lleva su nombre. Durante el paseo se recordó también al último alcalde republicano de Alcalá, Juan Clemente Trujillo.",
+    "Rivas afirmó que la ruta «ha rescatado a personas y realidades de la ciudad que habían quedado en el olvido». El Ayuntamiento no ha informado de cuántas personas participaron ni de si habrá nuevas salidas guiadas."
+   ],
+   "seo": [
+    "comparsa-el-patriota-reconocimiento-identidad-andaluza-blas-infante",
+    "Alcalá premia a la comparsa de «El Patriota»",
+    "El Ayuntamiento de Alcalá de Guadaíra reconoce a la comparsa de «El Patriota» por difundir a Blas Infante, y la ruta andalucista cierra el 4 de diciembre.",
+    [
+     "Blas Infante",
+     "Carnaval de Alcalá",
+     "comparsa",
+     "Día de la Bandera",
+     "Christopher Rivas",
+     "identidad andaluza",
+     "Mercedes Casado"
+    ]
+   ]
+  },
   {
    "id": "taxis-alcala-28-de-46-licencias-operativas-fica-hosteleros",
    "sec": "economia",
@@ -8631,94 +8720,6 @@ window.EP = {
    "hora": "10:35",
    "elaboracion": "ia",
    "encuadre": "contain"
-  },
-  {
-   "id": "ies-hienipa-ciclo-construccion-alcala",
-   "sec": "alcala",
-   "kicker": "Educación",
-   "hora": "07:20",
-   "iso": "2026-11-05",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=_YcQqQeWcI4&t=5s",
-   "title": "El IES Hienipa forma en Alcalá a futuros técnicos de construcción con prácticas en el centro y en obra",
-   "sub": "El ciclo de grado medio, en modalidad dual, busca dar relevo a un sector con escasez de albañiles jóvenes",
-   "caption": "Alumnado del ciclo de Técnico en Construcción durante una clase en el IES Hienipa de Alcalá de Guadaíra.",
-   "foto": "hienipa-construccion-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El IES Hienipa de Alcalá de Guadaíra imparte desde el curso pasado el ciclo de grado medio de Técnico en Construcción.",
-    "La formación es dual: una parte se cursa en el centro, con teoría y práctica en un aula taller, y otra en empresas del sector.",
-    "El equipo docente atribuye la demanda a la jubilación de los albañiles de mayor edad y a la falta de relevo.",
-    "El ciclo apenas tiene alumnas: las dos matriculadas en dos cursos lo dejaron por la distancia y el transporte."
-   ],
-   "body": [
-    "El IES Hienipa de Alcalá de Guadaíra imparte desde el curso pasado el ciclo formativo de grado medio de Técnico en Construcción, una titulación que, según su equipo docente, responde a la demanda de las empresas del sector, que buscan relevo para los albañiles que se jubilan. El ciclo se cursa en modalidad dual: los alumnos combinan las clases en el centro con la formación en empresas.",
-    "María Luisa Jiménez, del equipo docente del ciclo, explicó a El Panadero que cada vez hay más demanda de empresas y de jóvenes. Según detalló, el oficio ha cambiado: hay más herramientas y medios auxiliares, la prevención ha reducido los accidentes y el convenio de la construcción ofrece, en sus palabras, buenos sueldos. Con ese cambio, señaló, alumnos de unos 16 años empiezan a interesarse por la formación.",
-    "## Teoría, taller y empresa",
-    "La mayoría de los alumnos ha terminado la ESO y alguno viene de otro grado medio. También hay algún caso de en torno a 30 años. Al terminar pueden dar el salto a un grado superior o a la universidad. Este curso, los de primer año estudian solado, chapado y alicatado, y el plan reparte las horas entre contenidos teóricos, como materiales, cálculo de medidas y estructuras, y prácticas en el aula taller.",
-    "Esas prácticas sirven también para mejorar el propio instituto. El curso pasado los alumnos levantaron un muro de contención para un huerto y este año el equipo prepara nuevas mejoras. El aula taller recibe además a empresas que dan clases: Jiménez citó a Isidoro Gordillo, de Morón, que presentó cal artesanal. Cuando hacen la formación en la empresa, los estudiantes siguen siendo alumnos, no trabajadores, y no realizan tareas de riesgo. El centro los lleva también a obras cercanas, entre ellas de Grupo Recio, y a proveedores de pintura y materiales de construcción.",
-    "## Pocas alumnas y nuevas tendencias",
-    "El ciclo tiene un déficit de alumnas. Según Jiménez, el curso pasado se matriculó una chica y este año otra, pero las dos dejaron de asistir por la distancia y el transporte. El equipo docente trabaja, dijo, para atraer a más mujeres, y subraya que la obra ofrece oficios para todo tipo de personas.",
-    "Jiménez señaló dos tendencias del sector que el ciclo quiere incorporar: la sostenibilidad, para reducir residuos y consumo de combustible, y la industrialización, con más elementos prefabricados que abaratan costes y mejoran la calidad. Citó también la bioconstrucción, con materiales sostenibles y de cercanía. Para el centro, el alumnado debe aspirar a ser «albañiles 4.0», con herramientas digitales, materiales nuevos y una base técnica apoyada en la normativa.",
-    "El instituto utiliza Instagram y TikTok para dar a conocer el ciclo y para contactar con profesionales y empresas que trabajan con materiales novedosos."
-   ],
-   "seo": [
-    "ies-hienipa-ciclo-tecnico-construccion-alcala",
-    "IES Hienipa: ciclo de Técnico en Construcción en Alcalá",
-    "El IES Hienipa de Alcalá de Guadaíra imparte el grado medio de Técnico en Construcción en modalidad dual, con prácticas en el centro y en empresas.",
-    [
-     "IES Hienipa",
-     "Técnico en Construcción",
-     "FP dual",
-     "formación profesional",
-     "Alcalá de Guadaíra",
-     "construcción",
-     "empleo"
-    ]
-   ]
-  },
-  {
-   "id": "relanza-t-primera-jornada-activacion-empleo",
-   "sec": "economia",
-   "kicker": "Empleo",
-   "hora": "07:20",
-   "iso": "2026-11-05",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9968/relanza-t-reune-a-mas-de-120-personas-en-la-primera-de-sus-cuatro-jornadas-de-activacion-para-el-empleo",
-   "title": "RELANZA-T reúne a más de 120 personas en la primera de sus cuatro Jornadas de Activación para el Empleo",
-   "sub": "La segunda cita será el 20 de noviembre en el Auditorio Riberas del Guadaíra, y habrá otras dos en febrero y marzo",
-   "caption": "Asistentes a la primera Jornada de Activación para el Empleo del programa RELANZA-T.",
-   "foto": "relanza-t-primera-jornada-activacion-empleo-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "Más de 120 personas participaron el 3 de noviembre en la primera Jornada de Activación para el Empleo de RELANZA-T, en el Auditorio Riberas del Guadaíra.",
-    "El ciclo tiene cuatro jornadas: 3 de noviembre, 20 de noviembre, 10 de febrero y 12 de marzo.",
-    "RELANZA-T beneficia a 800 personas con más de 60 itinerarios formativos y una financiación aproximada de 5,7 millones de euros.",
-    "El Fondo Social Europeo Plus cofinancia el 85 % del proyecto."
-   ],
-   "body": [
-    "Más de 120 personas participaron el 3 de noviembre en la primera de las cuatro Jornadas de Activación para el Empleo que organiza el Ayuntamiento de Alcalá de Guadaíra dentro del proyecto RELANZA-T. El encuentro, celebrado en el Auditorio Riberas del Guadaíra, se dirige principalmente a quienes cursan los itinerarios formativos del programa.",
-    "La jornada se tituló «Activación, motivación, competencias y bienestar». Incluyó una conferencia inicial, «Trabajar de “lo que sea” no es un plan», y cuatro talleres prácticos sobre motivación, autoconocimiento, gestión de la adversidad y descubrimiento del talento.",
-    "## Para qué sirven las jornadas",
-    "Según la delegada de Empleo, Paula Fuster, la iniciativa busca complementar la formación del programa con herramientas y experiencias que ayuden a afrontar la búsqueda de empleo, reconocer capacidades y mejorar las oportunidades de incorporación al mercado laboral. El Ayuntamiento destaca el peso de las competencias transversales en los procesos de selección. Las jornadas también quieren favorecer el contacto entre participantes, empresas formadoras y entidades colaboradoras del proyecto.",
-    "Las actividades se desarrollan sobre todo en el hall del Auditorio Riberas del Guadaíra, y algunos talleres usan aulas del recinto.",
-    "## El proyecto RELANZA-T",
-    "RELANZA-T es el proyecto de empleabilidad del Ayuntamiento, que según el propio consistorio beneficia a 800 personas con más de 60 itinerarios formativos en profesiones de alta demanda laboral. Cuenta con una financiación aproximada de 5,7 millones de euros procedentes del Ministerio de Política Territorial, cofinanciados en un 85 % por el Fondo Social Europeo Plus (FSE+) y por el Ayuntamiento. El Panadero informó de la apertura de plazo de su tercera convocatoria de cursos, que cerró el 30 de octubre.",
-    "<span class='howto'>Próximas jornadas: 20 de noviembre, «Marca personal, talento y oportunidades»; 10 de febrero, «Gestión emocional, resiliencia y autocuidado»; y 12 de marzo, «Empleo, networking y contacto con empresas». Todas cuentan con conferencias y talleres prácticos. El Ayuntamiento no ha detallado si las jornadas están abiertas a personas ajenas a los itinerarios.</span>"
-   ],
-   "seo": [
-    "relanza-t-jornadas-activacion-empleo-alcala",
-    "RELANZA-T: primera jornada de activación para el empleo",
-    "Más de 120 personas participaron en la primera de las cuatro Jornadas de Activación para el Empleo de RELANZA-T, en el Auditorio Riberas del Guadaíra.",
-    [
-     "RELANZA-T",
-     "empleo Alcalá",
-     "Paula Fuster",
-     "Auditorio Riberas del Guadaíra",
-     "Fondo Social Europeo Plus",
-     "formación para el empleo"
-    ]
-   ]
   },
   {
    "id": "opinion-pan-relevo",
