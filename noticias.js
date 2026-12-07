@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-06",
+  "actualizado": "2026-12-07",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -52,6 +52,10 @@ window.EP = {
    {
     "id": "encendido-alumbrado-navidad-2026-almazara-prolaya",
     "fecha": "2026-12-05"
+   },
+   {
+    "id": "comparsa-el-patriota-reconocimiento-identidad-andaluza-ruta-blas-infante",
+    "fecha": "2026-12-07"
    }
   ]
  },
@@ -78,6 +82,20 @@ window.EP = {
    "hasta": "2026-12-08"
   },
   {
+   "cuando": "Mar 8 dic, 13.00",
+   "que": "Inauguración y bendición del Nacimiento de la Cabalgata de Alcalá (tradicional y de Playmobil)",
+   "donde": "Calle Mairena, 27 y 36",
+   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "hasta": "2026-12-08"
+  },
+  {
+   "cuando": "Mar 8 dic, 13.15",
+   "que": "Bendición del Nacimiento de la Hermandad del Rosario",
+   "donde": "Casa de hermandad del Rosario",
+   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "hasta": "2026-12-08"
+  },
+  {
    "cuando": "9 dic",
    "que": "Obra del grupo de teatro de la Asociación Alcalareña de Educación Especial",
    "donde": "Teatro Gutiérrez de Alba",
@@ -89,6 +107,34 @@ window.EP = {
    "donde": "Avenida Santa Lucía",
    "noticia": "medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur",
    "hasta": "2026-12-10"
+  },
+  {
+   "cuando": "Sáb 12 dic, 12.00",
+   "que": "Teatro infantil «Cazadores de Tesoros», de la Cabalgata de Alcalá (gratis)",
+   "donde": "Calle Antonio Guerra Ojeda",
+   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "hasta": "2026-12-12"
+  },
+  {
+   "cuando": "Sáb 12 dic, 13.30",
+   "que": "Presentación de las carrozas 2027 de ReyeSilos y visita del Cartero Real (14.00-15.30)",
+   "donde": "Sede de la Cabalgata ReyeSilos",
+   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "hasta": "2026-12-12"
+  },
+  {
+   "cuando": "Sáb 12 dic",
+   "que": "V Zambomba Navideña de la Hermandad de San Mateo, tras acompañar al Cartero Real",
+   "donde": "Hermandad de San Mateo",
+   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "hasta": "2026-12-12"
+  },
+  {
+   "cuando": "Mar 15 dic, 21.00",
+   "que": "Igualá general de costaleros de la Virgen del Dulce Nombre",
+   "donde": "Sede del Consejo de Hermandades (Ntra. Sra. del Águila, 30)",
+   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "hasta": "2026-12-15"
   },
   {
    "cuando": "16 dic, 19.00",
@@ -166,11 +212,25 @@ window.EP = {
    "hasta": "2026-12-31"
   },
   {
+   "cuando": "Hasta 31 dic",
+   "que": "Recogida de juguetes de Matacandela y Personajes Solidarios del Soberano Poder para el Hospital Virgen Macarena",
+   "donde": "Matacandela, calle Gamazo, 16 (Sevilla)",
+   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "hasta": "2026-12-31"
+  },
+  {
    "cuando": "Sáb 2 ene",
    "que": "Procesión del Niño Dios de la Hermandad de la Amargura",
    "donde": "Calles de la feligresía",
    "noticia": "amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades",
    "hasta": "2027-01-02"
+  },
+  {
+   "cuando": "Del 9 dic al 4 ene, 18.00-20.30",
+   "que": "Visitas al Nacimiento de la Hermandad del Rosario (también de 11.00 a 13.00 desde el 21 dic)",
+   "donde": "Casa de hermandad del Rosario",
+   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "hasta": "2027-01-04"
   },
   {
    "cuando": "Lun 28 dic, 9.00",
@@ -208,6 +268,102 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "sec": "hermandades",
+   "kicker": "Agenda cofrade y navideña",
+   "iso": "2026-12-07",
+   "hora": "07:13",
+   "src": "Asociación de Amigos de los Reyes Magos-Cabalgata de Alcalá (Facebook)",
+   "fuente_url": "https://www.facebook.com/cabalgatadealcala/posts/pfbid0Trg2gP6TbVzThEsWjbc924Ttg4NmDFpwJiJjaWuQBRhHV6vz2TGSdnGMVKKhe47vl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Tres belenes abren el martes 8 en Alcalá y el sábado 12 llega el Cartero Real con zambombas y carrozas",
+   "sub": "La Cabalgata de Alcalá abre dos nacimientos en la calle Mairena, el Rosario bendice el suyo y Reyesilos presenta sus carrozas de 2027",
+   "caption": "Cartel de la inauguración y bendición del Nacimiento de la Cabalgata de Reyes Magos de Alcalá, en la calle Mairena.",
+   "foto": "belen-cabalgata-alcala-calle-mairena-cartel-of.jpg",
+   "fotocredito": "Facebook de la Cabalgata de Reyes Magos de Alcalá",
+   "encuadre": "contain",
+   "claves": [
+    "La Asociación de Amigos de los Reyes Magos-Cabalgata de Alcalá inaugura y bendice el martes 8 de diciembre a las 13.00 dos nacimientos en la calle Mairena: uno tradicional en el número 27 y otro de Playmobil en el 36.",
+    "La Hermandad del Rosario bendice su Nacimiento el martes 8 a las 13.15 en su casa de hermandad; se podrá visitar del 9 de diciembre al 4 de enero por las tardes, de 18.00 a 20.30.",
+    "La Cabalgata ReyeSilos presenta sus carrozas de 2027 el sábado 12 desde las 13.30 en su sede, con visita del Cartero Real de 14.00 a 15.30 y actuación del grupo D'Dulce.",
+    "La Hermandad del Dulce Nombre cita a sus costaleros para la igualá general del martes 15 de diciembre a las 21.00 en la sede del Consejo de Hermandades."
+   ],
+   "body": [
+    "La Asociación de Amigos de los Reyes Magos-Cabalgata de Alcalá de Guadaíra inaugura y bendice el martes 8 de diciembre, a las 13.00, el Nacimiento que ha instalado en dos locales de la calle Mairena. El mismo día, a las 13.15, la Hermandad del Rosario bendice el suyo. Las dos entidades lo han anunciado en sus perfiles de Facebook.",
+    "La Cabalgata reparte su belén en dos espacios. En el número 27 de la calle Mairena, la antigua Óptica Alcalá, monta un nacimiento tradicional; en el número 36, junto al colegio Salesiano, otro hecho con figuras de Playmobil. El acto de bendición será en el local del número 27 y contará con la Escolanía de Santo Domingo Savio.",
+    "El Nacimiento del Rosario está en su casa de hermandad y podrá visitarse del miércoles 9 de diciembre al lunes 4 de enero, de 18.00 a 20.30. Desde el lunes 21 de diciembre abrirá también por las mañanas, de 11.00 a 13.00. No habrá visitas los días 8, 13, 20 y 27 de diciembre ni el 1 y el 5 de enero.",
+    "La tarde del martes 8 sigue con la inauguración del Belén del Dulce Nombre, a las 17.30, con una exaltación de la Navidad, como <a href='#dulce-nombre-zambomba-antonio-canales-20-diciembre-belen'>anunció la hermandad en noviembre</a>.",
+    "## El Cartero Real, el sábado 12",
+    "La Cabalgata ReyeSilos presenta sus carrozas de 2027 el sábado 12 de diciembre a partir de las 13.30 en su sede, en la calle Cabalgata ReySilos. El programa incluye la presentación e iluminación del Cortejo Real, la visita del Cartero Real de 14.00 a 15.30, un DJ, ambigú a precios populares y la actuación del grupo D'Dulce. El cartel de este año, obra de Eliseo León Rodríguez, ya <a href='#cartel-reyesilos-2027-eliseo-leon-rodriguez'>se presentó en noviembre</a>.",
+    "Ese mismo sábado, la Hermandad de San Mateo celebra su V Zambomba Navideña, después de acompañar al Cartero Real. La cofradía invita a los niños a pedir su carta para entregarla, según su publicación en Facebook. A las 12.00, la Cabalgata de Alcalá ofrece en la calle Antonio Guerra Ojeda la obra infantil «Cazadores de Tesoros», de Teatro Divertido, con entrada gratuita.",
+    "## Igualá del Dulce Nombre y recogidas solidarias",
+    "La Hermandad del Dulce Nombre ha convocado a los costaleros y aspirantes del paso de Nuestra Señora del Dulce Nombre de María a la igualá general del martes 15 de diciembre, a las 21.00, en la sede del Consejo de Hermandades y Cofradías, en la calle Nuestra Señora del Águila, 30.",
+    "La Hermandad del Soberano Poder ha difundido en sus redes la campaña de la taberna cofrade sevillana Matacandela, que este año recoge juguetes nuevos con el grupo Personajes Solidarios de la hermandad alcalareña. Los juguetes irán a los niños hospitalizados en el Hospital Universitario Virgen Macarena de Sevilla. La recogida dura hasta el 31 de diciembre y Personajes Solidarios hará una primera entrega en el hospital el 28 de diciembre.",
+    "La Hermandad de la Virgen del Águila, por su parte, ha puesto a la venta las colgaduras con la imagen del Niño Jesús de la Virgen del Águila para adornar los balcones. Se compran en el Santuario o por WhatsApp, con entrega a domicilio.",
+    "<span class='howto'>Martes 8, 13.00: bendición del Nacimiento de la Cabalgata de Alcalá, calle Mairena, 27 (Playmobil en el número 36). Martes 8, 13.15: bendición del Nacimiento del Rosario, en su casa de hermandad (visitas del 9 de diciembre al 4 de enero, de 18.00 a 20.30). Martes 8, 17.30: Belén del Dulce Nombre. Sábado 12, 12.00: teatro infantil «Cazadores de Tesoros», calle Antonio Guerra Ojeda (gratis). Sábado 12, desde 13.30: presentación de carrozas de ReyeSilos y Cartero Real (14.00-15.30), sede de la Cabalgata ReyeSilos. Sábado 12: V Zambomba de San Mateo. Martes 15, 21.00: igualá general del Dulce Nombre, sede del Consejo de Hermandades. Juguetes para el Virgen Macarena: en Matacandela, calle Gamazo, 16 (Sevilla), hasta el 31 de diciembre.</span>"
+   ],
+   "seo": [
+    "belenes-zambombas-cartero-real-alcala-8-12-15-diciembre",
+    "Belenes y Cartero Real: agenda navideña en Alcalá",
+    "La Cabalgata y el Rosario bendicen sus belenes el 8 de diciembre en Alcalá; el sábado 12 llegan el Cartero Real, la zambomba de San Mateo y ReyeSilos.",
+    [
+     "Cabalgata de Alcalá",
+     "Hermandad del Rosario",
+     "Cabalgata ReyeSilos",
+     "Cartero Real",
+     "Hermandad del Dulce Nombre",
+     "Hermandad del Soberano Poder",
+     "belenes"
+    ]
+   ]
+  },
+  {
+   "id": "tardes-con-plan-ayudas-fse-ayuntamientos-ocio-saludable-patios-colegios",
+   "sec": "alcala",
+   "kicker": "Ayudas",
+   "iso": "2026-12-07",
+   "hora": "07:13",
+   "src": "Boletín Oficial del Estado",
+   "fuente_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25626",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Sanidad abre «Tardes con Plan» a los ayuntamientos, con un 85 % de fondos europeos en Andalucía",
+   "sub": "La convocatoria reparte 37,5 millones del Fondo Social Europeo Plus para actividades de ocio saludable con niños fuera del horario lectivo",
+   "caption": "Datos principales de la convocatoria «Tardes con Plan» para entidades locales, publicada en el BOE del 5 de diciembre de 2026.",
+   "foto": "tardes-con-plan-ayudas-fse-entidades-locales-gfx.jpg",
+   "fotocredito": "El Panadero con datos del BOE",
+   "claves": [
+    "El Ministerio de Sanidad convoca el programa «Tardes con Plan» para entidades locales, con un presupuesto total de 53.894.499 euros, de los que 37.531.752 euros son ayuda del Fondo Social Europeo Plus.",
+    "En Andalucía la ayuda europea cubre el 85 % del coste de cada proyecto y el ayuntamiento aporta el resto.",
+    "Los ayuntamientos tienen dos meses desde el 6 de diciembre de 2026 para presentar su solicitud por la sede electrónica del Ministerio de Sanidad.",
+    "Las actividades se desarrollan fuera del horario lectivo, preferentemente en patios de colegios públicos, entre el 1 de diciembre de 2026 y el 30 de septiembre de 2029."
+   ],
+   "body": [
+    "El Ministerio de Sanidad ha abierto a los ayuntamientos la convocatoria del programa «Tardes con Plan», que financia actividades gratuitas de ocio saludable para niños, niñas y adolescentes fuera del horario lectivo, preferentemente en los patios de los colegios públicos. La orden se publicó en el Boletín Oficial del Estado (BOE) del sábado 5 de diciembre de 2026 y el Ayuntamiento de Alcalá de Guadaíra puede presentarse.",
+    "El presupuesto total de los proyectos que se seleccionen es de 53.894.499 euros. De esa cantidad, 37.531.752 euros son ayuda del Fondo Social Europeo Plus (FSE+) y el resto lo pagan las entidades locales beneficiarias.",
+    "La parte europea depende de la región. Andalucía figura entre las regiones menos desarrolladas, junto a Castilla-La Mancha, Extremadura, Ceuta y Melilla: en ellas el FSE+ cubre el 85 % del coste, frente al 60 % de las regiones en transición y el 40 % de las más desarrolladas. Ese grupo concentra el 58,66 % de la ayuda total de la medida.",
+    "## Qué financia «Tardes con Plan»",
+    "El programa abre y dinamiza espacios seguros fuera del horario escolar: las tardes de los días lectivos, los fines de semana y las vacaciones. Combina actividades planificadas sobre actividad física, alimentación, descanso y bienestar emocional con espacios más libres supervisados por profesionales. Según la orden, el objetivo es reducir la obesidad infantil y las desigualdades en salud en los barrios con menos renta.",
+    "Hasta ahora, la convocatoria estaba dirigida a entidades del tercer sector. Esta es la primera en la que pueden pedir la ayuda directamente los municipios, las mancomunidades y las diputaciones; estas últimas, para municipios de menos de 20.000 habitantes. Alcalá supera esa cifra, por lo que tendría que presentar su propia solicitud. Los proyectos se ejecutarán entre el 1 de diciembre de 2026 y el 30 de septiembre de 2029.",
+    "El Ayuntamiento no ha informado de si concurrirá a la convocatoria.",
+    "<span class='howto'>Quién puede pedirla: ayuntamientos, mancomunidades y diputaciones. Plazo: dos meses desde el 6 de diciembre de 2026. Cómo: solo por la sede electrónica del Ministerio de Sanidad, firmada por la Alcaldía o por quien tenga delegada la firma. Espacio: patios de centros educativos públicos con autorización de la Administración educativa o, si no es posible, otros espacios comunitarios. Las actividades son gratuitas para los participantes.</span>"
+   ],
+   "seo": [
+    "tardes-con-plan-ayudas-ayuntamientos-patios-escolares-fse",
+    "Tardes con Plan: ayudas para abrir patios escolares",
+    "Sanidad convoca «Tardes con Plan» para ayuntamientos: 37,5 millones del FSE+, con un 85 % de cofinanciación en Andalucía, y dos meses para solicitarlo.",
+    [
+     "Tardes con Plan",
+     "Ministerio de Sanidad",
+     "Fondo Social Europeo Plus",
+     "patios escolares",
+     "obesidad infantil",
+     "Ayuntamiento de Alcalá de Guadaíra"
+    ]
+   ]
+  },
   {
    "id": "tunel-tren-panaderos-inaugurado-paso-peatonal-ciclista-carril-bici-upo",
    "sec": "alcala",
@@ -302,7 +458,8 @@ window.EP = {
      "identidad andaluza",
      "Mercedes Casado"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "taxis-alcala-28-de-46-licencias-operativas-fica-hosteleros",
@@ -489,8 +646,7 @@ window.EP = {
      "Ana Isabel Jiménez",
      "Grupo R que R"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "exorno-floral-navidad-8100-plantas-alcala",
