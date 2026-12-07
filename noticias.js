@@ -75,10 +75,10 @@ window.EP = {
    "hasta": "2026-12-08"
   },
   {
-   "cuando": "Mar 8 dic",
-   "que": "La calle Malas Mañanas abre entera al tráfico y a los peatones",
-   "donde": "Calle Malas Mañanas",
-   "noticia": "medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur",
+   "cuando": "Mar 8 dic, 17.30",
+   "que": "Estreno de la calle Malas Mañanas, con encendido navideño y chocolate con churros",
+   "donde": "Rotonda de Malas Mañanas",
+   "noticia": "calle-malas-mananas-estreno-8-diciembre-encendido-navideno",
    "hasta": "2026-12-08"
   },
   {
@@ -268,6 +268,95 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "calle-malas-mananas-estreno-8-diciembre-encendido-navideno",
+   "sec": "alcala",
+   "kicker": "Obras",
+   "iso": "2026-12-07",
+   "hora": "21:53",
+   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytoguadaira/posts/pfbid02iooTYp536T9zw4gd1C1Vm6ptPe8f73x5G77ZUqWD3qUXJjrpsvZe7KWN1wSa1gHLl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá estrena la calle Malas Mañanas el martes 8 a las 17:30 con encendido navideño y chocolate con churros",
+   "sub": "El acto, junto a la rotonda de Malas Mañanas, incluye un paseo por la calle reformada y una proyección audiovisual",
+   "caption": "Cartel del Ayuntamiento de Alcalá de Guadaíra para el estreno de la calle Malas Mañanas, el martes 8 de diciembre.",
+   "foto": "calle-malas-mananas-estreno-8-diciembre-cartel-of.jpg",
+   "encuadre": "contain",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra estrena la calle Malas Mañanas el martes 8 de diciembre de 2026 a las 17:30, tras las obras de reforma.",
+    "El acto será junto a la rotonda de Malas Mañanas, con encendido navideño, paseo por la calle, proyección audiovisual y chocolate con churros.",
+    "Según el cartel municipal, la calle tiene telegestión del alumbrado, detectores de presencia, una estación meteorológica y pasos de peatones."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra estrenará la calle Malas Mañanas el martes 8 de diciembre de 2026 a las 17:30, tras las obras de reforma. El acto será junto a la rotonda de Malas Mañanas e incluirá el encendido navideño, un paseo por la calle, una proyección audiovisual y una merienda con chocolate y churros, según ha informado el Ayuntamiento en sus redes sociales.",
+    "El cartel municipal presenta la reforma con el lema «Una calle pensada para las personas» y enumera seis cambios: aparcamiento ordenado, telegestión del alumbrado, detectores de presencia, una estación meteorológica, pasos de peatones y lo que llama paisaje urbano sostenible. El Ayuntamiento no ha detallado en qué consiste cada mejora ni cuánto ha costado la obra.",
+    "Junto al escudo municipal, el cartel lleva los logotipos de la Diputación de Sevilla y de Emasesa, la empresa metropolitana de aguas de Sevilla. La publicación no aclara qué parte de los trabajos ha asumido cada una.",
+    "## Tres tramos de obra",
+    "La calle se ha reformado en tres tramos para no cortar todo el acceso a la vez, según explicó la concejala de Participación Ciudadana, Teresa García, en el programa La Tribuna, cuando el gobierno municipal <a href='#medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur'>anunció las próximas inauguraciones</a>. Con la apertura del martes, la calle queda abierta entera a vehículos, peatones y comercios.",
+    "El estreno forma parte de una semana de inauguraciones. El sábado 5 se abrió el <a href='#tunel-tren-panaderos-inaugurado-paso-peatonal-ciclista-carril-bici-upo'>túnel del tren de los panaderos</a> como paso para peatones y bicicletas, y el jueves 10 a las 17:00 está prevista la inauguración del Centro Cívico Medina de Haro, en la avenida Santa Lucía.",
+    "El martes 8 es festivo por la Inmaculada y coincide con la apertura de <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>tres belenes en la ciudad</a>, dentro del programa municipal de Navidad.",
+    "<span class='howto'>Estreno de la calle Malas Mañanas: martes 8 de diciembre de 2026, a las 17:30, junto a la rotonda de Malas Mañanas. Programa: acto institucional, encendido navideño, paseo por la calle, proyección audiovisual y chocolate con churros.</span>"
+   ],
+   "seo": [
+    "calle-malas-mananas-estreno-encendido-navideno-alcala",
+    "Calle Malas Mañanas: estreno el 8 de diciembre en Alcalá",
+    "Alcalá de Guadaíra estrena la calle Malas Mañanas el martes 8 de diciembre a las 17:30 con encendido navideño, paseo, proyección y chocolate con churros.",
+    [
+     "calle Malas Mañanas",
+     "obras municipales",
+     "Navidad 2026",
+     "Diputación de Sevilla",
+     "Emasesa",
+     "Ayuntamiento de Alcalá de Guadaíra"
+    ]
+   ]
+  },
+  {
+   "id": "retablo-virgen-fatima-bendicion-iglesia-inmaculada-alcarazo",
+   "sec": "hermandades",
+   "kicker": "Patrimonio religioso",
+   "iso": "2026-12-07",
+   "hora": "21:53",
+   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytoguadaira/posts/pfbid02V6CtP9Bn5sPg6ydnaL6koEo9YaBVtRnwYbCfMa3dZXkaxHRuLPh6sQtjLtn3NfR9l",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La iglesia de la Inmaculada de Alcalá bendice su nuevo retablo de la Virgen de Fátima, obra de Jesús Alcarazo",
+   "sub": "El párroco, Óscar Uwitonze, presidió el acto el lunes 7 de diciembre, víspera de la solemnidad de la Inmaculada",
+   "caption": "Asistentes a la bendición, ante el nuevo retablo de azulejo de la Virgen de Fátima en la iglesia de la Inmaculada de Alcalá de Guadaíra.",
+   "foto": "retablo-virgen-fatima-iglesia-inmaculada-bendicion-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La iglesia de la Inmaculada de Alcalá de Guadaíra bendijo el lunes 7 de diciembre de 2026 un nuevo retablo dedicado a la Virgen de Fátima.",
+    "El retablo es obra del artista Jesús Alcarazo y lo bendijo el párroco, Óscar Uwitonze.",
+    "Según el Ayuntamiento, la idea partió de Javier Criado y la apoyó la delegada de Fiestas Mayores, Rocío Bastida.",
+    "El Ayuntamiento no ha informado del coste de la obra ni de cómo se ha pagado."
+   ],
+   "body": [
+    "La iglesia de la Inmaculada de Alcalá de Guadaíra bendijo el lunes 7 de diciembre de 2026 un nuevo retablo dedicado a la Virgen de Fátima, obra del artista Jesús Alcarazo. El acto se celebró en la víspera de la solemnidad de la Inmaculada, según ha informado el Ayuntamiento en su perfil de Facebook.",
+    "La bendición corrió a cargo del párroco, Óscar Uwitonze. Asistieron el autor del retablo; Javier Criado, a quien el Ayuntamiento presenta como impulsor de la idea; la delegada de Fiestas Mayores, Rocío Bastida, que según la nota municipal también apoyó la iniciativa, y Ernesto Ollero, que siguió el desarrollo y la ejecución de la obra.",
+    "Según el Ayuntamiento, el retablo pasa a formar parte del patrimonio artístico y devocional del templo. Las fotografías difundidas por el Consistorio muestran una obra de azulejo pintado, en tonos azules, amarillos y ocres, con columnas a ambos lados de un panel central. Durante el acto se retiró el paño granate que la cubría.",
+    "## Sin datos sobre el coste",
+    "La nota municipal destaca la colaboración de las personas que han hecho posible el retablo, pero no detalla cuánto ha costado ni quién lo ha pagado, ni cuánto tiempo ha llevado su realización. Tampoco precisa en qué consistió el apoyo de la Delegación de Fiestas Mayores.",
+    "La bendición abrió las celebraciones de la Inmaculada en Alcalá. Ese mismo lunes, a las 19:00, las hermandades de la ciudad tenían convocada su <a href='#ofrenda-inmaculada-2026-capilla-santo-entierro'>ofrenda floral a la Inmaculada</a> en la capilla del Santo Entierro, según el Consejo General de Hermandades y Cofradías.",
+    "El martes 8 de diciembre, festivo por la solemnidad, la ciudad empieza además su programa de Navidad con la apertura de <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>tres belenes de hermandades y entidades</a>."
+   ],
+   "seo": [
+    "retablo-virgen-fatima-iglesia-inmaculada-alcala",
+    "Retablo de la Virgen de Fátima bendecido en Alcalá",
+    "La iglesia de la Inmaculada de Alcalá de Guadaíra bendice un retablo de azulejo de la Virgen de Fátima, obra de Jesús Alcarazo, la víspera del día 8.",
+    [
+     "Virgen de Fátima",
+     "iglesia de la Inmaculada",
+     "Jesús Alcarazo",
+     "retablo de azulejo",
+     "Rocío Bastida",
+     "Inmaculada 2026"
+    ]
+   ]
+  },
   {
    "id": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
    "sec": "hermandades",
