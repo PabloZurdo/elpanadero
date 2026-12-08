@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-07",
+  "actualizado": "2026-12-08",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -56,17 +56,14 @@ window.EP = {
    {
     "id": "comparsa-el-patriota-reconocimiento-identidad-andaluza-ruta-blas-infante",
     "fecha": "2026-12-07"
+   },
+   {
+    "id": "retablo-virgen-fatima-bendicion-iglesia-inmaculada-alcarazo",
+    "fecha": "2026-12-08"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "Lun 7 dic, 19.00",
-   "que": "Ofrenda floral de las hermandades a la Inmaculada",
-   "donde": "Capilla del Santo Entierro",
-   "noticia": "ofrenda-inmaculada-2026-capilla-santo-entierro",
-   "hasta": "2026-12-07"
-  },
   {
    "cuando": "8 dic, 17.30",
    "que": "Inauguración del Belén del Dulce Nombre, con exaltación de la Navidad",
@@ -265,9 +262,106 @@ window.EP = {
    "que": "Plazo de las ayudas de la Junta para eficiencia energética en viviendas",
    "donde": "Agencia Andaluza de la Energía, por vía telemática",
    "hasta": "2027-09-30"
+  },
+  {
+   "cuando": "Jue 10 dic, 20.00",
+   "que": "Presentación del cuento «Los niños de oro», de la Cabalgata de Reyes",
+   "donde": "Teatro Gutiérrez de Alba",
+   "noticia": "cuento-los-ninos-de-oro-cabalgata-presentacion-teatro-gutierrez-alba",
+   "hasta": "2026-12-10"
   }
  ],
  "noticias": [
+  {
+   "id": "rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades",
+   "sec": "hermandades",
+   "kicker": "Rocío",
+   "iso": "2026-12-08",
+   "hora": "12:36",
+   "src": "Hermandad del Rocío de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid02SBNG141JfVYt8RWJq7vKQwJLVQsE9hF3iCG3WXVEW1XXA8wWMpH8hVPhyVuZEuEtl&id=61567806238125",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Hermandad del Rocío de Alcalá peregrina a Almonte con más de una decena de hermandades en el Año Jubilar",
+   "sub": "La misa de su peregrinación extraordinaria anual se celebró el lunes 7 en la parroquia de la Asunción, con los estandartes de las cofradías alcalareñas",
+   "caption": "Altar con el Simpecado de la Hermandad del Rocío de Alcalá de Guadaíra, preparado para la misa de la peregrinación extraordinaria en Almonte.",
+   "foto": "rocio-peregrinacion-almonte-altar-simpecado-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Rocío de Alcalá de Guadaíra",
+   "claves": [
+    "La Hermandad de Nuestra Señora del Rocío de Alcalá de Guadaíra celebró el lunes 7 de diciembre de 2026 su peregrinación extraordinaria anual a Almonte.",
+    "La misa fue a las 11:00 en la parroquia de Nuestra Señora de la Asunción de Almonte, donde está la Virgen del Rocío durante su estancia en el pueblo.",
+    "Más de una decena de hermandades de Alcalá acompañaron a la del Rocío con sus estandartes, según la propia hermandad.",
+    "Al ser Año Jubilar del Rocío, concedido por la Santa Sede, los peregrinos podían ganar la indulgencia plenaria cumpliendo las condiciones de la Iglesia."
+   ],
+   "body": [
+    "La Hermandad de Nuestra Señora del Rocío de Alcalá de Guadaíra celebró el lunes 7 de diciembre su peregrinación extraordinaria anual a Almonte, acompañada por más de una decena de hermandades alcalareñas con sus estandartes. La misa fue a las 11:00 en la parroquia de Nuestra Señora de la Asunción, según ha informado la hermandad en su perfil de Facebook.",
+    "La peregrinación tuvo este año un escenario distinto. La Virgen del Rocío se encuentra en Almonte, y con motivo de esa venida la Santa Sede ha concedido un Año Jubilar. Por eso la hermandad alcalareña llevó su peregrinación a la parroquia de la Asunción, donde se venera a la Virgen durante su estancia en el pueblo.",
+    "La eucaristía la presidió el director espiritual de la hermandad, José Antonio Martínez Jiménez. El acompañamiento musical corrió a cargo del coro de la propia corporación, como es habitual en esta cita. Según la hermandad, los asistentes podían ganar la indulgencia plenaria del Año Jubilar si cumplían las condiciones que establece la Iglesia.",
+    "## Las hermandades de Alcalá, con sus estandartes",
+    "La presencia del resto de cofradías de la ciudad fue la novedad de esta edición. El Consejo General de Hermandades y Cofradías de Alcalá de Guadaíra anunció en sus redes que las hermandades alcalareñas participarían con sus estandartes. La del Rocío habló de «más de una decena» y agradeció el gesto a todas ellas.",
+    "En la peregrinación participaron también, como cada año, niños y jóvenes de San Juan de Dios. La hermandad recuerda que los acompañan desde hace más de cuatro décadas.",
+    "Antes de la misa, la hermandad compartió una imagen del altar preparado para su Simpecado en Almonte. Agradeció el trabajo al equipo de Priostía y a las personas que colaboraron en el montaje.",
+    "La hermandad, con sede en la parroquia de San Agustín, celebró en noviembre <a href='#rocio-xliii-aniversario-pregonero-2027-nuevas-reglas'>su 43 aniversario</a>, después de aprobar en cabildo sus nuevas Reglas. Su siguiente cita fuera de Alcalá ya tiene fecha: una representación de la hermandad asistió el 26 de noviembre a la reunión de la Asociación Camino del Rocío Sin Barreras, que prepara su sexta edición para los días 2, 3 y 4 de abril de 2027. Esta iniciativa organiza la peregrinación para personas con discapacidad o con dificultades para hacer el camino.",
+    "<span class='howto'>Próxima cita: VI Camino del Rocío Sin Barreras, del 2 al 4 de abril de 2027, organizado por la asociación del mismo nombre con la colaboración de las hermandades rocieras.</span>"
+   ],
+   "seo": [
+    "hermandad-rocio-alcala-peregrinacion-extraordinaria-almonte-ano-jubilar",
+    "Rocío de Alcalá: peregrinación a Almonte en el Año Jubilar",
+    "La Hermandad del Rocío de Alcalá de Guadaíra peregrinó el 7 de diciembre a Almonte con más de una decena de hermandades locales y sus estandartes.",
+    [
+     "Hermandad del Rocío de Alcalá",
+     "Almonte",
+     "Año Jubilar del Rocío",
+     "Consejo de Hermandades de Alcalá",
+     "Simpecado",
+     "Camino del Rocío Sin Barreras"
+    ]
+   ]
+  },
+  {
+   "id": "cuento-los-ninos-de-oro-cabalgata-presentacion-teatro-gutierrez-alba",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-08",
+   "hora": "12:36",
+   "src": "Cabalgata de Reyes Magos de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/cabalgatadealcala/posts/pfbid02Y8gvzeqaL3MAzLxrXaSECGkK3Px7pjJtihAYzBko9oKnokDTwp2X7PJdWi8KToEql",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Cabalgata de Alcalá presenta el jueves 10 el cuento «Los niños de oro» en el Teatro Gutiérrez de Alba",
+   "sub": "El acto, a las 20:00 y con entrada libre hasta completar aforo, contará con la Escolanía de María Santísima de la Trinidad",
+   "caption": "Invitación de la Asociación de Amigos de los Reyes Magos-Cabalgata de Alcalá a la presentación del cuento «Los niños de oro».",
+   "foto": "cuento-los-ninos-de-oro-cabalgata-invitacion-of.jpg",
+   "encuadre": "contain",
+   "fotocredito": "Facebook de la Cabalgata de Reyes Magos de Alcalá de Guadaíra",
+   "claves": [
+    "La Asociación de Amigos de los Reyes Magos-Cabalgata de Alcalá de Guadaíra presenta el cuento «Los niños de oro» el jueves 10 de diciembre de 2026 a las 20:00.",
+    "El acto será en el Teatro Gutiérrez de Alba, en la calle Nuestra Señora del Águila, 49, con entrada libre hasta completar aforo.",
+    "El cuento lo han escrito Aurora Boge Rojas y Dania García-Donas Márquez, y lo han ilustrado Macarena Boge Rojas y Lola García-Donas Márquez."
+   ],
+   "body": [
+    "La Asociación de Amigos de los Reyes Magos-Cabalgata de Alcalá de Guadaíra presenta el jueves 10 de diciembre, a las 20:00, el cuento «Los niños de oro» en el Teatro Gutiérrez de Alba. La entrada es libre hasta completar el aforo, según ha anunciado la asociación en su perfil de Facebook.",
+    "El libro lo firman como autoras Aurora Boge Rojas y Dania García-Donas Márquez. Las ilustraciones son de Macarena Boge Rojas y Lola García-Donas Márquez. La Cabalgata no ha adelantado el argumento del cuento ni si se pondrá a la venta ni a qué precio.",
+    "La presentación tendrá música. Intervendrá la Escolanía de María Santísima de la Trinidad, según la invitación que ha difundido la asociación. El teatro está en la calle Nuestra Señora del Águila, número 49.",
+    "## Una semana cargada para la Cabalgata",
+    "La presentación llega en plena cuenta atrás hacia el 5 de enero de 2027. Este martes 8 de diciembre, a las 13:00, la Cabalgata inaugura y bendice su Nacimiento, repartido en dos locales de la calle Mairena: uno tradicional en el número 27 y otro de Playmobil en el número 36, como recogió El Panadero en <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>su agenda de belenes y zambombas</a>.",
+    "La asociación mantiene además su IX Ciclo de Teatro Infantil. El sábado 12 de diciembre, a las 12:00, la compañía Teatro Divertido representará «Cazadores de tesoros» en la calle Antonio Guerra Ojeda. En su taller siguen los trabajos de <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>las más de doce carrozas nuevas</a> que saldrán a la calle la tarde del 5 de enero. El cartel de esa salida lo firma <a href='#cartel-cabalgata-reyes-2027-mariano-fernandez-goncer'>Mariano Fernández Goncer</a>.",
+    "<span class='howto'>Presentación de «Los niños de oro»: jueves 10 de diciembre, 20:00. Teatro Gutiérrez de Alba, calle Nuestra Señora del Águila, 49. Entrada libre hasta completar aforo.</span>"
+   ],
+   "seo": [
+    "cuento-los-ninos-de-oro-cabalgata-alcala-teatro-gutierrez-alba",
+    "«Los niños de oro»: cuento de la Cabalgata de Alcalá",
+    "La Cabalgata de Reyes de Alcalá de Guadaíra presenta el cuento «Los niños de oro» el jueves 10 de diciembre a las 20:00 en el Teatro Gutiérrez de Alba.",
+    [
+     "Cabalgata de Reyes Magos de Alcalá",
+     "Los niños de oro",
+     "Teatro Gutiérrez de Alba",
+     "Escolanía de María Santísima de la Trinidad",
+     "Navidad 2026",
+     "cuento infantil"
+    ]
+   ]
+  },
   {
    "id": "calle-malas-mananas-estreno-8-diciembre-encendido-navideno",
    "sec": "alcala",
@@ -355,7 +449,8 @@ window.EP = {
      "Rocío Bastida",
      "Inmaculada 2026"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
@@ -547,8 +642,7 @@ window.EP = {
      "identidad andaluza",
      "Mercedes Casado"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "taxis-alcala-28-de-46-licencias-operativas-fica-hosteleros",
