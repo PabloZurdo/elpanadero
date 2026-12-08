@@ -273,6 +273,50 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "pregonero-juvenil-semana-santa-2027-adrian-garcia-perez",
+   "sec": "hermandades",
+   "kicker": "Semana Santa",
+   "iso": "2026-12-08",
+   "hora": "21:58",
+   "src": "Hermandad del Perdón (Facebook)",
+   "fuente_url": "https://www.facebook.com/perdondealcala/posts/pfbid0skLEaJT8RmjGrqNjtMCDjpC4qxQYdBS6hGuaHaByVZdWnHGMunYPr2jg7Aor7jRbl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Adrián García Pérez, de 24 años, será el pregonero juvenil de la Semana Santa 2027 de Alcalá",
+   "sub": "El nuevo pregonero, criado en Pablo VI, es hermano de la Amargura y secretario tercero de la junta de gobierno del Águila",
+   "caption": "Adrián García Pérez, pregonero juvenil de la Semana Santa 2027 de Alcalá de Guadaíra, ante el azulejo del Cristo del Amor.",
+   "foto": "pregonero-juvenil-2027-adrian-garcia-perez-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Perdón",
+   "claves": [
+    "Adrián García Pérez, de 24 años, ha sido nombrado pregonero juvenil de la Semana Santa 2027 de Alcalá de Guadaíra.",
+    "El pregón juvenil lo organiza la juventud de la Hermandad del Perdón, que ha dado a conocer el nombramiento en su perfil de Facebook.",
+    "García es graduado en Ciencias Políticas por la Universidad Complutense y ha estudiado las hermandades desde la sociología y la ciencia política.",
+    "Es hermano de la Amargura desde niño y secretario tercero de la junta de gobierno de la Hermandad del Águila."
+   ],
+   "body": [
+    "Adrián García Pérez, vecino de Alcalá de Guadaíra de 24 años, pronunciará el pregón juvenil de la Semana Santa de 2027. Lo ha anunciado la Hermandad del Perdón en su perfil de Facebook. Su grupo joven es el que organiza cada año este pregón, dedicado a la forma de vivir la Semana Santa de los cofrades más jóvenes de la ciudad.",
+    "Según la semblanza que ha difundido el Perdón, García nació y pasó su infancia en el barrio de Pablo VI. Al cumplir los 18 años se marchó a Madrid, donde vivió cuatro años y se graduó en Ciencias Políticas por la Universidad Complutense. Después hizo un máster en Consultoría Económica en la Universidad de Sevilla y ahora sigue formándose en Comunicación Política.",
+    "## Las hermandades, también como objeto de estudio",
+    "La hermandad destaca que parte de su trabajo académico ha tratado el fenómeno de las cofradías desde la sociología y la ciencia política. Según el Perdón, esa investigación aporta claves para entender cómo viven hoy los jóvenes la religiosidad y qué papel tienen las hermandades en la sociedad actual.",
+    "Su vida parroquial está ligada a San Mateo, donde recibió su formación cristiana y donde hoy es catequista. Pertenece desde niño a la Hermandad de la Amargura y colabora en su equipo de comunicación. También es hermano de la Hermandad de Santa María del Águila, en cuya junta de gobierno ocupa el cargo de secretario tercero.",
+    "La Hermandad de la Amargura, que este mes prepara la <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>procesión del Niño Dios del 2 de enero</a>, ha felicitado en sus redes a su hermano. La corporación considera el nombramiento un reconocimiento a su compromiso y a su vínculo con las tradiciones cofrades de Alcalá, y confía en que sabrá transmitir lo que significa vivir la Semana Santa siendo joven.",
+    "Ni el Perdón ni la Amargura han detallado todavía la fecha ni el lugar del pregón juvenil de 2027."
+   ],
+   "seo": [
+    "pregonero-juvenil-semana-santa-2027-alcala-adrian-garcia",
+    "Pregonero juvenil Semana Santa 2027 Alcalá: Adrián García",
+    "Adrián García Pérez, de 24 años y hermano de la Amargura y del Águila, dará el pregón juvenil de la Semana Santa 2027 de Alcalá de Guadaíra.",
+    [
+     "pregón juvenil",
+     "Semana Santa 2027",
+     "Hermandad del Perdón",
+     "Hermandad de la Amargura",
+     "Hermandad del Águila",
+     "Pablo VI"
+    ]
+   ]
+  },
+  {
    "id": "rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades",
    "sec": "hermandades",
    "kicker": "Rocío",
@@ -369,34 +413,35 @@ window.EP = {
    "iso": "2026-12-07",
    "hora": "21:53",
    "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/aytoguadaira/posts/pfbid02iooTYp536T9zw4gd1C1Vm6ptPe8f73x5G77ZUqWD3qUXJjrpsvZe7KWN1wSa1gHLl",
+   "fuente_url": "https://www.facebook.com/aytoguadaira/posts/pfbid02QeuZvtfrgnx3AKWVjiNmts6achpsQpKXxjoCGhYTUbkE559WJUzkLJnpJXGPD1SKl",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
-   "title": "Alcalá estrena la calle Malas Mañanas el martes 8 a las 17:30 con encendido navideño y chocolate con churros",
-   "sub": "El acto, junto a la rotonda de Malas Mañanas, incluye un paseo por la calle reformada y una proyección audiovisual",
-   "caption": "Cartel del Ayuntamiento de Alcalá de Guadaíra para el estreno de la calle Malas Mañanas, el martes 8 de diciembre.",
-   "foto": "calle-malas-mananas-estreno-8-diciembre-cartel-of.jpg",
-   "encuadre": "contain",
+   "title": "Alcalá estrena la calle Malas Mañanas reformada con encendido navideño y merienda para los vecinos",
+   "sub": "La alcaldesa, Ana Isabel Jiménez, sostiene que la reforma convierte Malas Mañanas en «una de las mejores calles de Alcalá para vivir»",
+   "caption": "Vecinos en la calle Malas Mañanas durante el estreno de la reforma y el encendido del alumbrado navideño, el 8 de diciembre de 2026.",
+   "foto": "calle-malas-mananas-inauguracion-vecinos-alumbrado-of.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
    "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra estrena la calle Malas Mañanas el martes 8 de diciembre de 2026 a las 17:30, tras las obras de reforma.",
-    "El acto será junto a la rotonda de Malas Mañanas, con encendido navideño, paseo por la calle, proyección audiovisual y chocolate con churros.",
-    "Según el cartel municipal, la calle tiene telegestión del alumbrado, detectores de presencia, una estación meteorológica y pasos de peatones."
+    "El Ayuntamiento de Alcalá de Guadaíra estrenó el martes 8 de diciembre de 2026 la calle Malas Mañanas tras su rehabilitación integral.",
+    "Según el Ayuntamiento, la calle tiene ahora arbolado, alumbrado nuevo y mobiliario urbano, y la reordenación del tráfico no ha eliminado ninguna plaza de aparcamiento.",
+    "El acto incluyó el encendido del alumbrado navideño, un paseo por la calle, una proyección audiovisual y chocolate con churros.",
+    "El Ayuntamiento no ha detallado el coste de la obra ni qué parte han asumido la Diputación de Sevilla y Emasesa."
    ],
    "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra estrenará la calle Malas Mañanas el martes 8 de diciembre de 2026 a las 17:30, tras las obras de reforma. El acto será junto a la rotonda de Malas Mañanas e incluirá el encendido navideño, un paseo por la calle, una proyección audiovisual y una merienda con chocolate y churros, según ha informado el Ayuntamiento en sus redes sociales.",
-    "El cartel municipal presenta la reforma con el lema «Una calle pensada para las personas» y enumera seis cambios: aparcamiento ordenado, telegestión del alumbrado, detectores de presencia, una estación meteorológica, pasos de peatones y lo que llama paisaje urbano sostenible. El Ayuntamiento no ha detallado en qué consiste cada mejora ni cuánto ha costado la obra.",
+    "El Ayuntamiento de Alcalá de Guadaíra estrenó en la tarde del martes 8 de diciembre de 2026 la calle Malas Mañanas, tras las obras de rehabilitación integral. La alcaldesa, Ana Isabel Jiménez, y miembros del equipo de gobierno compartieron con los vecinos un paseo por la calle, la proyección de un audiovisual, el encendido del alumbrado navideño y una merienda con chocolate y churros, según ha informado el Ayuntamiento en sus redes sociales.",
+    "Según la nota municipal, la calle es ahora más cómoda para el peatón, tiene arbolado nuevo que dará sombra, alumbrado de bajo consumo y mobiliario urbano renovado. El Ayuntamiento afirma que la reordenación del tráfico y de los aparcamientos se ha hecho sin perder ninguna plaza.",
+    "«Es un día que me llena de ilusión porque es el principio de algo muy hermoso y porque supone un reconocimiento para todos los vecinos de esta calle», dijo la alcaldesa, según el Ayuntamiento. Jiménez añadió que la reforma era «uno de nuestros compromisos» y que el objetivo era hacer de Malas Mañanas «una de las mejores calles de Alcalá para vivir».",
+    "## Lo que anunciaba el cartel",
+    "El cartel con el que el Ayuntamiento convocó el acto presentaba la reforma con el lema «Una calle pensada para las personas» y enumeraba seis cambios: aparcamiento ordenado, telegestión del alumbrado, detectores de presencia, una estación meteorológica, pasos de peatones y lo que llamaba paisaje urbano sostenible. El Ayuntamiento no ha detallado cuánto ha costado la obra.",
     "Junto al escudo municipal, el cartel lleva los logotipos de la Diputación de Sevilla y de Emasesa, la empresa metropolitana de aguas de Sevilla. La publicación no aclara qué parte de los trabajos ha asumido cada una.",
-    "## Tres tramos de obra",
     "La calle se ha reformado en tres tramos para no cortar todo el acceso a la vez, según explicó la concejala de Participación Ciudadana, Teresa García, en el programa La Tribuna, cuando el gobierno municipal <a href='#medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur'>anunció las próximas inauguraciones</a>. Con la apertura del martes, la calle queda abierta entera a vehículos, peatones y comercios.",
     "El estreno forma parte de una semana de inauguraciones. El sábado 5 se abrió el <a href='#tunel-tren-panaderos-inaugurado-paso-peatonal-ciclista-carril-bici-upo'>túnel del tren de los panaderos</a> como paso para peatones y bicicletas, y el jueves 10 a las 17:00 está prevista la inauguración del Centro Cívico Medina de Haro, en la avenida Santa Lucía.",
-    "El martes 8 es festivo por la Inmaculada y coincide con la apertura de <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>tres belenes en la ciudad</a>, dentro del programa municipal de Navidad.",
-    "<span class='howto'>Estreno de la calle Malas Mañanas: martes 8 de diciembre de 2026, a las 17:30, junto a la rotonda de Malas Mañanas. Programa: acto institucional, encendido navideño, paseo por la calle, proyección audiovisual y chocolate con churros.</span>"
+    "<span class='howto'>Calle Malas Mañanas: abierta entera al tráfico, a los peatones y a los comercios desde el martes 8 de diciembre de 2026, tras las obras de reforma en tres tramos.</span>"
    ],
    "seo": [
-    "calle-malas-mananas-estreno-encendido-navideno-alcala",
-    "Calle Malas Mañanas: estreno el 8 de diciembre en Alcalá",
-    "Alcalá de Guadaíra estrena la calle Malas Mañanas el martes 8 de diciembre a las 17:30 con encendido navideño, paseo, proyección y chocolate con churros.",
+    "calle-malas-mananas-estreno-reforma-alcala",
+    "Calle Malas Mañanas: Alcalá estrena la reforma",
+    "Alcalá de Guadaíra estrenó el 8 de diciembre la calle Malas Mañanas reformada, con arbolado, alumbrado nuevo, encendido navideño y merienda vecinal.",
     [
      "calle Malas Mañanas",
      "obras municipales",
@@ -405,7 +450,8 @@ window.EP = {
      "Emasesa",
      "Ayuntamiento de Alcalá de Guadaíra"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-08T21:58"
   },
   {
    "id": "retablo-virgen-fatima-bendicion-iglesia-inmaculada-alcarazo",
