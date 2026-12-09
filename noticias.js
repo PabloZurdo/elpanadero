@@ -241,9 +241,342 @@ window.EP = {
    "donde": "Teatro Gutiérrez de Alba",
    "noticia": "cuento-los-ninos-de-oro-cabalgata-presentacion-teatro-gutierrez-alba",
    "hasta": "2026-12-10"
+  },
+  {
+   "cuando": "Hasta el 5 ene, lun-vie 10.00-14.00",
+   "que": "Belén tradicional del Ayuntamiento (gratis)",
+   "donde": "Ayuntamiento, antesala del Salón de Plenos",
+   "noticia": "belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata",
+   "hasta": "2027-01-05"
+  },
+  {
+   "cuando": "Hasta el 23 dic",
+   "que": "Inscripción en el XIII Certamen de Nacimientos de la Cabalgata",
+   "donde": "cabalgatalcala.es",
+   "noticia": "belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata",
+   "hasta": "2026-12-23"
   }
  ],
  "noticias": [
+  {
+   "id": "ani-impugna-listados-vpo-mar-mediterraneo-auditoria",
+   "sec": "politica",
+   "kicker": "Vivienda",
+   "iso": "2026-12-09",
+   "hora": "22:06",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=hwi_1DQfwW8&t=170s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá Nos Importa impugna las listas de las 107 VPO de Mar Mediterráneo y pide parar el sorteo",
+   "sub": "El grupo municipal reclama una auditoría de todas las solicitudes y un informe sobre el expediente de la concejala Paula Fuster",
+   "caption": "Cartel con la recreación de la promoción de viviendas protegidas de la avenida Mar Mediterráneo, en Alcalá de Guadaíra.",
+   "foto": "ani-impugnacion-vpo-mar-mediterraneo-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Alcalá Nos Importa registró el 7 de diciembre un escrito que impugna los listados provisionales del sorteo de las 107 viviendas protegidas de Mar Mediterráneo.",
+    "El grupo pide suspender de forma cautelar el procedimiento y revisar todas las solicitudes admitidas y excluidas.",
+    "Reclama una auditoría administrativa y técnica y un informe específico sobre el expediente de la concejala socialista Paula Fuster.",
+    "El propio grupo reconoce que los testimonios de vecinos en los que se apoya están pendientes de comprobación documental."
+   ],
+   "body": [
+    "El grupo municipal Alcalá Nos Importa ha impugnado los listados provisionales de participantes en el sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo, en Alcalá de Guadaíra. En un escrito registrado el lunes 7 de diciembre de 2026, pide suspender de forma cautelar el procedimiento y revisar todas las solicitudes, según ha explicado su portavoz, José Luis Roldán.",
+    "El escrito va dirigido al Ayuntamiento y a la presidencia del Consejo de Administración de VIVE Alcalá, la empresa municipal que promueve las viviendas. La formación no se limita al caso de la concejala socialista Paula Fuster, cuya presencia en el listado abrió la polémica, y plantea revisar el conjunto de solicitudes admitidas y excluidas.",
+    "## Dudas sobre el registro de demandantes",
+    "Alcalá Nos Importa cuestiona cómo se actualizaron las inscripciones en el Registro Municipal de Demandantes de Vivienda Protegida y cómo se comprobaron las circunstancias económicas, personales y patrimoniales de los solicitantes. El grupo asegura que varios vecinos le han trasladado que sus inscripciones no se renovaron, que algunas personas compraron una vivienda después de inscribirse o que otras quedaron fuera pese a cumplir, a su juicio, las condiciones.",
+    "El propio grupo reconoce que esos testimonios están pendientes de comprobación documental. Por eso pide una auditoría administrativa y técnica del procedimiento que aclare cuántas inscripciones estaban caducadas, qué comprobaciones se hicieron y si hubo errores al elaborar las listas. También solicita un informe específico sobre el expediente de Paula Fuster y que no se aprueben las listas definitivas ni se celebre el sorteo hasta que se resuelvan sus alegaciones.",
+    "## El caso de la concejala",
+    "Fuster, delegada de Comercio, Juventud y Empleo, <a href='#paula-fuster-listado-vpo-mar-mediterraneo-pide-exclusion'>pidió por escrito salir del sorteo</a> después de que se conociera que figuraba en el listado provisional. Según su versión, se inscribió como demandante en septiembre de 2022, antes de formar parte de la corporación, y ya no tiene intención de optar a una vivienda protegida.",
+    "El PP ha vuelto a cargar contra la concejala este miércoles 9 de diciembre en su perfil de Facebook. Sostiene que Fuster era demandante de vivienda protegida en 2025, cuando ya ocupaba su puesto en el gobierno municipal, y que cobra 45.500 euros al año. Ni el Ayuntamiento ni VIVE Alcalá se han pronunciado en público sobre el escrito de Alcalá Nos Importa.",
+    "Las listas provisionales se publicaron el 1 de diciembre con <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>un plazo de cinco días para alegar</a>. Las viviendas, todas de dos dormitorios, cuestan 115.000 euros, más 15.000 por la plaza de garaje y el trastero. Tras resolver las alegaciones, el Consejo de Administración de VIVE Alcalá debe fijar la fecha, el lugar y la hora del sorteo, que se hará ante notario."
+   ],
+   "seo": [
+    "alcala-nos-importa-impugna-listas-vpo-mar-mediterraneo",
+    "VPO Mar Mediterráneo: Alcalá Nos Importa impugna las listas",
+    "Alcalá Nos Importa impugna las listas provisionales de las 107 VPO de Mar Mediterráneo en Alcalá y pide auditar las solicitudes y suspender el sorteo.",
+    [
+     "Alcalá Nos Importa",
+     "José Luis Roldán",
+     "VIVE Alcalá",
+     "Mar Mediterráneo",
+     "vivienda protegida",
+     "Paula Fuster"
+    ]
+   ]
+  },
+  {
+   "id": "monumento-natural-riberas-accesibilidad-12-accesos-47607-euros",
+   "sec": "alcala",
+   "kicker": "Medio ambiente",
+   "iso": "2026-12-09",
+   "hora": "22:06",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10064/la-delegacion-de-monumento-natural-medioambiente-y-sostenibilidad-impulsa-un-proyecto-de-accesibilidad-integral-en-la-ribera",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá adaptará 12 accesos del Monumento Natural Riberas del Guadaíra por 47.607 euros",
+   "sub": "El proyecto elimina barreras, crea pasos más anchos y añade pavimento podotáctil para personas con discapacidad visual en dos meses de obra",
+   "caption": "La delegada de Monumento Natural, Medioambiente y Sostenibilidad, Luisa Campos, en la presentación del proyecto de accesibilidad en los accesos al Monumento Natural.",
+   "foto": "monumento-natural-riberas-accesibilidad-luisa-campos-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra adaptará 12 accesos del Monumento Natural Riberas del Guadaíra para eliminar barreras arquitectónicas.",
+    "El proyecto tiene un presupuesto de licitación de 47.607,09 euros, IVA incluido, y un plazo de ejecución previsto de dos meses.",
+    "En el acceso al Parque de la Retama se proyecta un corredor peatonal protegido con un paso accesible de al menos 90 centímetros.",
+    "Se instalará pavimento podotáctil donde sea necesario para orientar a las personas con discapacidad visual."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra adaptará 12 accesos del Monumento Natural Riberas del Guadaíra para que personas con movilidad reducida, usuarios de silla de ruedas, mayores, familias con carritos y personas con discapacidad visual puedan entrar y recorrer el parque. El proyecto tiene un presupuesto de licitación de 47.607,09 euros, IVA incluido, y un plazo de ejecución previsto de dos meses.",
+    "Lo ha anunciado este miércoles 9 de diciembre la delegada municipal de Monumento Natural, Medioambiente y Sostenibilidad, Luisa Campos. Según la nota del Ayuntamiento, las obras comenzarán «en breve», sin fecha concreta.",
+    "## Qué obras se harán",
+    "El proyecto ha detectado accesos con barreras arquitectónicas, desniveles, pasos peatonales demasiado estrechos y elementos deteriorados. Las actuaciones previstas son la adaptación de accesos peatonales, la apertura de pasos nuevos con espacio para maniobrar, vados y rebajes en los acerados, la mejora de algunos pavimentos y la renovación de elementos dañados en los accesos para vehículos.",
+    "En el acceso al Parque de la Retama se proyecta un corredor peatonal protegido con elementos de madera, con un paso accesible de al menos 90 centímetros, para separar a peatones y vehículos. En los accesos que necesiten talanqueras nuevas o modificadas se dejará un espacio de giro mínimo de 1,20 metros. Donde haga falta se colocará pavimento podotáctil, que avisa y orienta a las personas ciegas o con baja visión.",
+    "El plano municipal del proyecto sitúa los puntos de actuación en el Mirador de Oromana, el Parque de San Francisco, el Molino de la Tapada, las zonas este y oeste del Parque de la Retama, el Antiguo Manantial de la Fuensanta, el Camino de la Fuensanta y las zonas sur y norte del Parque Puente del Dragón.",
+    "«Son cuestiones que pueden parecer pequeñas sobre el plano, pero que en la práctica condicionan la autonomía de muchas personas», afirmó Campos. La delegada defendió que proteger el entorno natural también supone «garantizar que la ciudadanía pueda disfrutar de ese patrimonio en condiciones de seguridad, autonomía e igualdad».",
+    "El Ayuntamiento no ha detallado si la obra ya está adjudicada ni qué empresa la ejecutará. El Monumento Natural Riberas del Guadaíra recorre el río a su paso por la ciudad y reúne los pinares de Oromana, los molinos harineros y varios parques urbanos."
+   ],
+   "seo": [
+    "accesibilidad-monumento-natural-riberas-guadaira-12-accesos",
+    "Accesibilidad en Riberas del Guadaíra: 12 accesos en Alcalá",
+    "Alcalá de Guadaíra adaptará 12 accesos del Monumento Natural Riberas del Guadaíra por 47.607 euros, con pasos más anchos y pavimento podotáctil.",
+    [
+     "Monumento Natural Riberas del Guadaíra",
+     "Luisa Campos",
+     "accesibilidad",
+     "Parque de la Retama",
+     "Oromana",
+     "discapacidad visual"
+    ]
+   ]
+  },
+  {
+   "id": "junta-gobierno-molinos-san-juan-realaje-colonias-felinas-merito-academico",
+   "sec": "alcala",
+   "kicker": "Junta de Gobierno",
+   "iso": "2026-12-09",
+   "hora": "22:06",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=hwi_1DQfwW8&t=290s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Junta de Gobierno de Alcalá aprueba reparar los molinos de San Juan y el Realaje",
+   "sub": "Los acuerdos incluyen ayudas de transporte para personas en inserción laboral, los premios al mérito académico y el servicio de recogida de animales",
+   "caption": "Fachada del Centro Cívico Medina de Haro, en la avenida Santa Lucía de Alcalá de Guadaíra.",
+   "foto": "junta-gobierno-molinos-colonias-felinas-medina-haro-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La Junta de Gobierno Local de Alcalá de Guadaíra ha aprobado la reparación y consolidación de los molinos de San Juan y el Realaje.",
+    "También ha aprobado ayudas para los desplazamientos de las personas que participan en itinerarios de inserción laboral.",
+    "Los acuerdos incluyen la concesión de los premios al mérito académico y el suministro de mobiliario para el Centro Cívico Medina de Haro.",
+    "Se ha aprobado el servicio de recogida, albergue y adopción de animales abandonados y la gestión de las colonias felinas."
+   ],
+   "body": [
+    "La Junta de Gobierno Local de Alcalá de Guadaíra ha aprobado en su última sesión la reparación y consolidación de los molinos de San Juan y el Realaje, dos elementos del patrimonio histórico de la ciudad, junto con un paquete de acuerdos sobre empleo, educación, espacios públicos y bienestar animal.",
+    "El Ayuntamiento no ha detallado el importe de cada acuerdo, la empresa adjudicataria ni el plazo de ejecución de las obras en los molinos.",
+    "## Empleo y educación",
+    "En materia de empleo, la Junta ha aprobado ayudas para los desplazamientos de las personas que siguen itinerarios de inserción laboral. El objetivo es facilitar que asistan a las actividades de esos procesos. En educación, ha concedido los premios al mérito académico, que reconocen el rendimiento del alumnado.",
+    "Otro acuerdo contempla el suministro de mobiliario y equipamiento para el Centro Cívico Medina de Haro, en el Distrito Este. El Ayuntamiento <a href='#medina-de-haro-mobiliario-equipamiento-adjudicado'>adjudicó ese contrato en noviembre</a> y el edificio de la avenida Santa Lucía se inaugura el jueves 10 de diciembre a las 17:00.",
+    "## Alumbrado, juegos infantiles y bomberos",
+    "La Junta ha aprobado la acometida eléctrica para el alumbrado de las calles Malas Mañanas y Francisco Calatrava Jurado, del colegio Antonio Machado y del centro de adultos Diamantino García Acosta. La calle Malas Mañanas <a href='#calle-malas-mananas-estreno-8-diciembre-encendido-navideno'>se estrenó reformada el martes 8</a>. También ha dado luz verde a los juegos infantiles de la avenida Escultor La Roldana y al suministro de materiales para el mantenimiento de edificios municipales, señalización vial, parques, vías públicas y alumbrado.",
+    "En bienestar animal, se ha aprobado el servicio de recogida, albergue y adopción de animales de compañía abandonados, perdidos o muertos en espacios públicos, junto con la gestión integral de las colonias felinas. Para el servicio de extinción de incendios se ha aprobado el suministro de herramientas, equipos de protección, comunicaciones y mobiliario.",
+    "Los molinos de San Juan y el Realaje forman parte del conjunto de molinos harineros del río Guadaíra, ligado a la historia del pan de Alcalá."
+   ],
+   "seo": [
+    "junta-gobierno-alcala-molinos-san-juan-realaje-colonias-felinas",
+    "Junta de Gobierno de Alcalá: molinos y colonias felinas",
+    "La Junta de Gobierno de Alcalá de Guadaíra aprueba reparar los molinos de San Juan y el Realaje, ayudas de transporte y el servicio de colonias felinas.",
+    [
+     "Junta de Gobierno Local",
+     "Molino de San Juan",
+     "Molino del Realaje",
+     "colonias felinas",
+     "premios al mérito académico",
+     "Centro Cívico Medina de Haro"
+    ]
+   ]
+  },
+  {
+   "id": "perdon-angustias-40-aniversario-ajuar-amargura-exaltacion-navidad",
+   "sec": "hermandades",
+   "kicker": "Inmaculada",
+   "iso": "2026-12-09",
+   "hora": "22:06",
+   "src": "Hermandad del Perdón (Facebook)",
+   "fuente_url": "https://www.facebook.com/perdondealcala/posts/pfbid031q4YyQ9sEmTprHf2e2b3jEQzaRHnQax7yCriSsyfbJqNUYX6gY5aRyu3Q4YGqQJAl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Más de 80 devotos regalan blondas y encajes a la Virgen de las Angustias del Perdón por sus 40 años",
+   "sub": "La Amargura celebró el mismo día de la Inmaculada su función, la bendición de su belén y la exaltación de la Navidad de Adrián García Pérez",
+   "caption": "Blonda de encaje regalada a la Virgen de las Angustias de la Hermandad del Perdón por el 40 aniversario de su bendición.",
+   "foto": "perdon-angustias-40-aniversario-blondas-of.jpg",
+   "fotocredito": "Facebook de la Hermandad del Perdón",
+   "claves": [
+    "Más de 80 hermanos y devotos costearon varias piezas de encaje para la Virgen de las Angustias de la Hermandad del Perdón de Alcalá de Guadaíra.",
+    "El regalo conmemora el 40 aniversario de la bendición de la imagen, que la hermandad celebrará hasta octubre de 2027.",
+    "Las piezas se bendijeron el martes 8 de diciembre al final de la Función a la Inmaculada Concepción.",
+    "La Hermandad de la Amargura celebró ese día su función, bendijo su belén y escuchó la exaltación de la Navidad de Adrián García Pérez."
+   ],
+   "body": [
+    "Más de 80 hermanos, fieles y devotos de la Hermandad del Perdón de Alcalá de Guadaíra han regalado a la Virgen de las Angustias varias piezas de encaje por el 40 aniversario de su bendición. Las prendas se bendijeron el martes 8 de diciembre, al terminar la Función Solemne a la Inmaculada Concepción, según ha publicado la hermandad en su perfil de Facebook.",
+    "La Inmaculada es titular de la parroquia y de la propia hermandad. La Virgen de las Angustias estaba expuesta ese día en su tradicional besamanos. El Perdón celebrará el aniversario de la bendición de la imagen hasta octubre de 2027.",
+    "## Qué se ha regalado",
+    "Según la hermandad, los donativos han pagado una blonda de punto de aguja, un pañuelo de la misma técnica, un chal de tul de algodón egipcio bordado con hojilla de plata y una blonda de encaje de oro francés. La corporación destaca la antigüedad y la calidad de las piezas.",
+    "A ese ajuar se suman un pañuelo de encaje de Limerick donado por una familia de hermanos y el tocado y el pañuelo de encaje de Tambour que la Virgen estrenó en este besamanos, regalo de un hermano que ha pedido mantener el anonimato. La hermandad explica que la imagen irá estrenando estas prendas en las fechas señaladas del próximo año. El Perdón ya ha fijado para enero <a href='#perdon-iguala-cristo-angustias-enero-2027'>las igualás del Cristo y de la Virgen de las Angustias</a>.",
+    "## La Amargura y su exaltación de la Navidad",
+    "La Hermandad de la Amargura, que también tiene a la Inmaculada como titular, celebró el mismo martes su Función Solemne a las 11:00. Según ha contado en Facebook, la Banda de Música de Alcalá de Guadaíra ofreció un bando en los alrededores de la parroquia antes y después de la misa.",
+    "Después, en la casa de hermandad, se bendijo el belén tradicional, montado por Javier y Álvaro Becerra, y Adrián García Pérez pronunció la exaltación de la Navidad. Lo presentó María Portillo. García Pérez es hermano de la Amargura y <a href='#pregonero-juvenil-semana-santa-2027-adrian-garcia-perez'>pronunciará el pregón juvenil de la Semana Santa de 2027</a>.",
+    "En el acto, la hermandad entregó un recuerdo a Óscar Mejías, autor de su felicitación de Navidad de este año. Asistieron los Reyes Magos, el Gran Visir y la Estrella de la Ilusión de la Cabalgata de Alcalá. El Consejo General de Hermandades estuvo representado en la función de la Amargura."
+   ],
+   "seo": [
+    "perdon-virgen-angustias-40-aniversario-encajes-amargura",
+    "Virgen de las Angustias del Perdón: 40 años y nuevo ajuar",
+    "Más de 80 devotos regalan blondas y encajes a la Virgen de las Angustias del Perdón de Alcalá por sus 40 años; la Amargura celebró su exaltación.",
+    [
+     "Hermandad del Perdón",
+     "Virgen de las Angustias",
+     "Hermandad de la Amargura",
+     "Inmaculada Concepción",
+     "Adrián García Pérez",
+     "exaltación de la Navidad"
+    ]
+   ]
+  },
+  {
+   "id": "belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-09",
+   "hora": "22:06",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10061/abierto-el-belen-del-ayuntamiento",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Ayuntamiento de Alcalá abre su belén, con tortas y pan de Alcalá, hasta el 5 de enero",
+   "sub": "La Cabalgata abre hasta el 23 de diciembre la inscripción del XIII Certamen de Nacimientos para los belenes de los vecinos",
+   "caption": "Nacimiento tradicional instalado en la antesala del Salón de Plenos del Ayuntamiento de Alcalá de Guadaíra.",
+   "foto": "belen-ayuntamiento-nacimiento-2026-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra abrió el miércoles 9 de diciembre su belén tradicional, que puede visitarse gratis hasta el 5 de enero.",
+    "El horario es de lunes a viernes, de 10:00 a 14:00, excepto festivos.",
+    "El nacimiento tiene 11 figuras de unos 90 centímetros e incluye tortas y pan de Alcalá entre sus elementos.",
+    "La Cabalgata de Reyes abre hasta el 23 de diciembre la inscripción en el XIII Certamen de Nacimientos de Alcalá."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra abrió el miércoles 9 de diciembre de 2026 su belén tradicional, que puede visitarse gratis hasta el 5 de enero, de lunes a viernes, de 10:00 a 14:00, excepto los festivos. Está en el hueco de la escalera de la zona noble de la casa consistorial, en la antesala de la Alcaldía y del Salón de Plenos.",
+    "El nacimiento tiene 11 figuras de estilo tradicional de unos 90 centímetros de altura. Representa el Misterio, con San José, la Virgen y el Niño, además de los Reyes Magos, un pastor y los animales. Según el Ayuntamiento, se ha montado al modo andaluz, con plantas naturales de interior, cañizo, arpillera y paja.",
+    "El toque local lo ponen los productos típicos de la ciudad: entre las figuras aparecen tortas y pan de Alcalá. La casa consistorial es una parada habitual de quienes hacen la ruta de belenes en estas fechas.",
+    "## Certamen de Nacimientos de la Cabalgata",
+    "La Asociación de Amigos de los Reyes Magos-Cabalgata de Alcalá ha abierto además la inscripción en el XIII Certamen de Nacimientos de Alcalá, según ha publicado en su perfil de Facebook. Pueden participar los vecinos con los belenes que monten en casa. El plazo termina el miércoles 23 de diciembre y las bases están en la web de la Cabalgata.",
+    "La propia Cabalgata inauguró y bendijo el martes 8 sus dos nacimientos: el tradicional, en el número 27 de la calle Mairena, y uno de Playmobil, en el número 36 de la misma calle. En la bendición cantó la Escolanía de Santo Domingo Savio. Son dos de los <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>belenes que abrieron el 8 de diciembre en Alcalá</a>.",
+    "<span class='howto'><b>Belén del Ayuntamiento.</b> Dónde: antesala del Salón de Plenos, Ayuntamiento de Alcalá de Guadaíra. Cuándo: del 9 de diciembre al 5 de enero, de lunes a viernes, de 10:00 a 14:00, excepto festivos. Entrada gratuita. <b>XIII Certamen de Nacimientos:</b> inscripción hasta el 23 de diciembre en cabalgatalcala.es.</span>"
+   ],
+   "seo": [
+    "belen-ayuntamiento-alcala-certamen-nacimientos-2026",
+    "Belén del Ayuntamiento de Alcalá: hasta el 5 de enero",
+    "El belén del Ayuntamiento de Alcalá de Guadaíra se visita gratis hasta el 5 de enero de 10:00 a 14:00; el Certamen de Nacimientos admite inscripciones.",
+    [
+     "belén del Ayuntamiento",
+     "Certamen de Nacimientos",
+     "Cabalgata de Alcalá",
+     "Navidad 2026",
+     "pan de Alcalá",
+     "calle Mairena"
+    ]
+   ]
+  },
+  {
+   "id": "oscar-toro-ko-carlos-molina-malaga-wbc-internacional-gold",
+   "sec": "deportes",
+   "kicker": "Boxeo",
+   "iso": "2026-12-09",
+   "hora": "22:06",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8460/oscar-toro-diaz-derrota-por-ko-al-excampeon-mundial-carlos-molina-y-se-acerca-al-titulo-internacional-wbc-gold",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El alcalareño Óscar Toro gana por KO al excampeón mundial Carlos Molina en el cuarto asalto",
+   "sub": "La victoria en Málaga lo sitúa, según su equipo, entre los aspirantes al título WBC Internacional Gold",
+   "caption": "Óscar Toro Díaz, con el brazo en alto junto al árbitro y a Carlos Molina tras el combate en Málaga.",
+   "foto": "oscar-toro-ko-carlos-molina-malaga-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "El boxeador de Alcalá de Guadaíra Óscar Toro Díaz ganó por KO en el cuarto asalto al excampeón mundial Carlos Molina.",
+    "El combate se disputó en las instalaciones del Club Saga Heredia, en Málaga.",
+    "Según su equipo, la victoria lo coloca entre los aspirantes al título WBC Internacional Gold del Consejo Mundial de Boxeo.",
+    "La Delegación de Deportes del Ayuntamiento de Alcalá ha felicitado al púgil."
+   ],
+   "body": [
+    "El boxeador de Alcalá de Guadaíra Óscar Toro Díaz ha ganado por KO en el cuarto asalto al excampeón mundial Carlos Molina, en un combate profesional disputado en las instalaciones del Club Saga Heredia, en Málaga, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento, el miércoles 9 de diciembre de 2026.",
+    "Alcalá+Deporte considera la victoria un salto en la carrera profesional del púgil alcalareño por la experiencia y el palmarés de su rival, que fue campeón del mundo, y por su efecto en la clasificación internacional.",
+    "## Aspirante al WBC Internacional Gold",
+    "Tras el combate, Toro Díaz mejora su posición en la clasificación internacional. Según informa su equipo, el alcalareño se sitúa ahora entre los aspirantes a disputar el título WBC Internacional Gold del Consejo Mundial de Boxeo (WBC, por sus siglas en inglés).",
+    "Ni el boxeador ni el Ayuntamiento han dado por ahora fecha, rival ni sede para una posible pelea por ese título.",
+    "La información municipal no detalla la categoría de peso del combate ni la fecha exacta en que se celebró.",
+    "## Felicitación municipal",
+    "La Delegación de Deportes del Ayuntamiento de Alcalá de Guadaíra ha felicitado a Óscar Toro Díaz por la victoria y atribuye el resultado al trabajo del boxeador y de su equipo técnico.",
+    "El boxeo alcalareño suma así otro resultado destacado en las últimas semanas, después de que la boxeadora María Pavón <a href='#maria-pavon-oro-mejor-boxeadora-antequera'>ganara un nuevo oro y el trofeo a la mejor boxeadora en Antequera</a>."
+   ],
+   "seo": [
+    "oscar-toro-ko-carlos-molina-boxeo-alcala",
+    "Boxeo: Óscar Toro tumba a Carlos Molina en Málaga",
+    "El boxeador de Alcalá de Guadaíra Óscar Toro gana por KO en el cuarto asalto al excampeón mundial Carlos Molina y opta al WBC Internacional Gold.",
+    [
+     "Óscar Toro Díaz",
+     "Carlos Molina",
+     "boxeo",
+     "WBC Internacional Gold",
+     "Alcalá+Deporte",
+     "Málaga"
+    ]
+   ]
+  },
+  {
+   "id": "empleo-publico-asesor-juridico-cmim-plazo-8-enero",
+   "sec": "economia",
+   "kicker": "Empleo público",
+   "iso": "2026-12-09",
+   "hora": "22:06",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10062/atencion-convocatorias-de-empleo-publico-recientes-del-ayuntamiento-de-alcala",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Ayuntamiento de Alcalá convoca una plaza fija de asesor jurídico para el Centro de Información a la Mujer",
+   "sub": "El plazo de solicitud está abierto hasta el 8 de enero de 2027; la plaza de oficial de primera de mantenimiento cierra el 24 de diciembre",
+   "caption": "Cartel del Ayuntamiento de Alcalá de Guadaíra que anuncia nuevas convocatorias de empleo público.",
+   "foto": "empleo-publico-asesor-juridico-cmim-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra convoca una plaza de asesor o asesora jurídica para el Centro Municipal de Información a la Mujer.",
+    "Es una plaza en propiedad de personal laboral, por turno libre.",
+    "Las solicitudes se pueden presentar del 9 de diciembre de 2026 al 8 de enero de 2027.",
+    "Sigue abierta hasta el 24 de diciembre la convocatoria de una plaza de oficial de primera de mantenimiento."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha abierto la convocatoria de una plaza de asesor o asesora jurídica para el Centro Municipal de Información a la Mujer (CMIM). Es una plaza en propiedad de personal laboral, por turno libre, y las solicitudes pueden presentarse del miércoles 9 de diciembre de 2026 al viernes 8 de enero de 2027, según ha informado el Ayuntamiento.",
+    "La convocatoria, las bases generales y las específicas y el formulario de inscripción están en la plataforma municipal de convocatorias, alcalaguadaira.convoca.online. Allí figuran los requisitos de titulación, el sistema de selección, las pruebas y la tasa de examen, que la nota municipal no detalla.",
+    "Al ser turno libre, puede optar cualquier persona que cumpla los requisitos de las bases, no solo quien ya trabaje en el Ayuntamiento.",
+    "## Qué es el CMIM",
+    "El Centro Municipal de Información a la Mujer es el servicio del Ayuntamiento que informa y asesora a las mujeres sobre sus derechos y atiende a víctimas de violencia de género. Estos centros, que existen en muchos municipios andaluces, suelen contar con asesoría jurídica, atención psicológica e información sobre empleo y recursos sociales.",
+    "## Otra plaza abierta",
+    "El Ayuntamiento recuerda que sigue abierto hasta el jueves 24 de diciembre el plazo de la <a href='#convocatoria-plaza-oficial-primera-mantenimiento-24-diciembre'>plaza de oficial de primera de mantenimiento</a>, también de personal laboral fijo por turno libre. Sus bases y su formulario están en la misma plataforma.",
+    "Las dos plazas se suman a otros procesos de empleo público en marcha en la ciudad, como la oposición a cinco plazas de bombero, que <a href='#bomberos-oposicion-cinco-plazas-primera-prueba-2-diciembre'>celebró su primera prueba el 2 de diciembre</a>.",
+    "<span class='howto'><b>Asesor/a jurídico/a del CMIM (una plaza).</b> Tipo: personal laboral en propiedad, turno libre. Plazo: del 9 de diciembre de 2026 al 8 de enero de 2027. <b>Oficial de primera de mantenimiento (una plaza):</b> plazo hasta el 24 de diciembre de 2026. Bases y formulario: alcalaguadaira.convoca.online.</span>"
+   ],
+   "seo": [
+    "plaza-asesor-juridico-centro-informacion-mujer-alcala",
+    "Empleo público en Alcalá: plaza de asesor jurídico del CMIM",
+    "El Ayuntamiento de Alcalá de Guadaíra convoca una plaza fija de asesor jurídico para el Centro de Información a la Mujer, con plazo hasta el 8 de enero.",
+    [
+     "empleo público",
+     "Ayuntamiento de Alcalá de Guadaíra",
+     "Centro Municipal de Información a la Mujer",
+     "asesor jurídico",
+     "oficial de mantenimiento",
+     "oposiciones"
+    ]
+   ]
+  },
   {
    "id": "ruta-blas-infante-recorrido-centro-cierre-dia-bandera-2026",
    "sec": "cultura",
@@ -6378,7 +6711,7 @@ window.EP = {
   },
   {
    "iso": "2026-11-20",
-   "hora": "22:25",
+   "hora": "22:06",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "id": "jornada-infancia-220-escolares-red-apoyos",
@@ -6425,7 +6758,7 @@ window.EP = {
   },
   {
    "iso": "2026-11-20",
-   "hora": "22:25",
+   "hora": "22:06",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "id": "dulce-nombre-75-aniversario-programa-2027",
@@ -6475,7 +6808,7 @@ window.EP = {
   },
   {
    "iso": "2026-11-20",
-   "hora": "22:25",
+   "hora": "22:06",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "id": "jesus-paso-san-juan-cartel-semana-santa-foro-formacion",
@@ -6524,7 +6857,7 @@ window.EP = {
   },
   {
    "iso": "2026-11-20",
-   "hora": "22:25",
+   "hora": "22:06",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "id": "centenaria-libro-historias-contadas-50-anos",
@@ -6568,7 +6901,7 @@ window.EP = {
   },
   {
    "iso": "2026-11-20",
-   "hora": "22:25",
+   "hora": "22:06",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "id": "relanza-t-segunda-jornada-marca-personal",
@@ -6615,7 +6948,7 @@ window.EP = {
   },
   {
    "iso": "2026-11-20",
-   "hora": "22:25",
+   "hora": "22:06",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "id": "campana-29n-adelante-tranvia-pp-moreno-vox-plazuela",
@@ -6665,7 +6998,7 @@ window.EP = {
   },
   {
    "iso": "2026-11-20",
-   "hora": "22:25",
+   "hora": "22:06",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "id": "junta-gobierno-plan-estrategico-turismo-cipaem",
