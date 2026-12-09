@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "centenaria-libro-historias-contadas-50-anos",
-    "fecha": "2026-11-20"
-   },
    {
     "id": "documental-entre-el-pan-y-el-olvido-jornadas-memoria-democratica",
     "fecha": "2026-11-25"
@@ -60,38 +56,14 @@ window.EP = {
    {
     "id": "retablo-virgen-fatima-bendicion-iglesia-inmaculada-alcarazo",
     "fecha": "2026-12-08"
+   },
+   {
+    "id": "rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades",
+    "fecha": "2026-12-09"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "8 dic, 17.30",
-   "que": "Inauguración del Belén del Dulce Nombre, con exaltación de la Navidad",
-   "donde": "Casa de hermandad del Dulce Nombre",
-   "noticia": "dulce-nombre-zambomba-antonio-canales-20-diciembre-belen",
-   "hasta": "2026-12-08"
-  },
-  {
-   "cuando": "Mar 8 dic, 17.30",
-   "que": "Estreno de la calle Malas Mañanas, con encendido navideño y chocolate con churros",
-   "donde": "Rotonda de Malas Mañanas",
-   "noticia": "calle-malas-mananas-estreno-8-diciembre-encendido-navideno",
-   "hasta": "2026-12-08"
-  },
-  {
-   "cuando": "Mar 8 dic, 13.00",
-   "que": "Inauguración y bendición del Nacimiento de la Cabalgata de Alcalá (tradicional y de Playmobil)",
-   "donde": "Calle Mairena, 27 y 36",
-   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
-   "hasta": "2026-12-08"
-  },
-  {
-   "cuando": "Mar 8 dic, 13.15",
-   "que": "Bendición del Nacimiento de la Hermandad del Rosario",
-   "donde": "Casa de hermandad del Rosario",
-   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
-   "hasta": "2026-12-08"
-  },
   {
    "cuando": "9 dic",
    "que": "Obra del grupo de teatro de la Asociación Alcalareña de Educación Especial",
@@ -273,6 +245,137 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "ruta-blas-infante-recorrido-centro-cierre-dia-bandera-2026",
+   "sec": "cultura",
+   "kicker": "Memoria e identidad",
+   "iso": "2026-12-09",
+   "hora": "07:01",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10060/la-ruta-de-blas-infante-pone-el-broche-final-a-la-programacion-municipal-del-dia-de-la-bandera",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Ruta de Blas Infante recorre el centro de Alcalá y cierra la programación del Día de la Bandera",
+   "sub": "El itinerario une el regionalismo de Juan Talavera, la figura de Méndez Bejarano y lugares ligados a la historia republicana de la ciudad",
+   "caption": "Participantes en la Ruta de Blas Infante junto al busto dedicado al político andalucista en el parque que lleva su nombre, en Alcalá de Guadaíra.",
+   "foto": "ruta-blas-infante-recorrido-busto-parque-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Ruta de Blas Infante cerró el sábado 5 de diciembre la programación municipal de Alcalá de Guadaíra por el Día de la Bandera de Andalucía.",
+    "Alcalá se adhirió hace un año a la Ruta de Blas Infante, un itinerario que reúne a 10 municipios andaluces.",
+    "El recorrido pasó por la Cuesta de Santa María, la Plaza del Derribo, el Teatro Gutiérrez de Alba, La Plazuela y el Parque de Blas Infante.",
+    "La visita recordó al último alcalde republicano, Juan Clemente Trujillo, al doctor Pedro Vallina y al intelectual Mario Méndez Bejarano."
+   ],
+   "body": [
+    "La Ruta de Blas Infante cerró el sábado 5 de diciembre la programación que el Área de Identidad del Ayuntamiento de Alcalá de Guadaíra organizó por el 4 de Diciembre, Día de la Bandera de Andalucía. El recorrido, a pie y con reserva previa, llevó a los participantes por el casco histórico y terminó junto al busto de Blas Infante.",
+    "Alcalá se adhirió hace un año a la Ruta de Blas Infante, un itinerario que reúne a 10 municipios andaluces y señala los lugares vinculados a la historia del andalucismo. La versión alcalareña relaciona la ciudad con la arquitectura regionalista de Juan Talavera y Aníbal González, con el andalucismo cultural de Mario Méndez Bejarano y con la propia figura de Infante.",
+    "## Un recorrido por el casco histórico",
+    "La visita subió por la calle José Lafita hasta la Plaza del Derribo, donde se explicaron la Cuesta de Santa María, la iglesia de Santiago y la antigua casa cuartel. En ese tramo se recordó al doctor Pedro Vallina y al último alcalde republicano de Alcalá, Juan Clemente Trujillo, según la nota municipal.",
+    "Después, el grupo bajó por las calles Herreros y Nuestra Señora del Águila hasta el Teatro Gutiérrez de Alba. Allí se detuvo en la calle Méndez Bejarano, dedicada al intelectual relacionado con Blas Infante, cuyos restos están en el cementerio de Alcalá.",
+    "La ruta siguió por La Plazuela, una de las plazas de estilo regionalista de la ciudad, y terminó en el Parque Centro, junto al Museo y la Casa de la Cultura, y en el Parque de Blas Infante, donde está el busto del político andalucista.",
+    "## Valoración municipal",
+    "El delegado del Área de Identidad, Christopher Rivas, sostiene que la ruta «favorece la recuperación y puesta en valor de elementos patrimoniales e históricos que han pasado inadvertidos con el paso del tiempo». Según Rivas, el itinerario «ha rescatado a personas y realidades de la ciudad que habían quedado en el olvido».",
+    "La ruta fue la última cita de un programa que incluyó la proyección del documental «Ellas en la ciudad», el concierto de Alba Molina y Álvaro Gandul y el reconocimiento a la comparsa que llevó a Blas Infante al Carnaval, recogido en <a href='#comparsa-el-patriota-reconocimiento-identidad-andaluza-ruta-blas-infante'>el homenaje a «El Patriota»</a>. El programa completo se detalló en <a href='#dia-bandera-andalucia-2026-documental-ellas-en-la-ciudad-ruta-blas-infante'>la previa del Día de la Bandera</a>.",
+    "El Ayuntamiento no ha informado de cuántas personas participaron ni de si habrá nuevas visitas guiadas. Las reservas para esta edición se hicieron en la web municipal de entradas, entradas.alcaladeguadaira.es."
+   ],
+   "seo": [
+    "ruta-blas-infante-alcala-guadaira-dia-bandera",
+    "Ruta de Blas Infante en Alcalá: cierre del 4 de Diciembre",
+    "La Ruta de Blas Infante cerró el 5 de diciembre el programa del Día de la Bandera en Alcalá de Guadaíra, con paradas en el casco histórico y La Plazuela.",
+    [
+     "Ruta de Blas Infante",
+     "Día de la Bandera",
+     "Christopher Rivas",
+     "Juan Talavera",
+     "Méndez Bejarano",
+     "patrimonio regionalista"
+    ]
+   ]
+  },
+  {
+   "id": "centro-civico-cultural-sur-tres-anos-merienda-vecinos",
+   "sec": "alcala",
+   "kicker": "Barrios",
+   "iso": "2026-12-09",
+   "hora": "07:01",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10056/el-centro-civico-cultural-sur-cumple-tres-anos-desde-su-inauguracion",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Centro Cívico Cultural Sur de Alcalá celebra sus tres años con una merienda con usuarios y vecinos",
+   "sub": "El edificio del Campo de las Beatas, de casi 1.000 metros cuadrados, costó 1,3 millones de euros al Ayuntamiento",
+   "caption": "Asistentes a la celebración del tercer aniversario del Centro Cívico Cultural Sur, en Alcalá de Guadaíra.",
+   "foto": "centro-civico-cultural-sur-tres-anos-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Centro Cívico Cultural Sur de Alcalá de Guadaíra ha cumplido tres años desde su inauguración y lo ha celebrado con una merienda para usuarios y vecinos.",
+    "La alcaldesa, Ana Isabel Jiménez, asistió al acto, según informó el Ayuntamiento el 4 de diciembre.",
+    "El edificio tiene casi 1.000 metros cuadrados en tres plantas y el Ayuntamiento invirtió en él 1,3 millones de euros."
+   ],
+   "body": [
+    "El Centro Cívico Cultural Sur de Alcalá de Guadaíra ha cumplido tres años desde su inauguración. El Ayuntamiento lo celebró con un acto y una merienda para usuarios y vecinos del barrio, al que asistió la alcaldesa, Ana Isabel Jiménez, según informó el propio Ayuntamiento el viernes 4 de diciembre.",
+    "En su intervención, la alcaldesa recordó el reto que planteó a los vecinos cuando se abrió el centro: «llenar de vida este edificio». «Asumisteis el compromiso y lo habéis conseguido con creces», afirmó Jiménez, según la nota municipal, que define el centro como un punto de referencia para la zona.",
+    "## Casi 1.000 metros cuadrados en el Campo de las Beatas",
+    "El edificio está en el Campo de las Beatas y da servicio a los barrios del Distrito Sur. Tiene casi 1.000 metros cuadrados construidos repartidos en tres plantas, con aulas, salones comunes, cafetería y una terraza con vistas a los pinares de Oromana. Se entra por la zona de aparcamiento, frente al centro de salud del Campo de las Beatas y el campo de fútbol, y por la avenida Reyes Católicos.",
+    "El Ayuntamiento invirtió 1,3 millones de euros en la obra, según los datos que dio en octubre de 2023, cuando la alcaldesa visitó el edificio en construcción junto a los entonces delegados de Urbanismo, Jesús Mora, y de Hábitat Urbano, David Delgado.",
+    "El proyecto preveía reunir en el centro actividades sociales, culturales, formativas y de ocio, y acercar a la zona sur algunos trámites municipales para evitar desplazamientos al centro de la ciudad. La nota del aniversario no detalla cuántas personas usan el centro ni qué actividades o servicios administrativos ofrece hoy."
+   ],
+   "seo": [
+    "centro-civico-cultural-sur-alcala-tres-anos",
+    "Centro Cívico Sur de Alcalá cumple tres años",
+    "El Centro Cívico Cultural Sur de Alcalá de Guadaíra celebra su tercer aniversario con usuarios y vecinos; el edificio costó 1,3 millones de euros.",
+    [
+     "Centro Cívico Cultural Sur",
+     "Campo de las Beatas",
+     "Distrito Sur",
+     "Ana Isabel Jiménez",
+     "participación vecinal"
+    ]
+   ]
+  },
+  {
+   "id": "rafa-reyes-alvaro-abad-campeones-fip-promises-alemania-master-oeiras",
+   "sec": "deportes",
+   "kicker": "Pádel",
+   "iso": "2026-12-09",
+   "hora": "07:01",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8459/rafa-reyes-moreno-y-alvaro-abad-diaz-campeones-del-fip-promises-de-alemania-y-clasificados-para-el-master-europeo",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Rafa Reyes y Álvaro Abad ganan el FIP Promises de Alemania y se clasifican para el Máster europeo de pádel",
+   "sub": "La pareja suma su segundo título internacional de la temporada y jugará la próxima semana en Oeiras (Portugal) con las ocho mejores parejas de Europa",
+   "caption": "Rafa Reyes Moreno y Álvaro Abad Díaz, en lo más alto del podio del FIP Promises de Tönisvorst (Alemania).",
+   "foto": "rafa-reyes-alvaro-abad-fip-promises-tonisvorst-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "Rafa Reyes Moreno y Álvaro Abad Díaz han ganado el FIP Promises de Tönisvorst (Alemania), prueba del circuito de la Federación Internacional de Pádel.",
+    "En la final vencieron al neerlandés Darán Jans y al británico Junior Brydolf.",
+    "Es su segundo título internacional de la temporada, en la que suman además cuatro finales y cuatro semifinales.",
+    "El triunfo les clasifica para el Máster europeo de Oeiras (Portugal), que se juega la próxima semana con las ocho mejores parejas de Europa."
+   ],
+   "body": [
+    "Los jugadores de pádel Rafa Reyes Moreno y Álvaro Abad Díaz han ganado el FIP Promises de Tönisvorst (Alemania), una prueba del circuito anual de la Federación Internacional de Pádel (FIP), según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento de Alcalá de Guadaíra, el martes 8 de diciembre.",
+    "El torneo se jugó en las pistas de Peakz Padel Tönisvorst. En la final, la pareja española se impuso al neerlandés Darán Jans y al británico Junior Brydolf. El portal municipal no ha publicado el resultado de los sets.",
+    "## Segundo título de la temporada",
+    "Con este triunfo, Reyes y Abad suman dos títulos internacionales en la temporada, además de cuatro finales y otras cuatro semifinales en el circuito.",
+    "La victoria en Alemania les da plaza en el Máster europeo, que se disputará la próxima semana en Oeiras (Portugal) y reunirá a las ocho mejores parejas de Europa del circuito.",
+    "La Delegación de Deportes del Ayuntamiento de Alcalá ha felicitado a los dos jugadores por sus resultados."
+   ],
+   "seo": [
+    "rafa-reyes-alvaro-abad-fip-promises-alemania",
+    "Rafa Reyes y Álvaro Abad ganan el FIP Promises",
+    "Rafa Reyes Moreno y Álvaro Abad Díaz ganan el FIP Promises de Tönisvorst (Alemania) y jugarán el Máster europeo de pádel en Oeiras (Portugal).",
+    [
+     "pádel",
+     "FIP Promises",
+     "Rafa Reyes Moreno",
+     "Álvaro Abad Díaz",
+     "Máster europeo",
+     "Alcalá+Deporte"
+    ]
+   ]
+  },
+  {
    "id": "contratos-alcala-2026-indefinidos-sepe",
    "sec": "economia",
    "kicker": "Contratos",
@@ -411,7 +514,8 @@ window.EP = {
      "Simpecado",
      "Camino del Rocío Sin Barreras"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "cuento-los-ninos-de-oro-cabalgata-presentacion-teatro-gutierrez-alba",
@@ -546,8 +650,7 @@ window.EP = {
      "Rocío Bastida",
      "Inmaculada 2026"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
