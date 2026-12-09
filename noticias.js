@@ -273,6 +273,57 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "contratos-alcala-2026-indefinidos-sepe",
+   "sec": "economia",
+   "kicker": "Contratos",
+   "iso": "2026-12-09",
+   "hora": "04:23",
+   "src": "El Panadero",
+   "fuente_url": "https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Contratos_por_municipios_2026_csv.csv",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El 37,3 % de los contratos firmados en Alcalá en 2026 son indefinidos, frente al 3,6 % de 2019",
+   "sub": "De enero a octubre se registraron 20.375 contratos, un 0,8 % más que en el mismo periodo de 2025 y un 37,8 % menos que antes de la pandemia",
+   "caption": "Gráfico con los contratos registrados en Alcalá de Guadaíra de enero a octubre de cada año desde 2016, por tipo de contrato, según el SEPE.",
+   "foto": "contratos-alcala-2026-indefinidos-sepe-gfx.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "De enero a octubre de 2026 se registraron 20.375 contratos de trabajo en Alcalá de Guadaíra, según el Servicio Público de Empleo Estatal (SEPE).",
+    "De ellos, 7.606 fueron indefinidos desde el inicio, el 37,3 %; en el mismo periodo de 2019 eran 1.178 de 32.767, el 3,6 %.",
+    "El número de contratos sube un 0,8 % respecto a enero-octubre de 2025, pero es un 37,8 % menor que en 2019.",
+    "La proporción de indefinidos de Alcalá supera a la de Dos Hermanas (36,2 %), Utrera (28,6 %) y la provincia de Sevilla (34,7 %)."
+   ],
+   "body": [
+    "De enero a octubre de 2026 se registraron en Alcalá de Guadaíra 20.375 contratos de trabajo, y 7.606 de ellos fueron indefinidos desde el primer día, el 37,3 %, según los datos abiertos de contratos por municipios del Servicio Público de Empleo Estatal (SEPE). En el mismo periodo de 2019, los indefinidos iniciales eran 1.178 de 32.767, el 3,6 %.",
+    "Los contratos temporales fueron 11.849, el 58,2 % del total. Otros 920 fueron temporales convertidos en indefinidos. Con esas conversiones, el 41,8 % de los contratos registrados en Alcalá este año son indefinidos. La proporción de indefinidos iniciales es la más alta de la serie, que empieza en 2016.",
+    "## Contratos en Alcalá: leve subida tras la caída de 2025",
+    "Los 20.375 contratos de 2026 son 167 más que de enero a octubre de 2025, cuando hubo 20.208, un 0,8 % más. El año pasado el número había bajado un 11,9 %. La cifra de 2026 es la segunda más baja de los 11 años analizados. Frente a 2019, último año antes de la pandemia, Alcalá registra 12.392 contratos menos, un 37,8 % menos.",
+    "La caída desde 2019 se concentra en los temporales, que han pasado de 30.224 a 11.849, un 60,8 % menos. Los indefinidos iniciales se han multiplicado por más de seis. El cambio empieza en 2022, el año en que se aplicó la reforma laboral del Real Decreto-ley 32/2021, que limitó los contratos temporales y extendió el contrato fijo discontinuo. Ese año, los indefinidos iniciales pasaron del 3,6 % al 24,5 % del total.",
+    "Menos contratos no significa necesariamente menos empleo. Quien tiene un contrato indefinido o fijo discontinuo no firma uno nuevo cada vez que vuelve a trabajar, mientras que antes de la reforma era frecuente encadenar contratos temporales de días o semanas. Los ficheros del SEPE cuentan contratos, no personas ni puestos de trabajo. En noviembre, Alcalá tenía <a href='#paro-noviembre-2026-alcala-5768'>5.768 parados registrados, 861 menos que un año antes</a>.",
+    "## La industria sube y la agricultura baja",
+    "Los servicios suman 13.232 contratos en 2026, el 64,9 % del total y casi los mismos que en 2025. La industria registró 4.093, el 20,1 %, con 377 más que el año pasado, un 10,1 % más. La construcción bajó un 2,4 %, hasta 2.294, y la agricultura un 14,9 %, hasta 756; en 2016 la agricultura sumó 1.999 contratos en esos mismos meses. Por sexo, las mujeres firmaron 7.610 contratos, el 37,4 %, y 2.519 de los 7.606 indefinidos iniciales.",
+    "## Dos Hermanas, Utrera y la provincia",
+    "La proporción de indefinidos de Alcalá es mayor que la de su entorno. En Dos Hermanas, 12.213 de los 33.727 contratos de enero a octubre fueron indefinidos iniciales, el 36,2 %. En Utrera fueron 3.545 de 12.410, el 28,6 %. En la provincia de Sevilla, la suma de los 106 municipios da 213.044 indefinidos de 614.683 contratos, el 34,7 %.",
+    "En volumen, Dos Hermanas sumó un 13,3 % más de contratos que en 2025; Utrera, un 0,8 % más, y la provincia, un 1 % más. Desde 2019, la caída de Alcalá (37,8 %) es mayor que la de la provincia (35,9 %) y Dos Hermanas (24,4 %), y menor que la de Utrera (45,5 %). Los datos de contratos de noviembre por municipios aún no están publicados.",
+    "<span class='howto'><b>De dónde salen los datos.</b> SEPE, datos abiertos de contratos registrados por municipios, de enero de 2016 a octubre de 2026 (<a href='https://sede.sepe.gob.es/es/portaltrabaja/resources/sede/datos_abiertos/datos/Contratos_por_municipios_2026_csv.csv'>fichero de 2026</a>). Se comparan los meses de enero a octubre de cada año porque 2026 llega hasta octubre y el fichero de 2020 no trae diciembre. Los convertidos en indefinidos se calculan como la diferencia entre el total y los contratos iniciales, porque el SEPE oculta las cifras menores de cinco. La provincia es la suma de sus 106 municipios.</span>"
+   ],
+   "seo": [
+    "contratos-indefinidos-alcala-guadaira-2026-sepe",
+    "Contratos en Alcalá: 37,3 % indefinidos en 2026",
+    "De enero a octubre de 2026 se firmaron 20.375 contratos en Alcalá de Guadaíra, el 37,3 % indefinidos desde el inicio, frente al 3,6 % de 2019, según SEPE.",
+    [
+     "contratos de trabajo",
+     "SEPE",
+     "reforma laboral",
+     "contrato indefinido",
+     "Dos Hermanas",
+     "Utrera",
+     "empleo"
+    ]
+   ]
+  },
+  {
    "id": "pregonero-juvenil-semana-santa-2027-adrian-garcia-perez",
    "sec": "hermandades",
    "kicker": "Semana Santa",
