@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-10",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "documental-entre-el-pan-y-el-olvido-jornadas-memoria-democratica",
-    "fecha": "2026-11-25"
-   },
    {
     "id": "cabalgata-reyes-2027-construccion-carrozas-taller-grinch",
     "fecha": "2026-11-26"
@@ -60,16 +56,14 @@ window.EP = {
    {
     "id": "rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades",
     "fecha": "2026-12-09"
+   },
+   {
+    "id": "perdon-angustias-40-aniversario-ajuar-amargura-exaltacion-navidad",
+    "fecha": "2026-12-10"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "9 dic",
-   "que": "Obra del grupo de teatro de la Asociación Alcalareña de Educación Especial",
-   "donde": "Teatro Gutiérrez de Alba",
-   "hasta": "2026-12-09"
-  },
   {
    "cuando": "Jue 10 dic, 17.00",
    "que": "Inauguración del Centro Cívico Medina de Haro",
@@ -255,9 +249,107 @@ window.EP = {
    "donde": "cabalgatalcala.es",
    "noticia": "belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata",
    "hasta": "2026-12-23"
+  },
+  {
+   "cuando": "Sáb 19 dic, 16.30",
+   "que": "Rosco de Reyes Solidario de la Hermandad de la Tercera Palabra",
+   "donde": "La Plazuela",
+   "noticia": "rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre",
+   "hasta": "2026-12-19"
   }
  ],
  "noticias": [
+  {
+   "id": "rocio-nuevas-reglas-junta-15-miembros-carretas-antiguedad-hermano",
+   "sec": "hermandades",
+   "kicker": "Hermandad del Rocío",
+   "iso": "2026-12-10",
+   "hora": "07:09",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=0WIe16hWCDQ&t=630s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Las nuevas reglas del Rocío de Alcalá reducen a 15 los cargos de junta y ordenan las carretas por antigüedad",
+   "sub": "El texto, aprobado en noviembre y pendiente del Arzobispado, incorpora el título de Hospitalaria y mantiene los mandatos de tres años",
+   "caption": "Salvador Ramos, hermano mayor de la Hermandad del Rocío de Alcalá de Guadaíra, durante la entrevista.",
+   "foto": "rocio-reglas-salvador-ramos-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Las nuevas reglas de la Hermandad del Rocío de Alcalá de Guadaíra reducen de 22 a 15 los miembros obligatorios de la Junta de Gobierno.",
+    "El orden de las carretas en el camino pasará a depender de la antigüedad como hermano y no de la antigüedad de camino.",
+    "Los mandatos siguen siendo de tres años y el texto incorpora el título de Hospitalaria.",
+    "Las reglas, aprobadas en cabildo extraordinario el 7 de noviembre, esperan la aprobación del Arzobispado de Sevilla."
+   ],
+   "body": [
+    "Las nuevas reglas de la Hermandad del Rocío de Alcalá de Guadaíra reducen de 22 a 15 los miembros obligatorios de su Junta de Gobierno y ordenan las carretas del camino por antigüedad de hermano. Así lo ha explicado su hermano mayor, Salvador Ramos, en declaraciones a El Panadero.",
+    "Los hermanos aprobaron el texto por amplia mayoría en el <a href='#rocio-xliii-aniversario-pregonero-2027-nuevas-reglas'>cabildo general extraordinario del 7 de noviembre</a>, y la hermandad lo ha entregado al Arzobispado de Sevilla. Ramos no se atreve a dar plazos para la respuesta: «Lo mismo te puede tardar dos años que te puede tardar dos meses», afirmó.",
+    "## Una junta más pequeña",
+    "El cambio de más peso práctico es el tamaño de la junta. La regla anterior obligaba a cubrir 22 cargos y la nueva fija 15. Según Ramos, quien quería presentarse a hermano mayor tenía a menudo problemas para reunir a 22 personas. El hermano mayor podrá añadir después vocales y auxiliares que ayuden a esos 15 cargos.",
+    "La hermandad estudió ampliar los mandatos a cuatro años, porque los proyectos cuestan sacarlos en tres, pero los mantiene en tres por la dureza del cargo, explicó Ramos.",
+    "El orden de las carretas en el camino al Rocío dependerá a partir de ahora de la antigüedad como hermano, como ocurre con los puestos en las cofradías de Semana Santa, y no de los años de camino. Según el hermano mayor, era lo que pedía casi todo el mundo y aclara un asunto que preocupaba a muchos hermanos.",
+    "## Hospitalaria y nuevas normas diocesanas",
+    "El texto incorpora a la denominación el título de Hospitalaria, que la Orden de San Juan de Dios concedió a la hermandad hace dos años y que la regla anterior no permitía añadir. Ramos explicó también que la redacción anterior impedía pedir a la Casa Real el título de Real.",
+    "La adaptación a la norma diocesana cambia el orden de los cargos: el diputado de formación pasa por delante del prioste y del alcalde de carretas. Las reglas recogen además que pueda pertenecer a la hermandad una persona catecúmena, aún sin bautizar, y adaptan el lenguaje a lo que exige la ley. Según Ramos, el trabajo empezó con la junta anterior y ha durado dos o tres años, con la ayuda de dos hermanos que no forman parte de la junta.",
+    "La hermandad prepara a la vez un nuevo cajón para la carreta del Simpecado, para adaptarlo a las nuevas piezas que se están haciendo para ella, y el <a href='#rocio-cartel-evento-ecuestre-2027-sicab'>II Concurso de Doma Vaquera y Enganches</a>, del 5 al 7 de marzo de 2027. Ramos detalló que la prueba de enganche obliga a montar una tercera pista con las medidas que exige la Federación."
+   ],
+   "seo": [
+    "hermandad-rocio-alcala-nuevas-reglas-junta-carretas",
+    "Rocío de Alcalá: nuevas reglas, junta de 15 y carretas",
+    "Las nuevas reglas de la Hermandad del Rocío de Alcalá de Guadaíra reducen la junta a 15 cargos y ordenan las carretas por antigüedad de hermano.",
+    [
+     "Hermandad del Rocío de Alcalá",
+     "Salvador Ramos",
+     "reglas",
+     "Arzobispado de Sevilla",
+     "carretas",
+     "Hospitalaria"
+    ]
+   ]
+  },
+  {
+   "id": "rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre",
+   "sec": "hermandades",
+   "kicker": "Navidad",
+   "iso": "2026-12-10",
+   "hora": "07:09",
+   "src": "Hermandad de la Tercera Palabra (Facebook)",
+   "fuente_url": "https://www.facebook.com/stmocristo.sanmiguel/posts/pfbid0YqyQuRax3XTGpChfT8FJEd9JqnGerSzFPQL9bR8oscouyTWb4NuQESzWcbwKLPKDl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Tercera Palabra reparte su Rosco de Reyes Solidario el sábado 19 de diciembre en La Plazuela",
+   "sub": "La porción de rosco con café o chocolate cuesta 3 euros y la tarde incluye cuatro actuaciones musicales y de baile",
+   "caption": "Cartel del Rosco de Reyes Solidario 2026, con la hermandad, Cáritas y el Ayuntamiento de Alcalá de Guadaíra.",
+   "foto": "rosco-reyes-solidario-2026-tercera-palabra-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Tercera Palabra",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Tercera Palabra celebra el Rosco de Reyes Solidario el sábado 19 de diciembre de 2026, desde las 16.30, en La Plazuela de Alcalá de Guadaíra.",
+    "Una porción de rosco con café o chocolate cuesta 3 euros.",
+    "Actúan la Academia Conchi Ávila, el Coro de Luis Velázquez Peña, la Zambomba Jerezana y Los Máquinas del Tiempo.",
+    "El cartel incluye a Cáritas y al Ayuntamiento, que colabora, y a 29 comercios y empresas patrocinadores."
+   ],
+   "body": [
+    "La Hermandad de la Tercera Palabra de Alcalá de Guadaíra celebra el sábado 19 de diciembre de 2026 una nueva edición del Rosco de Reyes Solidario. Será desde las 16.30 en La Plazuela, donde se venderán porciones de rosco con café o chocolate a 3 euros, según ha anunciado la hermandad en su perfil de Facebook.",
+    "La hermandad ha difundido el cartel sin más texto que el anuncio de la nueva edición. En él aparecen su escudo, el logotipo de Cáritas y el del Ayuntamiento de Alcalá, que figura como colaborador.",
+    "La tarde tendrá cuatro actuaciones: la Academia Conchi Ávila, el Coro de Luis Velázquez Peña, la Zambomba Jerezana y Los Máquinas del Tiempo. El cartel no detalla el orden ni la hora de cada una.",
+    "La iniciativa cuenta con 29 patrocinadores, entre ellos panaderías, bares, imprentas y empresas de servicios de la ciudad, según los logotipos que recoge el cartel. La hermandad no ha precisado a qué se destinará lo recaudado ni cuántas porciones se repartirán.",
+    "El Rosco de Reyes Solidario coincide con el <a href='#dulce-nombre-coro-recital-villancicos-pavo-turron-19-diciembre'>recital de villancicos del coro del Dulce Nombre</a>, también el 19 de diciembre, y se suma a las <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>zambombas, belenes y citas navideñas de hermandades y entidades</a> de estas semanas. El programa municipal de Navidad reúne cerca de medio centenar de actividades gratuitas, como contó El Panadero en <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>su presentación</a>.",
+    "<span class='howto'>Rosco de Reyes Solidario 2026. Sábado 19 de diciembre, desde las 16.30. La Plazuela, Alcalá de Guadaíra. Porción de rosco con café o chocolate: 3 euros. Organiza la Hermandad de la Tercera Palabra.</span>"
+   ],
+   "seo": [
+    "rosco-reyes-solidario-tercera-palabra-alcala-plazuela",
+    "Rosco de Reyes Solidario en Alcalá: 19 de diciembre",
+    "La Hermandad de la Tercera Palabra vende porciones de Rosco de Reyes con café o chocolate a 3 euros el 19 de diciembre en La Plazuela de Alcalá.",
+    [
+     "Hermandad de la Tercera Palabra",
+     "Rosco de Reyes",
+     "La Plazuela",
+     "Cáritas",
+     "Navidad en Alcalá",
+     "solidaridad"
+    ]
+   ]
+  },
   {
    "id": "ani-impugna-listados-vpo-mar-mediterraneo-auditoria",
    "sec": "politica",
@@ -439,7 +531,8 @@ window.EP = {
      "Adrián García Pérez",
      "exaltación de la Navidad"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata",
@@ -847,8 +940,7 @@ window.EP = {
      "Simpecado",
      "Camino del Rocío Sin Barreras"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "cuento-los-ninos-de-oro-cabalgata-presentacion-teatro-gutierrez-alba",
