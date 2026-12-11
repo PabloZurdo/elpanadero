@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-10",
+  "actualizado": "2026-12-11",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "cabalgata-reyes-2027-construccion-carrozas-taller-grinch",
-    "fecha": "2026-11-26"
-   },
    {
     "id": "cautivo-vestidor-david-del-toro-nombramientos-capataces",
     "fecha": "2026-11-27"
@@ -60,17 +56,14 @@ window.EP = {
    {
     "id": "perdon-angustias-40-aniversario-ajuar-amargura-exaltacion-navidad",
     "fecha": "2026-12-10"
+   },
+   {
+    "id": "adrian-perez-vikingo-campeon-espana-boxeo-elite-salto-profesional",
+    "fecha": "2026-12-11"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "Jue 10 dic, 17.00",
-   "que": "Inauguración del Centro Cívico Medina de Haro",
-   "donde": "Avenida Santa Lucía",
-   "noticia": "medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur",
-   "hasta": "2026-12-10"
-  },
   {
    "cuando": "Sáb 12 dic, 12.00",
    "que": "Teatro infantil «Cazadores de Tesoros», de la Cabalgata de Alcalá (gratis)",
@@ -230,13 +223,6 @@ window.EP = {
    "hasta": "2027-09-30"
   },
   {
-   "cuando": "Jue 10 dic, 20.00",
-   "que": "Presentación del cuento «Los niños de oro», de la Cabalgata de Reyes",
-   "donde": "Teatro Gutiérrez de Alba",
-   "noticia": "cuento-los-ninos-de-oro-cabalgata-presentacion-teatro-gutierrez-alba",
-   "hasta": "2026-12-10"
-  },
-  {
    "cuando": "Hasta el 5 ene, lun-vie 10.00-14.00",
    "que": "Belén tradicional del Ayuntamiento (gratis)",
    "donde": "Ayuntamiento, antesala del Salón de Plenos",
@@ -256,9 +242,397 @@ window.EP = {
    "donde": "La Plazuela",
    "noticia": "rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre",
    "hasta": "2026-12-19"
+  },
+  {
+   "cuando": "Sáb 12 dic, 12.30",
+   "que": "Zambomba flamenca de la Peña El Arrabal-Centro San Miguel (entrada libre)",
+   "donde": "Explanada del Águila",
+   "noticia": "zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera",
+   "hasta": "2026-12-12"
+  },
+  {
+   "cuando": "Sáb 12 dic, 20.00",
+   "que": "Guadaíra Big Band, ciclo Alcalá EnClave de Música",
+   "donde": "La Plazuela",
+   "noticia": "zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera",
+   "hasta": "2026-12-12"
+  },
+  {
+   "cuando": "Dom 13 dic, 14.00",
+   "que": "Zambomba flamenca de Catering y Eventos Manuela",
+   "donde": "Antiguo Bar Bueno",
+   "noticia": "zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera",
+   "hasta": "2026-12-13"
+  },
+  {
+   "cuando": "Dom 20 dic, 12.00-20.00",
+   "que": "«La ciudad de los cuentos de Navidad»: talleres, nevada y espectáculo de luces",
+   "donde": "Exterior de la Harinera del Guadaíra",
+   "noticia": "zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera",
+   "hasta": "2026-12-20"
   }
  ],
  "noticias": [
+  {
+   "id": "centro-civico-medina-de-haro-inaugurado-distrito-este-juegos-tradicionales",
+   "sec": "alcala",
+   "kicker": "Distrito Este",
+   "iso": "2026-12-11",
+   "hora": "11:42",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10069/el-centro-civico-medina-de-haro-abre-sus-puertas-tras-las-obras-de-reforma-integral-para-convertirse-en-el-eje-dinamizador-de-la-zona-este-de-la-ciudad",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Abre el Centro Cívico Medina de Haro, con cinco aulas, oficina de registro y servicios sociales para el Distrito Este",
+   "sub": "El antiguo colegio Reina Fabiola estrena ascensor, placas solares y una zona de juegos tradicionales en el solar contiguo a la plaza",
+   "caption": "La alcaldesa, Ana Isabel Jiménez, junto a vecinos y miembros del gobierno municipal en la inauguración del Centro Cívico Medina de Haro.",
+   "foto": "medina-de-haro-inauguracion-vecinos-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra inauguró el jueves 10 de diciembre de 2026 el Centro Cívico Medina de Haro, en la avenida Santa Lucía.",
+    "El edificio tiene cinco aulas, un espacio de informática, salas de usos múltiples y de reuniones, despachos, cafetería y un ascensor que antes no existía.",
+    "Según el Ayuntamiento, la reforma reduce más de un 30 % el consumo de energía primaria no renovable del edificio.",
+    "Junto a la plaza se ha abierto una zona de juegos tradicionales pintados en el suelo, como el teje."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra abrió el jueves 10 de diciembre el Centro Cívico Medina de Haro, en la avenida Santa Lucía, tras su reforma integral. El edificio, que fue el colegio Reina Fabiola y después sede de distrito, será el centro de servicios y actividades del Distrito Este.",
+    "La alcaldesa, Ana Isabel Jiménez, presidió la inauguración junto a miembros del gobierno municipal, vecinos y representantes de asociaciones, en una tarde con talleres infantiles y música. Según Jiménez, «con esta apertura completamos la red de distritos de nuestra ciudad». La fecha se había anunciado a principios de mes, como <a href='#medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur'>contó El Panadero</a>.",
+    "## Qué tiene el edificio",
+    "El centro cuenta con cinco aulas, un espacio para equipos informáticos, salas de usos múltiples y de reuniones, recepción, despachos, aseos, almacenes y una zona de bar cafetería. Todo el edificio es accesible e incorpora un ascensor a la planta alta, que antes no tenía.",
+    "La concejala de Participación Ciudadana y responsable del Distrito Este, Teresa García, explicó en declaraciones a El Panadero que el centro tendrá una oficina de atención a la ciudadanía en la que los vecinos podrán registrar documentación, y dos despachos de Servicios Sociales con trabajadores sociales para la población del distrito. El Ayuntamiento <a href='#medina-de-haro-mobiliario-equipamiento-adjudicado'>adjudicó en noviembre el mobiliario y el equipamiento</a>.",
+    "Según la nota municipal, la reforma reduce más de un 30 % el consumo de energía primaria no renovable. Se han mejorado fachadas, carpinterías, cubierta y suelos, se han renovado la climatización y la iluminación y se ha instalado una batería de paneles fotovoltaicos. El Ayuntamiento no ha detallado en la nota el coste total de la obra.",
+    "## Juegos tradicionales junto a la plaza",
+    "La urbanización del entorno se completa con una zona de juegos en el solar que quedaba vacío entre la plaza, el distrito y la futura Jefatura de la Policía Local. Tiene tres espacios, con juegos tradicionales pintados en el suelo, como el teje, y una zona de césped y vegetación. Ya está en uso.",
+    "La alcaldesa enmarcó la apertura en el objetivo de la «ciudad de los 15 minutos», en la que cada vecino encuentre los servicios básicos a ese tiempo de su casa. La plaza situada frente al edificio ya se había renovado antes de la apertura.",
+    "<span class='howto'>Dónde: Centro Cívico Medina de Haro, avenida Santa Lucía (Distrito Este). Servicios: oficina de atención a la ciudadanía con registro, Servicios Sociales y aulas para actividades. La programación del centro la difundirá el Ayuntamiento en alcaladeguadaira.es.</span>"
+   ],
+   "seo": [
+    "centro-civico-medina-de-haro-inauguracion-distrito-este",
+    "Abre el Centro Cívico Medina de Haro en Alcalá",
+    "Alcalá de Guadaíra abre el Centro Cívico Medina de Haro, antiguo colegio Reina Fabiola, con aulas, registro y Servicios Sociales para el Distrito Este.",
+    [
+     "Centro Cívico Medina de Haro",
+     "Distrito Este",
+     "Ana Isabel Jiménez",
+     "Teresa García",
+     "avenida Santa Lucía",
+     "equipamientos municipales"
+    ]
+   ]
+  },
+  {
+   "id": "adrian-perez-vikingo-campeon-espana-boxeo-elite-salto-profesional",
+   "sec": "deportes",
+   "kicker": "Boxeo",
+   "iso": "2026-12-11",
+   "hora": "11:42",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8461/el-alcalareno-adrian-perez-vikingo-se-proclama-campeon-de-espana-de-boxeo-en-categoria-elite",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El alcalareño Adrián Pérez «Vikingo», campeón de España élite de boxeo sin perder un asalto",
+   "sub": "Ganó sus cinco combates en Móstoles, suma su segundo título nacional seguido y pasará a profesional en febrero de 2027",
+   "caption": "Adrián Pérez «Vikingo», en lo más alto del podio del Campeonato de España de Boxeo de Clubes en Móstoles.",
+   "foto": "adrian-perez-vikingo-podio-campeonato-espana-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "Adrián Pérez «Vikingo», boxeador de Alcalá de Guadaíra, es campeón de España de Boxeo de Clubes en la categoría élite de menos de 60 kilos.",
+    "Ganó sus cinco combates del campeonato, celebrado en Móstoles (Madrid), sin perder un asalto, y la final por decisión unánime.",
+    "Es su segundo título nacional seguido: la temporada pasada fue campeón de España en categoría joven.",
+    "Debutará como profesional en febrero de 2027."
+   ],
+   "body": [
+    "El boxeador de Alcalá de Guadaíra Adrián Pérez, conocido como «Vikingo», se ha proclamado campeón de España de Boxeo de Clubes en la categoría élite de menos de 60 kilos. El título se decidió en Móstoles (Madrid), donde ganó sus cinco combates sin ceder un asalto, según el portal municipal Alcalá+Deporte.",
+    "En la final se impuso por decisión unánime de los jueces. Es su segundo título nacional consecutivo: la temporada pasada ya fue campeón de España en categoría joven, y este año lo ha repetido tras subir a élite, la categoría absoluta del boxeo amateur.",
+    "Pérez compite con el Kaka Boxing Club de Sevilla, que en el mismo campeonato ha sido distinguido como mejor club de España.",
+    "## Debut profesional en febrero",
+    "El campeonato cierra su etapa amateur. Según Alcalá+Deporte, el alcalareño pasará al boxeo profesional en febrero de 2027. La Delegación de Deportes del Ayuntamiento le ha felicitado por el título.",
+    "Es la segunda buena noticia del boxeo de Alcalá en pocos días. El también alcalareño Óscar Toro <a href='#oscar-toro-ko-carlos-molina-malaga-wbc-internacional-gold'>ganó por KO en Málaga al excampeón mundial Carlos Molina</a> en el cuarto asalto, una victoria que le acerca al título internacional WBC Gold.",
+    "<span class='howto'>Campeonato de España de Boxeo de Clubes, Móstoles (Madrid). Adrián Pérez «Vikingo»: oro en élite, menos de 60 kilos; cinco victorias, final por decisión unánime. Club: Kaka Boxing Club (Sevilla), mejor club de España. Próximo paso: debut profesional en febrero de 2027.</span>"
+   ],
+   "seo": [
+    "adrian-perez-vikingo-campeon-espana-boxeo-elite",
+    "Adrián Pérez «Vikingo», campeón de España de boxeo",
+    "El boxeador de Alcalá de Guadaíra Adrián Pérez «Vikingo» gana el Campeonato de España élite de menos de 60 kilos y será profesional en febrero.",
+    [
+     "Adrián Pérez Vikingo",
+     "boxeo",
+     "Campeonato de España",
+     "Kaka Boxing Club",
+     "Móstoles",
+     "deportistas de Alcalá"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "vox-plan-turismo-oromana-museo-rivas-responde-cuestiones-tecnicas",
+   "sec": "politica",
+   "kicker": "Turismo",
+   "iso": "2026-12-11",
+   "hora": "11:42",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=fGbISPVEnuA&t=330s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Vox culpa al gobierno de los tropiezos del Hotel Oromana y el Museo y Rivas los atribuye a cuestiones técnicas",
+   "sub": "Pedro Navarro promete un plan estratégico de turismo si gobierna; el delegado acusa a Vox y al PP de «mala fe» y confía en que los nuevos pliegos sean los definitivos",
+   "caption": "El Hotel Oromana, cuya concesión está pendiente de una nueva licitación tras dos recursos contra sus pliegos.",
+   "foto": "rivas-turismo-oromana-museo-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Vox responsabiliza a la alcaldesa, Ana Isabel Jiménez, y al teniente de alcaldesa Christopher Rivas de los problemas de la concesión del Hotel Oromana y de la ampliación del Museo.",
+    "El portavoz de Vox, Pedro Navarro, anuncia un plan estratégico de turismo si su partido llega al gobierno municipal.",
+    "Rivas sostiene que los recursos contra los pliegos del Hotel Oromana responden a cuestiones técnicas y que el nuevo plazo para las empresas ya está abierto.",
+    "La nueva licitación de la ampliación del Museo admite ofertas hasta el 8 de enero."
+   ],
+   "body": [
+    "Vox Alcalá de Guadaíra ha responsabilizado a la alcaldesa, Ana Isabel Jiménez, y al teniente de alcaldesa y delegado de Turismo, Christopher Rivas (Andalucía por Sí), de los problemas de la concesión del Hotel Oromana y de la ampliación del Museo de la Ciudad. Rivas responde que se trata de cuestiones técnicas y acusa a la oposición de «mala fe».",
+    "El portavoz de Vox, Pedro Navarro, sostiene que ambos episodios reflejan falta de planificación, perjudican la imagen turística de Alcalá y pueden crear inseguridad entre las empresas interesadas en invertir. Su partido promete elaborar un plan estratégico de turismo, centrado en el empleo y la actividad económica, si llega al gobierno municipal.",
+    "## Los dos expedientes",
+    "En el caso del Hotel Oromana, el Tribunal Administrativo de Recursos Contractuales de Andalucía <a href='#hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion'>estimó en parte un segundo recurso contra los pliegos</a> de la concesión y obligó al Ayuntamiento a corregirlos y abrir otro plazo. La primera licitación de la ampliación del Museo quedó desierta, y el Ayuntamiento la <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>ha convocado de nuevo por 1,16 millones de euros</a>, unos 192.400 euros más que la anterior.",
+    "## La respuesta del gobierno",
+    "Rivas explicó en declaraciones a El Panadero que la reclamación del Hotel Oromana la presentó la misma empresa que la primera vez y que el tribunal pidió ahora con más claridad qué elementos cambiar. Los cambios se aprobaron la semana pasada en la Junta de Gobierno y el plazo para las empresas ya está abierto. «Confío en que sea el definitivo», afirmó.",
+    "El delegado recordó que el tribunal es un órgano administrativo de la Junta, no un juzgado, y que los pliegos los redactaron los servicios municipales de Contratación y Vicesecretaría, con participación de otras áreas. «No somos los concejales los que nos ponemos a redactar los pliegos técnicos», sostuvo. Según Rivas, el proyecto prevé una inversión de unos 30 millones de euros y una concesión de cerca de 40 años; tras este plazo, el Ayuntamiento preseleccionará hasta cinco licitadores, que presentarán su proyecto.",
+    "Sobre el Museo, el delegado detalló que la ampliación sumará más de 500 metros cuadrados expositivos, duplicará la superficie actual y tendrá cerca de un año de obra. Rivas citó también la reapertura de la Hacienda La Boticaria como hotel, prevista para marzo de 2027, y un plan de turismo sostenible para 2027-2030 con cinco líneas de actuación que, según dijo, se redacta con empresas y vecinos.",
+    "<span class='howto'>Museo de la Ciudad: ofertas hasta el 8 de enero en la Plataforma de Contratación del Sector Público. Hotel Oromana: nuevo plazo de solicitudes abierto tras la modificación de los pliegos aprobada en Junta de Gobierno.</span>"
+   ],
+   "seo": [
+    "vox-turismo-hotel-oromana-museo-rivas",
+    "Vox y Rivas chocan por el Hotel Oromana y el Museo",
+    "Vox culpa al gobierno de Alcalá de los recursos del Hotel Oromana y del Museo; Christopher Rivas responde que son cuestiones técnicas y abre nuevos plazos.",
+    [
+     "Vox Alcalá",
+     "Pedro Navarro",
+     "Christopher Rivas",
+     "Hotel Oromana",
+     "Museo de la Ciudad",
+     "turismo"
+    ]
+   ]
+  },
+  {
+   "id": "parques-ribera-1700-arboles-80-bancos-parque-cerro-de-la-jara",
+   "sec": "alcala",
+   "kicker": "Medio ambiente",
+   "iso": "2026-12-11",
+   "hora": "11:42",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=plni7lTkOc4&t=930s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Ayuntamiento repondrá 1.700 árboles y 80 bancos en los parques de ribera del Guadaíra",
+   "sub": "La delegada Luisa Campos avanza también que el nuevo parque del Cerro de la Jara, de casi 3.600 metros cuadrados, estará listo en primavera",
+   "caption": "Patos en la ribera del Guadaíra, dentro del Monumento Natural.",
+   "foto": "parques-ribera-arboles-bancos-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra prepara un proyecto para los parques de ribera del Monumento Natural con unos 1.700 árboles, 80 bancos, papeleras, talanqueras y el arreglo de caminos.",
+    "Según la delegada Luisa Campos, el plan Alcalá + Verde llevaba 4.300 árboles plantados en septiembre y superará los 5.000 en mayo de 2027.",
+    "El nuevo parque del Cerro de la Jara, de casi 3.600 metros cuadrados, empezó sus obras a mediados de octubre y tiene cinco meses de plazo.",
+    "El parque tendrá juegos infantiles, zona deportiva, espacio canino, toldos y riego con agua recogida."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra prepara un proyecto para los parques de ribera del Monumento Natural que incluye unos 1.700 árboles, 80 bancos, papeleras, talanqueras y el arreglo de caminos y senderos. Lo ha avanzado la delegada de Monumento Natural, Medio Ambiente y Sostenibilidad, Luisa Campos (Andalucía por Sí), en declaraciones a El Panadero.",
+    "Según Campos, las últimas danas se llevaron buena parte del albero de los caminos, que se repondrá y compactará. La delegada presentó la actuación como un plan integral para la zona, similar al que se hizo hace dos años en el Pinar de Oromana. No precisó el presupuesto ni la fecha de inicio. Este proyecto es distinto del de <a href='#monumento-natural-riberas-accesibilidad-12-accesos-47607-euros'>accesibilidad de 12 accesos</a> que el Ayuntamiento anunció esta semana.",
+    "## El balance del plan de arbolado",
+    "Campos cifró en 4.300 los árboles plantados en la ciudad y el Monumento Natural hasta septiembre, dentro del plan Alcalá + Verde que arrancó en 2024. A los de la ribera se sumarán unos 1.200 en el casco urbano, la reposición de los perdidos en las danas y los <a href='#arbolado-colegios-115-arboles-16-centros'>115 árboles de 16 colegios</a>, cuyo contrato ya está adjudicado. La delegada citó también los más de 300 árboles del aparcamiento de Pablo VI y el carril bici.",
+    "Según sus cifras, en mayo de 2027 se superarán los 5.000 árboles y los 10.000 arbustos del acuerdo de gobierno, y la cifra rondará los 8.000 árboles y los 20.000 arbustos. Campos anunció además un plan director del arbolado, pendiente de adjudicar, para decidir dónde plantar en los próximos años.",
+    "## Un parque en el Cerro de la Jara",
+    "La otra obra en marcha es el nuevo parque del Cerro de la Jara, que empezó a mediados de octubre y tiene cinco meses de plazo. Ocupa casi 3.600 metros cuadrados de suelo público sin uso desde los años ochenta, según la delegada, y responde a una petición de la Asociación de Vecinos del Águila. El proyecto es del arquitecto alcalareño Juan Bosco.",
+    "El parque tendrá arbolado, zona de descanso, zona deportiva, juegos infantiles y un espacio para perros con fuente. Llevará toldos para dar sombra hasta que crezcan los árboles, riego con agua recogida y alumbrado led. La obra incluye los acerados de las viviendas colindantes y reordena el aparcamiento sin perder plazas.",
+    "<span class='howto'>Parque del Cerro de la Jara: obras desde mediados de octubre, cinco meses de plazo; apertura prevista entre abril y mayo de 2027. Parques de ribera: unos 1.700 árboles y 80 bancos; sin fecha ni presupuesto publicados.</span>"
+   ],
+   "seo": [
+    "parques-ribera-1700-arboles-cerro-de-la-jara",
+    "Alcalá repondrá 1.700 árboles en los parques de ribera",
+    "El Ayuntamiento de Alcalá prepara 1.700 árboles y 80 bancos para los parques de ribera y abrirá en primavera el parque del Cerro de la Jara.",
+    [
+     "Luisa Campos",
+     "Monumento Natural Riberas del Guadaíra",
+     "Alcalá + Verde",
+     "Cerro de la Jara",
+     "arbolado",
+     "parques"
+    ]
+   ]
+  },
+  {
+   "id": "zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-11",
+   "hora": "11:42",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10068/flamenco-jazz-y-espectaculo-de-luces-entre-las-actividades-navidenas-organizadas-por-la-delegacion-de-cultura",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Zambomba flamenca en el Águila y jazz en la Plazuela el sábado 12, y la Ciudad de los Cuentos el día 20",
+   "sub": "Cultura organiza tres citas gratuitas; el domingo 13 hay además zambomba en el antiguo Bar Bueno",
+   "caption": "Cartel de la zambomba flamenca del sábado 12 de diciembre en el entorno del Santuario del Águila.",
+   "foto": "zambomba-flamenca-aguila-cartel-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "La explanada del Águila acoge el sábado 12 de diciembre, desde las 12.30, la zambomba flamenca de la Peña El Arrabal-Centro San Miguel, con entrada libre.",
+    "La Guadaíra Big Band actúa ese sábado a las 20.00 en La Plazuela, dentro del ciclo Alcalá EnClave de Música.",
+    "El domingo 20 de diciembre, de 12.00 a 20.00, el exterior de la Harinera del Guadaíra acoge «La ciudad de los cuentos de Navidad», con nevada y espectáculo de luces."
+   ],
+   "body": [
+    "La Delegación de Cultura del Ayuntamiento de Alcalá de Guadaíra ha programado tres citas navideñas gratuitas: una zambomba flamenca en la explanada del Águila y un concierto de jazz en La Plazuela el sábado 12 de diciembre, y «La ciudad de los cuentos de Navidad» en la Harinera del Guadaíra el domingo 20.",
+    "La zambomba empieza a las 12.30 en el entorno del Santuario del Águila y la Torre Mocha. La organiza la Peña Flamenca El Arrabal-Centro San Miguel, con el Grupo Flamenco Alcazaba, la Zambomba El Arrabal, el Coro de San Miguel y el Coro de La Cañá. La entrada es libre.",
+    "Ese mismo sábado, a las 20.00, el ciclo Alcalá EnClave de Música vuelve a La Plazuela con la Guadaíra Big Band, formación de la Asociación Musical Nuestra Señora del Águila, la Banda de Alcalá.",
+    "## Cuentos, nieve y luces en la Harinera",
+    "El domingo 20 de diciembre, de 12.00 a 20.00, el exterior de la Harinera del Guadaíra se convierte en «La ciudad de los cuentos de Navidad». Habrá representaciones, talleres y juegos de ambientación navideña, un espectáculo de luces y nevada, un concurso de postales y proyecciones para el público infantil.",
+    "El delegado de Cultura, Christopher Rivas, sostiene que la programación busca llevar la cultura a distintos puntos de la ciudad y dar espacio a las asociaciones y colectivos que mantienen las tradiciones. Las tres citas se suman al <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa municipal de Navidad</a>, con más de medio centenar de actividades.",
+    "## Zambomba en el antiguo Bar Bueno",
+    "El domingo 13 de diciembre, a las 14.00, Catering y Eventos Manuela organiza otra zambomba flamenca en el antiguo Bar Bueno, con el grupo Plazuela en la Navidad. El cartel reúne a una decena de artistas al cante, el baile, la guitarra y la zambomba, bajo la dirección de Manuela Carpio.",
+    "<span class='howto'>Sábado 12: zambomba flamenca, explanada del Águila (entorno de la Torre Mocha), desde las 12.30, entrada libre; Guadaíra Big Band, La Plazuela, 20.00. Domingo 13: zambomba en el antiguo Bar Bueno, 14.00. Domingo 20: «La ciudad de los cuentos de Navidad», exterior de la Harinera del Guadaíra, de 12.00 a 20.00.</span>"
+   ],
+   "seo": [
+    "zambomba-flamenca-aguila-big-band-ciudad-cuentos",
+    "Zambomba, jazz y Ciudad de los Cuentos en Alcalá",
+    "Alcalá de Guadaíra celebra el 12 de diciembre una zambomba flamenca en el Águila y jazz en La Plazuela, y el 20 la Ciudad de los Cuentos en la Harinera.",
+    [
+     "zambomba flamenca",
+     "Peña Flamenca El Arrabal",
+     "Guadaíra Big Band",
+     "Harinera del Guadaíra",
+     "Navidad 2026",
+     "Christopher Rivas"
+    ]
+   ]
+  },
+  {
+   "id": "pp-pide-cese-paula-fuster-vpo-mar-mediterraneo-renovacion-2025",
+   "sec": "politica",
+   "kicker": "Vivienda",
+   "iso": "2026-12-11",
+   "hora": "11:42",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=fGbISPVEnuA&t=270s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El PP pide a la alcaldesa que cese a Paula Fuster por su inscripción como demandante de VPO",
+   "sub": "Sandra González sostiene que la delegada renovó la inscripción en septiembre de 2025, cuando ya era concejala; Fuster dice que se apuntó en 2022 y que ha pedido salir de todos los sorteos",
+   "caption": "Un camión de servicios municipales frente a un edificio del centro de Alcalá de Guadaíra.",
+   "foto": "pp-sandra-gonzalez-fuster-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La presidenta del PP de Alcalá de Guadaíra, Sandra González, exige la dimisión de la concejala socialista Paula Fuster y pide a la alcaldesa que la cese si no dimite.",
+    "El PP sostiene que Fuster renovó en septiembre de 2025, ya como concejala, su inscripción en el registro de demandantes de vivienda protegida.",
+    "Fuster explicó que se inscribió en septiembre de 2022, antes de entrar en la corporación, y que ha pedido salir del sorteo de Mar Mediterráneo y de los futuros."
+   ],
+   "body": [
+    "El PP de Alcalá de Guadaíra ha pedido la dimisión de la concejala socialista Paula Fuster, delegada de Comercio, Juventud y Empleo, y reclama a la alcaldesa, Ana Isabel Jiménez, que la cese si no lo hace. El motivo es la aparición de Fuster en el listado provisional del sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo.",
+    "La presidenta local del PP, Sandra González, acusa a Fuster de haber mentido sobre su inscripción como demandante de vivienda y sostiene que debe asumir responsabilidades políticas. Según el PP, la inscripción se renovó en septiembre de 2025, cuando Fuster ya formaba parte del equipo de gobierno.",
+    "## La versión de la concejala",
+    "Fuster <a href='#paula-fuster-listado-vpo-mar-mediterraneo-pide-exclusion'>explicó en un comunicado</a> que se inscribió en el registro de demandantes el 5 de septiembre de 2022, antes de entrar en la corporación municipal y antes de que existiera la empresa municipal Vive Alcalá. La delegada afirmó que sus circunstancias han cambiado, que no piensa optar a ninguna vivienda protegida y que ha registrado un escrito para salir del sorteo de Mar Mediterráneo y de todas las promociones futuras.",
+    "En ese comunicado recordó que figurar en un listado provisional no supone haber obtenido una vivienda. Ni la concejala ni el gobierno municipal se han pronunciado en público sobre la fecha de renovación que señala el PP.",
+    "## Impugnación de los listados",
+    "La polémica ha llegado también a los listados. El grupo municipal Alcalá Nos Importa <a href='#ani-impugna-listados-vpo-mar-mediterraneo-auditoria'>ha impugnado las listas provisionales</a> y pide suspender el sorteo y hacer una auditoría de todas las solicitudes, no solo de la de Fuster.",
+    "El Ayuntamiento no ha informado de cuándo aprobará los listados definitivos de Mar Mediterráneo ni de la fecha del sorteo."
+   ],
+   "seo": [
+    "pp-cese-paula-fuster-vpo-mar-mediterraneo",
+    "El PP pide el cese de Paula Fuster por la VPO",
+    "El PP de Alcalá pide a la alcaldesa que cese a la concejala Paula Fuster por su inscripción como demandante de VPO en el sorteo de Mar Mediterráneo.",
+    [
+     "Paula Fuster",
+     "Sandra González",
+     "PP Alcalá",
+     "VPO Mar Mediterráneo",
+     "Vive Alcalá",
+     "vivienda protegida"
+    ]
+   ]
+  },
+  {
+   "id": "policia-nacional-operacion-navidad-alcala-hurtos-estafas-comercios",
+   "sec": "sucesos",
+   "kicker": "Seguridad",
+   "iso": "2026-12-11",
+   "hora": "11:42",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=hwi_1DQfwW8&t=1200s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Policía Nacional refuerza la vigilancia en las zonas comerciales de Alcalá con la Operación Navidad",
+   "sub": "Más agentes de uniforme y de paisano contra hurtos, robos con fuerza y estafas en compras presenciales y por internet",
+   "caption": "Puestos navideños y vecinos en una zona comercial de Alcalá de Guadaíra.",
+   "foto": "policia-nacional-operacion-navidad-puestos-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La Policía Nacional ha puesto en marcha en Alcalá de Guadaíra la Operación Navidad, que refuerza la presencia de agentes uniformados y de paisano.",
+    "El dispositivo se centra en ejes comerciales, grandes superficies, mercados, estaciones y zonas de ocio.",
+    "Su objetivo es prevenir hurtos al descuido, robos con fuerza y estafas, también en las compras por internet."
+   ],
+   "body": [
+    "La Policía Nacional ha activado en Alcalá de Guadaíra la Operación Navidad, un dispositivo que refuerza la presencia de agentes en las zonas comerciales durante las fiestas. La campaña busca prevenir los delitos más habituales de estas fechas, cuando aumentan las compras y la gente en la calle.",
+    "El refuerzo incluye más agentes de uniforme y de paisano en los principales ejes comerciales y en las grandes superficies. La vigilancia se extiende a mercados, estaciones y espacios de ocio donde se esperan más aglomeraciones.",
+    "## Hurtos, robos y estafas",
+    "El dispositivo pone el foco en tres tipos de delito: los hurtos al descuido, los robos con fuerza y las estafas. Estas últimas incluyen tanto las de las compras en tienda como las de las compras por internet.",
+    "La campaña prevé también más coordinación con las asociaciones de comerciantes y con los servicios de seguridad privada, para responder antes a cualquier incidencia. No se ha detallado el número de agentes que se suman en Alcalá.",
+    "## Fraudes recientes",
+    "Este periódico informó a principios de mes de una <a href='#estafa-correos-universidad-sevilla-350-euros-estudiantes'>campaña de correos falsos que suplantaban a la Universidad de Sevilla</a> para pedir 350 euros a sus estudiantes, uno de los fraudes por internet más repetidos de las últimas semanas.",
+    "<span class='howto'>Para denunciar o pedir ayuda: Policía Nacional, 091; emergencias, 112. Las denuncias por estafas en internet se pueden presentar en la comisaría o iniciar en la web de la Policía Nacional.</span>"
+   ],
+   "seo": [
+    "operacion-navidad-policia-nacional-alcala",
+    "Operación Navidad de la Policía Nacional en Alcalá",
+    "La Policía Nacional refuerza con la Operación Navidad la vigilancia de las zonas comerciales de Alcalá de Guadaíra contra hurtos, robos y estafas.",
+    [
+     "Policía Nacional",
+     "Operación Navidad",
+     "hurtos",
+     "estafas en internet",
+     "comercio local",
+     "seguridad"
+    ]
+   ]
+  },
+  {
+   "id": "mayores-residencias-centros-dia-espectaculos-magia-mes-mayores",
+   "sec": "alcala",
+   "kicker": "Mayores",
+   "iso": "2026-12-11",
+   "hora": "11:42",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10066/los-mayores-de-las-residencias-disfrutan-de-espectaculos-ludicos-y-de-magia-organizados-por-el-ayuntamiento",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Ayuntamiento lleva espectáculos de magia a las residencias y centros de día de mayores de Alcalá",
+   "sub": "Las actuaciones cierran el Mes de los Mayores para quienes no pueden desplazarse a las actividades municipales",
+   "caption": "Personas mayores de un centro de Alcalá de Guadaíra durante uno de los espectáculos organizados por el Ayuntamiento.",
+   "foto": "mayores-residencias-espectaculo-magia-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra organiza estos días espectáculos lúdicos y de magia en las residencias y centros de día de mayores.",
+    "Las actuaciones forman parte de la programación del Mes de los Mayores, de Servicios Sociales con Salud y Participación Ciudadana.",
+    "Según la delegada de Salud Pública, Lidia Ballesteros, el objetivo es llegar a los mayores con movilidad más reducida."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra está llevando estos días espectáculos lúdicos y de magia a los centros de día y residencias de mayores de la ciudad. Las actuaciones forman parte de la programación del Mes de los Mayores que organiza la Delegación de Servicios Sociales con las de Salud y Participación Ciudadana.",
+    "La idea es acercar el ocio a quienes no pueden ir a las actividades del programa por su edad o su movilidad. La delegada de Salud Pública, Lidia Ballesteros, explicó que el Ayuntamiento tiene «muy presentes a los mayores más vulnerables» y que por eso lleva las iniciativas a los centros.",
+    "## El programa de mayores",
+    "La delegada de Servicios Sociales, Rocío Bastida, defendió que la edad no sea un motivo de exclusión y que los mayores participen en la vida de la ciudad. Según Bastida, el Ayuntamiento quiere reforzar los programas de formación, cultura, ocio y salud para este colectivo. A lo largo del año, el Programa de Dinamización de Mayores organiza talleres, excursiones culturales y actividades formativas.",
+    "Las dos delegadas han acompañado a los artistas en algunas de las visitas. La nota municipal no detalla cuántos centros participan, cuántas actuaciones hay ni su coste.",
+    "<span class='howto'>Programa de Dinamización de Mayores: información en la Delegación de Servicios Sociales del Ayuntamiento de Alcalá de Guadaíra y en alcaladeguadaira.es.</span>"
+   ],
+   "seo": [
+    "mayores-residencias-espectaculos-magia-alcala",
+    "Magia para los mayores de las residencias de Alcalá",
+    "El Ayuntamiento de Alcalá de Guadaíra lleva espectáculos de magia y ocio a las residencias y centros de día de mayores dentro del Mes de los Mayores.",
+    [
+     "personas mayores",
+     "residencias",
+     "Rocío Bastida",
+     "Lidia Ballesteros",
+     "Servicios Sociales",
+     "Mes de los Mayores"
+    ]
+   ]
+  },
   {
    "id": "rocio-nuevas-reglas-junta-15-miembros-carretas-antiguedad-hermano",
    "sec": "hermandades",
@@ -531,8 +905,7 @@ window.EP = {
      "Adrián García Pérez",
      "exaltación de la Navidad"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata",
