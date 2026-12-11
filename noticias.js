@@ -270,9 +270,281 @@ window.EP = {
    "donde": "Exterior de la Harinera del Guadaíra",
    "noticia": "zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera",
    "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "Sáb 12 dic, 11.00-19.00",
+   "que": "Vacunación sin cita contra la gripe y la covid (supersábado de la Junta)",
+   "donde": "Centro comercial Los Alcores",
+   "noticia": "supersabado-vacunacion-gripe-covid-centro-comercial-los-alcores-12-diciembre",
+   "hasta": "2026-12-12"
   }
  ],
  "noticias": [
+  {
+   "id": "bomberos-concentracion-patio-ayuntamiento-plantilla-pagos",
+   "sec": "alcala",
+   "kicker": "Bomberos",
+   "iso": "2026-12-11",
+   "hora": "22:10",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=OsDEzSsc1gg&t=630s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Los bomberos de Alcalá se concentran en el Ayuntamiento para pedir más plantilla y el pago de las horas extra",
+   "sub": "Aseguran que han perdido entre 20 y 25 plazas en tres años y que el vehículo de altura que llegó hace un año sigue en el taller",
+   "caption": "Bomberos de Alcalá de Guadaíra, con pancartas, durante la concentración en el patio del Ayuntamiento.",
+   "foto": "bomberos-concentracion-patio-ayuntamiento-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Los bomberos de Alcalá de Guadaíra se han concentrado en el patio del Ayuntamiento para reclamar al gobierno municipal más efectivos y soluciones laborales.",
+    "Según el colectivo, el servicio ha perdido entre 20 y 25 plazas en los últimos tres años y habrá nuevas jubilaciones en 2027 y 2028.",
+    "Denuncian que el pago de los servicios extraordinarios ha pasado de cada tres meses a cada seis u ocho meses.",
+    "Piden que la oferta de empleo público de 2027 incluya un aumento real de la plantilla."
+   ],
+   "body": [
+    "Los bomberos de Alcalá de Guadaíra se han concentrado en el patio del Ayuntamiento, con pancartas y sus representantes al frente, para reclamar al gobierno municipal más efectivos, avances laborales y administrativos y un calendario para cobrar los servicios extraordinarios, que según denuncian se pagan con retraso.",
+    "La principal petición es ampliar la plantilla. «El año que viene hay una serie de jubilaciones y el siguiente también», explicó uno de los portavoces en declaraciones a El Panadero. Según el colectivo, el servicio ha perdido entre 20 y 25 plazas en los últimos tres años y, si no se cubren, en dos años los efectivos serán insuficientes.",
+    "Los bomberos sostienen que ya asumen un esfuerzo adicional para cubrir los turnos del parque. Por eso piden que la oferta de empleo público de 2027, que está en negociación, contemple un incremento real del personal. El colectivo ya había expuesto el 19 de noviembre <a href='#bomberos-alcala-denuncian-falta-plantilla-vehiculo-altura'>que pedía llegar al menos a 40 bomberos</a>.",
+    "## Horas extra, segunda actividad y reclasificación",
+    "Las reivindicaciones incluyen el pago de las horas extraordinarias. Según los portavoces, el acuerdo verbal inicial era abonarlas cada tres meses y ahora se cobran cada seis u ocho meses. Piden un plan de pago centralizado. Sostienen que hacen muchas horas extra precisamente por la falta de personal.",
+    "También reclaman que se aplique su reglamento de segunda actividad, ya que consideran que la adaptación vigente no lo cumple, y la reclasificación al grupo C1. Afirman que llevan cuatro años pidiéndola y que el plazo para hacerla termina en abril, por lo que temen que no dé tiempo.",
+    "El tercer punto es el vehículo de altura. Según el colectivo, el que recibieron en noviembre de 2025 tenía entre 17 y 18 años y apenas estuvo operativo. «Llegó hace exactamente un año, tuvo 15 días operativo y sigue en el taller», afirmó uno de los portavoces.",
+    "Los bomberos defienden que sus demandas afectan también a la capacidad de respuesta de un servicio esencial y piden al gobierno municipal que se siente a negociar.",
+    "La Junta de Gobierno Local aprobó en sus últimas sesiones <a href='#junta-gobierno-vial-intermedio-campo-beatas-jubilacion-parcial'>el suministro de herramientas, equipos de protección, comunicaciones y mobiliario para el Servicio de Extinción de Incendios</a>, cuatro contratos que, según el gobierno local, suman más de 200.000 euros."
+   ],
+   "seo": [
+    "bomberos-alcala-concentracion-ayuntamiento-plantilla",
+    "Bomberos de Alcalá se concentran en el Ayuntamiento",
+    "Los bomberos de Alcalá de Guadaíra piden en el patio del Ayuntamiento más plantilla, el pago de las horas extra y un vehículo de altura que funcione.",
+    [
+     "Bomberos de Alcalá",
+     "Servicio de Extinción de Incendios",
+     "oferta de empleo público 2027",
+     "horas extraordinarias",
+     "vehículo de altura",
+     "Ayuntamiento de Alcalá de Guadaíra"
+    ]
+   ]
+  },
+  {
+   "id": "junta-gobierno-vial-intermedio-campo-beatas-jubilacion-parcial",
+   "sec": "alcala",
+   "kicker": "Junta de Gobierno",
+   "iso": "2026-12-11",
+   "hora": "22:10",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10073/el-gobierno-municipal-da-luz-verde-al-proyecto-de-urbanizacion-entre-el-vial-intermedio-y-el-campo-de-las-beatas",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá aprueba la urbanización entre el vial intermedio y el Campo de las Beatas, con viviendas y la prolongación hasta el Tierno Galván",
+   "sub": "La Junta de Gobierno valida también el acuerdo de jubilación parcial con los sindicatos y las bases para contratar un guarda mantenedor, un psicólogo y personal de administración",
+   "caption": "Sesión de trabajo en una sala del Ayuntamiento de Alcalá de Guadaíra.",
+   "foto": "junta-gobierno-vial-intermedio-campo-beatas-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Junta de Gobierno de Alcalá de Guadaíra ha aprobado el proyecto de urbanización de la zona entre el vial intermedio y el Campo de las Beatas.",
+    "El proyecto prevé parcelas para viviendas plurifamiliares y unifamiliares, usos terciarios, zonas verdes y la continuación del vial intermedio hasta el IES Tierno Galván.",
+    "La Junta ha validado el acuerdo de jubilación parcial pactado por unanimidad con los sindicatos.",
+    "También ha aprobado las bases para contratar personal laboral fijo: un guarda mantenedor, un psicólogo y un jefe de sección de nóminas y Seguridad Social."
+   ],
+   "body": [
+    "La Junta de Gobierno de Alcalá de Guadaíra ha aprobado el proyecto de urbanización de la zona situada entre el vial intermedio y el Campo de las Beatas, que prevé nuevas parcelas residenciales y la prolongación del vial intermedio hasta el IES Tierno Galván. Lo anunció el viernes 11 de diciembre la teniente de alcaldesa y delegada portavoz, Ángeles Ballesteros.",
+    "El proyecto contempla parcelas para viviendas plurifamiliares y unifamiliares y suelo para usos terciarios. Incluye también nuevos viales para conectar la A-392 con la urbanización Campo de las Beatas y El Balcón de los Pintores, además de espacios libres y zonas verdes. Según el Ayuntamiento, uno de sus objetivos es mejorar la conexión de los barrios de la zona sur con el resto de la ciudad.",
+    "El Ayuntamiento no ha detallado el número de viviendas, el presupuesto de la urbanización ni el plazo de las obras.",
+    "## Jubilación parcial y nuevas plazas",
+    "En gestión interna, la Junta ha validado el acuerdo de jubilación parcial de los trabajadores municipales, pactado por unanimidad con los sindicatos. El gobierno local explicó en declaraciones a El Panadero que el acuerdo responde al decreto aprobado por el Gobierno central el 30 de junio, que facilita esta modalidad a quienes cumplen los requisitos de cotización, y que obliga a ampliar plazas en la relación de puestos de trabajo.",
+    "La Junta ha aprobado además las bases para contratar personal laboral fijo: un guarda mantenedor, un psicólogo y un jefe de sección de nóminas y Seguridad Social.",
+    "## Bomberos, alumbrado y premios",
+    "Entre los asuntos de las dos últimas sesiones figuran el suministro de equipos para el Servicio de Extinción de Incendios, cuatro contratos que según el gobierno local suman más de 200.000 euros, y la acometida eléctrica que unificará en el transformador del Centro Deportivo Malasmañanas el suministro del colegio Antonio Machado, el centro de adultos Diamantino García Acosta y el nuevo alumbrado de las calles Malasmañanas y Francisco Calatrava Jurado. Parte de estos acuerdos <a href='#junta-gobierno-molinos-san-juan-realaje-colonias-felinas-merito-academico'>ya se conocieron el 9 de diciembre</a>, como la reparación de los molinos de San Juan y El Realaje.",
+    "Según el gobierno local, la convocatoria de los premios al mérito académico reparte 121 premios. De ellos, 99 son de 700 euros para alumnado que pasa de Bachillerato o de un ciclo de grado superior a un grado universitario.",
+    "La Junta ha aprobado también la renovación de los juegos infantiles de la calle Escultora La Roldana, una petición vecinal según el Ayuntamiento, y ha dado cuenta de sanciones por vandalismo, por incumplir las normas de limpieza y residuos y por infracciones de bienestar animal."
+   ],
+   "seo": [
+    "urbanizacion-vial-intermedio-campo-beatas-alcala",
+    "Vial intermedio y Campo de las Beatas: urbanización",
+    "Alcalá aprueba la urbanización entre el vial intermedio y el Campo de las Beatas, con viviendas, y el acuerdo de jubilación parcial con los sindicatos.",
+    [
+     "Junta de Gobierno Local",
+     "Campo de las Beatas",
+     "vial intermedio",
+     "IES Tierno Galván",
+     "Ángeles Ballesteros",
+     "jubilación parcial",
+     "empleo público"
+    ]
+   ]
+  },
+  {
+   "id": "plan-identidad-alcala-christopher-rivas-15367-euros",
+   "sec": "cultura",
+   "kicker": "Patrimonio",
+   "iso": "2026-12-11",
+   "hora": "22:10",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10070/alcala-contara-con-un-plan-de-identidad-que-permitira-conocer-y-difundir-sus-valores-culturales-historicos-y-naturales",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá redacta un Plan de Identidad de 15.367 euros para orientar su política de cultura y patrimonio",
+   "sub": "La primera fase, una consulta sobre cómo perciben los vecinos su identidad y su patrimonio, ya está terminada",
+   "caption": "El delegado del Área de Identidad, Christopher Rivas, junto a la presentación del Plan de Identidad de Alcalá de Guadaíra.",
+   "foto": "plan-identidad-christopher-rivas-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra está elaborando un Plan de Identidad con una inversión de 15.367 euros, IVA incluido, y un plazo de cuatro meses.",
+    "La primera fase, un estudio de cómo perciben los alcalareños su identidad cultural y su patrimonio, ya se ha completado.",
+    "El plan se centrará en cuatro áreas: cultura, patrimonio, identidad y gestión municipal.",
+    "Lo dirige el Área de Identidad, cuyo delegado es Christopher Rivas."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra elabora un Plan de Identidad, con una inversión de 15.367 euros, IVA incluido, para orientar sus decisiones en cultura, patrimonio y turismo. Lo ha explicado el delegado del Área de Identidad, Christopher Rivas, que ha informado de que la primera fase del trabajo ya está terminada.",
+    "Según Rivas, el plan se prepara desde 2025 y forma parte del acuerdo de gobierno municipal. Parte de un estudio sobre cómo perciben los alcalareños su identidad cultural, qué vínculo sienten con la ciudad, cómo valoran su patrimonio y qué demandan. Esas conclusiones, afirma el delegado, servirán para diseñar las políticas sobre historia local, patrimonio monumental y turístico y programación cultural.",
+    "## Cuatro áreas de trabajo",
+    "El documento se organizará en cuatro áreas. En cultura, servirá para orientar la programación y llegar a nuevos públicos. En patrimonio, para fijar prioridades de conservación, difusión y puesta en valor. En identidad, para reforzar el vínculo con la ciudad y transmitir su cultura a los nuevos vecinos. En gestión municipal, para definir actuaciones y prioridades según las necesidades detectadas.",
+    "«Alcalá crece, cambia, incorpora nuevos vecinos y nuevas generaciones. Necesitamos saber qué elementos nos identifican, qué valoramos, qué debemos preservar y qué tenemos que mejorar», sostiene Rivas, que defiende que el plan permitirá orientar los recursos «hacia las necesidades reales de la ciudad».",
+    "Completada la consulta, la siguiente fase es redactar el plan y definir las líneas estratégicas de las futuras actuaciones. El contrato completo tiene un plazo de ejecución de cuatro meses.",
+    "El Ayuntamiento no ha informado de qué empresa realiza el trabajo, cuántas personas participaron en la consulta ni cuándo se presentará el documento final.",
+    "El Área de Identidad agrupa cultura, patrimonio y museo. Entre sus proyectos pendientes está <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>la ampliación del Museo de Alcalá</a>, que el Ayuntamiento volvió a licitar este mes por 1,16 millones de euros."
+   ],
+   "seo": [
+    "plan-identidad-alcala-cultura-patrimonio",
+    "Plan de Identidad de Alcalá: 15.367 euros",
+    "Alcalá de Guadaíra redacta un Plan de Identidad de 15.367 euros y cuatro meses para orientar sus políticas de cultura, patrimonio y turismo.",
+    [
+     "Plan de Identidad",
+     "Christopher Rivas",
+     "Área de Identidad",
+     "patrimonio de Alcalá",
+     "política cultural",
+     "Ayuntamiento de Alcalá de Guadaíra"
+    ]
+   ]
+  },
+  {
+   "id": "vox-pedro-navarro-endesa-poligono-la-red-57-millones",
+   "sec": "politica",
+   "kicker": "Polígonos",
+   "iso": "2026-12-11",
+   "hora": "22:10",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=OsDEzSsc1gg&t=840s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Vox critica que la mejora eléctrica de 5,7 millones en el polígono La Red se anunciara sin el Ayuntamiento",
+   "sub": "Pedro Navarro sostiene que el anuncio de Endesa y la Confederación de Empresarios evidencia la falta de mantenimiento de las zonas industriales",
+   "caption": "Naves y tendido eléctrico junto a una carretera en el entorno del polígono La Red.",
+   "foto": "vox-poligono-la-red-endesa-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El portavoz de Vox en Alcalá de Guadaíra, Pedro Navarro, ha cuestionado al gobierno municipal tras el anuncio de una inversión de 5,7 millones de euros para modernizar la red eléctrica del polígono La Red.",
+    "La actuación la impulsan la distribuidora de Endesa y la Confederación de Empresarios de Sevilla, y prevé estudios posteriores para los polígonos San Nicolás y Polysol.",
+    "Vox sostiene que el proyecto se planteó sin contar con la alcaldesa ni con el Ayuntamiento.",
+    "El partido reclama más implicación municipal en el mantenimiento y la seguridad de los polígonos."
+   ],
+   "body": [
+    "El portavoz de Vox en Alcalá de Guadaíra, Pedro Navarro, ha cuestionado la actuación del gobierno municipal tras el anuncio de una inversión de 5,7 millones de euros para modernizar la red eléctrica del polígono industrial La Red, impulsada por la distribuidora de Endesa y la Confederación de Empresarios de Sevilla.",
+    "Según la información difundida, el proyecto se centra en La Red y prevé estudios posteriores para los polígonos San Nicolás y Polysol. Navarro sostiene que las actuaciones se plantearon sin contar con la alcaldesa, Ana Isabel Jiménez, ni con el Ayuntamiento.",
+    "Para Vox, el anuncio pone de manifiesto la falta de mantenimiento y de atención municipal que, a su juicio, sufren las zonas industriales de la ciudad. El portavoz criticó también los planes que el gobierno local anunció en su día para atajar los cortes de suministro eléctrico que afectan a vecinos y empresas.",
+    "Navarro afirma que las reuniones y los planes municipales no se han traducido en soluciones suficientes y acusa a la alcaldesa de haber generado expectativas que, según su valoración, no se han cumplido.",
+    "La formación reclama al Ayuntamiento una mayor implicación en el mantenimiento y la seguridad de los polígonos industriales y medidas para mejorar sus infraestructuras.",
+    "Los cortes de luz han sido un asunto recurrente en el debate municipal este otoño. El PP también llevó a finales de noviembre <a href='#pp-tribuna-tranvia-vive-bomberos-apagones-san-rafael'>los apagones en San Rafael</a> entre sus críticas al gobierno local."
+   ],
+   "seo": [
+    "vox-poligono-la-red-endesa-red-electrica",
+    "Vox y la red eléctrica del polígono La Red",
+    "Vox critica que la inversión de 5,7 millones de Endesa y la CES en la red eléctrica del polígono La Red de Alcalá se anunciara sin el Ayuntamiento.",
+    [
+     "Vox Alcalá",
+     "Pedro Navarro",
+     "polígono La Red",
+     "Endesa",
+     "Confederación de Empresarios de Sevilla",
+     "cortes de luz"
+    ]
+   ]
+  },
+  {
+   "id": "supersabado-vacunacion-gripe-covid-centro-comercial-los-alcores-12-diciembre",
+   "sec": "alcala",
+   "kicker": "Salud",
+   "iso": "2026-12-11",
+   "hora": "22:10",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=OsDEzSsc1gg&t=935s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El centro comercial Los Alcores abre el sábado 12 un punto de vacunación sin cita contra la gripe y la covid",
+   "sub": "El dispositivo de la Junta funcionará de 11:00 a 19:00 dentro del segundo supersábado de vacunación de la campaña",
+   "caption": "Viales de vacuna en una línea de envasado.",
+   "foto": "vacunacion-supersabado-los-alcores-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El centro comercial Los Alcores, en Alcalá de Guadaíra, acoge el sábado 12 de diciembre un punto extraordinario de vacunación contra la gripe y la covid.",
+    "Funcionará de 11:00 a 19:00 y no hace falta cita previa.",
+    "Forma parte del segundo supersábado de vacunación de la campaña, impulsado por la Junta de Andalucía.",
+    "Está dirigido a los grupos incluidos en las recomendaciones oficiales, como mayores, enfermos crónicos, embarazadas y profesionales sanitarios."
+   ],
+   "body": [
+    "El centro comercial Los Alcores, en Alcalá de Guadaíra, acoge el sábado 12 de diciembre un punto extraordinario de vacunación contra la gripe y la covid-19. Funcionará de 11:00 a 19:00, sin cita previa, y permitirá también detectar otras vacunas pendientes entre quienes acudan.",
+    "La iniciativa es de la Junta de Andalucía y forma parte del segundo supersábado de vacunación de la campaña de este invierno. El objetivo es facilitar la inmunización en los meses en que más circulan los virus respiratorios.",
+    "La jornada está pensada sobre todo para los grupos incluidos en las recomendaciones oficiales de vacunación: personas mayores, pacientes con determinadas enfermedades crónicas, embarazadas y profesionales sanitarios y sociosanitarios.",
+    "Además de la vacuna de la gripe y la de la covid, el personal revisará si las personas que se acerquen tienen alguna otra vacuna pendiente según su edad o su situación de salud.",
+    "<span class='howto'>Cuándo: sábado 12 de diciembre, de 11:00 a 19:00. Dónde: centro comercial Los Alcores, Alcalá de Guadaíra. Cita: no es necesaria. Vacunas: gripe y covid-19; también se revisan otras vacunas pendientes. Para quién: mayores, enfermos crónicos, embarazadas, profesionales sanitarios y sociosanitarios y demás grupos recomendados.</span>"
+   ],
+   "seo": [
+    "vacunacion-gripe-covid-los-alcores-sin-cita",
+    "Vacunación sin cita en Los Alcores el sábado 12",
+    "El centro comercial Los Alcores de Alcalá de Guadaíra vacuna sin cita contra la gripe y la covid el sábado 12 de diciembre, de 11:00 a 19:00.",
+    [
+     "vacunación",
+     "gripe",
+     "covid-19",
+     "centro comercial Los Alcores",
+     "Junta de Andalucía",
+     "supersábado"
+    ]
+   ]
+  },
+  {
+   "id": "club-natacion-alcala-cuatro-medallas-andalucia-infantil-junior-invierno",
+   "sec": "deportes",
+   "kicker": "Natación",
+   "iso": "2026-12-11",
+   "hora": "22:10",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8462/el-club-natacion-alcala-comienza-el-campeonato-de-andalucia-infantil-y-junior-de-invierno-con-cuatro-medallas",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Club Natación Alcalá suma dos oros y dos platas en la primera jornada del Andaluz infantil y júnior de invierno",
+   "sub": "Alejandro y Fernando ganan el 50 mariposa infantil y el 200 libres júnior; Paulina y el relevo infantil masculino logran la plata",
+   "caption": "Nadadores y técnicos del Club Natación Alcalá, con la pancarta del club, junto a la piscina del campeonato.",
+   "foto": "club-natacion-alcala-campeonato-andalucia-invierno-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "El Club Natación Alcalá ganó cuatro medallas en la primera jornada del Campeonato de Andalucía Infantil y Júnior de Invierno.",
+    "Alejandro fue oro en 50 metros mariposa infantil y Fernando, oro en 200 metros libres júnior.",
+    "Paulina logró la plata en 200 metros espalda júnior y el relevo infantil masculino, la plata en el 4x100 estilos."
+   ],
+   "body": [
+    "El Club Natación Alcalá (CNA) de Alcalá de Guadaíra ha ganado cuatro medallas, dos de oro y dos de plata, en la primera jornada del Campeonato de Andalucía Infantil y Júnior de Invierno, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
+    "Los oros fueron para Alejandro, en los 50 metros mariposa de categoría infantil, y para Fernando, en los 200 metros libres de categoría júnior. Paulina consiguió la plata en los 200 metros espalda júnior, y el equipo de relevos infantil masculino fue segundo en el 4x100 metros estilos.",
+    "El campeonato autonómico de invierno reúne a los nadadores de categorías infantil y júnior de los clubes andaluces. El CNA continuará en las próximas jornadas con el resto de pruebas.",
+    "La Delegación de Deportes del Ayuntamiento ha felicitado al club y a sus nadadores por el inicio del campeonato.",
+    "El club presentó a comienzos de diciembre <a href='#club-natacion-alcala-nueva-equipacion-temporada-2026-2027'>su nueva equipación para la temporada 2026/2027</a>, en un acto en la Casa de la Juventud en el que reconoció los resultados de sus nadadores. Esta semana mantiene también <a href='#club-natacion-alcala-recogida-solidaria-ropero-socorro'>una recogida solidaria de productos infantiles para el Ropero del Socorro</a>.",
+    "Alcalá+Deporte no ha detallado la sede del campeonato ni el número de nadadores del club inscritos."
+   ],
+   "seo": [
+    "club-natacion-alcala-medallas-andaluz-invierno",
+    "Club Natación Alcalá: dos oros en el Andaluz",
+    "El Club Natación Alcalá logra dos oros y dos platas en la primera jornada del Campeonato de Andalucía Infantil y Júnior de Invierno de natación.",
+    [
+     "Club Natación Alcalá",
+     "natación",
+     "Campeonato de Andalucía Infantil y Júnior",
+     "Alcalá+Deporte",
+     "deporte base"
+    ]
+   ]
+  },
   {
    "id": "centro-civico-medina-de-haro-inaugurado-distrito-este-juegos-tradicionales",
    "sec": "alcala",
@@ -296,6 +568,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Alcalá de Guadaíra abrió el jueves 10 de diciembre el Centro Cívico Medina de Haro, en la avenida Santa Lucía, tras su reforma integral. El edificio, que fue el colegio Reina Fabiola y después sede de distrito, será el centro de servicios y actividades del Distrito Este.",
+    "La reforma ha supuesto una inversión de 1,9 millones de euros, de los que más de 800.000 proceden de los fondos europeos Next Generation, según la información recogida por El Panadero en la inauguración. Las obras han modernizado el edificio, han mejorado su accesibilidad y han incorporado medidas de eficiencia energética.",
     "La alcaldesa, Ana Isabel Jiménez, presidió la inauguración junto a miembros del gobierno municipal, vecinos y representantes de asociaciones, en una tarde con talleres infantiles y música. Según Jiménez, «con esta apertura completamos la red de distritos de nuestra ciudad». La fecha se había anunciado a principios de mes, como <a href='#medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur'>contó El Panadero</a>.",
     "## Qué tiene el edificio",
     "El centro cuenta con cinco aulas, un espacio para equipos informáticos, salas de usos múltiples y de reuniones, recepción, despachos, aseos, almacenes y una zona de bar cafetería. Todo el edificio es accesible e incorpora un ascensor a la planta alta, que antes no tenía.",
@@ -318,7 +591,8 @@ window.EP = {
      "avenida Santa Lucía",
      "equipamientos municipales"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-11T22:10"
   },
   {
    "id": "criminalidad-alcala-tercer-trimestre-2026-interior",
