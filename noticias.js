@@ -321,6 +321,55 @@ window.EP = {
    ]
   },
   {
+   "id": "criminalidad-alcala-tercer-trimestre-2026-interior",
+   "sec": "sucesos",
+   "kicker": "Criminalidad",
+   "iso": "2026-12-11",
+   "hora": "12:43",
+   "src": "El Panadero",
+   "fuente_url": "https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/balances.html",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Las infracciones penales conocidas en Alcalá suben un 19,3 % hasta septiembre, con más estafas informáticas",
+   "sub": "Las 3.264 infracciones de enero a septiembre de 2026 son la cifra más alta de ese periodo desde 2017, mientras Dos Hermanas, Utrera y la provincia se mantienen estables",
+   "caption": "Gráfico con las infracciones penales conocidas en Alcalá de Guadaíra de enero a septiembre de cada año desde 2017, según el Ministerio del Interior.",
+   "foto": "criminalidad-alcala-tercer-trimestre-2026-interior-gfx.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "Alcalá de Guadaíra registró 3.264 infracciones penales conocidas entre enero y septiembre de 2026, 527 más que en el mismo periodo de 2025 (un 19,3 % más), según el Balance de Criminalidad del Ministerio del Interior.",
+    "La cibercriminalidad sube un 35,3 %, hasta 851 casos, y las estafas informáticas pasan de 519 a 734.",
+    "Los robos con fuerza en domicilios bajan de 96 a 83 y las sustracciones de vehículos suben de 79 a 113.",
+    "En la provincia de Sevilla las infracciones suben un 0,6 % y en Dos Hermanas un 1,0 %; en Utrera bajan un 0,1 %."
+   ],
+   "body": [
+    "Alcalá de Guadaíra registró 3.264 infracciones penales conocidas entre enero y septiembre de 2026, un 19,3 % más que en los mismos meses de 2025, cuando hubo 2.737, según el Balance de Criminalidad del tercer trimestre que ha publicado el Ministerio del Interior. Es la cifra más alta de ese periodo desde 2017.",
+    "La cibercriminalidad, que agrupa los delitos cometidos a través de internet o de medios informáticos, explica 222 de las 527 infracciones de más. Pasó de 629 a 851 casos, un 35,3 % más. Dentro de ella, las estafas informáticas suben de 519 a 734, un 41,4 %, y son ya el 22,5 % de todas las infracciones conocidas en el municipio.",
+    "La criminalidad convencional, la que no se comete por medios informáticos, suma 2.413 infracciones, un 14,5 % más que hace un año, cuando fueron 2.108. Suben los hurtos, de 440 a 512 (un 16,4 % más), y las sustracciones de vehículos, de 79 a 113 (un 43 % más). El tráfico de drogas pasa de seis a 12 casos.",
+    "Otros delitos bajan. Los robos con fuerza en domicilios pasan de 96 a 83, un 13,5 % menos, y el conjunto de robos con fuerza en viviendas, establecimientos y otras instalaciones, de 150 a 127. Los robos con violencia o intimidación bajan de 48 a 45 y los delitos contra la libertad sexual, de 13 a nueve. No hubo ningún homicidio consumado; constan dos en grado de tentativa, por tres un año antes.",
+    "## Alcalá sube más que su entorno",
+    "En la provincia de Sevilla, las infracciones conocidas suben un 0,6 %, hasta 75.930. En Dos Hermanas suben un 1,0 %, hasta 5.074, y en Utrera bajan un 0,1 %, hasta 1.692. La cibercriminalidad baja en los tres casos: un 6,9 % en la provincia, un 1,8 % en Dos Hermanas y un 11,8 % en Utrera.",
+    "En relación con la población, Alcalá suma 41,7 infracciones por cada 1.000 habitantes en esos nueve meses. La tasa es de 38,0 en la provincia, de 35,0 en Dos Hermanas y de 31,9 en Utrera. En hurtos, la de Alcalá, con 6,5 por cada 1.000 habitantes, queda por debajo de la provincial, de 7,8.",
+    "Entre 2017 y 2025, las infracciones conocidas de enero a septiembre en Alcalá oscilaron entre las 2.403 de 2020, el año del confinamiento, y las 2.897 de 2023. Los robos con fuerza en domicilios se han reducido a la mitad en ese tiempo: 166 en 2017 y 83 en 2026.",
+    "El balance recoge las infracciones que conocen la Policía Nacional, la Guardia Civil y las policías locales que aportan datos, por denuncia o por su propia actuación. No mide todos los delitos que se cometen, porque no todos se denuncian. La Policía Nacional ha reforzado este mes la vigilancia en las zonas comerciales con la <a href='#policia-nacional-operacion-navidad-alcala-hurtos-estafas-comercios'>Operación Navidad, centrada en hurtos y estafas</a>.",
+    "<span class='howto'><b>De dónde salen los datos.</b> Ministerio del Interior, Balance de Criminalidad del tercer trimestre de 2026 (municipios de más de 20.000 habitantes y provincias), publicado en el <a href='https://estadisticasdecriminalidad.ses.mir.es/publico/portalestadistico/balances.html'>Portal Estadístico de Criminalidad</a>, y balances del tercer trimestre de 2017 a 2025. <b>Método:</b> se compara el periodo de enero a septiembre de cada año; para 2025 se usa la cifra que recoge el balance de 2026. Las tasas se calculan con el padrón del INE a 1 de enero de 2026 (Alcalá, 78.237 habitantes). El balance del año completo se publicará en marzo de 2027.</span>"
+   ],
+   "seo": [
+    "criminalidad-alcala-guadaira-2026-tercer-trimestre-interior",
+    "Criminalidad en Alcalá: +19,3 % hasta septiembre de 2026",
+    "Alcalá de Guadaíra registró 3.264 infracciones penales de enero a septiembre de 2026, un 19,3 % más, con las estafas informáticas al alza, según Interior.",
+    [
+     "Balance de Criminalidad",
+     "Ministerio del Interior",
+     "cibercriminalidad",
+     "estafas informáticas",
+     "hurtos",
+     "Dos Hermanas",
+     "Utrera"
+    ]
+   ]
+  },
+  {
    "id": "adrian-perez-vikingo-campeon-espana-boxeo-elite-salto-profesional",
    "sec": "deportes",
    "kicker": "Boxeo",
