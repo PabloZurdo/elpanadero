@@ -284,9 +284,198 @@ window.EP = {
    "donde": "Calle Nuestra Señora del Águila, 30",
    "noticia": "nacimiento-consejo-hermandades-sede-calle-aguila-horario",
    "hasta": "2027-01-05"
+  },
+  {
+   "cuando": "Hasta el 10 ene, 11.00-14.00 y 18.00-21.00",
+   "que": "Exposición colectiva «Arte Ikigai», de ocho artistas (24 y 31 dic y 5 ene solo mañana; cerrada 25 dic, 1 y 6 ene)",
+   "donde": "Casa de la Cultura, sala 1",
+   "noticia": "arte-ikigai-exposicion-casa-cultura-ocho-artistas-10-enero",
+   "hasta": "2027-01-10"
   }
  ],
  "noticias": [
+  {
+   "id": "cabildo-la-mina-uso-peatonal-navidad-23-diciembre",
+   "sec": "alcala",
+   "kicker": "Obras",
+   "iso": "2026-12-12",
+   "hora": "22:01",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10072/la-plaza-del-cabildo-y-la-calle-la-mina-estaran-disponibles--para-el-uso-peatonal-y-comercial-para-las-fiestas-de-navidad",
+   "title": "La Plaza del Cabildo y la calle La Mina abrirán al paso peatonal antes de Nochebuena, aunque las obras seguirán hasta febrero",
+   "sub": "El Ayuntamiento retirará las vallas el 24 de diciembre y dejará para después de Reyes las luminarias, el mobiliario, la fuente y las esculturas",
+   "caption": "Calle Nuestra Señora del Águila, ya pavimentada, con operarios trabajando al fondo junto a las vallas de obra.",
+   "foto": "cabildo-la-mina-obras-navidad-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra prevé abrir de forma provisional la Plaza del Cabildo y la calle Nuestra Señora del Águila (La Mina) al paso peatonal y al comercio antes de Nochebuena de 2026.",
+    "La pavimentación de la calle La Mina terminará el 24 de diciembre y ese día se retirarán las vallas de obra, según la nota municipal del 12 de diciembre.",
+    "Antes de las fiestas quedarán acabadas la rampa de acceso desde la calle Alcalá y Orti y la escalera desde la calle Nuestra Señora del Águila; el elevador seguirá en obras.",
+    "Luminarias, cámaras, fuente, mobiliario y esculturas se instalarán después de Reyes; el Ayuntamiento prevé terminar todos los trabajos en febrero de 2027."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra prevé abrir de forma provisional la nueva Plaza del Cabildo y la calle Nuestra Señora del Águila, conocida como La Mina, al paso de peatones y a la actividad comercial antes de Nochebuena. Así lo ha anunciado el sábado 12 de diciembre. Las obras de remodelación continuarán después de las fiestas y la previsión municipal es terminarlas en febrero de 2027.",
+    "Según la nota del Ayuntamiento, el gobierno local, la dirección de obra y la empresa constructora trabajan para adelantar los plazos. La pavimentación de la calle La Mina quedará terminada el 24 de diciembre y ese día se retirarán las vallas. El subtítulo de la nota municipal sitúa el uso de estos espacios a partir del 23 de diciembre, durante Navidad, Fin de Año y Reyes.",
+    "En los próximos días se plantarán los árboles y especies vegetales que recoge el proyecto. El Ayuntamiento sostiene que servirán para renaturalizar la calle y crear un eje verde entre el centro histórico y el Monumento Natural Riberas del Guadaíra.",
+    "## Rampa, escalera y elevador en el Cabildo",
+    "Antes de las fiestas estará acabada la rampa de acceso a la plaza desde la calle Alcalá y Orti, que permitirá el paso de personas con movilidad reducida y de carritos de bebé. También se terminará la escalera desde la calle Nuestra Señora del Águila. El elevador automático no estará listo: el Ayuntamiento solo dice que su instalación avanzará.",
+    "La plaza tendrá barandillas de bronce y cobre y una pérgola en el acceso a la calle La Mina. Según la nota municipal, la pérgola reproduce la fachada del antiguo mercado de abastos que ocupaba el Cabildo y dará sombra con materiales naturales.",
+    "## Lo que queda para después de Reyes",
+    "Pasadas las fiestas se colocarán las luminarias definitivas, cámaras de vídeo y monolitos informativos. También se instalarán jardineras, una fuente, bancos y papeleras, y las figuras escultóricas que representan señas de identidad de Alcalá, en puntos que ya están señalizados. La nota no detalla el presupuesto de esta fase ni el nombre de la empresa constructora.",
+    "La alcaldesa, Ana Isabel Jiménez, ha afirmado que el final de las obras «suponen un hito histórico para Alcalá de Guadaíra, ya que se culmina un eje peatonal y comercial desde la Plazuela hasta el Duque». Según Jiménez, el nuevo trazado une los molinos del Guadaíra con el molino de la Mina y el parque de la Ribera con la Plazuela.",
+    "El Ayuntamiento anunció en verano que la segunda fase de la calle La Mina y la Plaza del Cabildo empezaría en la segunda quincena de agosto, con el tráfico rodado desviado por la calle Alcalá y Orti desde el 25 de agosto y cambios en el autobús urbano, la carga y descarga y la recogida de residuos.",
+    "<span class='howto'>Calendario previsto: retirada de vallas y fin de la pavimentación de La Mina, 24 de diciembre. Rampa desde Alcalá y Orti y escalera desde Nuestra Señora del Águila, antes de Nochebuena. Elevador, alumbrado definitivo, fuente, mobiliario y esculturas, después de Reyes. Fin de las obras, febrero de 2027.</span>"
+   ],
+   "seo": [
+    "plaza-cabildo-calle-la-mina-obras-navidad",
+    "Plaza del Cabildo y calle La Mina abren antes de Navidad",
+    "La Plaza del Cabildo y la calle La Mina de Alcalá abrirán al paso peatonal antes de Nochebuena; elevador, fuente y esculturas llegarán en febrero.",
+    [
+     "Plaza del Cabildo",
+     "calle La Mina",
+     "calle Nuestra Señora del Águila",
+     "obras",
+     "Ana Isabel Jiménez",
+     "peatonalización",
+     "centro de Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "priscila-moreno-aira-devuelve-1200-euros-cartilla-pablo-vi",
+   "sec": "alcala",
+   "kicker": "Vecinos",
+   "iso": "2026-12-12",
+   "hora": "22:01",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Aira Gestión Ambiental (Facebook)",
+   "fuente_url": "https://www.facebook.com/AiraGestionAmbiental/posts/pfbid0Tad6tUGPqhQyGquMU8vwaPFrEkmc7FitQSvtCbQAXzjbzc7JaXST6tcvmaMq5YAbl",
+   "title": "Una operaria de limpieza de Aira encuentra 1.200 euros y una cartilla en Pablo VI y los devuelve a su dueño",
+   "sub": "Priscila Moreno Saquero llevó el dinero al banco y no se separó de él hasta que localizaron al vecino que acababa de sacarlo",
+   "caption": "Priscila Moreno Saquero, operaria de limpieza de Aira Gestión Ambiental, con su uniforme de trabajo en una calle de Alcalá.",
+   "foto": "aira-priscila-moreno-honradez-of.jpg",
+   "fotocredito": "Facebook de Aira Gestión Ambiental",
+   "claves": [
+    "Priscila Moreno Saquero, operaria de limpieza de Aira Gestión Ambiental, encontró una cartilla bancaria y 1.200 euros en efectivo mientras trabajaba en el barrio de Pablo VI de Alcalá de Guadaíra.",
+    "Según Aira, el dinero lo acababa de retirar un vecino; la operaria lo llevó a la entidad bancaria y esperó hasta que su dueño fue a recogerlo.",
+    "Aira, la empresa que presta la limpieza viaria y la recogida de residuos en Alcalá, lo contó el sábado 12 de diciembre de 2026 en Facebook, en una publicación compartida con la alcaldesa, Ana Isabel Jiménez."
+   ],
+   "body": [
+    "Una operaria de limpieza de Aira Gestión Ambiental, Priscila Moreno Saquero, encontró la semana pasada una cartilla bancaria y 1.200 euros en efectivo en el barrio de Pablo VI de Alcalá de Guadaíra y los devolvió a su dueño. Así lo ha publicado la empresa en su perfil de Facebook el sábado 12 de diciembre.",
+    "Según el relato de Aira, Moreno estaba haciendo sus tareas de limpieza en la calle cuando dio con la cartilla y el dinero, que un vecino acababa de sacar del banco. La operaria fue a la entidad bancaria y no se separó del dinero hasta que localizaron al propietario y este se presentó a recogerlo.",
+    "La empresa no ha precisado el día exacto, la calle ni la entidad bancaria, y no ha identificado al vecino que perdió el dinero.",
+    "La publicación de Aira, compartida con la alcaldesa, Ana Isabel Jiménez, describe el gesto como «una auténtica lección de honestidad, humanidad y compromiso con los demás» y termina con un agradecimiento a la trabajadora. En pocas horas sumó cerca de 200 reacciones y más de 60 comentarios de vecinos y compañeros.",
+    "Aira Gestión Ambiental presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá. La empresa tiene abiertos procesos selectivos para 14 plazas de operario especialista y de oficial conductor, cuya <a href='#aira-segundo-ejercicio-practico-9-diciembre-14-plazas'>prueba práctica se celebró el 9 de diciembre</a>.",
+    "<span class='howto'>Qué hacer si encuentra dinero u objetos perdidos: el artículo 615 del Código Civil obliga a quien encuentra una cosa mueble a devolverla a su dueño y, si no se le conoce, a entregarla de inmediato en el Ayuntamiento del lugar donde la encontró.</span>"
+   ],
+   "seo": [
+    "operaria-aira-devuelve-1200-euros-pablo-vi",
+    "Una operaria de Aira devuelve 1.200 euros en Alcalá",
+    "Priscila Moreno, operaria de limpieza de Aira, halló una cartilla y 1.200 euros en el barrio de Pablo VI de Alcalá y los devolvió a su dueño en el banco.",
+    [
+     "Aira Gestión Ambiental",
+     "Priscila Moreno Saquero",
+     "Pablo VI",
+     "limpieza viaria",
+     "honradez",
+     "objetos perdidos"
+    ]
+   ]
+  },
+  {
+   "id": "premios-carmen-alcalarenos-nominados-rivera-la-casa-mejias-mantecon",
+   "sec": "cultura",
+   "kicker": "Cine",
+   "iso": "2026-12-12",
+   "hora": "22:01",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Alcaldesa de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/anaisabeljimenezc/posts/pfbid0iitdQKqwnqRXh1y7hH7RXhaxupqzrq7kaKNmBf4zG8yMEP9nPtasDHNnyNSv8Xf6l",
+   "title": "Cuatro alcalareños optan a los VI Premios Carmen del cine andaluz, que se entregarán en Sevilla el 30 de enero",
+   "sub": "Nacho La Casa suma dos candidaturas por «Un hijo»; Miguel Rivera opta a mejor música, Antuán Mejías a mejor sonido y Juan Manuel Mantecón a mejor canción",
+   "caption": "Tres de los profesionales alcalareños nominados a los VI Premios Carmen, en la imagen difundida por la alcaldesa de Alcalá de Guadaíra.",
+   "foto": "premios-carmen-alcalarenos-nominados-of.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "claves": [
+    "La Academia de Cine de Andalucía anunció el viernes 11 de diciembre de 2026, en la sede de la Diputación de Sevilla, las nominaciones a los VI Premios Carmen del cine andaluz.",
+    "El director alcalareño Nacho La Casa opta a mejor dirección novel y a mejor guion adaptado (con Juan R. Apolo) por la película «Un hijo».",
+    "Miguel Rivera está nominado a mejor música original por «Anguita. El hombre de los tres siglos», y Antuán Mejías a mejor sonido por «La ventana abierta».",
+    "Juan Manuel Mantecón, ganador del Premio Lorca en noviembre, opta a mejor canción original junto a Rocío Márquez por «Taranta». La gala será el sábado 30 de enero de 2027 en Sevilla."
+   ],
+   "body": [
+    "Cuatro profesionales alcalareños del cine figuran entre los nominados a los VI Premios Carmen, los galardones de la Academia de Cine de Andalucía. Las candidaturas se anunciaron el viernes 11 de diciembre en la sede de la Diputación de Sevilla, y la gala de entrega será el sábado 30 de enero de 2027 en Sevilla.",
+    "La alcaldesa, Ana Isabel Jiménez, destacó en su perfil de Facebook a tres de ellos: el director Nacho La Casa, el compositor Miguel Rivera y el técnico de sonido Antuán Mejías. A esa lista se suma el compositor alcalareño Juan Manuel Mantecón, que también aparece entre los nominados.",
+    "## Nacho La Casa, dos candidaturas por «Un hijo»",
+    "Nacho La Casa opta a mejor dirección novel por «Un hijo», un drama psicológico centrado en el mundo emocional de la infancia que se presentó en marzo, fuera de concurso, en el 29 Festival de Málaga. Compite con Ana Graciani («La ventana abierta»), Esteban Magaz («El pezón de Elena») e Ian de la Rosa («Iván & Hadoum»).",
+    "El cineasta también está nominado a mejor guion adaptado, junto a Juan R. Apolo, por la misma película. En esa categoría figuran además Ana Graciani, Miguel Olid («Landa») y Paco León y Fer Pérez («Aida y vuelta»). «Un hijo» suma cuatro nominaciones en total.",
+    "Miguel Rivera aspira a mejor música original por «Anguita. El hombre de los tres siglos», película que reúne siete candidaturas. Sus rivales son Francisco Cuadrado («El pezón de Elena»), Isabel Royán («Plus Ultra») y Paloma Peñarrubia («9 lunas»).",
+    "Antuán Mejías opta a mejor sonido por «La ventana abierta», de Ana Graciani, que con nueve nominaciones es, junto a «La luz», una de las dos películas con más candidaturas de esta edición. Mejías compite con Coco Goyonet y Alonso Velasco («Acuérdate de mí»), Daniel de Zayas («El pezón de Elena») y Daniel de Zayas y Nacho Arenas («La luz»).",
+    "## Mantecón, de nuevo en una gala",
+    "Juan Manuel Mantecón está nominado a mejor canción original junto a la cantaora Rocío Márquez por «Taranta». El compositor <a href='#juan-manuel-mantecon-premio-lorca-banda-sonora-ganivet'>ganó el 28 de noviembre el Premio Lorca a la mejor banda sonora</a> por el documental «Ganivet» en el Festival Internacional de Cine de Granada.",
+    "«Taranta», de Sarao Films, opta también a mejor largometraje documental. Esta sexta edición de los Premios Carmen reparte galardones en 26 categorías.",
+    "<span class='howto'>VI Premios Carmen del cine andaluz. Gala de entrega: sábado 30 de enero de 2027, en Sevilla. Alcalareños nominados: Nacho La Casa (dirección novel y guion adaptado, «Un hijo»), Miguel Rivera (música original, «Anguita. El hombre de los tres siglos»), Antuán Mejías (sonido, «La ventana abierta») y Juan Manuel Mantecón (canción original, «Taranta», con Rocío Márquez).</span>"
+   ],
+   "seo": [
+    "premios-carmen-2027-alcalarenos-nominados",
+    "Premios Carmen 2027: cuatro alcalareños nominados",
+    "Nacho La Casa, Miguel Rivera, Antuán Mejías y Juan Manuel Mantecón, de Alcalá de Guadaíra, optan a los VI Premios Carmen, que se entregan el 30 de enero.",
+    [
+     "Premios Carmen",
+     "Academia de Cine de Andalucía",
+     "Nacho La Casa",
+     "Miguel Rivera",
+     "Antuán Mejías",
+     "Juan Manuel Mantecón",
+     "cine andaluz"
+    ]
+   ]
+  },
+  {
+   "id": "arte-ikigai-exposicion-casa-cultura-ocho-artistas-10-enero",
+   "sec": "cultura",
+   "kicker": "Exposiciones",
+   "iso": "2026-12-12",
+   "hora": "22:01",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10074/la-casa-de-la-cultura-acoge-la-exposicion-colectiva-arte-ikigai-con-obras-de-ocho-artistas",
+   "title": "La Casa de la Cultura de Alcalá expone «Arte Ikigai», con obras de ocho artistas, hasta el 10 de enero",
+   "sub": "La muestra colectiva abre todos los días en horario de mañana y tarde, con cambios en Nochebuena, Nochevieja, Navidad, Año Nuevo y Reyes",
+   "caption": "Asistentes a la inauguración de «Arte Ikigai» observan las obras colgadas en la sala 1 de la Casa de la Cultura de Alcalá.",
+   "foto": "arte-ikigai-casa-cultura-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Casa de la Cultura de Alcalá de Guadaíra acoge desde el viernes 11 de diciembre de 2026 la exposición colectiva «Arte Ikigai», en su sala 1.",
+    "La muestra reúne obras de ocho artistas y podrá visitarse hasta el domingo 10 de enero de 2027, con entrada libre según el horario municipal.",
+    "Abre de lunes a domingo de 11:00 a 14:00 y de 18:00 a 21:00; el 24 y el 31 de diciembre y el 5 de enero solo por la mañana, y cierra el 25 de diciembre y el 1 y el 6 de enero."
+   ],
+   "body": [
+    "La Casa de la Cultura de Alcalá de Guadaíra acoge desde el viernes 11 de diciembre «Arte Ikigai», una exposición colectiva con obras de ocho artistas. La muestra está en la sala 1 y podrá visitarse hasta el domingo 10 de enero de 2027, según ha informado el Ayuntamiento.",
+    "Los artistas que participan son Alfonso Baya, Ana Cantalapiedra, Chon Cespedosa, Pepe Chazeta, Anónimo de la Piedra, Cris Garmendia, Mariángeles Parrilla y Rosae Román. Baya es, además, uno de los promotores de la exposición.",
+    "La inauguración fue el viernes a las 19:00. Asistieron el delegado de Cultura, Patrimonio y Museos, Christopher Rivas, y varios de los autores, y un músico acompañó el acto con música tradicional. El Ayuntamiento no ha detallado la técnica ni el número de piezas expuestas.",
+    "Rivas defendió en la inauguración el papel de los espacios municipales para mostrar el trabajo de los creadores. «Queremos que nuestros espacios culturales estén vivos, que sean lugares abiertos a la participación y que permitan a los artistas mostrar su trabajo y conectar con el público», afirmó el delegado.",
+    "«Arte Ikigai» toma el relevo en la Casa de la Cultura de <a href='#paseo-matematico-al-andalus-dia-bandera-alba-molina'>«Paseo matemático al-Ándalus»</a>, la muestra de la Fundación Descubre que se pudo ver hasta el 8 de diciembre. Llega en plena programación navideña de la Delegación de Cultura, que incluye <a href='#zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera'>una jornada infantil con espectáculo de luces en la Harinera</a> el domingo 20 de diciembre.",
+    "<span class='howto'>«Arte Ikigai». Casa de la Cultura de Alcalá de Guadaíra, sala 1. Hasta el 10 de enero de 2027. Horario: de lunes a domingo, de 11:00 a 14:00 y de 18:00 a 21:00. El 24 y el 31 de diciembre y el 5 de enero, solo de 11:00 a 14:00. Cerrada el 25 de diciembre y el 1 y el 6 de enero.</span>"
+   ],
+   "seo": [
+    "arte-ikigai-exposicion-casa-cultura-alcala",
+    "«Arte Ikigai»: exposición en la Casa de la Cultura de Alcalá",
+    "La Casa de la Cultura de Alcalá de Guadaíra muestra «Arte Ikigai», con obras de ocho artistas, hasta el 10 de enero de 2027. Horarios y días de cierre.",
+    [
+     "Arte Ikigai",
+     "Casa de la Cultura",
+     "exposición colectiva",
+     "Christopher Rivas",
+     "Alfonso Baya",
+     "Navidad en Alcalá"
+    ]
+   ]
+  },
   {
    "id": "cabalgata-cuento-los-ninos-de-oro-30-edicion-4000-ejemplares",
    "sec": "cultura",
@@ -10261,46 +10450,6 @@ window.EP = {
    ],
    "elaboracion": "ia",
    "encuadre": "contain"
-  },
-  {
-   "id": "opinion-pan-relevo",
-   "sec": "opinion",
-   "kicker": "Tribuna",
-   "iso": "2026-10-15",
-   "src": "",
-   "autor": "Carmen del Molino",
-   "autor_cargo": "Firma ficticia de prueba",
-   "ficticia": true,
-   "title": "Un cupón no amasa pan",
-   "sub": "Cinco millones de boletos con nuestras teleras son un orgullo. La pregunta es quién las hará dentro de veinte años",
-   "caption": "",
-   "foto": "",
-   "claves": [],
-   "body": [
-    "El lunes 19 de octubre, cinco millones de cupones de la ONCE llevarán por toda España unas teleras, unos roscos y unos picaitos de Alcalá. Lo celebro. Pocas ciudades pueden decir que un producto suyo, hecho de madrugada y vendido a precio de barra, merece un sorteo nacional. Pero me temo que nos estamos acostumbrando a celebrar el pan como se celebra a un abuelo: con cariño, con fotos y con la sensación de que ya no va a durar mucho.",
-    "En la presentación del cupón, el presidente de la Asociación de Panaderos recordó que el oficio empieza cuando la ciudad duerme. Es la frase más repetida del mes, y la más incómoda si uno la piensa dos veces. ¿Cuántos jóvenes de Alcalá quieren levantarse a las tres de la mañana seis días por semana? ¿Cuántos saben siquiera que existe esa salida?",
-    "## Mucho homenaje, poca escuela",
-    "Este octubre tenemos un programa precioso: molinos a la luz del candil, escape room en la Harinera, microtalleres en los que un niño aprende a formar una pieza en media hora. Todo eso está bien y llena los fines de semana. Pero un taller de treinta minutos es una visita, no una formación.",
-    "Mientras tanto, el Ayuntamiento prepara una nueva convocatoria de cursos para el empleo con ocho familias profesionales, de la hostelería a la fabricación mecánica. No es un reproche a esa lista, que responde a lo que piden las empresas. Es una pregunta: si de verdad creemos que el pan es nuestra seña de identidad, ¿por qué la panadería no figura con nombre propio entre esos itinerarios en una ciudad que se presenta en toda España como la de los panaderos?",
-    "## La identidad también se paga",
-    "Las tradiciones no se conservan en los museos ni en los cupones. Se conservan cuando alguien puede vivir de ellas. Eso exige cosas poco vistosas: suelo asequible para obradores, ayudas al relevo cuando un panadero se jubila sin sucesor, formación reglada y una marca colectiva con capacidad real de defender el precio frente al pan industrial que se hornea en cualquier gasolinera.",
-    "Nada de eso cabe en una foto. Y, sin embargo, es lo único que garantiza que dentro de veinte años sigamos hablando del Pan de Alcalá en presente.",
-    "Disfrutemos del cupón. Compremos uno, aunque sea por el gusto de tener nuestro pan en la cartera. Y el martes, cuando pase el sorteo, preguntemos a quien corresponda qué plan hay para que el oficio no se quede en una ilustración.",
-    "<span class='howto'>Texto de prueba para maquetar la sección de Opinión de El Panadero. La autora y el contenido son ficticios y no representan la opinión de ninguna persona real. No publicar.</span>"
-   ],
-   "seo": [
-    "opinion-cupon-once-pan-de-alcala-relevo-oficio",
-    "Opinión: un cupón no amasa pan",
-    "Tribuna de opinión (prueba): el cupón de la ONCE honra al Pan de Alcalá, pero el oficio necesita relevo, formación y obradores para sobrevivir.",
-    [
-     "opinión",
-     "Pan de Alcalá",
-     "panaderos",
-     "relevo generacional",
-     "ONCE",
-     "formación"
-    ]
-   ]
   }
  ]
 };
