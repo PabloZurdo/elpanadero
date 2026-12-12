@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "cautivo-vestidor-david-del-toro-nombramientos-capataces",
-    "fecha": "2026-11-27"
-   },
    {
     "id": "soberano-poder-antonio-leon-hermano-mayor-via-crucis-consejo-reglas",
     "fecha": "2026-11-28"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "adrian-perez-vikingo-campeon-espana-boxeo-elite-salto-profesional",
     "fecha": "2026-12-11"
+   },
+   {
+    "id": "centro-civico-medina-de-haro-inaugurado-distrito-este-juegos-tradicionales",
+    "fecha": "2026-12-12"
    }
   ]
  },
@@ -79,10 +79,10 @@ window.EP = {
    "hasta": "2026-12-12"
   },
   {
-   "cuando": "Sáb 12 dic",
-   "que": "V Zambomba Navideña de la Hermandad de San Mateo, tras acompañar al Cartero Real",
-   "donde": "Hermandad de San Mateo",
-   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "cuando": "Sáb 12 dic, 11.30",
+   "que": "Cartero Real de San Mateo (recorrido desde las 11.45) y V Zambomba Navideña desde las 14.00 (actuaciones desde las 15.30)",
+   "donde": "Barrio y puerta de la casa de hermandad de San Mateo",
+   "noticia": "san-mateo-cartero-real-v-zambomba-navidena-12-diciembre",
    "hasta": "2026-12-12"
   },
   {
@@ -277,9 +277,189 @@ window.EP = {
    "donde": "Centro comercial Los Alcores",
    "noticia": "supersabado-vacunacion-gripe-covid-centro-comercial-los-alcores-12-diciembre",
    "hasta": "2026-12-12"
+  },
+  {
+   "cuando": "Desde el vie 11 dic",
+   "que": "Nacimiento del Consejo de Hermandades (11.30-13.30 y 18.00-20.00; consulta los días de cierre)",
+   "donde": "Calle Nuestra Señora del Águila, 30",
+   "noticia": "nacimiento-consejo-hermandades-sede-calle-aguila-horario",
+   "hasta": "2027-01-05"
   }
  ],
  "noticias": [
+  {
+   "id": "cabalgata-cuento-los-ninos-de-oro-30-edicion-4000-ejemplares",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-12",
+   "hora": "07:15",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10071/la-cabalgata-de-alcala-presenta-",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Cabalgata de Alcalá presenta «Los niños de oro», su cuento número 30, que llegará a más de 4.000 niños",
+   "sub": "Las autoras, Aurora Boge Rojas y Dania García-Donas Márquez, firmaron ejemplares en la sede del Consejo de Hermandades al terminar el acto",
+   "caption": "Autoridades, autoras, ilustradoras y miembros de la Cabalgata con ejemplares de «Los niños de oro» en el escenario del Teatro Gutiérrez de Alba.",
+   "foto": "cuento-los-ninos-de-oro-presentacion-30-edicion-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Cabalgata de Reyes Magos de Alcalá de Guadaíra presentó el jueves 10 de diciembre de 2026 su cuento infantil «Los niños de oro» en el Teatro Gutiérrez de Alba.",
+    "Es la 30.ª edición del cuento anual de la Cabalgata, que reparte más de 4.000 ejemplares entre los niños de Alcalá, según el Ayuntamiento.",
+    "El texto es de Aurora Boge Rojas y Dania García-Donas Márquez, y las ilustraciones, de Macarena Boge Rojas y Lola García-Donas Márquez.",
+    "Tras la presentación, las autoras firmaron ejemplares en la sede del Consejo de Hermandades y Cofradías, en la calle Nuestra Señora del Águila."
+   ],
+   "body": [
+    "La Cabalgata de Reyes Magos de Alcalá de Guadaíra presentó el jueves 10 de diciembre en el Teatro Gutiérrez de Alba «Los niños de oro», el cuento infantil que publica cada Navidad. Es la trigésima edición de esta publicación, que reparte más de 4.000 ejemplares entre los niños de la ciudad, según ha informado el Ayuntamiento.",
+    "El cuento lo han escrito Aurora Boge Rojas y Dania García-Donas Márquez, y lo han ilustrado Macarena Boge Rojas y Lola García-Donas Márquez. Las cuatro participaron en el acto junto al presidente de la Cabalgata, Carlos García Gandul, la portavoz del gobierno municipal, Ángeles Ballesteros, y varios concejales.",
+    "La Escolanía de María Santísima de la Trinidad cantó villancicos durante la presentación, que <a href='#cuento-los-ninos-de-oro-cabalgata-presentacion-teatro-gutierrez-alba'>la Cabalgata había anunciado</a> con entrada libre hasta completar el aforo.",
+    "## Más de 4.000 ejemplares para los niños de Alcalá",
+    "Ballesteros destacó que la iniciativa acerca la lectura y la imaginación a los niños y les une a las tradiciones de la ciudad, según la nota municipal. La portavoz defendió también el papel de los cuentos frente a las pantallas para estimular el pensamiento crítico y transmitir valores.",
+    "Al terminar el acto, las autoras firmaron ejemplares en la sede del Consejo de Hermandades y Cofradías, en la calle Nuestra Señora del Águila, 30, según ha publicado el Consejo en su web. El Ayuntamiento no ha detallado cómo se distribuye el cuento entre los niños ni si se puede adquirir.",
+    "El cuento forma parte de la actividad de la Cabalgata fuera del desfile. La asociación construye en su taller <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>más de una docena de carrozas nuevas</a> para la tarde del 5 de enero de 2027, cuyo cartel firma <a href='#cartel-cabalgata-reyes-2027-mariano-fernandez-goncer'>Mariano Fernández Goncer</a>. Mantiene además abierto su Nacimiento en dos locales de la calle Mairena, uno tradicional en el número 27 y otro de Playmobil en el número 36.",
+    "<span class='howto'>Cabalgata de Reyes Magos de Alcalá: salida el martes 5 de enero de 2027. Nacimiento de la Cabalgata: calle Mairena, 27 (tradicional) y 36 (Playmobil).</span>"
+   ],
+   "seo": [
+    "cabalgata-alcala-cuento-los-ninos-de-oro-30-edicion",
+    "«Los niños de oro», el cuento 30 de la Cabalgata de Alcalá",
+    "La Cabalgata de Reyes de Alcalá de Guadaíra presentó en el Teatro Gutiérrez de Alba su cuento número 30, «Los niños de oro», con más de 4.000 ejemplares.",
+    [
+     "Cabalgata de Reyes Magos de Alcalá",
+     "Los niños de oro",
+     "Teatro Gutiérrez de Alba",
+     "Consejo de Hermandades y Cofradías",
+     "cuento infantil",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "san-mateo-cartero-real-v-zambomba-navidena-12-diciembre",
+   "sec": "hermandades",
+   "kicker": "Navidad",
+   "iso": "2026-12-12",
+   "hora": "07:15",
+   "src": "Hermandad de San Mateo (Facebook)",
+   "fuente_url": "https://www.facebook.com/HdadSanMateo/posts/1629426649225029",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Hermandad de San Mateo saca hoy al Cartero Real por el barrio y celebra su V Zambomba Navideña",
+   "sub": "El Cartero Real sale a las 11:30 y la zambomba, con ambigú y potaje, empieza a las 14:00 en la puerta de la casa de hermandad",
+   "caption": "Cartel del Cartero Real y la V Zambomba Navideña de la Hermandad de San Mateo de Alcalá de Guadaíra.",
+   "foto": "cartero-real-zambomba-san-mateo-cartel-of.jpg",
+   "encuadre": "contain",
+   "fotocredito": "Facebook de la Hermandad de San Mateo",
+   "claves": [
+    "La Hermandad de San Mateo de Alcalá de Guadaíra organiza el sábado 12 de diciembre de 2026 la visita del Cartero Real y su V Zambomba Navideña.",
+    "El Cartero Real empieza a las 11:30 y recorre las calles del barrio desde las 11:45, según el cartel de la hermandad.",
+    "La zambomba es en la puerta de la casa de hermandad desde las 14:00, con ambigú, potaje navideño y actuaciones de El nieto del piñonero, Los Romeritos y Puro Duende."
+   ],
+   "body": [
+    "La Hermandad de San Mateo de Alcalá de Guadaíra celebra este sábado 12 de diciembre la visita del Cartero Real y su V Zambomba Navideña. El Cartero Real empieza a las 11:30 y recorrerá las calles del barrio a partir de las 11:45, según el cartel que ha difundido la hermandad en su perfil de Facebook. El texto de la publicación adelanta la salida a las 12:00.",
+    "Al regreso del cortejo abrirá el ambigú, con guisos y tapas, en la puerta de la casa de hermandad. El cartel sitúa el inicio de la zambomba a las 14:00, con ambigú y potaje navideño. Un segundo cartel de la cofradía fija las actuaciones a partir de las 15:30.",
+    "Actuarán El nieto del piñonero, Los Romeritos y Puro Duende, según la publicación de la hermandad. La cofradía, que tiene como titular a San Mateo Apóstol y Evangelista, patrón de Alcalá, invita a los vecinos a «disfrutar de la Navidad» con ella.",
+    "## Un sábado de carteros reales",
+    "La de San Mateo es una de las citas navideñas de hermandades y entidades del fin de semana. La Cabalgata ReyeSilos presenta el mismo sábado sus carrozas de 2027 desde las 13:30 en su sede, con visita del Cartero Real de 14:00 a 15:30, como recogió El Panadero en <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>su agenda de belenes y zambombas</a>.",
+    "A las 12:00, la Cabalgata de Alcalá ofrece en la calle Antonio Guerra Ojeda la obra infantil «Cazadores de Tesoros», de Teatro Divertido, con entrada gratuita. Desde el viernes 11 se puede visitar también <a href='#nacimiento-consejo-hermandades-sede-calle-aguila-horario'>el Nacimiento del Consejo de Hermandades</a>, en la calle Nuestra Señora del Águila.",
+    "<span class='howto'>Cartero Real de San Mateo: sábado 12 de diciembre, desde las 11:30; recorrido por el barrio desde las 11:45. V Zambomba Navideña: puerta de la casa de hermandad, desde las 14:00 (actuaciones desde las 15:30), con ambigú y potaje navideño.</span>"
+   ],
+   "seo": [
+    "cartero-real-zambomba-navidena-hermandad-san-mateo-alcala",
+    "Cartero Real y zambomba de San Mateo en Alcalá",
+    "La Hermandad de San Mateo de Alcalá de Guadaíra saca el sábado 12 al Cartero Real desde las 11:30 y celebra su V Zambomba Navideña desde las 14:00.",
+    [
+     "Hermandad de San Mateo",
+     "Cartero Real",
+     "zambomba navideña",
+     "Los Romeritos",
+     "Puro Duende",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "nacimiento-consejo-hermandades-sede-calle-aguila-horario",
+   "sec": "hermandades",
+   "kicker": "Belenes",
+   "iso": "2026-12-12",
+   "hora": "07:15",
+   "src": "Consejo de Hermandades y Cofradías de Alcalá",
+   "fuente_url": "https://www.consejohermandadesalcala.es/2026/12/11/abre-el-nacimiento-del-consejo/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Consejo de Hermandades de Alcalá abre su Nacimiento en la calle Nuestra Señora del Águila",
+   "sub": "Se puede visitar por las mañanas de 11:30 a 13:30 y por las tardes de 18:00 a 20:00, con cierres en varios días de diciembre y enero",
+   "caption": "Nacimiento instalado en la sede del Consejo de Hermandades y Cofradías de Alcalá de Guadaíra, en la calle Nuestra Señora del Águila.",
+   "foto": "nacimiento-consejo-hermandades-sede-aguila-of.jpg",
+   "fotocredito": "Consejo de Hermandades y Cofradías de Alcalá de Guadaíra",
+   "claves": [
+    "El Consejo de Hermandades y Cofradías de Alcalá de Guadaíra abrió el viernes 11 de diciembre de 2026 el Nacimiento de su sede, en la calle Nuestra Señora del Águila, 30.",
+    "El horario es de 11:30 a 13:30 por las mañanas y de 18:00 a 20:00 por las tardes.",
+    "Cierra las mañanas del 14 al 18 y del 21 al 23 de diciembre, las tardes de los domingos, del 24 y del 31, y los días 25 de diciembre y 1 de enero."
+   ],
+   "body": [
+    "El Consejo de Hermandades y Cofradías de Alcalá de Guadaíra abrió el viernes 11 de diciembre el Nacimiento instalado en su sede, en la calle Nuestra Señora del Águila, 30. Se podrá visitar durante las fiestas navideñas, según ha anunciado el Consejo en su web y en su perfil de Facebook.",
+    "El horario de visita es de 11:30 a 13:30 por las mañanas y de 18:00 a 20:00 por las tardes. El Consejo no ha indicado la fecha de cierre del belén ni si la entrada tiene coste.",
+    "Hay días sin visitas. El Nacimiento permanecerá cerrado por las mañanas del 14 al 18 de diciembre y del 21 al 23 de diciembre. Tampoco abrirá las tardes de los domingos ni las del 24 y el 31 de diciembre. Los días 25 de diciembre y 1 de enero estará cerrado todo el día.",
+    "Las imágenes difundidas por el Consejo muestran un belén con construcciones de piedra, el Misterio y figuras de pastores y animales repartidas por la escena.",
+    "## Otros belenes abiertos en Alcalá",
+    "La sede del Consejo acogió el jueves 10 la firma de ejemplares de <a href='#cabalgata-cuento-los-ninos-de-oro-30-edicion-4000-ejemplares'>«Los niños de oro», el cuento de la Cabalgata</a>. El Consejo presentó además este mes su felicitación navideña, una pintura de <a href='#consejo-felicitacion-navidad-miguel-caiceo-tortas-foro-formacion'>Miguel Caiceo</a>.",
+    "El del Consejo se suma a otros nacimientos ya abiertos en la ciudad. <a href='#belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata'>El belén del Ayuntamiento</a> se visita gratis de lunes a viernes, de 10:00 a 14:00, hasta el 5 de enero. La Cabalgata de Reyes tiene el suyo en la calle Mairena, y las hermandades del Rosario y del Dulce Nombre abrieron los suyos el 8 de diciembre, como recogió <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>la agenda de belenes de El Panadero</a>.",
+    "<span class='howto'>Nacimiento del Consejo de Hermandades: calle Nuestra Señora del Águila, 30. Mañanas, de 11:30 a 13:30; tardes, de 18:00 a 20:00. Cerrado las mañanas del 14 al 18 y del 21 al 23 de diciembre, las tardes de los domingos, del 24 y del 31, y los días 25 de diciembre y 1 de enero.</span>"
+   ],
+   "seo": [
+    "nacimiento-consejo-hermandades-alcala-horario",
+    "Nacimiento del Consejo de Hermandades de Alcalá: horario",
+    "El Consejo de Hermandades de Alcalá de Guadaíra abre su Nacimiento en la calle Nuestra Señora del Águila, 30: de 11:30 a 13:30 y de 18:00 a 20:00.",
+    [
+     "Consejo de Hermandades y Cofradías de Alcalá",
+     "belenes",
+     "Nacimiento",
+     "calle Nuestra Señora del Águila",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "aecc-alcala-mesa-informativa-calle-mairena-cancer",
+   "sec": "alcala",
+   "kicker": "Salud",
+   "iso": "2026-12-12",
+   "hora": "07:15",
+   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytoguadaira/posts/pfbid022UXK3qr2cuaZYg7HRzxKQ7pdK68GkhcWcfRKPKjnh4znGTCpzaEVZwt1PgvgU3zJl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Asociación Española Contra el Cáncer instala una mesa informativa en la calle Mairena de Alcalá",
+   "sub": "Las delegadas de Salud, Lidia Ballesteros, y de Igualdad, Abril Castillo, acompañaron a las voluntarias de la junta local",
+   "caption": "Voluntarias de la Asociación Española Contra el Cáncer de Alcalá de Guadaíra junto a su mesa informativa en la calle Mairena.",
+   "foto": "aecc-mesa-informativa-calle-mairena-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Asociación Española Contra el Cáncer (AECC) de Alcalá de Guadaíra instaló el viernes 11 de diciembre de 2026 una mesa informativa en la calle Mairena.",
+    "La delegada de Salud, Lidia Ballesteros, y la de Igualdad, Abril Castillo, visitaron la mesa, según el Ayuntamiento.",
+    "La AECC de Alcalá tiene su sede en el edificio de Servicios Sociales."
+   ],
+   "body": [
+    "La Asociación Española Contra el Cáncer (AECC) de Alcalá de Guadaíra instaló el viernes 11 de diciembre una mesa informativa en la calle Mairena para dar a conocer su labor entre los vecinos. Lo ha informado el Ayuntamiento en sus redes sociales.",
+    "La delegada municipal de Salud, Lidia Ballesteros, y la de Igualdad, Abril Castillo, acompañaron por la mañana a las voluntarias de la asociación. Según el Ayuntamiento, las dos delegadas destacaron la importancia de la investigación en la prevención del cáncer y en la lucha contra la enfermedad, y el valor del trabajo en común entre administración y asociaciones.",
+    "Ballesteros animó a los vecinos a conocer la asociación y a colaborar en sus proyectos. La AECC de Alcalá tiene su sede en el edificio municipal de Servicios Sociales, según la publicación municipal.",
+    "En las fotografías difundidas por el Ayuntamiento aparecen más de una decena de voluntarias con el chaleco verde de la AECC junto a una mesa con folletos y productos de la asociación. La publicación no detalla si la mesa tenía fines de recaudación ni el horario en que estuvo instalada.",
+    "<span class='howto'>Asociación Española Contra el Cáncer en Alcalá de Guadaíra: sede en el edificio municipal de Servicios Sociales.</span>"
+   ],
+   "seo": [
+    "aecc-alcala-mesa-informativa-calle-mairena",
+    "La AECC informa en la calle Mairena de Alcalá",
+    "La Asociación Española Contra el Cáncer de Alcalá de Guadaíra instaló el viernes 11 de diciembre una mesa informativa con voluntarias en la calle Mairena.",
+    [
+     "Asociación Española Contra el Cáncer",
+     "AECC Alcalá",
+     "calle Mairena",
+     "Lidia Ballesteros",
+     "Abril Castillo",
+     "cáncer"
+    ]
+   ]
+  },
   {
    "id": "bomberos-concentracion-patio-ayuntamiento-plantilla-pagos",
    "sec": "alcala",
@@ -592,7 +772,8 @@ window.EP = {
      "equipamientos municipales"
     ]
    ],
-   "actualizada": "2026-12-11T22:10"
+   "actualizada": "2026-12-11T22:10",
+   "destacado": true
   },
   {
    "id": "criminalidad-alcala-tercer-trimestre-2026-interior",
@@ -685,8 +866,7 @@ window.EP = {
      "Móstoles",
      "deportistas de Alcalá"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "vox-plan-turismo-oromana-museo-rivas-responde-cuestiones-tecnicas",
@@ -10079,305 +10259,6 @@ window.EP = {
      "avenida de Portugal"
     ]
    ],
-   "elaboracion": "ia",
-   "encuadre": "contain"
-  },
-  {
-   "id": "temporal-cierre-parques-instalaciones-deportivas-11-noviembre",
-   "sec": "alcala",
-   "kicker": "Temporal",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8431/aviso-meteorologico-|-cierre-de-instalaciones-deportivas",
-   "title": "Alcalá cierra hoy sus parques todo el día y las instalaciones deportivas desde las 14.00 por el temporal",
-   "sub": "El Ayuntamiento pide evitar los desplazamientos innecesarios entre las 16.00 y las 20.00 por las lluvias intensas y las fuertes rachas de viento",
-   "caption": "Aviso municipal de cierre de parques e instalaciones deportivas del 11 de noviembre.",
-   "foto": "temporal-cierre-parques-instalaciones-deportivas-cartel-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "Los parques y jardines de Alcalá de Guadaíra permanecen cerrados durante todo el miércoles 11 de noviembre.",
-    "Las instalaciones deportivas municipales, cubiertas y al aire libre, cierran desde las 14.00 hasta las 23.59.",
-    "El Ayuntamiento recomienda evitar los desplazamientos innecesarios entre las 16.00 y las 20.00.",
-    "Las medidas responden a los avisos amarillo y naranja por lluvias intensas y fuertes rachas de viento previstos para hoy."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha cerrado este miércoles, 11 de noviembre, todos los parques y jardines de la ciudad durante la jornada completa, y cerrará las instalaciones deportivas municipales desde las 14.00 hasta las 23.59, por los avisos amarillo y naranja de lluvias intensas y fuertes rachas de viento previstos para hoy.",
-    "Según ha informado el portal municipal de deportes, Alcalá+Deporte, el cierre de las instalaciones afecta tanto a las cubiertas como a las que están al aire libre, por lo que los entrenamientos y las actividades programadas para la tarde y la noche en los recintos municipales quedan suspendidos. El Ayuntamiento justifica la decisión en la necesidad de garantizar la seguridad de la ciudadanía y agradece la comprensión de los usuarios y de los clubes deportivos.",
-    "La recomendación municipal más concreta se refiere a la tarde: el Ayuntamiento pide evitar los desplazamientos que no sean necesarios entre las 16.00 y las 20.00. También aconseja extremar la precaución en las zonas arboladas y ajardinadas, por las posibles incidencias del viento, y seguir en todo momento las indicaciones de las autoridades.",
-    "<span class='howto'><b>Qué hacer hoy en Alcalá.</b> Parques y jardines: cerrados todo el día. Instalaciones deportivas municipales: cerradas de 14.00 a 23.59. Evite desplazarse sin necesidad de 16.00 a 20.00. Extreme la precaución en las zonas con árboles. Ante una emergencia, llame al 112.</span>",
-    "Los clubes y usuarios que tenían previsto usar las instalaciones municipales esta tarde deben contar con que permanecerán cerradas hasta el final del día. El Ayuntamiento no ha indicado si las actividades suspendidas se recuperarán en otra fecha."
-   ],
-   "seo": [
-    "temporal-alcala-cierre-parques-instalaciones-deportivas",
-    "Temporal: Alcalá cierra parques e instalaciones deportivas",
-    "Alcalá de Guadaíra cierra hoy los parques todo el día y las instalaciones deportivas de 14.00 a 23.59 por lluvias y viento; evite salir de 16.00 a 20.00.",
-    [
-     "temporal",
-     "aviso naranja",
-     "parques",
-     "instalaciones deportivas",
-     "Alcalá de Guadaíra",
-     "lluvia",
-     "viento"
-    ]
-   ],
-   "iso": "2026-11-11",
-   "hora": "10:35",
-   "elaboracion": "ia",
-   "encuadre": "contain"
-  },
-  {
-   "id": "bop-bases-ayudas-comercios-pai-edil",
-   "sec": "economia",
-   "kicker": "Ayudas al comercio",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Bases-reguladoras-de-la-convocatoria-de-subvenciones-a-pymes-comercios-y-autonomos-para-proyectos-de-inversion-alineados-con-los-objetivos-de-PAI-y-EDIL/",
-   "title": "El BOP publica las bases de las ayudas europeas para que pymes y autónomos de Alcalá modernicen sus negocios",
-   "sub": "Las subvenciones, a fondo perdido y cofinanciadas al 85 % por el FEDER, se repartirán por concurrencia competitiva; la convocatoria con el importe y el plazo aún no se ha publicado",
-   "caption": "Imagen de archivo.",
-   "foto": "generica-economia.jpg",
-   "fotocredito": "Archivo El Panadero",
-   "claves": [
-    "El BOP de Sevilla publica este miércoles las bases de las subvenciones municipales a pymes, comercios y autónomos que inviertan en mejorar sus negocios.",
-    "Son ayudas a fondo perdido, en concurrencia competitiva y cofinanciadas al 85 % por el Fondo Europeo de Desarrollo Regional (FEDER).",
-    "Solo pueden pedirlas los negocios situados en el ámbito del Plan de Actuación Integrado (PAI) y en los ejes colindantes que fije cada convocatoria.",
-    "El Pleno aprobó las bases el 20 de octubre; para solicitar la ayuda hay que esperar a la convocatoria."
-   ],
-   "body": [
-    "El Boletín Oficial de la Provincia de Sevilla publica este miércoles, 11 de noviembre, las <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-11_11_2026-c7d8996d-dd02-11f1-9250-0050569ff69d-1794355264980.pdf'>bases reguladoras</a> de las subvenciones del Ayuntamiento de Alcalá de Guadaíra para pymes, comercios y autónomos que hagan inversiones para mejorar sus negocios. Es el paso previo a la convocatoria, que es la que abrirá el plazo para pedirlas.",
-    "Las bases las aprobó el Pleno en su sesión ordinaria del 20 de octubre (expediente 14275/2026). Corresponden a la línea de ayudas al comercio con fondos europeos que el primer teniente de alcaldesa, Jesús Mora, anunció a finales de octubre en relación con los negocios de las calles afectadas por las obras de reurbanización.",
-    "## Para qué son",
-    "Según el texto publicado, las ayudas financian proyectos de inversión que modernicen, digitalicen o hagan más sostenibles o accesibles los establecimientos, o que mejoren los locales. Son a fondo perdido y se conceden en concurrencia competitiva, es decir, las solicitudes se puntúan y se reparten según esa puntuación.",
-    "Pueden pedirlas los autónomos y las pequeñas y medianas empresas con actividad económica cuyo establecimiento esté dentro del ámbito del Plan de Actuación Integrado (PAI) de Alcalá. Las bases lo delimitan por secciones censales del INE (01002, 01003, 02001, 03001, 03002, 03003, 04001, 04008, 04015, 04019 y 04029) y añaden los ejes urbanos colindantes que delimite cada convocatoria. El anexo VIII recoge los epígrafes del IAE admitidos, entre ellos el comercio al por menor, la hostelería y los servicios.",
-    "Quedan fuera los seguros, los gastos financieros, la compra de inmuebles, los gastos ordinarios de funcionamiento, el renting, el mantenimiento y las licencias de software, y la videovigilancia y las alarmas, salvo la ciberseguridad dentro de la línea de digitalización. Las inversiones deben estar hechas, facturadas y pagadas dentro del periodo que marque la convocatoria. Las ayudas se acogen al régimen de minimis, que limita a 300.000 euros en tres años las ayudas públicas de este tipo que puede recibir una empresa.",
-    "## De dónde sale el dinero",
-    "Las subvenciones están cofinanciadas al 85 % por el FEDER. Forman parte del PAI que el Ayuntamiento presentó a la convocatoria estatal de fondos europeos de 2024 y que una resolución del 16 de enero de 2026 dotó con 11.948.905 euros del FEDER, dentro de una inversión pública total de 14.057.535 euros repartida en tres proyectos: transformación urbana, natural e inclusiva.",
-    "Las bases no fijan el importe total que se repartirá ni las fechas para solicitarlo: lo hará la convocatoria, cuyo extracto debe publicarse en el BOP a través de la Base de Datos Nacional de Subvenciones.",
-    "<span class='howto'><b>Si tiene un negocio en el centro.</b> Compruebe si su local está en el ámbito del PAI y si su actividad figura en el anexo VIII de las bases. No pida todavía la ayuda: espere a que el BOP publique el extracto de la convocatoria, que abrirá el plazo. Las inversiones deben hacerse, facturarse y pagarse dentro del periodo que marque la convocatoria.</span>"
-   ],
-   "seo": [
-    "bases-ayudas-comercios-pymes-autonomos-pai-edil-alcala",
-    "Ayudas FEDER a comercios de Alcalá: el BOP publica las bases",
-    "Alcalá de Guadaíra publica en el BOP las bases de las ayudas a fondo perdido para pymes y autónomos del ámbito del PAI, cofinanciadas al 85 % por el FEDER.",
-    [
-     "ayudas al comercio",
-     "pymes",
-     "autónomos",
-     "FEDER",
-     "PAI",
-     "EDIL",
-     "BOP de Sevilla",
-     "Alcalá de Guadaíra"
-    ]
-   ],
-   "iso": "2026-11-11",
-   "hora": "10:35",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "jornadas-prevencion-caidas-mayores-13-20-noviembre",
-   "sec": "alcala",
-   "kicker": "Mayores",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8430/alcala-de-guadaira-impulsa-unas-jornadas-gratuitas-para-prevenir-las-caidas-en-las-personas-mayores",
-   "title": "Dos jornadas gratuitas enseñarán a las personas mayores de Alcalá ejercicios para prevenir caídas",
-   "sub": "Las sesiones serán el 13 de noviembre en el Centro Cívico Distrito Sur y el 20 en el de Silos-Zacatín, abiertas a toda la ciudadanía y sin inscripción",
-   "caption": "Cartel de las jornadas de ejercicio para prevenir caídas en las personas mayores.",
-   "foto": "jornadas-prevencion-caidas-mayores-13-20-noviemb-cartel-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "El Ayuntamiento organiza dos jornadas gratuitas sobre ejercicio físico para prevenir caídas en las personas mayores.",
-    "La primera será el viernes 13 de noviembre a las 11.15 en el Centro Cívico Distrito Sur y la segunda, el viernes 20 a las 11.00 en el Centro Cívico Silos-Zacatín.",
-    "No hace falta inscribirse y pueden asistir todos los vecinos.",
-    "Es el primer Ciclo de Jornadas Formativas para la Ciudadanía, coordinado por las delegaciones de Deportes y Participación Ciudadana."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra organiza dos jornadas gratuitas para enseñar a las personas mayores ejercicios que ayudan a prevenir caídas. La primera será el viernes 13 de noviembre, a las 11.15, en el Centro Cívico Distrito Sur, y la segunda, el viernes 20 de noviembre, a las 11.00, en el Centro Cívico Silos-Zacatín.",
-    "La asistencia es libre y no requiere inscripción previa. Las sesiones llevan por título «Ejercicio para la prevención de caídas en la persona mayor» y forman parte del I Ciclo de Jornadas Formativas para la Ciudadanía, que coordinan las delegaciones municipales de Deportes y de Participación Ciudadana, según ha informado el portal municipal Alcalá+Deporte.",
-    "El objetivo, según el Ayuntamiento, es que las personas mayores conozcan los beneficios de mantenerse activas y aprendan hábitos que reduzcan el riesgo de caerse. Las jornadas se centran en el ejercicio físico para ganar equilibrio, fuerza y autonomía personal, y en la confianza para las actividades de cada día, dentro de lo que el programa define como un envejecimiento activo, saludable y seguro. Aunque están pensadas para los mayores, las jornadas están abiertas a toda la ciudadanía.",
-    "<span class='howto'><b>Cómo asistir.</b> Viernes 13 de noviembre, 11.15: Centro Cívico Distrito Sur. Viernes 20 de noviembre, 11.00: Centro Cívico Silos-Zacatín. Gratis, sin inscripción previa y abierto a todos los vecinos.</span>",
-    "Las jornadas se suman a la oferta formativa para este colectivo en la ciudad, como el Aula Abierta de Mayores de la Universidad Pablo de Olavide, que arrancó su curso en octubre."
-   ],
-   "seo": [
-    "jornadas-gratuitas-prevencion-caidas-mayores-alcala",
-    "Jornadas gratis para prevenir caídas en mayores en Alcalá",
-    "Alcalá de Guadaíra ofrece dos jornadas gratuitas de ejercicio para prevenir caídas en personas mayores, el 13 y el 20 de noviembre, sin inscripción.",
-    [
-     "personas mayores",
-     "prevención de caídas",
-     "envejecimiento activo",
-     "centros cívicos",
-     "Distrito Sur",
-     "Silos-Zacatín",
-     "Alcalá de Guadaíra"
-    ]
-   ],
-   "iso": "2026-11-11",
-   "hora": "10:35",
-   "elaboracion": "ia",
-   "encuadre": "contain"
-  },
-  {
-   "id": "concurso-cancion-andaluza-iii-premios-4200-euros",
-   "sec": "cultura",
-   "kicker": "Convocatoria",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Extracto-num-224704-de-la-convocatoria-del-III-concurso-de-cancion-andaluza-BDNS-codigo-940693/",
-   "title": "Abre el plazo del III Concurso de Canción Andaluza de Alcalá, con 4.200 euros en premios",
-   "sub": "Pueden participar artistas con residencia en España y 16 años cumplidos; hay 20 días hábiles para inscribirse por la sede electrónica con dos vídeos",
-   "caption": "Imagen de archivo.",
-   "foto": "generica-cultura.jpg",
-   "fotocredito": "Archivo El Panadero",
-   "claves": [
-    "El BOP de Sevilla publica este miércoles la convocatoria del III Concurso de Canción Andaluza del Ayuntamiento de Alcalá de Guadaíra.",
-    "El primer premio es de 2.000 euros, el segundo de 1.000 y el tercero de 700; los otros cinco finalistas reciben 100 euros cada uno.",
-    "El plazo es de 20 días hábiles desde el día siguiente a la publicación, es decir, a partir del jueves 12 de noviembre.",
-    "La inscripción se hace en la sede electrónica con la solicitud, el DNI y el enlace a dos vídeos de actuaciones de los últimos tres años."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha convocado el III Concurso de Canción Andaluza, con 4.200 euros en premios. El <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-11_11_2026-c7d8996d-dd02-11f1-9250-0050569ff69d-1794355264980.pdf'>extracto de la convocatoria</a> se publica este miércoles, 11 de noviembre, en el Boletín Oficial de la Provincia de Sevilla, y desde el día siguiente cuentan los 20 días hábiles de plazo para inscribirse.",
-    "La Junta de Gobierno Local aprobó la convocatoria el 6 de noviembre. Las bases del concurso son las que aprobó el Pleno el 21 de octubre de 2025 y se publicaron en el BOP del 18 de noviembre de 2025. Lo organiza el Departamento de Cultura del Ayuntamiento.",
-    "El concurso está abierto a artistas de cualquier nacionalidad que residan en España y tengan 16 años cumplidos al terminar el plazo. Si el participante es menor de edad, la solicitud debe ir firmada también por su madre, su padre o su tutor legal.",
-    "Para inscribirse hay que presentar una instancia general en la sede electrónica municipal con el modelo de solicitud del anexo I, una copia del DNI y el enlace a dos vídeos de actuaciones propias, con dos temas libres y una antigüedad máxima de tres años.",
-    "El concurso tiene tres fases. En la preliminar, el Departamento de Cultura visiona y valora los vídeos. De ahí salen los 20 artistas de las semifinales y, después, los ocho de la gran final. En cada fase, los participantes interpretan dos temas, y uno de ellos debe ser un pasodoble o un pasodoble-marcha.",
-    "El jurado puntúa cinco criterios con hasta 20 puntos cada uno: voz y oído musical, interpretación, puesta en escena, dificultad del tema o composición propia, y vestuario. Lo preside la alcaldesa o el concejal en quien delegue y lo forman tres profesionales de la música; en la final se suma un concejal de la oposición. La Junta de Gobierno Local resuelve el concurso.",
-    "El ganador recibe 2.000 euros; el segundo clasificado, 1.000, y el tercero, 700. Los otros cinco finalistas cobran 100 euros cada uno como premio de consolación. El pago se hará en un plazo de 20 días hábiles desde que la Junta de Gobierno apruebe el fallo. Las bases publicadas no fijan todavía las fechas de las semifinales y de la final.",
-    "<span class='howto'><b>Cómo inscribirse.</b> Plazo: 20 días hábiles desde el jueves 12 de noviembre. Dónde: sede electrónica del Ayuntamiento de Alcalá de Guadaíra (instancia general). Documentos: solicitud del anexo I, DNI y enlace a dos vídeos de actuaciones de los últimos tres años. Menores de edad: firma también de madre, padre o tutor. Edad mínima: 16 años.</span>"
-   ],
-   "seo": [
-    "iii-concurso-cancion-andaluza-alcala-guadaira-premios",
-    "Concurso de Canción Andaluza de Alcalá: 4.200 € en premios",
-    "Alcalá de Guadaíra convoca el III Concurso de Canción Andaluza: 2.000 euros al ganador y 20 días hábiles para inscribirse en la sede electrónica.",
-    [
-     "canción andaluza",
-     "concurso",
-     "copla",
-     "pasodoble",
-     "cultura",
-     "BOP de Sevilla",
-     "Alcalá de Guadaíra"
-    ]
-   ],
-   "iso": "2026-11-11",
-   "hora": "10:35",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "adelante-andalucia-tranvia-retraso-explicaciones",
-   "sec": "politica",
-   "kicker": "Tranvía",
-   "src": "El Panadero",
-   "title": "Adelante Andalucía pide a la Junta una fecha definitiva para el tranvía de Alcalá",
-   "sub": "La diputada Begoña Iza contrapone el anuncio de que funcionaría en 2026 con los 25,9 millones que reservan para el proyecto los presupuestos andaluces de 2027",
-   "caption": "Visita a las obras de los talleres y cocheras del tranvía de Alcalá en agosto, en una imagen de archivo.",
-   "foto": "tranvia-junta-presupuesto-2027-of.jpg",
-   "fotocredito": "Junta de Andalucía",
-   "claves": [
-    "Adelante Andalucía exige a la Junta explicaciones y una fecha definitiva para la puesta en marcha del tranvía de Alcalá de Guadaíra.",
-    "La diputada Begoña Iza recuerda que el Gobierno andaluz anunció que el tranvía funcionaría en 2026.",
-    "El proyecto de presupuestos de la Junta para 2027 reserva unos 25,9 millones de euros para terminar las obras pendientes y poner en marcha el servicio.",
-    "La formación pide un informe sobre el grado de ejecución, las obras pendientes, el destino de las partidas y un calendario actualizado."
-   ],
-   "body": [
-    "Adelante Andalucía ha pedido a la Junta de Andalucía explicaciones y una fecha definitiva para la puesta en marcha del tranvía de Alcalá de Guadaíra, una obra para la que el proyecto de presupuestos andaluces de 2027 todavía reserva unos 25,9 millones de euros.",
-    "La diputada de la formación Begoña Iza sostiene que el proyecto acumula un nuevo retraso, porque el Gobierno andaluz que preside Juanma Moreno anunció que el tranvía estaría funcionando en 2026 y sus presupuestos para 2027 siguen reservando dinero para terminarlo.",
-    "Iza reclama a la Junta transparencia y responsabilidades por los retrasos. En concreto, pide a la Junta un informe sobre el grado de ejecución de los trabajos, las obras que quedan pendientes, el destino de las partidas presupuestarias y un calendario actualizado con la fecha en la que el tranvía empezará a dar servicio. La diputada acusa además al Gobierno andaluz de usar el tranvía como herramienta de propaganda política.",
-    "Las críticas se apoyan en el proyecto de presupuestos de la Junta para 2027, que, como publicó El Panadero, reserva más de 25,9 millones de euros para el tranvía de Alcalá. De esa cantidad, 15,7 millones son para terminar los talleres y cocheras y para el material rodante, y 10,25 millones, para la puesta en marcha del servicio.",
-    "El desglose provincial de las cuentas no fija una fecha para el primer viaje con pasajeros. En agosto, durante una visita a las obras de los talleres y cocheras, la Junta situaba los trabajos pendientes en el 75 % de ejecución, dentro de unas obras de 178 millones de euros. El proyecto de presupuestos debe pasar todavía por el Parlamento de Andalucía."
-   ],
-   "seo": [
-    "adelante-andalucia-tranvia-alcala-fecha-definitiva",
-    "Adelante Andalucía pide fecha definitiva para el tranvía",
-    "Adelante Andalucía pide a la Junta una fecha para el tranvía de Alcalá de Guadaíra, anunciado para 2026 y con 25,9 millones en las cuentas de 2027.",
-    [
-     "tranvía de Alcalá",
-     "Adelante Andalucía",
-     "Begoña Iza",
-     "Junta de Andalucía",
-     "presupuestos 2027",
-     "Alcalá de Guadaíra"
-    ]
-   ],
-   "iso": "2026-11-11",
-   "hora": "10:35",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "mesa-capacidades-diez-anos-gala",
-   "sec": "alcala",
-   "kicker": "Inclusión",
-   "src": "El Panadero",
-   "title": "La Mesa de las Capacidades celebra diez años de trabajo por la inclusión en Alcalá",
-   "sub": "La gala del aniversario reunió a usuarios, familias y entidades con teatro, música y baile, y reconoció a cinco colectivos que colaboran con la Mesa",
-   "caption": "Imagen de archivo.",
-   "foto": "generica-alcala.jpg",
-   "fotocredito": "Archivo El Panadero",
-   "claves": [
-    "La Mesa de las Capacidades de Alcalá de Guadaíra ha celebrado su décimo aniversario con una gala organizada junto al Ayuntamiento.",
-    "La forman la Delegación de Servicios Sociales y once entidades que trabajan por la inclusión.",
-    "La gala reconoció al Centro de Mayores Luis Velázquez Peña, al Club de Petanca Águila, al IES Doña Leonor de Guzmán, a APACOAL y a la Asociación de Fibromialgia de Alcalá."
-   ],
-   "body": [
-    "La Mesa de las Capacidades de Alcalá de Guadaíra ha cumplido diez años y lo ha celebrado con una gala organizada junto al Ayuntamiento, que reunió a usuarios, familias y entidades. El acto combinó teatro, música, baile y vídeos, con muestras del trabajo de los participantes en deporte, música, baile, teatro y creación digital.",
-    "La Mesa de las Capacidades agrupa a la Delegación municipal de Servicios Sociales y a once entidades: la Asociación Alcalareña de Educación Especial, Autismo Sevilla, ASAENES, la Fundación Centro Girasol, Molinos del Guadaíra, PROLAYA, el Centro Educativo San Juan de Dios, Planeta Propio, Paz y Bien, Te-NACES y ZALO. Todas comparten el trabajo por la inclusión en la ciudad.",
-    "Durante la gala, la Mesa entregó reconocimientos a cinco colectivos que han colaborado con ella en estos años: el Centro de Mayores Luis Velázquez Peña, el Club de Petanca Águila, el IES Doña Leonor de Guzmán, la Asociación Coronaria APACOAL y la Asociación de Fibromialgia de Alcalá.",
-    "Al acto asistieron la alcaldesa, Ana Isabel Jiménez, y la delegada de Servicios Sociales, Rocío Bastida. En su intervención, la alcaldesa resumió la década de la Mesa como el resultado de «el esfuerzo de cientos de personas, la dedicación de muchas horas, los pequeños logros de cada día»."
-   ],
-   "seo": [
-    "mesa-de-las-capacidades-alcala-diez-anos-inclusion",
-    "La Mesa de las Capacidades cumple diez años en Alcalá",
-    "La Mesa de las Capacidades de Alcalá de Guadaíra celebra su décimo aniversario con una gala y reconoce a cinco colectivos que colaboran con la inclusión.",
-    [
-     "Mesa de las Capacidades",
-     "inclusión",
-     "discapacidad",
-     "Servicios Sociales",
-     "entidades sociales",
-     "Alcalá de Guadaíra"
-    ]
-   ],
-   "iso": "2026-11-11",
-   "hora": "10:35",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "cd-qalat-copa-diputacion-granada-kickboxing-siete-medallas",
-   "sec": "deportes",
-   "kicker": "Kickboxing",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8429/el-cd-qalat-destaca-en-la-copa-diputacion-de-granada-de-kickboxing-con-siete-medallas",
-   "title": "El CD Qalat vuelve de la Copa Diputación de Granada de Kickboxing con siete medallas",
-   "sub": "Los cuatro deportistas del club alcalareño suman dos oros, cuatro platas y un bronce en las modalidades de Kick Light, Light Contact y K1 Light",
-   "caption": "Deportistas del CD Qalat con sus medallas de la Copa Diputación de Granada de Kickboxing.",
-   "foto": "cd-qalat-copa-diputacion-granada-kickboxing-siet-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "El CD Qalat, club de Alcalá de Guadaíra, ha conseguido siete medallas en la Copa Diputación de Granada de Kickboxing: dos de oro, cuatro de plata y una de bronce.",
-    "Jesús López ganó el oro en K1 Light y Adrián Sarria, el oro en Kick Light y el bronce en Light Contact.",
-    "Antonio Muñoz y Adrián Yoel lograron dos platas cada uno."
-   ],
-   "body": [
-    "El CD Qalat, club de kickboxing de Alcalá de Guadaíra, ha regresado de la Copa Diputación de Granada con siete medallas: dos de oro, cuatro de plata y una de bronce, repartidas entre los cuatro deportistas que compitieron en el torneo, según ha informado el portal municipal Alcalá+Deporte.",
-    "Jesús López se proclamó campeón en K1 Light. Adrián Sarria también subió a lo más alto del podio en Kick Light y sumó además un bronce en Light Contact.",
-    "Antonio Muñoz se colgó dos medallas de plata, en Kick Light y en Light Contact, después de disputar cinco combates. Muñoz compite actualmente con el Club Élite Salamanca durante su estancia de Erasmus. Adrián Yoel completó el medallero con otras dos platas, en K1 Light y en Kick Light.",
-    "<span class='howto'><b>El medallero del CD Qalat en Granada.</b> Jesús López: oro en K1 Light. Adrián Sarria: oro en Kick Light y bronce en Light Contact. Antonio Muñoz: plata en Kick Light y plata en Light Contact. Adrián Yoel: plata en K1 Light y plata en Kick Light. Total: 2 oros, 4 platas y 1 bronce.</span>",
-    "El club agradeció el trabajo de Rafa Martínez y Diogo, que acompañaron a los deportistas en Granada, por su orientación y su apoyo durante la competición."
-   ],
-   "seo": [
-    "cd-qalat-kickboxing-copa-diputacion-granada-medallas",
-    "El CD Qalat logra siete medallas de kickboxing en Granada",
-    "El CD Qalat de Alcalá de Guadaíra suma dos oros, cuatro platas y un bronce en la Copa Diputación de Granada de Kickboxing con cuatro de sus deportistas.",
-    [
-     "CD Qalat",
-     "kickboxing",
-     "Copa Diputación de Granada",
-     "K1 Light",
-     "Kick Light",
-     "Light Contact",
-     "Alcalá de Guadaíra"
-    ]
-   ],
-   "iso": "2026-11-11",
-   "hora": "10:35",
    "elaboracion": "ia",
    "encuadre": "contain"
   },
