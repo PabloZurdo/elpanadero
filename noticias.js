@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-12",
+  "actualizado": "2026-12-13",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "soberano-poder-antonio-leon-hermano-mayor-via-crucis-consejo-reglas",
-    "fecha": "2026-11-28"
-   },
    {
     "id": "mascara-oro-carnaval-2027-carlos-javier-garcia-pichon",
     "fecha": "2026-11-29"
@@ -60,31 +56,14 @@ window.EP = {
    {
     "id": "centro-civico-medina-de-haro-inaugurado-distrito-este-juegos-tradicionales",
     "fecha": "2026-12-12"
+   },
+   {
+    "id": "priscila-moreno-aira-devuelve-1200-euros-cartilla-pablo-vi",
+    "fecha": "2026-12-13"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "Sáb 12 dic, 12.00",
-   "que": "Teatro infantil «Cazadores de Tesoros», de la Cabalgata de Alcalá (gratis)",
-   "donde": "Calle Antonio Guerra Ojeda",
-   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
-   "hasta": "2026-12-12"
-  },
-  {
-   "cuando": "Sáb 12 dic, 13.30",
-   "que": "Presentación de las carrozas 2027 de ReyeSilos y visita del Cartero Real (14.00-15.30)",
-   "donde": "Sede de la Cabalgata ReyeSilos",
-   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
-   "hasta": "2026-12-12"
-  },
-  {
-   "cuando": "Sáb 12 dic, 11.30",
-   "que": "Cartero Real de San Mateo (recorrido desde las 11.45) y V Zambomba Navideña desde las 14.00 (actuaciones desde las 15.30)",
-   "donde": "Barrio y puerta de la casa de hermandad de San Mateo",
-   "noticia": "san-mateo-cartero-real-v-zambomba-navidena-12-diciembre",
-   "hasta": "2026-12-12"
-  },
   {
    "cuando": "Mar 15 dic, 21.00",
    "que": "Igualá general de costaleros de la Virgen del Dulce Nombre",
@@ -244,20 +223,6 @@ window.EP = {
    "hasta": "2026-12-19"
   },
   {
-   "cuando": "Sáb 12 dic, 12.30",
-   "que": "Zambomba flamenca de la Peña El Arrabal-Centro San Miguel (entrada libre)",
-   "donde": "Explanada del Águila",
-   "noticia": "zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera",
-   "hasta": "2026-12-12"
-  },
-  {
-   "cuando": "Sáb 12 dic, 20.00",
-   "que": "Guadaíra Big Band, ciclo Alcalá EnClave de Música",
-   "donde": "La Plazuela",
-   "noticia": "zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera",
-   "hasta": "2026-12-12"
-  },
-  {
    "cuando": "Dom 13 dic, 14.00",
    "que": "Zambomba flamenca de Catering y Eventos Manuela",
    "donde": "Antiguo Bar Bueno",
@@ -272,13 +237,6 @@ window.EP = {
    "hasta": "2026-12-20"
   },
   {
-   "cuando": "Sáb 12 dic, 11.00-19.00",
-   "que": "Vacunación sin cita contra la gripe y la covid (supersábado de la Junta)",
-   "donde": "Centro comercial Los Alcores",
-   "noticia": "supersabado-vacunacion-gripe-covid-centro-comercial-los-alcores-12-diciembre",
-   "hasta": "2026-12-12"
-  },
-  {
    "cuando": "Desde el vie 11 dic",
    "que": "Nacimiento del Consejo de Hermandades (11.30-13.30 y 18.00-20.00; consulta los días de cierre)",
    "donde": "Calle Nuestra Señora del Águila, 30",
@@ -291,9 +249,113 @@ window.EP = {
    "donde": "Casa de la Cultura, sala 1",
    "noticia": "arte-ikigai-exposicion-casa-cultura-ocho-artistas-10-enero",
    "hasta": "2027-01-10"
+  },
+  {
+   "cuando": "Dom 13 dic, 12.00",
+   "que": "XLII Pregón de Navidad de la Ciudad San Juan de Dios, por Luis Giráldez (eucaristía a las 11.00)",
+   "donde": "Ciudad San Juan de Dios",
+   "noticia": "luis-giraldez-xlii-pregon-navidad-ciudad-san-juan-de-dios",
+   "hasta": "2026-12-13"
+  },
+  {
+   "cuando": "Sáb 16 y dom 17 ene",
+   "que": "Copa de España de Mushing RFEDI – Trofeo Dunhuellas",
+   "donde": "Pinar de la Boticaria",
+   "noticia": "copa-espana-mushing-pinar-boticaria-16-17-enero-2027",
+   "hasta": "2027-01-17"
   }
  ],
  "noticias": [
+  {
+   "id": "luis-giraldez-xlii-pregon-navidad-ciudad-san-juan-de-dios",
+   "sec": "hermandades",
+   "kicker": "Navidad",
+   "iso": "2026-12-13",
+   "hora": "07:03",
+   "src": "Consejo de Hermandades de Alcalá",
+   "fuente_url": "https://www.consejohermandadesalcala.es/2026/12/12/el-tesorero-del-consejo-luis-giraldez-pregonero-de-la-navidad-2/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Luis Giráldez, tesorero del Consejo de Hermandades, pronuncia el XLII Pregón de Navidad de San Juan de Dios",
+   "sub": "El acto empieza a las 12.00 de este domingo 13 de diciembre, tras una eucaristía a las 11.00, y lo presenta Lucía Rodríguez Fernández",
+   "caption": "Luis Giráldez Sánchez, en una intervención anterior ante un atril.",
+   "foto": "luis-giraldez-pregon-navidad-san-juan-de-dios-of.jpg",
+   "fotocredito": "Consejo de Hermandades de Alcalá",
+   "claves": [
+    "Luis Giráldez Sánchez, tesorero del Consejo de Hermandades de Alcalá de Guadaíra, pronuncia el domingo 13 de diciembre de 2026 a las 12.00 el XLII Pregón de Navidad de la Ciudad San Juan de Dios.",
+    "Lo presenta Lucía Rodríguez Fernández y va precedido de una eucaristía a las 11.00.",
+    "Giráldez fue voluntario de «Jóvenes Hospitalarios» en la Ciudad San Juan de Dios y trabajó después allí como cuidador-educador."
+   ],
+   "body": [
+    "Luis Giráldez Sánchez, tesorero del Consejo General de Hermandades y Cofradías de Alcalá de Guadaíra, pronuncia este domingo 13 de diciembre de 2026, a las 12.00, el XLII Pregón de Navidad de la Ciudad San Juan de Dios. Lo presenta Lucía Rodríguez Fernández y antes, a las 11.00, se celebra una eucaristía.",
+    "La invitación la firman, en nombre del comité de dirección y de la familia hospitalaria del centro, el hermano superior y el director gerente de la Ciudad San Juan de Dios. El cartel no detalla en qué espacio del recinto se pronuncia el pregón.",
+    "El Consejo de Hermandades dio a conocer la designación el sábado 12 en su web, donde felicita a Giráldez y le desea lo mejor en el encargo.",
+    "## Un pregonero vinculado al centro",
+    "Según el Consejo, la relación de Giráldez con la Ciudad San Juan de Dios viene de su juventud. Entró como voluntario en el grupo «Jóvenes Hospitalarios» y después compaginó la carrera universitaria con un trabajo de cuidador-educador en el propio centro. El Consejo destaca que esa etapa le hizo conocer de cerca los valores de servicio y atención a los demás que promueve la orden.",
+    "No es su primera intervención como orador. Ha participado en varios actos del Consejo y fue el encargado de las meditaciones ante el Cristo del Amor en 2021 y de las Siete Palabras en la parroquia de San Sebastián en 2024.",
+    "La Ciudad San Juan de Dios forma parte de la Mesa de las Capacidades, que reúne a las <a href='#dia-personas-discapacidad-encuentro-intergeneracional-mesa-capacidades'>entidades que trabajan con personas con discapacidad en Alcalá</a>. Su relación con las hermandades locales es estrecha: niños y jóvenes del centro acompañan desde hace más de cuatro décadas a la Hermandad del Rocío, que lo recordó en su <a href='#rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades'>peregrinación extraordinaria a Almonte</a> del lunes 7, y la Orden de San Juan de Dios concedió a esa hermandad el título de Hospitalaria, que ya recogen sus <a href='#rocio-nuevas-reglas-junta-15-miembros-carretas-antiguedad-hermano'>nuevas reglas</a>.",
+    "El pregón coincide con la programación navideña del propio Consejo, que ha abierto el <a href='#nacimiento-consejo-hermandades-sede-calle-aguila-horario'>Nacimiento de su sede en la calle Nuestra Señora del Águila</a>.",
+    "<span class='howto'><b>XLII Pregón de Navidad de la Ciudad San Juan de Dios.</b> Domingo 13 de diciembre de 2026. Eucaristía a las 11.00 y pregón a las 12.00. Pregonero: Luis Giráldez Sánchez. Presentadora: Lucía Rodríguez Fernández. Lugar: Ciudad San Juan de Dios, Alcalá de Guadaíra.</span>"
+   ],
+   "seo": [
+    "luis-giraldez-pregon-navidad-ciudad-san-juan-de-dios",
+    "Luis Giráldez pregona la Navidad en San Juan de Dios",
+    "Luis Giráldez, tesorero del Consejo de Hermandades de Alcalá, pronuncia el domingo 13 a las 12.00 el XLII Pregón de Navidad de la Ciudad San Juan de Dios.",
+    [
+     "Luis Giráldez",
+     "Pregón de Navidad",
+     "Ciudad San Juan de Dios",
+     "Consejo de Hermandades de Alcalá",
+     "Orden Hospitalaria",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "copa-espana-mushing-pinar-boticaria-16-17-enero-2027",
+   "sec": "deportes",
+   "kicker": "Mushing",
+   "iso": "2026-12-13",
+   "hora": "07:03",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8463/alcala-de-guadaira-acogera-la-copa-de-espana-de-mushing-los-dias-16-y-17-de-enero-de-2027",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Pinar de la Boticaria acogerá la Copa de España de Mushing los días 16 y 17 de enero de 2027",
+   "sub": "La prueba, puntuable para el circuito nacional de la Real Federación Española de Deportes de Invierno, la organiza el Club Deportivo Dunhuellas con el Ayuntamiento",
+   "caption": "Cartel de la Copa de España de Mushing que se disputará en el Pinar de la Boticaria de Alcalá de Guadaíra.",
+   "foto": "copa-espana-mushing-pinar-boticaria-cartel-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "Alcalá de Guadaíra acogerá los días 16 y 17 de enero de 2027 la Copa de España de Mushing RFEDI – Trofeo Dunhuellas en el Pinar de la Boticaria.",
+    "La organizan el Club Deportivo Dunhuellas y la Delegación de Deportes del Ayuntamiento, con la colaboración de la Federación Andaluza de Deportes de Invierno.",
+    "Es una prueba del circuito nacional de la Real Federación Española de Deportes de Invierno (RFEDI)."
+   ],
+   "body": [
+    "Alcalá de Guadaíra será sede de la Copa de España de Mushing RFEDI – Trofeo Dunhuellas los días 16 y 17 de enero de 2027. La competición se disputará en el Pinar de la Boticaria, según ha anunciado este sábado 12 de diciembre Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
+    "La organizan el Club Deportivo Dunhuellas y el Ayuntamiento, a través de la Delegación de Deportes, con la colaboración de la Federación Andaluza de Deportes de Invierno (FADI). La prueba forma parte del circuito nacional de la Real Federación Española de Deportes de Invierno (RFEDI), que regula esta disciplina en España.",
+    "Según el portal municipal, la ciudad «volverá a convertirse» en escenario del mushing nacional, aunque la nota no precisa cuándo fue la cita anterior.",
+    "## Deportistas y perros en el pinar",
+    "El mushing nació de las carreras de trineos tirados por perros y tiene una versión sobre tierra que se practica sin nieve. El deportista compite unido a uno o varios perros con un arnés y una línea elástica: a pie en el canicross, en bicicleta o en patinete en otras modalidades. La coordinación con el animal y la resistencia de ambos deciden el resultado.",
+    "La Delegación de Deportes presenta la cita como una forma de dar a conocer los espacios naturales del municipio y de atraer turismo deportivo, con atención al medio ambiente y al bienestar de los animales. Invita también a los vecinos a acudir al pinar durante el fin de semana de competición.",
+    "Alcalá+Deporte no ha detallado aún el programa de horarios, las categorías en liza ni el número de inscritos. Tampoco ha informado de si habrá participación de deportistas locales.",
+    "La ciudad tiene representación reciente en este deporte. A finales de noviembre, la alcalareña Belinda se proclamó <a href='#belinda-campeona-andalucia-canicross-samuel-bronce-mushing-lopera'>campeona de Andalucía de canicross en Lopera</a> y Samuel, también de Alcalá, logró el bronce en patinete con su perro Simba, en una prueba de la FADI que abría la Copa de Andalucía 2026/27.",
+    "<span class='howto'><b>Copa de España de Mushing RFEDI – Trofeo Dunhuellas.</b> Sábado 16 y domingo 17 de enero de 2027. Pinar de la Boticaria, Alcalá de Guadaíra. Organizan: Club Deportivo Dunhuellas y Delegación de Deportes del Ayuntamiento. Colabora: Federación Andaluza de Deportes de Invierno.</span>"
+   ],
+   "seo": [
+    "copa-espana-mushing-alcala-pinar-boticaria-2027",
+    "Copa de España de Mushing en Alcalá, en enero de 2027",
+    "El Pinar de la Boticaria de Alcalá de Guadaíra acogerá los días 16 y 17 de enero de 2027 la Copa de España de Mushing, organizada por el CD Dunhuellas.",
+    [
+     "mushing",
+     "Copa de España",
+     "Pinar de la Boticaria",
+     "Club Deportivo Dunhuellas",
+     "RFEDI",
+     "canicross"
+    ]
+   ]
+  },
   {
    "id": "cabildo-la-mina-uso-peatonal-navidad-23-diciembre",
    "sec": "alcala",
@@ -383,7 +445,8 @@ window.EP = {
      "honradez",
      "objetos perdidos"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "premios-carmen-alcalarenos-nominados-rivera-la-casa-mejias-mantecon",
@@ -961,8 +1024,7 @@ window.EP = {
      "equipamientos municipales"
     ]
    ],
-   "actualizada": "2026-12-11T22:10",
-   "destacado": true
+   "actualizada": "2026-12-11T22:10"
   },
   {
    "id": "criminalidad-alcala-tercer-trimestre-2026-interior",
@@ -10280,176 +10342,6 @@ window.EP = {
    ],
    "elaboracion": "ia",
    "hora": "12:07"
-  },
-  {
-   "id": "subvenciones-sedes-entidades-sociales-2026-63400",
-   "sec": "economia",
-   "hora": "19:12",
-   "iso": "2026-11-12",
-   "kicker": "Ayudas a asociaciones",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Extracto-num-224842-de-la-convocatoria-de-subvenciones-por-la-Delegacion-de-Servicios-Sociales-para-la-mejora-de-las-sedes-de-entidades-sociales-ubicadas-en-el-municipio-2026-BDNS-codigo-941049/",
-   "title": "Las entidades sociales de Alcalá pueden pedir desde el viernes ayudas para amueblar y equipar sus sedes",
-   "sub": "El Ayuntamiento reparte 63.400 euros a partes iguales entre las solicitudes bien valoradas; el plazo es de diez días hábiles y la petición se hace por la sede electrónica",
-   "caption": "Imagen de archivo.",
-   "foto": "generica-economia.jpg",
-   "fotocredito": "Archivo El Panadero",
-   "claves": [
-    "El BOP de Sevilla publica este jueves la convocatoria municipal de 2026 de ayudas para que las entidades sociales compren mobiliario y equipamiento para sus sedes.",
-    "El crédito disponible es de 63.400 euros y se repartirá de forma lineal entre las solicitudes con valoración positiva, sin superar lo que pida cada entidad.",
-    "Pueden optar las organizaciones sin ánimo de lucro inscritas en el registro municipal con al menos un año de antigüedad; quedan fuera fundaciones, AMPAs, hermandades, peñas y asociaciones vecinales, culturales, deportivas, sindicales y empresariales.",
-    "El plazo es de diez días hábiles a partir del viernes 13 de noviembre."
-   ],
-   "body": [
-    "Las entidades sociales de Alcalá de Guadaíra pueden pedir desde el viernes 13 de noviembre una ayuda municipal para comprar mobiliario y equipamiento para sus sedes. El Boletín Oficial de la Provincia de Sevilla publica este jueves, 12 de noviembre, el <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-12_11_2026-139f8452-ddbb-11f1-9250-0050569ff69d-1794441674597.pdf'>extracto de la convocatoria</a>, dotada con 63.400 euros y con diez días hábiles de plazo.",
-    "La convocatoria la gestiona la Delegación de Servicios Sociales, se tramita en régimen de concurrencia competitiva y figura en la Base de Datos Nacional de Subvenciones con el código 941049. El extracto lo firma el secretario general del Ayuntamiento, José Antonio Bonilla Ruiz, con fecha del 10 de noviembre.",
-    "## Quién puede pedirla",
-    "Según el texto publicado, pueden solicitarla las organizaciones sin ánimo de lucro con sede social en el municipio, o con una delegación en él, cuyos estatutos recojan fines sociales o de salud, entre otros, y que estén inscritas en el registro municipal de asociaciones con al menos un año de antigüedad.",
-    "El extracto excluye de forma expresa a las fundaciones, las AMPAs, las hermandades y las peñas, y también a las asociaciones sindicales, vecinales, culturales, deportivas y empresariales. Tampoco pueden concurrir las federaciones cuando una de sus entidades federadas haya presentado solicitud en la misma línea, ni los proyectos que ya reciban dinero de otra área municipal.",
-    "## Cuánto se reparte",
-    "El dinero sale de la aplicación presupuestaria 50301/2319/78903 y solo puede destinarse a adquirir mobiliario y equipamiento; el texto no incluye obras en los locales. La convocatoria no fija un máximo por entidad: la cantidad se reparte de forma lineal entre todas las solicitudes bien presentadas que obtengan una valoración positiva, sin superar en ningún caso lo que haya pedido cada asociación. Por eso, la ayuda final de cada una dependerá del número de solicitudes que se aprueben.",
-    "Las solicitudes que tengan defectos se podrán subsanar en un plazo de diez días naturales. La justificación de las ayudas se rige por las bases generales que el Ayuntamiento publicó en el BOP en noviembre de 2021.",
-    "<span class='howto'><b>Cómo pedirla.</b> Plazo: diez días hábiles contados desde el viernes 13 de noviembre, día siguiente a la publicación del extracto. Dónde: en la <a href='https://www.alcaladeguadaira.es/sede-electronica'>sede electrónica del Ayuntamiento</a>, con los modelos oficiales y la firma electrónica del representante legal de la entidad. Importe total: 63.400 euros, a repartir entre las solicitudes aprobadas.</span>"
-   ],
-   "seo": [
-    "ayudas-sedes-entidades-sociales-alcala-2026",
-    "Ayudas para sedes de entidades sociales en Alcalá 2026",
-    "El Ayuntamiento de Alcalá de Guadaíra reparte 63.400 euros entre entidades sociales para mobiliario y equipamiento. Plazo de diez días hábiles desde el 13.",
-    [
-     "Alcalá de Guadaíra",
-     "subvenciones",
-     "entidades sociales",
-     "asociaciones",
-     "Servicios Sociales",
-     "BOP de Sevilla"
-    ]
-   ],
-   "elaboracion": "ia"
-  },
-  {
-   "id": "estudiantes-banda-musica-alcala-fin-25-anos",
-   "sec": "hermandades",
-   "hora": "19:12",
-   "iso": "2026-11-12",
-   "kicker": "Martes Santo",
-   "src": "El Panadero",
-   "title": "La Hermandad de los Estudiantes prescinde de la Banda de Música de Alcalá después de 25 años tras su palio",
-   "sub": "La banda, que acompañaba desde 2001 a María Santísima de la Angustia cada Martes Santo, expresa en un comunicado su «profunda tristeza» por la decisión",
-   "caption": "Imagen de archivo.",
-   "foto": "generica-hermandades.jpg",
-   "fotocredito": "Archivo El Panadero",
-   "claves": [
-    "La Hermandad de los Estudiantes ha decidido prescindir de la Banda de Música de Alcalá, que acompañaba su paso de palio desde 2001.",
-    "La propia banda lo ha dado a conocer en un comunicado en el que expresa su «profunda tristeza» por la decisión.",
-    "Según la banda, la hermandad le ha trasladado que la ruptura no se debe a motivos musicales ni económicos ni a ningún incumplimiento por su parte."
-   ],
-   "body": [
-    "La Hermandad de los Estudiantes de Alcalá de Guadaíra ha decidido prescindir de la Banda de Música de Alcalá, que acompañaba cada Martes Santo a su paso de palio desde 2001. Lo ha dado a conocer la propia banda en un comunicado, con el que se cierra una vinculación de 25 años.",
-    "La Hermandad de los Estudiantes procesiona el Martes Santo con sus dos titulares, el Cristo de la Buena Muerte y María Santísima de la Angustia. Durante este cuarto de siglo, la Banda de Música de Alcalá ha sido la encargada de poner la música tras la dolorosa.",
-    "## La versión de la banda",
-    "En su comunicado, la banda expresa su «profunda tristeza» por la decisión de la corporación. Según su relato, la hermandad le ha explicado que el final de la relación no responde a razones musicales ni económicas, ni a ningún incumplimiento por parte de la formación. La banda recuerda en el mismo texto que suma más de 160 años de trayectoria y cierra su mensaje con una despedida: «En Alcalá tenéis todos vuestra casa».",
-    "La hermandad no ha hecho público qué formación acompañará a María Santísima de la Angustia en la próxima Semana Santa."
-   ],
-   "seo": [
-    "hermandad-estudiantes-banda-musica-alcala",
-    "Los Estudiantes prescinde de la Banda de Música de Alcalá",
-    "La Hermandad de los Estudiantes de Alcalá de Guadaíra prescinde de la Banda de Música de Alcalá, que acompañaba a su palio cada Martes Santo desde 2001.",
-    [
-     "Alcalá de Guadaíra",
-     "Hermandad de los Estudiantes",
-     "Banda de Música de Alcalá",
-     "Martes Santo",
-     "Semana Santa",
-     "cofradías"
-    ]
-   ],
-   "elaboracion": "ia"
-  },
-  {
-   "id": "copa-andalucia-escalada-bloque-wiseclimb-21-22-noviembre",
-   "sec": "deportes",
-   "hora": "19:12",
-   "iso": "2026-11-12",
-   "kicker": "Escalada",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8432/alcala-de-guadaira-acogera-la-ii-prueba-de-la-copa-de-andalucia-de-escalada-de-bloque",
-   "title": "Alcalá acoge el 21 y 22 de noviembre la segunda prueba de la Copa de Andalucía de Escalada de Bloque",
-   "sub": "La competición se celebra en Wiseclimb, la organiza el CD Climbing Canyon con la federación andaluza y las inscripciones cierran el lunes 16 a las 23.59",
-   "caption": "Cartel de la II prueba de la Copa de Andalucía de Escalada de Bloque en Alcalá.",
-   "foto": "copa-andalucia-escalada-bloque-wiseclimb-21-22-n-cartel-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "Las instalaciones de Wiseclimb, en Alcalá, acogen el sábado 21 y el domingo 22 de noviembre la II Prueba de la Copa de Andalucía de Escalada de Bloque.",
-    "Está abierta a todas las categorías, desde sub-9 hasta absoluta, y la organiza el CD Climbing Canyon junto a la FADMES.",
-    "Para optar al podio y sumar puntos en la clasificación hace falta licencia federativa anual de la FADMES o de la FEDME.",
-    "Las inscripciones, individuales o por grupos, se cierran el lunes 16 de noviembre a las 23.59."
-   ],
-   "body": [
-    "Alcalá de Guadaíra será sede el fin de semana del 21 y 22 de noviembre de la segunda prueba de la Copa de Andalucía de Escalada de Bloque. La competición se disputa en las instalaciones de Wiseclimb y reunirá a escaladores de todas las categorías, desde sub-9 hasta absoluta, según ha informado el portal deportivo municipal.",
-    "La organiza el Club Deportivo Climbing Canyon, bajo la supervisión de Emilio Acosta Granados, con la Federación Andaluza de Deportes de Montaña, Escalada y Senderismo (FADMES). La escalada de bloque se practica sobre paredes de poca altura, sin cuerda y con colchonetas en el suelo, y la Copa de Andalucía la forman varias pruebas que suman puntos en una clasificación acumulada.",
-    "## Licencias y documentación",
-    "Para subir al podio y puntuar en la clasificación general es obligatorio tener en vigor la licencia federativa anual de la FADMES o de la Federación Española de Deportes de Montaña y Escalada (FEDME). Quienes tengan licencia de medio año o de un día de la FADMES pueden participar, pero sin opción a podio ni a puntos.",
-    "Los participantes menores de edad deben aportar la licencia, el DNI, la autorización firmada del padre, la madre o el tutor y una copia del DNI de quien firma. Los mayores de edad, la licencia, el DNI y el consentimiento informado firmado. Si la documentación no se adjunta al hacer la inscripción, se puede enviar al correo de la organización.",
-    "<span class='howto'><b>Cómo inscribirse.</b> Fechas: sábado 21 y domingo 22 de noviembre. Lugar: Wiseclimb, Alcalá de Guadaíra. Inscripción: individual o por grupos, mediante los formularios enlazados en la <a href='https://www.alcalamasdeporte.com/noticias/8432/alcala-de-guadaira-acogera-la-ii-prueba-de-la-copa-de-andalucia-de-escalada-de-bloque'>noticia de Alcalá+Deporte</a>, hasta el lunes 16 de noviembre a las 23.59. Documentación: compeswise@gmail.com.</span>"
-   ],
-   "seo": [
-    "copa-andalucia-escalada-bloque-alcala-wiseclimb",
-    "Copa de Andalucía de Escalada de Bloque en Alcalá",
-    "Wiseclimb acoge en Alcalá de Guadaíra el 21 y 22 de noviembre la II Prueba de la Copa de Andalucía de Escalada de Bloque. Inscripciones hasta el lunes 16.",
-    [
-     "Alcalá de Guadaíra",
-     "escalada",
-     "escalada de bloque",
-     "Copa de Andalucía",
-     "FADMES",
-     "Wiseclimb",
-     "CD Climbing Canyon"
-    ]
-   ],
-   "elaboracion": "ia",
-   "encuadre": "contain"
-  },
-  {
-   "id": "concurso-exposicion-palomas-raza-hienipa-25-29-noviembre",
-   "sec": "deportes",
-   "hora": "19:12",
-   "iso": "2026-11-12",
-   "kicker": "Colombicultura",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8433/alcala-de-guadaira-acogera-el-xvii-concurso-exposicion-local-de-palomas-de-raza",
-   "title": "El CD Hienipa organiza del 25 al 29 de noviembre el XVII Concurso-Exposición de Palomas de Raza",
-   "sub": "Las aves podrán verse en las instalaciones de la avenida de Portugal el viernes 27, el sábado 28 y el domingo 29, día de la entrega de premios",
-   "caption": "Cartel del XVII Concurso-Exposición Local de Palomas de Raza.",
-   "foto": "concurso-exposicion-palomas-raza-hienipa-25-29-n-cartel-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "El Club Deportivo de Colombicultura Hienipa celebra del 25 al 29 de noviembre el XVII Concurso-Exposición Local de Palomas de Raza.",
-    "La exposición abre al público el viernes 27 por la tarde, el sábado 28 en horario de mañana y tarde y el domingo 29 por la mañana.",
-    "El domingo 29 se entregan los premios y se clausura el concurso, que se celebra en la avenida de Portugal."
-   ],
-   "body": [
-    "Las palomas de raza vuelven a tener su escaparate en Alcalá de Guadaíra. El Club Deportivo de Colombicultura Hienipa celebra del 25 al 29 de noviembre el XVII Concurso-Exposición Local de Palomas de Raza en sus instalaciones de la avenida de Portugal, sin número, y los vecinos podrán visitar la muestra durante el último fin de semana del mes.",
-    "El concurso arranca el miércoles 25 con la recepción de los ejemplares que presentan los criadores. El jueves 26 los jueces valoran las aves y, a partir del viernes, la exposición abre sus puertas al público.",
-    "## Horarios de visita",
-    "La muestra podrá verse el viernes 27 de noviembre de 17.00 a 21.00; el sábado 28, de 10.30 a 14.00 y de 17.00 a 21.30, y el domingo 29, de 10.00 a 13.00. Ese mismo domingo se celebra la clausura, con la entrega de premios, y los criadores recogen sus ejemplares.",
-    "El concurso cuenta con la colaboración del Ayuntamiento de Alcalá de Guadaíra, la Federación Andaluza de Colombicultura, la Junta de Andalucía y varias entidades y empresas, según ha informado el portal deportivo municipal Alcalá+Deporte.",
-    "<span class='howto'><b>Visitar la exposición.</b> Lugar: instalaciones del CD Colombicultura Hienipa, avenida de Portugal, s/n. Horario: viernes 27, de 17.00 a 21.00; sábado 28, de 10.30 a 14.00 y de 17.00 a 21.30; domingo 29, de 10.00 a 13.00. Entrega de premios: domingo 29.</span>"
-   ],
-   "seo": [
-    "concurso-exposicion-palomas-raza-alcala-hienipa",
-    "XVII Concurso-Exposición de Palomas de Raza en Alcalá",
-    "El CD Colombicultura Hienipa celebra del 25 al 29 de noviembre en Alcalá de Guadaíra el XVII Concurso-Exposición Local de Palomas de Raza, con visitas.",
-    [
-     "Alcalá de Guadaíra",
-     "colombicultura",
-     "palomas de raza",
-     "CD Hienipa",
-     "exposición",
-     "avenida de Portugal"
-    ]
-   ],
-   "elaboracion": "ia",
-   "encuadre": "contain"
   }
  ]
 };
