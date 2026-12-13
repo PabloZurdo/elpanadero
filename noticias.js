@@ -92,10 +92,10 @@ window.EP = {
    "hasta": "2026-12-18"
   },
   {
-   "cuando": "Vie 18 dic",
-   "que": "Concierto de Navidad de Cantores de Híspalis (gratuito, con invitación)",
-   "donde": "Auditorio Riberas del Guadaíra",
-   "noticia": "navidad-2026-programa-medio-centenar-actividades-gratuitas",
+   "cuando": "Vie 18 dic, 20.30",
+   "que": "Concierto de Navidad de Cantores de Híspalis (gratuito; invitaciones desde el lun 14, 10.00, en los distritos)",
+   "donde": "Teatro Auditorio Riberas del Guadaíra",
+   "noticia": "cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre",
    "hasta": "2026-12-18"
   },
   {
@@ -263,9 +263,119 @@ window.EP = {
    "donde": "Pinar de la Boticaria",
    "noticia": "copa-espana-mushing-pinar-boticaria-16-17-enero-2027",
    "hasta": "2027-01-17"
+  },
+  {
+   "cuando": "Mié 16 dic, 20.00",
+   "que": "VII Zambomba Flamenca «Los Flamencos adoran al Mesías» (invitación en Oleum, avda. de Dos Hermanas, 3A)",
+   "donde": "Teatro Gutiérrez de Alba",
+   "noticia": "cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre",
+   "hasta": "2026-12-16"
+  },
+  {
+   "cuando": "Sáb 19 dic, 20.30",
+   "que": "«Aidalai», tributo a Mecano (entradas por internet)",
+   "donde": "Teatro Gutiérrez de Alba",
+   "noticia": "cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre",
+   "hasta": "2026-12-19"
+  },
+  {
+   "cuando": "Dom 20 dic, 10.30",
+   "que": "I Marcha de Papá Noel solidaria (inscripción hasta el 16 dic)",
+   "donde": "Parque de La Nocla",
+   "noticia": "cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre",
+   "hasta": "2026-12-20"
   }
  ],
  "noticias": [
+  {
+   "id": "cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-13",
+   "hora": "22:15",
+   "src": "Alcaldesa de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/anaisabeljimenezc/posts/pfbid0b2fAhTdvK1uR9r9YjD8DwWQdX3XUt5zCj4yXXCpaRZqFRwGjW26NuvnzAi2V5dHpl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Las invitaciones para el concierto navideño de Cantores de Híspalis se reparten desde el lunes 14",
+   "sub": "El recital es el viernes 18 de diciembre a las 20.30 en el Teatro Auditorio Riberas del Guadaíra; las invitaciones se recogen en los distritos",
+   "caption": "Cartel del concierto «¡Cantores de Navidad!» de Cantores de Híspalis en el Teatro Auditorio Riberas del Guadaíra.",
+   "foto": "cantores-hispalis-concierto-navidad-cartel-of.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "encuadre": "contain",
+   "claves": [
+    "Cantores de Híspalis actúa el viernes 18 de diciembre a las 20.30 en el Teatro Auditorio Riberas del Guadaíra de Alcalá de Guadaíra.",
+    "Las invitaciones, gratuitas, se recogen desde las 10.00 del lunes 14 de diciembre en las oficinas de distrito.",
+    "El concierto forma parte del programa municipal de Navidad presentado el 3 de diciembre."
+   ],
+   "body": [
+    "Las invitaciones para el Concierto de Navidad de Cantores de Híspalis en Alcalá de Guadaíra se reparten desde las 10.00 del lunes 14 de diciembre en las oficinas de distrito. El recital es el viernes 18 a las 20.30 en el Teatro Auditorio Riberas del Guadaíra, según ha publicado la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook.",
+    "El espectáculo se anuncia con el título «¡Cantores de Navidad!» y consiste en una noche de villancicos en directo. La entrada es gratuita, pero hace falta la invitación. La publicación no detalla cuántas invitaciones hay ni si existe un límite por persona.",
+    "El concierto forma parte del <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa municipal de Navidad</a>, que el Ayuntamiento presentó el 3 de diciembre. Entonces la delegada de Fiestas Mayores, Rocío Bastida, lo citó entre las actividades principales del mes, aunque aún no había fecha para el reparto de invitaciones.",
+    "Cantores de Híspalis es un grupo sevillano nacido en los años setenta, conocido por sus sevillanas y por sus espectáculos de temática religiosa.",
+    "## Otras citas de la semana",
+    "La agenda municipal recoge otras propuestas para esos días. El miércoles 16 de diciembre, a las 20.00, el Teatro Gutiérrez de Alba acoge la VII Zambomba Flamenca «Los Flamencos adoran al Mesías», con entrada por invitación que se recoge en Oleum, en la avenida de Dos Hermanas, 3A.",
+    "El sábado 19, a las 20.30, el mismo teatro programa «Aidalai», un tributo a Mecano con entradas a la venta por internet. El domingo 20, a las 10.30, sale desde el parque de La Nocla la I Marcha de Papá Noel, de carácter solidario, con inscripciones abiertas hasta el 16 de diciembre.",
+    "Ese domingo 20, de 12.00 a 20.00, el exterior de la Harinera del Guadaíra acoge además «La ciudad de los cuentos de Navidad», una de las <a href='#zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera'>citas navideñas de la Delegación de Cultura</a>, con talleres, representaciones y un espectáculo de luces y nevada.",
+    "<span class='howto'>Concierto de Navidad de Cantores de Híspalis: viernes 18 de diciembre, 20.30, Teatro Auditorio Riberas del Guadaíra. Invitaciones gratuitas desde el lunes 14 de diciembre, a partir de las 10.00, en las oficinas de distrito de Alcalá.</span>"
+   ],
+   "seo": [
+    "cantores-hispalis-concierto-navidad-invitaciones-alcala",
+    "Cantores de Híspalis en Alcalá: invitaciones desde el día 14",
+    "Las invitaciones para ver a Cantores de Híspalis el 18 de diciembre en el Riberas del Guadaíra de Alcalá se recogen en los distritos desde el lunes 14.",
+    [
+     "Cantores de Híspalis",
+     "Teatro Auditorio Riberas del Guadaíra",
+     "Navidad 2026",
+     "villancicos",
+     "Ana Isabel Jiménez",
+     "agenda cultural"
+    ]
+   ]
+  },
+  {
+   "id": "angel-martinez-colomo-fallece-rey-baltasar-2003-cb-qalat",
+   "sec": "alcala",
+   "kicker": "Obituario",
+   "iso": "2026-12-13",
+   "hora": "22:15",
+   "src": "Cabalgata de Reyes Magos de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/cabalgatadealcala/posts/pfbid0Z3YwDr9TouM41vbNiGrWaNmuBpUaxYVojLnAB5GB3xUkmitYUq3nRkddNLn2SjYLl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Fallece Ángel Martínez Colomo, Rey Baltasar en 2003 y fundador del Club Baloncesto Qalat",
+   "sub": "La Cabalgata de Reyes Magos de Alcalá recuerda que en su reinado salieron por primera vez los Heraldos Reales",
+   "caption": "Ángel Martínez Colomo, en una imagen difundida por la Cabalgata de Reyes Magos de Alcalá de Guadaíra.",
+   "foto": "angel-martinez-colomo-obituario-of.jpg",
+   "fotocredito": "Facebook de la Cabalgata de Reyes Magos de Alcalá de Guadaíra",
+   "claves": [
+    "Ángel Martínez Colomo, Rey Baltasar de la Cabalgata de Reyes Magos de Alcalá de Guadaíra en 2003, ha fallecido.",
+    "Fue uno de los fundadores del Club Baloncesto Qalat, lo presidió y tuvo responsabilidades provinciales y regionales en la Federación Andaluza de Baloncesto.",
+    "En su reinado de 2003 salió por primera vez el cortejo de los Heraldos Reales y desfiló una carroza dedicada a la selección española de baloncesto."
+   ],
+   "body": [
+    "Ángel Martínez Colomo, Rey Baltasar de la Cabalgata de Reyes Magos de Alcalá de Guadaíra en 2003 y uno de los fundadores del Club Baloncesto Qalat, ha fallecido. Lo ha comunicado este domingo 13 de diciembre la propia Cabalgata en su perfil de Facebook.",
+    "Martínez Colomo estuvo muy ligado al baloncesto de la ciudad. Además de participar en la fundación del Qalat, presidió el club y tuvo responsabilidades en el ámbito provincial y regional de la Federación Andaluza de Baloncesto, según la Cabalgata, que no ha precisado qué cargos ocupó.",
+    "El Club Baloncesto Qalat figura en los folletos municipales de escuelas deportivas entre los clubes que imparten baloncesto en los colegios de Alcalá. Su nombre aparece también como titular de los derechos de una fotografía de 1965 del repositorio de la Universidad Pablo de Olavide, que muestra a jóvenes jugando en una canasta al aire libre de la calle Nicolás Alpériz.",
+    "## Un reinado con dos novedades",
+    "La Cabalgata recuerda dos detalles de su año como Baltasar. En 2003 salió por primera vez el cortejo de los Heraldos Reales. Ese mismo año desfiló una carroza dedicada a la selección española de baloncesto, con los niños vestidos con la equipación oficial, algo que la entidad atribuye a las gestiones del propio Martínez Colomo.",
+    "La Cabalgata ha agradecido su compromiso, su generosidad y su cariño hacia la entidad, que esta semana ha presentado <a href='#cabalgata-cuento-los-ninos-de-oro-30-edicion-4000-ejemplares'>«Los niños de oro», su cuento infantil número 30</a>, y prepara el desfile del 5 de enero de 2027.",
+    "Sus restos están en el Tanatorio de Alcalá, donde la Cabalgata situó el responso a las 17.00 de este domingo 13 de diciembre."
+   ],
+   "seo": [
+    "angel-martinez-colomo-fallece-rey-baltasar-qalat",
+    "Fallece Ángel Martínez Colomo, Rey Baltasar de Alcalá",
+    "Muere Ángel Martínez Colomo, Rey Baltasar de la Cabalgata de Alcalá de Guadaíra en 2003, fundador y presidente del Club Baloncesto Qalat local.",
+    [
+     "Ángel Martínez Colomo",
+     "Cabalgata de Reyes Magos de Alcalá",
+     "Rey Baltasar",
+     "Club Baloncesto Qalat",
+     "baloncesto",
+     "obituario"
+    ]
+   ]
+  },
   {
    "id": "luis-giraldez-xlii-pregon-navidad-ciudad-san-juan-de-dios",
    "sec": "hermandades",
@@ -946,28 +1056,29 @@ window.EP = {
    "fuente_url": "https://www.alcalamasdeporte.com/noticias/8462/el-club-natacion-alcala-comienza-el-campeonato-de-andalucia-infantil-y-junior-de-invierno-con-cuatro-medallas",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
-   "title": "El Club Natación Alcalá suma dos oros y dos platas en la primera jornada del Andaluz infantil y júnior de invierno",
-   "sub": "Alejandro y Fernando ganan el 50 mariposa infantil y el 200 libres júnior; Paulina y el relevo infantil masculino logran la plata",
+   "title": "El Club Natación Alcalá suma ocho medallas en el Campeonato de Andalucía infantil y júnior de invierno",
+   "sub": "Tras dos oros y dos platas en la primera jornada, el club añade un oro, una plata y dos bronces, uno de ellos en relevos",
    "caption": "Nadadores y técnicos del Club Natación Alcalá, con la pancarta del club, junto a la piscina del campeonato.",
    "foto": "club-natacion-alcala-campeonato-andalucia-invierno-of.jpg",
    "fotocredito": "Alcalá+Deporte",
    "claves": [
-    "El Club Natación Alcalá ganó cuatro medallas en la primera jornada del Campeonato de Andalucía Infantil y Júnior de Invierno.",
-    "Alejandro fue oro en 50 metros mariposa infantil y Fernando, oro en 200 metros libres júnior.",
-    "Paulina logró la plata en 200 metros espalda júnior y el relevo infantil masculino, la plata en el 4x100 estilos."
+    "El Club Natación Alcalá ha ganado ocho medallas en el Campeonato de Andalucía Infantil y Júnior de Invierno: tres oros, tres platas y dos bronces.",
+    "En la primera jornada, Alejandro fue oro en 50 metros mariposa infantil y Fernando, oro en 200 metros libres júnior; Paulina y el relevo infantil masculino lograron la plata.",
+    "En la segunda, Alejandro ganó el 100 mariposa infantil, Paulina fue plata en 50 espalda júnior, Fernando bronce en 100 mariposa júnior y el relevo 4x200 libres júnior femenino, bronce."
    ],
    "body": [
-    "El Club Natación Alcalá (CNA) de Alcalá de Guadaíra ha ganado cuatro medallas, dos de oro y dos de plata, en la primera jornada del Campeonato de Andalucía Infantil y Júnior de Invierno, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
+    "El Club Natación Alcalá (CNA) de Alcalá de Guadaíra suma ocho medallas en el Campeonato de Andalucía Infantil y Júnior de Invierno: tres oros, tres platas y dos bronces, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
     "Los oros fueron para Alejandro, en los 50 metros mariposa de categoría infantil, y para Fernando, en los 200 metros libres de categoría júnior. Paulina consiguió la plata en los 200 metros espalda júnior, y el equipo de relevos infantil masculino fue segundo en el 4x100 metros estilos.",
-    "El campeonato autonómico de invierno reúne a los nadadores de categorías infantil y júnior de los clubes andaluces. El CNA continuará en las próximas jornadas con el resto de pruebas.",
-    "La Delegación de Deportes del Ayuntamiento ha felicitado al club y a sus nadadores por el inicio del campeonato.",
+    "En la segunda jornada, Alejandro volvió a ganar, esta vez los 100 metros mariposa infantil. Paulina fue plata en los 50 metros espalda júnior y Fernando, bronce en los 100 metros mariposa júnior. El relevo 4x200 metros libres júnior femenino, con Paulina, Clara, Ana y Mari Luz, se colgó el bronce, <a href='https://www.alcalamasdeporte.com/noticias/8464/el-club-natacion-alcala-suma-cuatro-nuevas-medallas-en-el-campeonato-de-andalucia-infantil-y-junior-de-invierno'>según la nota de Alcalá+Deporte del 13 de diciembre</a>.",
+    "El campeonato autonómico de invierno reúne a los nadadores de categorías infantil y júnior de los clubes andaluces.",
+    "La Delegación de Deportes del Ayuntamiento ha felicitado al club y a sus nadadores por los resultados.",
     "El club presentó a comienzos de diciembre <a href='#club-natacion-alcala-nueva-equipacion-temporada-2026-2027'>su nueva equipación para la temporada 2026/2027</a>, en un acto en la Casa de la Juventud en el que reconoció los resultados de sus nadadores. Esta semana mantiene también <a href='#club-natacion-alcala-recogida-solidaria-ropero-socorro'>una recogida solidaria de productos infantiles para el Ropero del Socorro</a>.",
     "Alcalá+Deporte no ha detallado la sede del campeonato ni el número de nadadores del club inscritos."
    ],
    "seo": [
     "club-natacion-alcala-medallas-andaluz-invierno",
-    "Club Natación Alcalá: dos oros en el Andaluz",
-    "El Club Natación Alcalá logra dos oros y dos platas en la primera jornada del Campeonato de Andalucía Infantil y Júnior de Invierno de natación.",
+    "Club Natación Alcalá: ocho medallas en el Andaluz",
+    "El Club Natación Alcalá suma ocho medallas, tres oros, tres platas y dos bronces, en el Campeonato de Andalucía Infantil y Júnior de Invierno de natación.",
     [
      "Club Natación Alcalá",
      "natación",
@@ -975,7 +1086,8 @@ window.EP = {
      "Alcalá+Deporte",
      "deporte base"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-13T22:15"
   },
   {
    "id": "centro-civico-medina-de-haro-inaugurado-distrito-este-juegos-tradicionales",
