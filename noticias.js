@@ -270,9 +270,235 @@ window.EP = {
    "donde": "Parque de La Nocla",
    "noticia": "cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre",
    "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "Dom 20 dic, 10.30",
+   "que": "I Marcha Papá Noel (4 km, solidaria)",
+   "donde": "Parque de la Nocla",
+   "noticia": "i-marcha-papa-noel-el-naranjo-20-diciembre-nocla",
+   "hasta": "2026-12-20"
   }
  ],
  "noticias": [
+  {
+   "id": "vox-critica-apertura-cabildo-la-mina-obras-sin-terminar",
+   "sec": "politica",
+   "kicker": "Obras del centro",
+   "iso": "2026-12-14",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=LHF1uwN2U70&t=324",
+   "title": "Vox critica que el Ayuntamiento abra la calle La Mina y la Plaza del Cabildo antes de terminar las obras",
+   "sub": "El portavoz Pedro Navarro pide conocer el coste final de una actuación que, según su grupo, tiene un presupuesto de seis millones de euros y un plazo inicial de 15 meses",
+   "caption": "Vallas y una zanja abierta en las obras de remodelación de la calle La Mina y la Plaza del Cabildo, en el centro de Alcalá.",
+   "foto": "vox-cabildo-la-mina-apertura-obras-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El grupo municipal de Vox en Alcalá de Guadaíra ha criticado el lunes 14 de diciembre de 2026 que el gobierno local abra al paso peatonal la calle La Mina y la Plaza del Cabildo antes de que terminen las obras.",
+    "Según Vox, la remodelación tiene un presupuesto de seis millones de euros y un plazo inicial de ejecución de 15 meses; el grupo pide conocer el coste final y los posibles sobrecostes.",
+    "El Ayuntamiento prevé abrir ambos espacios a partir del 23 de diciembre y terminar todos los trabajos en febrero de 2027."
+   ],
+   "body": [
+    "El grupo municipal de Vox en Alcalá de Guadaíra ha criticado este lunes 14 de diciembre que el gobierno local abra al paso peatonal la calle Nuestra Señora del Águila, conocida como La Mina, y la Plaza del Cabildo antes de que terminen las obras de remodelación. Su portavoz, Pedro Navarro, reclama información sobre los retrasos y el coste final del proyecto, según ha publicado Vox en su perfil de Facebook.",
+    "El Ayuntamiento anunció el sábado 12 de diciembre que <a href='#cabildo-la-mina-uso-peatonal-navidad-23-diciembre'>habilitará estos espacios de forma provisional a partir del 23 de diciembre</a>, para Navidad, Fin de Año y Reyes. Los trabajos seguirán después de las fiestas y la previsión municipal es darlos por concluidos en febrero de 2027.",
+    "Vox sostiene que el gobierno local presenta como terminada una actuación que no lo está, y recuerda que el propio Ayuntamiento ha reconocido que las obras continuarán en 2027. Según el grupo, la remodelación cuenta con un presupuesto de seis millones de euros y tenía un plazo inicial de ejecución de 15 meses. El Ayuntamiento no ha dado en su nota de este fin de semana el importe de la obra ni el nombre de la empresa constructora.",
+    "## Comparación con Malasmañanas y la Casa de la Juventud",
+    "Navarro compara la situación con la de otras obras municipales, como la calle Malasmañanas o la Casa de la Juventud. «Todo lo hacen en clave electoral, sin pensar en el perjuicio real para vecinos y comerciantes», afirma el portavoz en el mensaje que Vox ha difundido en Facebook.",
+    "La formación pide también que el Ayuntamiento informe del coste final del proyecto y de los posibles sobrecostes derivados de los retrasos.",
+    "## Qué queda por hacer",
+    "El gobierno local defiende que la apertura responde a la demanda de los vecinos y busca que el comercio de la zona no se vea perjudicado en unas fechas de mucho movimiento. Fuentes municipales explicaron a El Panadero que estas semanas se trabaja con más intensidad para terminar el solado de la calle y de la plaza y los accesos, y que los detalles pendientes se rematarán después de las fiestas.",
+    "Según el calendario municipal, la pavimentación de La Mina terminará el 24 de diciembre y ese día se retirarán las vallas. Antes de Nochebuena estarán listas la rampa de acceso desde la calle Alcalá y Orti y la escalera desde la calle Nuestra Señora del Águila. El elevador automático, la iluminación, las cámaras, los monolitos informativos, el mobiliario, las jardineras, la fuente y las esculturas quedan para después de Reyes.",
+    "<span class='howto'>Calendario municipal: paso peatonal en La Mina y el Cabildo desde el 23 de diciembre; fin de la pavimentación y retirada de vallas, 24 de diciembre; elevador, alumbrado, fuente, mobiliario y esculturas, después de Reyes; fin de las obras, febrero de 2027.</span>"
+   ],
+   "seo": [
+    "vox-cabildo-calle-la-mina-obras-sin-terminar",
+    "Vox critica la apertura del Cabildo sin acabar las obras",
+    "Vox critica que Alcalá abra la calle La Mina y la Plaza del Cabildo el 23 de diciembre con las obras sin acabar y pide conocer su coste final.",
+    [
+     "Vox",
+     "Pedro Navarro",
+     "Plaza del Cabildo",
+     "calle La Mina",
+     "obras",
+     "centro de Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "santa-barbara-sistemas-camara-anecoica-inversion-25-millones",
+   "sec": "economia",
+   "kicker": "Industria",
+   "iso": "2026-12-14",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=LHF1uwN2U70&t=537",
+   "title": "Santa Bárbara Sistemas moderniza la cámara anecoica de su planta de Alcalá dentro de un plan de 25 millones",
+   "sub": "La instalación sirve para comprobar que los sistemas eléctricos y electrónicos de los vehículos militares no se interfieren entre sí",
+   "caption": "Rótulo de General Dynamics European Land Systems - Santa Bárbara Sistemas a la entrada de su planta de Alcalá de Guadaíra.",
+   "foto": "santa-barbara-sistemas-alcala-planta-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Santa Bárbara Sistemas ha puesto en marcha la modernización de la cámara anecoica de su planta de Alcalá de Guadaíra, dedicada a ensayos de compatibilidad electromagnética.",
+    "La cámara prueba sensores, comunicaciones y sistemas de control de blindados de ruedas y cadenas y de nuevas plataformas terrestres no tripuladas.",
+    "La actuación forma parte de un plan industrial con una inversión acumulada de 25 millones de euros en la planta de Alcalá durante los próximos tres ejercicios, tras 21 millones invertidos en el conjunto de sus instalaciones en los dos años anteriores."
+   ],
+   "body": [
+    "Santa Bárbara Sistemas ha puesto en marcha un proyecto para modernizar la cámara anecoica de su planta de Alcalá de Guadaíra, la instalación en la que la empresa hace ensayos de compatibilidad electromagnética. La mejora forma parte de un plan industrial que prevé invertir 25 millones de euros en la fábrica alcalareña durante los próximos tres ejercicios.",
+    "Una cámara anecoica es una sala aislada que permite medir las emisiones electromagnéticas de un equipo sin interferencias exteriores. En la planta de Alcalá sirve para comprobar que los distintos sistemas eléctricos y electrónicos de los vehículos militares funcionan bien y no se perturban entre sí. Se ponen a prueba, entre otros elementos, los sensores, las comunicaciones y los sistemas de control.",
+    "## Más ensayos sin salir de Alcalá",
+    "Con la actualización de la sala y la compra de nuevos equipos, la empresa pretende ampliar el tipo de pruebas que puede hacer en Alcalá y depender menos de centros externos. La cámara dará servicio a los vehículos blindados de ruedas y de cadenas y a las nuevas plataformas terrestres no tripuladas, y también podrá usarse para ensayar otros sistemas terrestres del Ejército de Tierra.",
+    "La instalación se complementa con la pista de pruebas que la compañía tiene en Sevilla, donde se comprueban la movilidad y el comportamiento de los vehículos completos.",
+    "## Un plan de 25 millones en tres años",
+    "La modernización se enmarca en el plan industrial de Santa Bárbara Sistemas, que contempla una inversión acumulada de 25 millones de euros en la planta de Alcalá durante los próximos tres ejercicios. Esa cantidad da continuidad a los 21 millones que la empresa invirtió en el conjunto de sus instalaciones en los dos años anteriores.",
+    "Santa Bárbara Sistemas forma parte de General Dynamics European Land Systems, cuyo rótulo luce a la entrada de la fábrica alcalareña. La información difundida no detalla el importe concreto de la modernización de la cámara anecoica ni el plazo previsto para que entre en servicio."
+   ],
+   "seo": [
+    "santa-barbara-sistemas-camara-anecoica-alcala",
+    "Santa Bárbara Sistemas moderniza su cámara en Alcalá",
+    "Santa Bárbara Sistemas moderniza la cámara anecoica de su planta de Alcalá de Guadaíra, dentro de un plan de 25 millones de euros en tres años.",
+    [
+     "Santa Bárbara Sistemas",
+     "General Dynamics",
+     "industria de defensa",
+     "cámara anecoica",
+     "inversión industrial",
+     "Ejército de Tierra"
+    ]
+   ]
+  },
+  {
+   "id": "club-natacion-alcala-16-medallas-campeonato-andalucia-invierno",
+   "sec": "deportes",
+   "kicker": "Natación",
+   "iso": "2026-12-14",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8466/el-club-de-natacion-alcala-cna-suma-16-medallas-en-el-campeonato-de-andalucia-infantil-y-junior-de-invierno",
+   "title": "El Club Natación Alcalá cierra el Campeonato de Andalucía de invierno con 16 medallas y subcampeón infantil",
+   "sub": "El club alcalareño suma cinco oros, seis platas y cinco bronces y es segundo en la clasificación general infantil masculina",
+   "caption": "Nadadores y técnicos del Club Natación Alcalá con la bandera del club en la piscina del Campeonato de Andalucía Infantil y Júnior de Invierno.",
+   "foto": "club-natacion-alcala-16-medallas-andalucia-invierno-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "El Club Natación Alcalá (CNA) ha terminado el Campeonato de Andalucía Infantil y Júnior de Invierno con 16 medallas: cinco oros, seis platas y cinco bronces.",
+    "El equipo infantil masculino del club ha quedado segundo en la clasificación general.",
+    "En la última jornada, Fernando ganó el oro en 200 metros mariposa júnior, Alejandro fue plata en 100 libres infantil y Paulina, bronce en 100 espalda júnior; el relevo 4x100 estilos mixto júnior logró el bronce."
+   ],
+   "body": [
+    "El Club Natación Alcalá (CNA) ha cerrado el Campeonato de Andalucía Infantil y Júnior de Invierno con 16 medallas: cinco oros, seis platas y cinco bronces. El equipo infantil masculino del club alcalareño ha terminado además en segundo lugar de la clasificación general, según el balance publicado el lunes 14 de diciembre por Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
+    "El club ya había sumado <a href='#club-natacion-alcala-cuatro-medallas-andalucia-infantil-junior-invierno'>ocho medallas en las dos primeras jornadas</a>, con victorias de Alejandro en 50 y 100 metros mariposa infantil y de Fernando en 200 metros libres júnior.",
+    "## Cuatro medallas en la última jornada",
+    "En la jornada final, el conjunto alcalareño añadió cuatro metales más. Fernando se impuso en los 200 metros mariposa júnior y logró así su segundo oro del campeonato. Alejandro fue plata en los 100 metros libres infantil y Paulina se colgó el bronce en los 100 metros espalda júnior.",
+    "El cuarto metal llegó en el relevo 4x100 metros estilos mixto júnior, con el bronce para el equipo formado por Paulina, Carlos, Fernando y Ana.",
+    "Además de las medallas, los nadadores del CNA se clasificaron para numerosas finales a lo largo del campeonato, según la nota municipal, que no detalla cuántas.",
+    "## Cantera y nueva temporada",
+    "La competición reúne a los mejores nadadores andaluces de categoría infantil y júnior en la temporada de invierno. El Club Natación Alcalá afronta la temporada 2026-2027 con <a href='#club-natacion-alcala-nueva-equipacion-temporada-2026-2027'>la nueva equipación que presentó a primeros de diciembre</a>. La Delegación de Deportes ha felicitado al club por los resultados y por su trabajo de formación con la cantera local."
+   ],
+   "seo": [
+    "club-natacion-alcala-16-medallas-andalucia",
+    "Natación Alcalá: 16 medallas en el Andaluz de invierno",
+    "El Club Natación Alcalá suma 16 medallas en el Campeonato de Andalucía Infantil y Júnior de Invierno y es subcampeón en la general infantil masculina.",
+    [
+     "Club Natación Alcalá",
+     "natación",
+     "Campeonato de Andalucía",
+     "Alcalá+Deporte",
+     "deporte base"
+    ]
+   ]
+  },
+  {
+   "id": "i-marcha-papa-noel-el-naranjo-20-diciembre-nocla",
+   "sec": "deportes",
+   "kicker": "Navidad deportiva",
+   "iso": "2026-12-14",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8465/alcala-de-guadaira-celebrara-la-i-marcha-papa-noel-con-caracter-deportivo-y-solidario",
+   "title": "La I Marcha Papá Noel recorrerá cuatro kilómetros desde el Parque de la Nocla el domingo 20 de diciembre",
+   "sub": "La inscripción cuesta cinco euros, es gratis para menores de seis años y se cierra el miércoles 16; habrá recogida de alimentos y pañales",
+   "caption": "Cartel de la I Marcha Papá Noel de Alcalá de Guadaíra, organizada por el Grupo Cultural Deportivo El Naranjo.",
+   "foto": "marcha-papa-noel-el-naranjo-cartel-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "encuadre": "contain",
+   "claves": [
+    "Alcalá de Guadaíra celebra el domingo 20 de diciembre de 2026, a las 10.30, la I Marcha Papá Noel, con salida desde el Parque de la Nocla y un recorrido de cuatro kilómetros.",
+    "La organiza el Grupo Cultural Deportivo El Naranjo con la colaboración de la Delegación de Deportes del Ayuntamiento.",
+    "La inscripción cuesta cinco euros, es gratuita para menores de seis años y está abierta hasta el miércoles 16 de diciembre en corredorespopulares.es.",
+    "La marcha recoge alimentos, pañales y productos de primera necesidad para niños."
+   ],
+   "body": [
+    "Alcalá de Guadaíra celebrará el domingo 20 de diciembre la primera edición de la Marcha Papá Noel, una caminata navideña de cuatro kilómetros con salida a las 10.30 desde el Parque de la Nocla. La organiza el Grupo Cultural Deportivo El Naranjo con la colaboración de la Delegación de Deportes del Ayuntamiento, según ha informado Alcalá+Deporte.",
+    "La inscripción cuesta cinco euros y es gratuita para los menores de seis años. El plazo está abierto hasta el miércoles 16 de diciembre en la web corredorespopulares.es.",
+    "## Recogida solidaria en la salida y la meta",
+    "La prueba tiene también un fin solidario. Durante la mañana se recogerán alimentos, pañales y productos de primera necesidad destinados a niños. Las donaciones se pueden entregar el mismo domingo en la zona de salida y meta del Parque de la Nocla.",
+    "La organización presenta la marcha como una cita de deporte, convivencia familiar y solidaridad. No ha detallado el trazado del recorrido ni a qué entidad se entregarán los productos que se recojan.",
+    "La marcha se suma a la programación deportiva de estas fiestas, en la que la ciudad acogerá también <a href='#copa-espana-mushing-pinar-boticaria-16-17-enero-2027'>la Copa de España de Mushing en el Pinar de la Boticaria</a> los días 16 y 17 de enero.",
+    "<span class='howto'>I Marcha Papá Noel. Cuándo: domingo 20 de diciembre, 10.30. Salida y meta: Parque de la Nocla. Recorrido: cuatro kilómetros. Precio: cinco euros; gratis para menores de seis años. Inscripción: hasta el miércoles 16 de diciembre en corredorespopulares.es. Se recogen alimentos, pañales y productos de primera necesidad para niños.</span>"
+   ],
+   "seo": [
+    "marcha-papa-noel-alcala-nocla-20-diciembre",
+    "I Marcha Papá Noel en Alcalá el 20 de diciembre",
+    "La I Marcha Papá Noel de Alcalá de Guadaíra sale el 20 de diciembre desde la Nocla: 4 km, 5 euros y recogida solidaria de alimentos y pañales.",
+    [
+     "Marcha Papá Noel",
+     "Grupo Cultural Deportivo El Naranjo",
+     "Parque de la Nocla",
+     "Navidad",
+     "marcha solidaria"
+    ]
+   ]
+  },
+  {
+   "id": "aira-calificaciones-provisionales-operario-especialista-seis-plazas",
+   "sec": "alcala",
+   "kicker": "Empleo público",
+   "iso": "2026-12-14",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=LHF1uwN2U70&t=476",
+   "title": "Aira publica las notas provisionales de la prueba práctica para seis plazas de operario especialista",
+   "sub": "Se abre el plazo de alegaciones; las seis personas con mejor nota entrarán como fijas discontinuas y se incorporarán en las fiestas navideñas",
+   "caption": "Camión de recogida de residuos de Aira Gestión Ambiental, la empresa municipal de limpieza de Alcalá de Guadaíra.",
+   "foto": "aira-calificaciones-operario-especialista-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Aira Gestión Ambiental ha publicado las calificaciones provisionales del ejercicio práctico de su proceso para seis plazas de operario especialista fijo discontinuo, celebrado el miércoles 9 de diciembre de 2026.",
+    "Las notas están en el tablón de anuncios de la sede electrónica de Aira y ahora se abre el plazo de alegaciones.",
+    "Las seis personas con mejor puntuación pasarán a la plantilla fija discontinua de Aira y se incorporarán con motivo de las fiestas navideñas."
+   ],
+   "body": [
+    "Aira Gestión Ambiental, la empresa municipal que presta los servicios de limpieza viaria y recogida de residuos en Alcalá de Guadaíra, ha publicado las calificaciones provisionales del ejercicio práctico de su proceso para cubrir seis plazas de operario especialista fijo discontinuo. La prueba se celebró el miércoles 9 de diciembre y las notas ya pueden consultarse en el tablón de anuncios de su sede electrónica.",
+    "Con la publicación se abre el plazo para presentar alegaciones. Una vez estudiadas y resueltas, la empresa dará a conocer la relación definitiva de las seis personas con mejores calificaciones. Estas seis personas pasarán a formar parte de la plantilla fija discontinua de Aira y se incorporarán con motivo de las próximas fiestas navideñas.",
+    "## Segunda prueba de un proceso de 14 plazas",
+    "El ejercicio práctico era la segunda prueba de los procesos selectivos de acceso libre que Aira convocó para <a href='#aira-segundo-ejercicio-practico-9-diciembre-14-plazas'>14 plazas fijas discontinuas: ocho de oficial conductor y seis de operario especialista</a>. Las calificaciones que ahora se publican corresponden a la categoría de operario especialista.",
+    "La información difundida no precisa cuántos días dura el plazo de alegaciones ni la fecha exacta de incorporación de las nuevas operarias y operarios. Tampoco detalla si se han publicado ya las notas de la prueba práctica de oficial conductor.",
+    "Aira ha sido noticia estos días por el gesto de una de sus trabajadoras, Priscila Moreno, que <a href='#priscila-moreno-aira-devuelve-1200-euros-cartilla-pablo-vi'>encontró 1.200 euros y una cartilla en Pablo VI y los devolvió a su dueño</a>.",
+    "<span class='howto'>Dónde consultar las notas: tablón de anuncios de la sede electrónica de Aira Gestión Ambiental (airagestionambiental.sedelectronica.es). Las alegaciones se presentan en el plazo que fija el anuncio del tribunal calificador.</span>"
+   ],
+   "seo": [
+    "aira-notas-provisionales-operario-especialista",
+    "Aira publica notas de operario especialista en Alcalá",
+    "Aira Gestión Ambiental publica las notas provisionales de la prueba práctica para seis plazas de operario especialista en Alcalá y abre alegaciones.",
+    [
+     "Aira Gestión Ambiental",
+     "empleo público",
+     "oposiciones",
+     "limpieza viaria",
+     "fijo discontinuo"
+    ]
+   ]
+  },
   {
    "id": "ue-79-deportivo-la-red-suspension-licencias-carboneria-cristaleria-bop",
    "sec": "alcala",
