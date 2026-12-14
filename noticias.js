@@ -427,9 +427,9 @@ window.EP = {
    "elaboracion": "ia",
    "title": "Fallece Ángel Martínez Colomo, Rey Baltasar en 2003 y fundador del Club Baloncesto Qalat",
    "sub": "La Cabalgata de Reyes Magos de Alcalá recuerda que en su reinado salieron por primera vez los Heraldos Reales",
-   "caption": "Ángel Martínez Colomo, en una imagen difundida por la Cabalgata de Reyes Magos de Alcalá de Guadaíra.",
-   "foto": "angel-martinez-colomo-obituario-of.jpg",
-   "fotocredito": "Facebook de la Cabalgata de Reyes Magos de Alcalá de Guadaíra",
+   "caption": "Ángel Martínez Colomo (segundo por la izquierda), entonces delegado provincial de la Federación Andaluza de Baloncesto, en la presentación de la final benjamín de baloncesto en el Ayuntamiento de Alcalá de Guadaíra, en mayo de 2013.",
+   "foto": "angel-martinez-colomo-federacion-baloncesto-2013-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra (archivo)",
    "claves": [
     "Ángel Martínez Colomo, Rey Baltasar de la Cabalgata de Reyes Magos de Alcalá de Guadaíra en 2003, ha fallecido.",
     "Fue uno de los fundadores del Club Baloncesto Qalat, lo presidió y tuvo responsabilidades provinciales y regionales en la Federación Andaluza de Baloncesto.",
