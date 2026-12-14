@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-13",
+  "actualizado": "2026-12-14",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "mascara-oro-carnaval-2027-carlos-javier-garcia-pichon",
-    "fecha": "2026-11-29"
-   },
    {
     "id": "zambomba-solidaria-te-naces-caseta-municipal-navidad-inclusiva",
     "fecha": "2026-11-30"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "priscila-moreno-aira-devuelve-1200-euros-cartilla-pablo-vi",
     "fecha": "2026-12-13"
+   },
+   {
+    "id": "zambomba-flamenca-castillo-guadaira-big-band-plazuela-navidad-cultura",
+    "fecha": "2026-12-14"
    }
   ]
  },
@@ -223,17 +223,10 @@ window.EP = {
    "hasta": "2026-12-19"
   },
   {
-   "cuando": "Dom 13 dic, 14.00",
-   "que": "Zambomba flamenca de Catering y Eventos Manuela",
-   "donde": "Antiguo Bar Bueno",
-   "noticia": "zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera",
-   "hasta": "2026-12-13"
-  },
-  {
    "cuando": "Dom 20 dic, 12.00-20.00",
    "que": "«La ciudad de los cuentos de Navidad»: talleres, nevada y espectáculo de luces",
    "donde": "Exterior de la Harinera del Guadaíra",
-   "noticia": "zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera",
+   "noticia": "zambomba-flamenca-castillo-guadaira-big-band-plazuela-navidad-cultura",
    "hasta": "2026-12-20"
   },
   {
@@ -249,13 +242,6 @@ window.EP = {
    "donde": "Casa de la Cultura, sala 1",
    "noticia": "arte-ikigai-exposicion-casa-cultura-ocho-artistas-10-enero",
    "hasta": "2027-01-10"
-  },
-  {
-   "cuando": "Dom 13 dic, 12.00",
-   "que": "XLII Pregón de Navidad de la Ciudad San Juan de Dios, por Luis Giráldez (eucaristía a las 11.00)",
-   "donde": "Ciudad San Juan de Dios",
-   "noticia": "luis-giraldez-xlii-pregon-navidad-ciudad-san-juan-de-dios",
-   "hasta": "2026-12-13"
   },
   {
    "cuando": "Sáb 16 y dom 17 ene",
@@ -287,6 +273,102 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "ue-79-deportivo-la-red-suspension-licencias-carboneria-cristaleria-bop",
+   "sec": "alcala",
+   "kicker": "Urbanismo",
+   "iso": "2026-12-14",
+   "hora": "07:11",
+   "src": "BOP de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-14_12_2026-48161477-f563-11f1-a723-0050569ff69d-1797206447320.pdf",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá suspende hasta tres años las licencias en la unidad «Deportivo La Red» mientras cambia su ordenación",
+   "sub": "El BOP publica también las fases de urbanización de la UE-1B de Carbonería-Cristalería y la licencia ambiental de un taller de vehículos camper en La Red",
+   "caption": "Camiones y concesionarios de vehículos industriales en el polígono La Red de Alcalá de Guadaíra.",
+   "foto": "poligono-la-red-ue79-estudio-ordenacion-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El Boletín Oficial de la Provincia de Sevilla publicó el 14 de diciembre de 2026 la aprobación inicial de la modificación del Estudio de Ordenación de la unidad de ejecución nº 79 «Deportivo La Red», en Alcalá de Guadaíra.",
+    "La Junta de Gobierno Local, que la aprobó el 13 de noviembre, suspendió durante un máximo de tres años las aprobaciones, autorizaciones y licencias urbanísticas en ese ámbito.",
+    "La modificación, promovida por la sociedad Landcompany 2020 S.L., queda en información pública durante 20 días para presentar alegaciones.",
+    "El mismo boletín recoge la delimitación de fases de urbanización de la UE-1B del SUO-15 Carbonería-Cristalería y la licencia ambiental de un taller de vehículos camper en la calle La Red Veintiuno."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha suspendido durante un máximo de tres años la concesión de licencias urbanísticas en la unidad de ejecución nº 79, «Deportivo La Red», mientras tramita la modificación de su Estudio de Ordenación. El anuncio se publicó el lunes 14 de diciembre en el <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-14_12_2026-48161477-f563-11f1-a723-0050569ff69d-1797206447320.pdf'>Boletín Oficial de la Provincia de Sevilla (BOP)</a>.",
+    "La Junta de Gobierno Local aprobó de forma inicial esa modificación el 13 de noviembre. La promueve la sociedad Landcompany 2020 S.L., que presentó el documento el 9 de julio de 2026, según el anuncio firmado por el secretario general del Ayuntamiento, José Antonio Bonilla Ruiz.",
+    "En el mismo acuerdo, la Junta de Gobierno suspendió el otorgamiento de «toda clase de aprobaciones, autorizaciones y licencias urbanísticas» en el ámbito del estudio. La suspensión dura como máximo tres años y se acaba antes si el nuevo instrumento de ordenación se publica y entra en vigor.",
+    "El anuncio no detalla en qué consiste la modificación ni qué usos o edificaciones prevé. El documento puede consultarse en la sede electrónica municipal con el código seguro de verificación que figura en el BOP. Es el expediente 2274/2026.",
+    "## Alegaciones durante 20 días",
+    "El expediente queda en información pública durante 20 días contados desde el día siguiente a la publicación, es decir, desde el martes 15 de diciembre. En ese plazo, cualquier interesado puede examinarlo y presentar alegaciones. El trámite se apoya en el artículo 104 del reglamento de la Ley 7/2021 de impulso para la sostenibilidad del territorio de Andalucía (LISTA).",
+    "## Fases de urbanización en Carbonería-Cristalería",
+    "El mismo boletín publica otro acuerdo de la Junta de Gobierno del 13 de noviembre: la aprobación inicial de la delimitación de fases de las obras de urbanización de la UE-1B del sector SUO-15, «SUNP-I7 Carbonería-Cristalería» (expediente 13614/2026). Delimitar fases permite ejecutar la urbanización por partes. Este expediente se somete a información pública durante 20 días hábiles, y el documento se publicará en el Portal de Transparencia de la sede electrónica.",
+    "El BOP incluye además la licencia ambiental favorable para un taller mecánico y de mantenimiento de vehículos camper en la calle La Red Veintiuno, números 1, 3 y 5, en el <a href='#vox-pedro-navarro-endesa-poligono-la-red-57-millones'>polígono La Red</a>. La concedió el concejal delegado de Urbanismo y Planificación Estratégica por una resolución del 20 de noviembre (expediente 12179/2026), conforme a la Ley 2/2026 de Gestión Ambiental de Andalucía.",
+    "La Junta de Gobierno Local ha aprobado en las últimas semanas otros proyectos urbanísticos, como la <a href='#junta-gobierno-vial-intermedio-campo-beatas-jubilacion-parcial'>urbanización entre el vial intermedio y el Campo de las Beatas</a>.",
+    "<span class='howto'>Alegaciones a la modificación de la UE 79 «Deportivo La Red»: 20 días desde el martes 15 de diciembre. Delimitación de fases de la UE-1B Carbonería-Cristalería: 20 días hábiles desde el 15 de diciembre. Los documentos se consultan en la sede electrónica del Ayuntamiento (ciudadalcala.sedelectronica.es).</span>"
+   ],
+   "seo": [
+    "deportivo-la-red-suspension-licencias-carboneria-cristaleria",
+    "Alcalá suspende licencias en la UE 79 Deportivo La Red",
+    "El BOP publica la suspensión de licencias en la UE 79 Deportivo La Red de Alcalá de Guadaíra y las fases de urbanización de Carbonería-Cristalería.",
+    [
+     "urbanismo",
+     "Polígono La Red",
+     "Carbonería-Cristalería",
+     "BOP de Sevilla",
+     "Junta de Gobierno Local",
+     "licencias urbanísticas"
+    ]
+   ]
+  },
+  {
+   "id": "zambomba-flamenca-castillo-guadaira-big-band-plazuela-navidad-cultura",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-14",
+   "hora": "07:11",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10075/satisfaccion-por-el-desarrollo-de-las-primeras-actividades-navidenas-organizadas-por-la-delegacion-de-cultura",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Villancicos flamencos en el Castillo y jazz en La Plazuela abren la Navidad cultural de Alcalá",
+   "sub": "Cuatro grupos locales cantaron junto al Santuario del Águila y la Guadaíra Big Band tocó en la calle; el domingo 20 llega «La ciudad de los cuentos de Navidad» a la Harinera",
+   "caption": "Concierto de la Guadaíra Big Band en La Plazuela de Alcalá de Guadaíra, con el público sentado y de pie alrededor de los músicos.",
+   "foto": "guadaira-big-band-plazuela-zambomba-castillo-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La delegación de Cultura de Alcalá de Guadaíra celebró el sábado 12 de diciembre una zambomba flamenca en el entorno del Santuario de Santa María del Águila, en el Castillo.",
+    "Cantaron el Grupo Flamenco Alcazaba, Zambomba El Arrabal, el Coro de San Miguel y el Coro de la Cañá, con la colaboración del Centro de San Miguel y la Peña Flamenca El Arrabal.",
+    "Esa noche, la Guadaíra Big Band, de la Asociación Musical Nuestra Señora del Águila, dio un concierto en La Plazuela dentro del ciclo «Alcalá EnClave de Música».",
+    "La programación sigue el domingo 20 de diciembre, de 12.00 a 20.00, con «La ciudad de los cuentos de Navidad» en el exterior de la Harinera del Guadaíra."
+   ],
+   "body": [
+    "La delegación de Cultura del Ayuntamiento de Alcalá de Guadaíra celebró el sábado 12 de diciembre sus dos primeras citas navideñas al aire libre: una zambomba flamenca junto al Santuario de Santa María del Águila, en el Castillo, y un concierto de la Guadaíra Big Band en La Plazuela. El Ayuntamiento hizo balance de ambas el domingo 13 en una nota.",
+    "En la zambomba actuaron cuatro formaciones de la ciudad: el Grupo Flamenco Alcazaba, Zambomba El Arrabal, el Coro de San Miguel y el Coro de la Cañá, que cantaron villancicos por cantes flamencos. La cita se organizó con la colaboración de dos entidades culturales alcalareñas, el Centro de San Miguel y la Peña Flamenca El Arrabal.",
+    "El delegado de Cultura, Patrimonio y Museos, Christopher Rivas, agradeció la ayuda de esas asociaciones y sostuvo que «la colaboración con este tipo de entidades permite construir una programación conectada con la realidad cultural de la ciudad». Según Rivas, estas fechas facilitan llevar la cultura a calles y plazas porque hay más gente en ellas.",
+    "## Jazz a pie de calle en La Plazuela",
+    "Por la noche, la Guadaíra Big Band, una de las formaciones de la Asociación Musical Nuestra Señora del Águila, conocida como Banda de Alcalá, tocó en La Plazuela. El público siguió el concierto sentado y de pie alrededor de los músicos. El recital formaba parte del ciclo «Alcalá EnClave de Música». La nota municipal no da cifras de asistencia.",
+    "Las dos actividades estaban en la <a href='#zambomba-flamenca-aguila-big-band-plazuela-ciudad-cuentos-harinera'>programación navideña de la delegación de Cultura</a>. La víspera, el viernes 11, la Hermandad del Águila ya había reunido a sus devotos en el Santuario en una velada de villancicos con el grupo Al Compás del Guadaíra, según ha publicado la hermandad en su perfil de Facebook.",
+    "## Próxima cita: la Harinera",
+    "La programación de Cultura continúa el domingo 20 de diciembre, de 12.00 a 20.00, en el exterior de la Harinera del Guadaíra, con «La ciudad de los cuentos de Navidad». Habrá representaciones, talleres y juegos navideños, un espectáculo de luces y nevada, un concurso de postales y proyecciones pensadas para el público infantil.",
+    "Antes, el miércoles 16 a las 20.00, el Teatro Gutiérrez de Alba acoge la VII Zambomba Flamenca «Los Flamencos adoran al Mesías», con entrada por invitación. El viernes 18 actúa Cantores de Híspalis en el Teatro Auditorio Riberas del Guadaíra, con <a href='#cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre'>invitaciones que se reparten desde este lunes en los distritos</a>.",
+    "<span class='howto'>«La ciudad de los cuentos de Navidad»: domingo 20 de diciembre, de 12.00 a 20.00, exterior de la Harinera del Guadaíra. VII Zambomba Flamenca «Los Flamencos adoran al Mesías»: miércoles 16, 20.00, Teatro Gutiérrez de Alba; invitaciones en Oleum (avenida de Dos Hermanas, 3A).</span>"
+   ],
+   "seo": [
+    "zambomba-flamenca-castillo-guadaira-big-band-plazuela-navidad",
+    "Zambomba en el Castillo y Big Band en La Plazuela de Alcalá",
+    "Alcalá de Guadaíra celebró una zambomba flamenca junto al Santuario del Águila y un concierto de la Guadaíra Big Band en La Plazuela el 12 de diciembre.",
+    [
+     "Navidad 2026",
+     "zambomba flamenca",
+     "Guadaíra Big Band",
+     "Christopher Rivas",
+     "Santuario del Águila",
+     "Harinera del Guadaíra"
+    ]
+   ],
+   "destacado": true
+  },
   {
    "id": "cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre",
    "sec": "cultura",
@@ -555,8 +637,7 @@ window.EP = {
      "honradez",
      "objetos perdidos"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "premios-carmen-alcalarenos-nominados-rivera-la-casa-mejias-mantecon",
