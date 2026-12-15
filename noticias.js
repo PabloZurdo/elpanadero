@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "zambomba-solidaria-te-naces-caseta-municipal-navidad-inclusiva",
-    "fecha": "2026-11-30"
-   },
    {
     "id": "zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint",
     "fecha": "2026-12-01"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "zambomba-flamenca-castillo-guadaira-big-band-plazuela-navidad-cultura",
     "fecha": "2026-12-14"
+   },
+   {
+    "id": "banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio",
+    "fecha": "2026-12-15"
    }
   ]
  },
@@ -277,9 +277,307 @@ window.EP = {
    "donde": "Parque de la Nocla",
    "noticia": "i-marcha-papa-noel-el-naranjo-20-diciembre-nocla",
    "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "Sáb 19 dic, 12.00 y 19.30",
+   "que": "Concierto de Navidad de la Banda de Alcalá (entradas en entradas.alcaladeguadaira.es)",
+   "donde": "Teatro Auditorio Riberas del Guadaíra",
+   "noticia": "banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio",
+   "hasta": "2026-12-19"
+  },
+  {
+   "cuando": "Mié 6 ene",
+   "que": "Cabalgata ReyeSilos (recorrido y horario por anunciar)",
+   "donde": "Barrio de Silos",
+   "noticia": "reyesilos-presenta-carrozas-cortejo-real-6-enero-2027",
+   "hasta": "2027-01-06"
   }
  ],
  "noticias": [
+  {
+   "id": "lluvia-vuelve-alcala-aemet-16-19-diciembre-2026",
+   "sec": "alcala",
+   "kicker": "El tiempo",
+   "iso": "2026-12-15",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "AEMET",
+   "fuente_url": "https://www.aemet.es/es/eltiempo/prediccion/municipios/alcala-de-guadaira-id41004",
+   "title": "La lluvia vuelve a Alcalá el miércoles por la tarde y se mantendrá hasta el fin de semana, según la AEMET",
+   "sub": "La probabilidad llega al 100 % el miércoles 16 y el viernes 18, día en que se esperan rachas de viento de 50 kilómetros por hora",
+   "caption": "Vehículos en una glorieta de Alcalá de Guadaíra durante las lluvias de la borrasca Charles, en noviembre de 2026.",
+   "foto": "lluvia-alcala-borrasca-noviembre-glorieta-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La Agencia Estatal de Meteorología prevé lluvia en Alcalá de Guadaíra desde la tarde del miércoles 16 de diciembre de 2026.",
+    "La probabilidad de precipitación es del 100 % el miércoles 16 y el viernes 18, del 90 % el jueves 17 y del 80 % el sábado 19.",
+    "El viernes 18 y el domingo 20 se esperan rachas de viento de 50 kilómetros por hora.",
+    "El domingo 20, con «La ciudad de los cuentos de Navidad» en la Harinera, la probabilidad baja al 40 %."
+   ],
+   "body": [
+    "La Agencia Estatal de Meteorología (AEMET) prevé que la lluvia vuelva a Alcalá de Guadaíra en la tarde del miércoles 16 de diciembre de 2026 y que continúe, con distinta intensidad, hasta el sábado 19. La probabilidad de precipitación es del 100 % el miércoles y el viernes, según la predicción para el municipio elaborada la noche del lunes 14.",
+    "El martes 15 será el último día seco de la semana laboral, con nubes altas, una máxima de 18 grados y una mínima de 5. El miércoles amanecerá muy nuboso, pero la AEMET no espera agua antes del mediodía. A partir de las 12.00 la probabilidad pasa del 0 al 100 %.",
+    "El jueves 17 habrá intervalos nubosos con lluvia durante todo el día, con una probabilidad del 90 %. Será la jornada más fresca hasta el sábado: la máxima se quedará en 16 grados.",
+    "## Viento el viernes",
+    "La predicción vuelve a dar un 100 % de probabilidad de lluvia el viernes 18, con el cielo muy nuboso y viento del suroeste de 25 kilómetros por hora, con rachas de 50. Las temperaturas subirán hasta los 19 grados. El sábado 19 la lluvia será escasa, aunque la probabilidad sigue en el 80 %, y la máxima llegará a 20 grados.",
+    "El domingo 20 la probabilidad baja al 40 %, con intervalos nubosos. Volverán las rachas de 50 kilómetros por hora, esta vez con viento del oeste. Las mínimas pasarán de los 5 grados del martes a unos 9 entre el jueves y el sábado.",
+    "## Las citas navideñas al aire libre",
+    "El cambio de tiempo coincide con varios actos en la calle. El sábado 19, a las 16.30, la Hermandad de la Tercera Palabra reparte en La Plazuela su <a href='#rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre'>Rosco de Reyes Solidario</a>. El domingo 20 están previstas la <a href='#i-marcha-papa-noel-el-naranjo-20-diciembre-nocla'>I Marcha Papá Noel</a>, a las 10.30 desde el Parque de la Nocla, y «La ciudad de los cuentos de Navidad», de 12.00 a 20.00 en el exterior de la Harinera. Sus organizadores no han anunciado cambios por la previsión.",
+    "El último episodio destacado de lluvia y viento en la ciudad fue el de la borrasca Charles, el miércoles 11 de noviembre. El Ayuntamiento cerró entonces los parques, los jardines, el recinto del Castillo y las instalaciones deportivas. El temporal pasó con cortes de luz en algunos puntos del centro y caída de ramas en la zona de Los Pinos, sin daños importantes.",
+    "<span class='howto'>Previsión de la AEMET para Alcalá de Guadaíra. Martes 15: 0 % de lluvia, de 5 a 18 grados. Miércoles 16: 100 % desde las 12.00, de 6 a 19. Jueves 17: 90 %, de 9 a 16. Viernes 18: 100 %, de 9 a 19, rachas de 50 km/h. Sábado 19: 80 %, de 9 a 20. Domingo 20: 40 %, de 7 a 17, rachas de 50 km/h. La predicción se actualiza varias veces al día en aemet.es.</span>"
+   ],
+   "seo": [
+    "lluvia-alcala-guadaira-aemet-16-19-diciembre",
+    "Lluvia en Alcalá de Guadaíra: previsión hasta el domingo",
+    "La AEMET prevé lluvia en Alcalá de Guadaíra desde la tarde del miércoles 16 hasta el sábado 19 de diciembre, con rachas de 50 km/h el viernes 18.",
+    [
+     "AEMET",
+     "lluvia",
+     "previsión del tiempo",
+     "Navidad 2026",
+     "viento",
+     "borrasca Charles"
+    ]
+   ]
+  },
+  {
+   "id": "banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-15",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10076/alcala-ofrece-un-fin-de-semana-de-musica-y-actividades-infantiles-con-su-programacion-cultural-navidena",
+   "title": "La Banda de Alcalá reúne a coros, escolares y un ballet en su Concierto de Navidad del sábado 19",
+   "sub": "Habrá dos sesiones en el Auditorio Riberas del Guadaíra, a las 12.00 y a las 19.30, y las entradas ya están a la venta en la web municipal",
+   "caption": "Músicos, coros y escolares en una actuación navideña de la Banda de Alcalá, en una imagen difundida por el Ayuntamiento.",
+   "foto": "banda-alcala-concierto-navidad-auditorio-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Banda de Alcalá celebra su Concierto de Navidad el sábado 19 de diciembre de 2026 en el Auditorio Riberas del Guadaíra.",
+    "El concierto tiene dos sesiones, a las 12.00 y a las 19.30, con entradas en entradas.alcaladeguadaira.es.",
+    "Dirige Guillermo Martínez Arana y participan la Coral Polifónica, el Coro de la Hermandad del Rocío, alumnos de Salesianos, del CEIP Hermelinda Núñez y de la Escuela de Música, y el Ballet Grand Allegro."
+   ],
+   "body": [
+    "La Banda de Alcalá celebrará su Concierto de Navidad el sábado 19 de diciembre de 2026 en el Auditorio Riberas del Guadaíra de Alcalá de Guadaíra, con dos sesiones, a las 12.00 y a las 19.30. La formación, que dirige Guillermo Martínez Arana, compartirá escenario con coros, escolares y bailarines de la ciudad, según ha informado el Ayuntamiento.",
+    "Se sumarán a los músicos la Coral Polifónica, el Coro de la Hermandad del Rocío y el Ballet Grand Allegro. También participarán alumnos del colegio Salesianos, del CEIP Hermelinda Núñez y de la Escuela de Música.",
+    "El Ayuntamiento no ha detallado el repertorio. Sí adelanta que el concierto mantendrá las sorpresas que la banda suele preparar para esta cita. La Delegación de Cultura, Patrimonio y Museos colabora en la organización.",
+    "## Más de 160 años de banda",
+    "El delegado de Cultura, Christopher Rivas (Andalucía Por Sí), ha presentado el concierto como «una oportunidad para deleitarse con la trayectoria y experiencia musical de más de 160 años de la Banda y con nuevas formaciones de gran calidad que siguen haciendo crecer este proyecto».",
+    "La banda pertenece a la Asociación Musical Nuestra Señora del Águila, que tiene además coral, orquesta de cámara, banda académica y escuela de música. Todas esas formaciones compartieron escenario el 29 de noviembre en el <a href='#concierto-santa-cecilia-auditorio-riberas-29-noviembre'>concierto de Santa Cecilia</a>, en el mismo auditorio. El pasado sábado 12, otra de sus agrupaciones, la Guadaíra Big Band, <a href='#zambomba-flamenca-castillo-guadaira-big-band-plazuela-navidad-cultura'>tocó jazz en La Plazuela</a>.",
+    "## El domingo, cuentos y nevada en la Harinera",
+    "El programa cultural del fin de semana sigue el domingo 20 de diciembre con «La ciudad de los cuentos de Navidad», en el exterior de la Harinera del Guadaíra, de 12.00 a 20.00. Habrá representaciones, talleres, juegos navideños, un concurso de postales y proyecciones para niños, además de un espectáculo de luces y una nevada. El cartel anuncia también visitas guiadas a la Harinera.",
+    "La víspera del concierto, el viernes 18 a las 20.30, el mismo auditorio acoge a Cantores de Híspalis, con <a href='#cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre'>invitaciones que se reparten en los distritos</a>.",
+    "<span class='howto'>Concierto de Navidad de la Banda de Alcalá. Cuándo: sábado 19 de diciembre de 2026, a las 12.00 y a las 19.30. Dónde: Auditorio Riberas del Guadaíra. Entradas para las dos sesiones: entradas.alcaladeguadaira.es. «La ciudad de los cuentos de Navidad»: domingo 20, de 12.00 a 20.00, exterior de la Harinera del Guadaíra.</span>"
+   ],
+   "seo": [
+    "banda-alcala-concierto-navidad-2026-auditorio-riberas",
+    "Concierto de Navidad de la Banda de Alcalá: 19 de diciembre",
+    "La Banda de Alcalá ofrece su Concierto de Navidad el 19 de diciembre en el Auditorio Riberas del Guadaíra, con dos sesiones, coros, escolares y un ballet.",
+    [
+     "Banda de Alcalá",
+     "concierto de Navidad",
+     "Auditorio Riberas del Guadaíra",
+     "Guillermo Martínez Arana",
+     "Coral Polifónica",
+     "Navidad 2026"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "facua-denuncia-emasesa-787-correos-proteccion-datos",
+   "sec": "alcala",
+   "kicker": "Servicios",
+   "iso": "2026-12-15",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "FACUA Sevilla",
+   "fuente_url": "https://facua.org/noticias/facua-sevilla-denuncia-a-emasesa-ante-proteccion-de-datos-por-revelar-las-direcciones-de-correo-electronico-de-787-particulares-y-entidades/",
+   "title": "FACUA denuncia a Emasesa, que da el agua a Alcalá, por dejar a la vista 787 direcciones de correo",
+   "sub": "La empresa envió el 2 de diciembre un mensaje masivo sin copia oculta; lo atribuye a un «error puntual» y ha pedido a los destinatarios que lo borren",
+   "caption": "Vehículo de saneamiento de Emasesa, en una imagen difundida por FACUA.",
+   "foto": "emasesa-vehiculo-facua-denuncia-correos-of.jpg",
+   "fotocredito": "FACUA",
+   "claves": [
+    "FACUA Sevilla ha denunciado a Emasesa ante la Agencia Española de Protección de Datos por revelar las direcciones de correo de 787 particulares y entidades.",
+    "El envío masivo se hizo el 2 de diciembre de 2026 sin usar la copia oculta.",
+    "Emasesa, que presta el servicio de agua en Alcalá de Guadaíra, habla de un «error puntual» y ha pedido que se elimine el mensaje."
+   ],
+   "body": [
+    "FACUA Sevilla ha denunciado a la Empresa Metropolitana de Abastecimiento y Saneamiento de Aguas de Sevilla (Emasesa), que presta el servicio de agua en Alcalá de Guadaíra, ante la Agencia Española de Protección de Datos. La asociación de consumidores la acusa de dejar al descubierto las direcciones de correo electrónico de 787 particulares y entidades en un envío masivo.",
+    "El mensaje se envió el 2 de diciembre de 2026 sin usar la copia oculta, la opción que impide que cada receptor vea a los demás. Todos los destinatarios pudieron leer así la lista completa. FACUA anunció la denuncia el lunes 14 de diciembre en su web.",
+    "Según la asociación, la empresa pública vulneró la confidencialidad de los datos personales. Además de las direcciones, en algunos casos se podían ver nombres, apellidos y cargos profesionales. No se ha informado de si entre los afectados hay vecinos o entidades de Alcalá.",
+    "## Qué dice Emasesa",
+    "La empresa ha reconocido lo ocurrido y lo atribuye a un «error puntual». Ha pedido a los destinatarios que eliminen el mensaje. El correo informaba sobre la gestión ambiental de la compañía y la renovación de un registro medioambiental, y la exposición no se debió a un ataque informático, sino a un fallo en el envío.",
+    "El Reglamento General de Protección de Datos de la Unión Europea obliga a las organizaciones a notificar las brechas de seguridad a la autoridad de control en un plazo de 72 horas desde que las conocen, salvo que sea improbable que supongan un riesgo para los afectados. No ha trascendido si Emasesa hizo esa notificación.",
+    "La denuncia abre la puerta a que la Agencia examine el caso, pero no supone una sanción. El organismo decide si la admite a trámite y, después, si inicia un procedimiento.",
+    "## Qué pueden hacer los afectados",
+    "Quien recibió el correo del 2 de diciembre puede preguntar a Emasesa qué datos suyos se difundieron y presentar su propia reclamación ante la autoridad de protección de datos. Conviene desconfiar de los mensajes que pidan claves, pagos o datos bancarios en nombre de la empresa, porque una lista de direcciones visible para cientos de personas puede usarse para suplantaciones. En Alcalá ya hubo a principios de mes <a href='#estafa-correos-universidad-sevilla-350-euros-estudiantes'>un aviso por correos falsos</a> que imitaban a la Universidad de Sevilla.",
+    "Emasesa tramita también <a href='#emasesa-agua-regenerada-edar-ranilla-775000-m3'>la autorización para suministrar agua regenerada</a> desde la depuradora de Ranilla.",
+    "<span class='howto'>Reclamaciones por protección de datos: sede electrónica de la Agencia Española de Protección de Datos (sedeagpd.gob.es). Son gratuitas y no hace falta abogado.</span>"
+   ],
+   "seo": [
+    "facua-denuncia-emasesa-787-correos-proteccion-datos",
+    "FACUA denuncia a Emasesa por exponer 787 correos",
+    "FACUA denuncia a Emasesa, la empresa del agua en Alcalá de Guadaíra, por dejar visibles las direcciones de correo de 787 particulares y entidades.",
+    [
+     "Emasesa",
+     "FACUA Sevilla",
+     "protección de datos",
+     "Agencia Española de Protección de Datos",
+     "correo electrónico",
+     "consumo"
+    ]
+   ]
+  },
+  {
+   "id": "multas-agresiones-sanitarios-decreto-ley-junta-60000-euros",
+   "sec": "alcala",
+   "kicker": "Sanidad",
+   "iso": "2026-12-15",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Junta de Andalucía (BOJA)",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/240/1",
+   "title": "Agredir o insultar a un sanitario se castiga ya con multas de 300 a 60.000 euros en Andalucía",
+   "sub": "El decreto-ley de la Junta se aplica en la sanidad pública y la privada, también en domicilios y redes sociales, y alcanza a quienes hayan cumplido 14 años",
+   "caption": "Fachada del centro de salud Nuestra Señora de la Oliva, en Alcalá de Guadaíra.",
+   "foto": "centro-salud-oliva-alcala-fachada-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El Decreto-ley 10/2026 de la Junta de Andalucía, publicado en el BOJA el 15 de diciembre de 2026, entra en vigor ese mismo día.",
+    "Las multas van de 300 a 3.000 euros por infracciones leves, de 3.001 a 15.000 por graves y de 15.001 a 60.000 por muy graves.",
+    "La norma protege a los profesionales de centros públicos y privados, incluidos los de Alcalá de Guadaíra.",
+    "El Servicio Andaluz de Salud registró 1.976 agresiones en 2025, frente a 1.208 en 2021."
+   ],
+   "body": [
+    "Insultar, amenazar o agredir a un profesional sanitario puede costar entre 300 y 60.000 euros de multa en Andalucía desde este martes 15 de diciembre de 2026. El Boletín Oficial de la Junta de Andalucía (BOJA) publica el Decreto-ley 10/2026, que entra en vigor hoy mismo y se aplica también en los centros sanitarios de Alcalá de Guadaíra.",
+    "La norma crea un régimen de sanciones administrativas propio para estas conductas. Protege a quienes trabajan en la sanidad pública y en la privada, también por cuenta propia. Vale dentro de los centros y fuera de ellos: en domicilios, ambulancias y vía pública, y también en llamadas, mensajes y redes sociales.",
+    "## Qué se considera infracción",
+    "Son infracciones leves los insultos, los gritos intimidatorios, los golpes al mobiliario delante del profesional y los daños de poca entidad. Se sancionan con entre 300 y 3.000 euros.",
+    "Las graves van de 3.001 a 15.000 euros. Incluyen las amenazas, las coacciones, el acoso, también por medios digitales, y las represalias, como difundir a propósito información falsa sobre la actuación de un profesional. El decreto aclara que presentar quejas, reclamaciones o denuncias y hacer críticas legítimas no es represalia.",
+    "Las muy graves, de 15.001 a 60.000 euros, recogen la violencia física, la exhibición de armas, acorralar a un trabajador, los daños graves y las conductas contra la libertad sexual. Repetir una infracción de la misma gravedad en un año, con la anterior ya sancionada en firme, sube el caso de categoría.",
+    "## Menores, talleres y cambio de centro",
+    "Los menores de 14 años quedan fuera. Entre los 14 y los 18 responden ellos, y sus padres o tutores pagan de forma subsidiaria si se acredita que incumplieron su deber de vigilancia. En las infracciones leves, la multa se puede cambiar por talleres de hasta 40 horas si el sancionado acepta.",
+    "En los casos graves o muy graves de la sanidad pública, la Junta podrá asignar al infractor otro profesional o centro durante un máximo de cinco años, con la atención urgente garantizada. Si los hechos pueden ser delito, pasan al juzgado o a la Fiscalía.",
+    "## Más agresiones cada año",
+    "El texto cita datos del Servicio Andaluz de Salud: 1.208 agresiones registradas en 2021, 1.866 en 2024 y 1.976 en 2025. De las últimas, 387 fueron físicas, y 1.015 ocurrieron en atención primaria y extrahospitalaria. El decreto no da cifras por municipios.",
+    "En Alcalá, la norma afecta a centros de salud como Nuestra Señora de la Oliva y Don Paulino García Donas, al Hospital El Tomillar y a las clínicas privadas. El Parlamento andaluz debe convalidar el decreto-ley en un plazo de 30 días para que siga vigente.",
+    "<span class='howto'>Multas: leves, de 300 a 3.000 euros; graves, de 3.001 a 15.000; muy graves, de 15.001 a 60.000. En vigor desde el 15 de diciembre de 2026. Texto completo: <a href='https://www.juntadeandalucia.es/boja/2026/240/1'>BOJA número 240</a>.</span>"
+   ],
+   "seo": [
+    "multas-agresiones-sanitarios-andalucia-decreto-ley",
+    "Multas de hasta 60.000 euros por agredir a sanitarios",
+    "Un decreto-ley de la Junta multa con entre 300 y 60.000 euros los insultos y agresiones a sanitarios, también en los centros de Alcalá de Guadaíra.",
+    [
+     "agresiones a sanitarios",
+     "Junta de Andalucía",
+     "BOJA",
+     "centro de salud Nuestra Señora de la Oliva",
+     "Servicio Andaluz de Salud",
+     "Hospital El Tomillar"
+    ]
+   ]
+  },
+  {
+   "id": "reyesilos-presenta-carrozas-cortejo-real-6-enero-2027",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-15",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Cabalgata ReyeSilos (Facebook)",
+   "fuente_url": "https://www.facebook.com/reyesilosalcala/posts/pfbid02fmecZnoNMVNES4ALb87HWdpagQy5eY8DsrFw272VTFiBxMr8EA65RngQd2svZ19Al",
+   "title": "La Cabalgata ReyeSilos descubre las carrozas que saldrán por Alcalá el 6 de enero",
+   "sub": "La asociación del barrio de Silos presentó el sábado 12 en su sede los tronos y bateas del Cortejo Real, con los Reyes y la Estrella de la Ilusión de 2027",
+   "caption": "Acto de presentación de las carrozas de la Cabalgata ReyeSilos de 2027, en la sede de la asociación.",
+   "foto": "reyesilos-presentacion-carrozas-2027-of.jpg",
+   "fotocredito": "Facebook de la Cabalgata ReyeSilos",
+   "claves": [
+    "La Cabalgata ReyeSilos de Alcalá de Guadaíra presentó el sábado 12 de diciembre de 2026 las carrozas de su próxima edición.",
+    "El cortejo del barrio de Silos saldrá el 6 de enero de 2027.",
+    "David Martínez Naranjo será Melchor; Álvaro Gómez García, Gaspar; Diego Fuentes Cruz, Baltasar, y Ángela Harana Sánchez, la Estrella de la Ilusión."
+   ],
+   "body": [
+    "La Cabalgata ReyeSilos, la del barrio de Silos de Alcalá de Guadaíra, presentó el sábado 12 de diciembre de 2026 las carrozas que formarán su Cortejo Real el próximo 6 de enero. El acto se celebró en la sede de la asociación, en la calle Cabalgata ReySilos, según ha publicado la entidad en su perfil de Facebook.",
+    "La asociación describe la jornada como una de las más especiales de su año y dice que el color y la luz vuelven a ser la base de la comitiva. Las imágenes que ha difundido muestran los tronos de los tres Reyes, cada uno con su nombre y su color: azul para Melchor, rojo para Gaspar y verde para Baltasar.",
+    "Son los mismos colores que usa el <a href='#cartel-reyesilos-2027-eliseo-leon-rodriguez'>cartel de esta edición, de Eliseo León Rodríguez</a>, que estuvo expuesto en el escenario durante la presentación.",
+    "## Los Reyes de 2027",
+    "David Martínez Naranjo encarnará a Melchor; Álvaro Gómez García, a Gaspar, y Diego Fuentes Cruz, a Baltasar. Ángela Harana Sánchez será la Estrella de la Ilusión. Los cuatro fueron coronados el 21 de noviembre en un almuerzo en la Hacienda La Caridad.",
+    "El programa del sábado incluía el encendido del cortejo, la visita del Cartero Real, música y un ambigú a precios populares, tal como <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>había anunciado la asociación</a>.",
+    "## Dos cabalgatas en dos días",
+    "La de Silos sale el día de Reyes, un día después de la Cabalgata de Reyes Magos de Alcalá, que recorre la ciudad la tarde del 5 de enero y que también <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>construye sus carrozas desde hace meses</a>. ReyeSilos no ha publicado todavía en sus redes el recorrido ni el horario de 2027.",
+    "La entidad mantiene abierta su campaña de captación de socios, con los que financia la actividad de todo el año.",
+    "<span class='howto'>Cabalgata ReyeSilos: miércoles 6 de enero de 2027; recorrido y horario, pendientes de anuncio. Información para hacerse socio: 687 05 26 76.</span>"
+   ],
+   "seo": [
+    "cabalgata-reyesilos-carrozas-6-enero-2027",
+    "Cabalgata ReyeSilos 2027: así son las carrozas de Alcalá",
+    "La Cabalgata ReyeSilos de Alcalá de Guadaíra presentó el 12 de diciembre las carrozas del cortejo que saldrá por el barrio de Silos el 6 de enero.",
+    [
+     "Cabalgata ReyeSilos",
+     "Reyes Magos 2027",
+     "barrio de Silos",
+     "carrozas",
+     "Navidad 2026",
+     "Estrella de la Ilusión"
+    ]
+   ]
+  },
+  {
+   "id": "san-mateo-v-zambomba-vecinos-cartero-real-balance",
+   "sec": "hermandades",
+   "kicker": "Navidad",
+   "iso": "2026-12-15",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad de San Mateo (Facebook)",
+   "fuente_url": "https://www.facebook.com/HdadSanMateo/posts/pfbid02EmLbEZtbRuyDDoGZUSwuyCF1KGJcm45Z5c38uFyduG5h4TJfXmDLUMa9NPKFDBpl",
+   "title": "La zambomba de San Mateo reúne a vecinos y hermanos en la calle hasta la noche, alrededor de una candela",
+   "sub": "Los guisos y las bebidas fueron donados; por la mañana, el Cartero Real recorrió el barrio con la Agrupación Musical de San Benito",
+   "caption": "Vecinos y hermanos en la V Zambomba Navideña de la Hermandad de San Mateo, junto a su casa de hermandad, el 12 de diciembre de 2026.",
+   "foto": "san-mateo-v-zambomba-navidena-vecinos-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de San Mateo",
+   "claves": [
+    "La Hermandad de San Mateo de Alcalá de Guadaíra celebró el sábado 12 de diciembre de 2026 su V Zambomba Navideña en la puerta de la casa de hermandad.",
+    "Actuaron Los Romeritos, Los Duendecillos y El Piñonero, según la hermandad.",
+    "El Cartero Real recorrió el barrio acompañado por la Agrupación Musical de la Hermandad de San Benito de Sevilla."
+   ],
+   "body": [
+    "La Hermandad de San Mateo de Alcalá de Guadaíra reunió el sábado 12 de diciembre de 2026 a vecinos y hermanos en su V Zambomba Navideña, que empezó a mediodía en la puerta de la casa de hermandad y terminó en torno a una candela. La cofradía ha hecho balance de la jornada en su perfil de Facebook.",
+    "Pusieron la música Los Romeritos, Los Duendecillos y El Piñonero. Las fotos de la hermandad muestran la calle con mesas y sillas, el público de pie haciendo palmas y la barra montada en la puerta de la casa, atendida por los propios hermanos, hasta después de caer la noche.",
+    "## Comida donada por hermanos y vecinos",
+    "La hermandad da las gracias a quienes donaron los guisos y las bebidas y a los comercios y bares que colaboraron. También cita al párroco, Óscar, a la asociación de vecinos, a la Policía Local y a los servicios municipales.",
+    "Asistieron concejales del gobierno y de la oposición. La cofradía nombra a Rocío Bastida (PSOE), delegada de Servicios Sociales y Fiestas Mayores; Abril Castillo (PSOE), delegada de Igualdad; Sandra González (PP) y Natalio Gómez (Vox).",
+    "## El Cartero Real, con música de San Benito",
+    "Antes de la zambomba, el Cartero Real recorrió las calles del barrio para recoger las cartas de los niños. Lo acompañó la Agrupación Musical Sagrada Presentación, de la Hermandad de San Benito de Sevilla. La hermandad ha publicado una galería de fotos del cortejo. El Panadero <a href='#san-mateo-cartero-real-v-zambomba-navidena-12-diciembre'>había adelantado el programa</a> de la jornada.",
+    "La cofradía, que tiene como titular al patrón de Alcalá, no ha dado cifras de asistencia ni de recaudación.",
+    "## Próximas citas navideñas de las hermandades",
+    "El sábado 19 de diciembre coinciden dos actos de otras hermandades: el <a href='#rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre'>Rosco de Reyes Solidario de la Tercera Palabra</a>, a las 16.30 en La Plazuela, y el <a href='#dulce-nombre-coro-recital-villancicos-pavo-turron-19-diciembre'>recital de villancicos del coro del Dulce Nombre</a>, a las 21.00 en la parroquia de San Sebastián. El domingo 20, el Dulce Nombre celebra además su primera zambomba.",
+    "<span class='howto'>Sábado 19, 16.30: Rosco de Reyes Solidario, La Plazuela. Sábado 19, 21.00: «Pavo, turrón y a cantar», parroquia de San Sebastián. Domingo 20: zambomba del Dulce Nombre.</span>"
+   ],
+   "seo": [
+    "hermandad-san-mateo-alcala-v-zambomba-cartero-real",
+    "Zambomba de San Mateo en Alcalá: música y candela",
+    "La Hermandad de San Mateo de Alcalá de Guadaíra celebró su V Zambomba Navideña con guisos donados por vecinos y el Cartero Real por las calles del barrio.",
+    [
+     "Hermandad de San Mateo",
+     "zambomba",
+     "Cartero Real",
+     "Navidad 2026",
+     "Agrupación Musical San Benito",
+     "hermandades de Alcalá"
+    ]
+   ]
+  },
   {
    "id": "vox-critica-apertura-cabildo-la-mina-obras-sin-terminar",
    "sec": "politica",
@@ -592,8 +890,7 @@ window.EP = {
      "Santuario del Águila",
      "Harinera del Guadaíra"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre",
