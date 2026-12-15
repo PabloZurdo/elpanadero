@@ -65,6 +65,62 @@ window.EP = {
  },
  "agenda": [
   {
+   "cuando": "Sáb 19 dic, 20.00",
+   "que": "«Amor en Sevilla», comedia del arte (entrada libre hasta completar aforo)",
+   "donde": "Centro San Miguel, avda. del Águila, 16",
+   "noticia": "amor-en-sevilla-comedia-del-arte-centro-san-miguel-19-diciembre",
+   "hasta": "2026-12-19"
+  },
+  {
+   "cuando": "Dom 20 dic, 12.30",
+   "que": "Concierto de Navidad de la Coral Nuestro Padre Jesús Nazareno, a beneficio de AFAR",
+   "donde": "Parroquia de Santiago",
+   "noticia": "coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre",
+   "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "Mié 13 ene, 20.30",
+   "que": "Igualás de la Virgen de la Esperanza (Cautivo) y del Soberano Poder",
+   "donde": "Calle San Sebastián, 25, y parroquia de San Mateo",
+   "noticia": "costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero",
+   "hasta": "2027-01-13"
+  },
+  {
+   "cuando": "Jue 14 ene, 20.30",
+   "que": "Igualá de María Santísima de la Caridad (Soberano Poder)",
+   "donde": "Parroquia de San Mateo",
+   "noticia": "costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero",
+   "hasta": "2027-01-14"
+  },
+  {
+   "cuando": "Dom 17 ene, 11.00",
+   "que": "Igualá de Nuestro Padre Jesús Cautivo y Rescatado",
+   "donde": "Casa hermandad, calle San Sebastián, 25",
+   "noticia": "costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero",
+   "hasta": "2027-01-17"
+  },
+  {
+   "cuando": "Sáb 16 ene, 10.00",
+   "que": "Final del Circuito Provincial de Campo a Través (inscripción gratuita hasta el 12 ene)",
+   "donde": "Puente del Dragón",
+   "noticia": "circuito-provincial-campo-a-traves-final-16-enero-2027-puente-dragon",
+   "hasta": "2027-01-16"
+  },
+  {
+   "cuando": "Sáb 16 ene, 20.00",
+   "que": "«El Kokal», comedia del arte en italiano (entrada libre)",
+   "donde": "Centro San Miguel, avda. del Águila, 16",
+   "noticia": "amor-en-sevilla-comedia-del-arte-centro-san-miguel-19-diciembre",
+   "hasta": "2027-01-16"
+  },
+  {
+   "cuando": "Vie 15 y sáb 16 ene, 21.00",
+   "que": "Semifinales del III Concurso de Canción Andaluza (entrada libre hasta completar aforo; final, el 31 ene)",
+   "donde": "Peña Flamenca La Soleá",
+   "noticia": null,
+   "hasta": "2027-01-16"
+  },
+  {
    "cuando": "Mar 15 dic, 21.00",
    "que": "Igualá general de costaleros de la Virgen del Dulce Nombre",
    "donde": "Sede del Consejo de Hermandades (Ntra. Sra. del Águila, 30)",
@@ -294,6 +350,294 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "presupuesto-municipal-2027-161-millones-junta-gobierno",
+   "sec": "politica",
+   "kicker": "Presupuestos",
+   "iso": "2026-12-15",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10083/la-junta-de-gobierno-aprueba-el-proyecto-de-presupuesto-del-ayuntamiento-de-alcala-para-2027",
+   "title": "El proyecto de presupuesto de Alcalá para 2027 sube a 161 millones, un 6,3 % más, y va al Pleno en diciembre",
+   "sub": "El gobierno municipal cifra en 59,5 millones las inversiones una vez sumado el remanente y en 49,3 millones el gasto en servicios públicos",
+   "caption": "Imagen difundida por el Ayuntamiento de Alcalá de Guadaíra con la información del proyecto de presupuesto de 2027.",
+   "foto": "presupuesto-municipal-2027-161-millones-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Junta de Gobierno Local de Alcalá de Guadaíra ha aprobado el proyecto de presupuesto municipal para 2027, de 161 millones de euros.",
+    "Son 9,5 millones más que en 2026, un 6,3 %, según el Ayuntamiento, que anuncia una subida cero de los impuestos.",
+    "Las inversiones llegan a 59,5 millones tras incorporar el remanente, un 11 % más, y los servicios públicos suman 49,3 millones, un 7,5 % más.",
+    "El proyecto tiene que pasar por el Pleno durante diciembre para su aprobación inicial."
+   ],
+   "body": [
+    "La Junta de Gobierno Local de Alcalá de Guadaíra ha aprobado el proyecto de presupuesto municipal para 2027, que asciende a 161 millones de euros, un 6,3 % más que el de 2026. El gobierno municipal lo elevará al Pleno a lo largo de diciembre para su aprobación inicial, según ha informado el Ayuntamiento este martes 15 de diciembre.",
+    "El aumento es de 9,5 millones de euros sobre las cuentas de 2026, que el Pleno aprobó con 151,5 millones. El Ayuntamiento asegura que el crecimiento parte de «la subida cero de los impuestos» y que el informe de Intervención recoge que el Consistorio mantiene la capacidad de financiación consolidada.",
+    "## A qué se destinan las inversiones",
+    "El gobierno municipal cifra las inversiones en 59,5 millones de euros una vez incorporado el remanente, un 11 % más que en 2026. La misma nota sitúa en otro apartado las inversiones en más de 38 millones, sin explicar la diferencia entre las dos cantidades ni cuánto se asigna a cada obra.",
+    "En la lista figuran el Palacio de Justicia, el final de las obras de <a href='#cabildo-la-mina-uso-peatonal-navidad-23-diciembre'>la calle La Mina</a>, el <a href='#cercadillos-centro-deportivo-obras-50-por-ciento'>centro deportivo de Los Cercadillos</a>, la nueva piscina de Cabeza Hermosa, la terminación de la Ronda Sur, la <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>ampliación del Museo</a>, el intercambiador de transporte y el centro de participación vecinal de Pablo VI.",
+    "También aparecen la renovación del alumbrado público, mejoras en los parques empresariales y en el Auditorio, nuevas fases del Plan Almena en el Castillo, reformas en la piscina de Malasmañanas, la eliminación de barreras arquitectónicas y la reforma del Parque Centro.",
+    "La alcaldesa, Ana Isabel Jiménez, defiende que las cuentas aseguran la financiación para acabar los proyectos en marcha. «Al inicio del mandato el Gobierno Municipal planteó un ambicioso plan para transformar Alcalá con nuevas dotaciones públicas y con la mejora de la ciudad», afirma en la nota municipal.",
+    "## Servicios, personal y empresas municipales",
+    "Los servicios públicos suman 49,3 millones de euros, un 7,5 % más. El Ayuntamiento vincula la subida al mantenimiento de edificios y espacios nuevos, como los distritos Sur y Este o la Casa de la Juventud. En personal, las cuentas recogen las subidas salariales de 2025, 2026 y 2027, promociones internas y más plantilla, con refuerzo de la Policía Local y de los bomberos. La nota no concreta el número de plazas.",
+    "En las empresas municipales, Vive Alcalá incluye las obras de las 84 viviendas de alquiler ya iniciadas y las de las 107 en venta, que empezarán en 2027. Aira prevé la inversión para el segundo punto limpio de la ciudad.",
+    "## Los próximos pasos",
+    "El grupo Alcalá Nos Importa registró el 1 de diciembre <a href='#alcala-nos-importa-presupuesto-alternativo-2027-145-millones'>un presupuesto alternativo de 145 millones de euros</a>, sin préstamos nuevos ni uso del remanente. La portavoz socialista, Ángeles Ballesteros, había adelantado que las cuentas del gobierno serían <a href='#presupuestos-2027-psoe-ballesteros-presentacion-diciembre'>de «culminación de mandato»</a>, con pocos cambios sobre las de 2026.",
+    "<span class='howto'><b>Qué falta para que entre en vigor.</b> El Pleno tiene que aprobar inicialmente el presupuesto en diciembre. Después se publica en el Boletín Oficial de la Provincia de Sevilla y se abren 15 días hábiles para presentar reclamaciones. El Ayuntamiento prevé que entre en vigor a principios de 2027.</span>"
+   ],
+   "seo": [
+    "presupuesto-alcala-guadaira-2027-161-millones",
+    "Presupuesto de Alcalá 2027: 161 millones, un 6,3 % más",
+    "La Junta de Gobierno de Alcalá de Guadaíra aprueba el proyecto de presupuesto de 2027: 161 millones de euros, 9,5 más que en 2026. Falta el Pleno.",
+    [
+     "presupuesto municipal 2027",
+     "Ana Isabel Jiménez",
+     "Junta de Gobierno Local",
+     "inversiones municipales",
+     "Vive Alcalá",
+     "Aira",
+     "Pleno municipal"
+    ]
+   ]
+  },
+  {
+   "id": "paz-y-bien-cabalgata-reyes-refuerzo-escolar-centros-proteccion",
+   "sec": "alcala",
+   "kicker": "Solidaridad",
+   "iso": "2026-12-15",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Asociación Paz y Bien",
+   "fuente_url": "https://pazbien.org/2026/12/15/acuerdo-con-la-asociacion-de-la-cabalgata-de-alcala-de-guadaira-para-el-apoyo-extraescolar-a-menores-tutelados/",
+   "title": "La Cabalgata de Reyes ayudará a pagar el refuerzo escolar en los centros de protección de Paz y Bien en Alcalá",
+   "sub": "El convenio entre las dos asociaciones cubre el curso 2026-2027 y termina el 30 de junio; la nota no detalla la cantidad que aportará la Cabalgata",
+   "caption": "Firma del convenio entre la Asociación Paz y Bien y la asociación de la Cabalgata de Reyes Magos de Alcalá de Guadaíra.",
+   "foto": "paz-y-bien-cabalgata-convenio-refuerzo-escolar-of.jpg",
+   "fotocredito": "Asociación Paz y Bien",
+   "claves": [
+    "La asociación de la Cabalgata de Reyes Magos de Alcalá de Guadaíra aportará dinero al programa de refuerzo escolar de Paz y Bien.",
+    "El apoyo se dará en los centros de protección que Paz y Bien gestiona en Alcalá de Guadaíra.",
+    "El convenio cubre el curso 2026-2027 y está vigente hasta el 30 de junio de 2027."
+   ],
+   "body": [
+    "La asociación Amigos de los Reyes Magos-Cabalgata de Alcalá de Guadaíra aportará dinero al programa de refuerzo escolar que Paz y Bien desarrolla con los menores tutelados que viven en sus centros de la ciudad. Las dos entidades han firmado un convenio para el curso 2026-2027, según ha informado Paz y Bien este martes 15 de diciembre de 2026.",
+    "El acuerdo lo han suscrito Carlos García, presidente de la asociación de la Cabalgata, e Israel Montes, presidente de Paz y Bien. Estará vigente hasta el 30 de junio de 2027. La entidad no ha detallado la cantidad que aportará la Cabalgata ni el número de menores que participan en el programa.",
+    "## Apoyo fuera del horario de clase",
+    "El proyecto, llamado «Refuerzo escolar. Curso 2026-2027», prevé actividades de apoyo educativo para las niñas, niños y jóvenes que residen en los centros de protección que Paz y Bien gestiona en Alcalá. Consiste en ayudarles fuera del horario lectivo con las tareas y reforzar lo que han trabajado por la mañana en clase, en función de las necesidades de cada uno.",
+    "El convenio recoge que los menores tendrán así «un soporte adicional para la cobertura de sus demandas educativas». Las actividades se harán en los propios centros de la asociación en la ciudad.",
+    "La Cabalgata se compromete también a apoyar a Paz y Bien en su trabajo por los derechos de la infancia en Andalucía. La asociación alcalareña incluye entre sus fines el respaldo a iniciativas sociales de protección de los niños, según la misma información.",
+    "## Dos entidades con actividad en Alcalá",
+    "Paz y Bien es una organización sevillana fundada en 1979 para defender y promover a las personas con discapacidad intelectual. Desde 1998 atiende además a menores tutelados por la Administración, para lo que dispone de siete centros y dos viviendas tuteladas. En noviembre participó en Alcalá en la <a href='#jornada-infancia-220-escolares-red-apoyos'>XII Jornada por la Infancia, con más de 220 escolares</a>.",
+    "La asociación de la Cabalgata organiza el desfile de Reyes del 5 de enero y reparte cada Navidad <a href='#cabalgata-cuento-los-ninos-de-oro-30-edicion-4000-ejemplares'>un cuento infantil, que este año llega a su edición número 30</a> con más de 4.000 ejemplares.",
+    "<span class='howto'><b>El convenio, en datos.</b> Qué financia: el programa «Refuerzo escolar. Curso 2026-2027». Dónde: en los centros de protección de Paz y Bien en Alcalá de Guadaíra. Hasta cuándo: 30 de junio de 2027.</span>"
+   ],
+   "seo": [
+    "cabalgata-alcala-paz-y-bien-refuerzo-escolar-menores",
+    "La Cabalgata de Alcalá apoya el refuerzo escolar",
+    "La Cabalgata de Reyes de Alcalá de Guadaíra ayudará a financiar el refuerzo escolar de los menores de los centros de Paz y Bien hasta junio de 2027.",
+    [
+     "Paz y Bien",
+     "Cabalgata de Reyes Magos de Alcalá",
+     "refuerzo escolar",
+     "Carlos García",
+     "Israel Montes",
+     "infancia"
+    ]
+   ]
+  },
+  {
+   "id": "circuito-provincial-campo-a-traves-final-16-enero-2027-puente-dragon",
+   "sec": "deportes",
+   "kicker": "Atletismo",
+   "iso": "2026-12-15",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8467/alcala-de-guadaira-acogera-la-quinta-jornada-del-circuito-provincial-de-campo-a-traves-el-proximo-16-de-enero",
+   "title": "Alcalá cierra el 16 de enero el Circuito Provincial de Campo a Través con salida en el Puente del Dragón",
+   "sub": "La quinta jornada es también la Copa Diputación de Sevilla por equipos; la inscripción es gratuita y se cierra el martes 12 de enero",
+   "caption": "Cartel de la quinta jornada del Circuito Provincial de Campo a Través en Alcalá de Guadaíra.",
+   "foto": "campo-a-traves-16-enero-2027-cartel-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "encuadre": "contain",
+   "claves": [
+    "Alcalá de Guadaíra acoge el sábado 16 de enero de 2027 la quinta y última jornada del Circuito Diputación de Sevilla de Campo a Través 2026-27.",
+    "La salida y la meta estarán en el Puente del Dragón, con aparcamiento junto al Auditorio Riberas del Guadaíra.",
+    "La jornada es también la Copa Diputación de Sevilla por equipos y servirá para entregar los premios del circuito.",
+    "La inscripción es gratuita y se cierra a las 14.00 del martes anterior a la prueba, 12 de enero."
+   ],
+   "body": [
+    "Alcalá de Guadaíra acogerá el sábado 16 de enero de 2027 la quinta jornada del Circuito Provincial de Campo a Través de la Diputación de Sevilla, la última de la temporada 2026/2027. La salida y la meta estarán en el Puente del Dragón, junto a las riberas del Guadaíra, según ha informado el portal municipal Alcalá+Deporte.",
+    "Colaboran el Ayuntamiento y el Club Piealegre. Para los participantes y sus acompañantes se habilitará como aparcamiento el entorno del Auditorio Riberas del Guadaíra.",
+    "## Final del circuito y copa por equipos",
+    "La cita alcalareña cierra un circuito que ha pasado por Mairena del Alcor, El Cuervo, Dos Hermanas y Las Cabezas de San Juan. La <a href='https://www.dipusevilla.es/temas/deportes/circuitos-deportivos-provinciales/campo-a-traves/'>normativa de la Diputación</a> da a esta quinta jornada la condición de Copa Diputación de Sevilla de Campo a Través por equipos y fija para ese día la entrega de premios del circuito.",
+    "Los resultados de Alcalá no cuentan para la clasificación individual del circuito, que se decide con las tres mejores actuaciones de las cuatro jornadas anteriores. En la Copa compiten equipos mixtos de una misma entidad y no hace falta una inscripción distinta.",
+    "## Once carreras, de 1.200 a 8.400 metros",
+    "El programa tiene once carreras seguidas en horario de mañana, desde la categoría sub-10 hasta la máster C. La más larga, de 8.400 metros, es la sénior y máster masculina. La sénior y máster femenina y la conjunta de sub-18 y sub-20 son de 4.200 metros. Los más pequeños, sub-10 y sub-12, corren 1.200.",
+    "Hay una diferencia en la hora de comienzo: Alcalá+Deporte y el cartel de la prueba la fijan a las 10.00, mientras que la normativa de la Diputación sitúa la primera carrera a las 10.30 y la última a las 13.45. Conviene confirmar el horario de cada categoría antes de la cita.",
+    "Ese mismo fin de semana, Alcalá recibe también la <a href='#copa-espana-mushing-pinar-boticaria-16-17-enero-2027'>Copa de España de Mushing en el Pinar de la Boticaria</a>, los días 16 y 17 de enero.",
+    "<span class='howto'><b>Campo a través en Alcalá.</b> Cuándo: sábado 16 de enero de 2027, desde las 10.00 según el Ayuntamiento. Salida y meta: Puente del Dragón. Aparcamiento: junto al Auditorio Riberas del Guadaíra. Inscripción: gratuita, en la plataforma web.faalive.com, hasta las 14.00 del martes 12 de enero; quien ya tenga dorsal del circuito no tiene que inscribirse de nuevo. Dorsales: desde una hora antes de cada prueba.</span>"
+   ],
+   "seo": [
+    "circuito-provincial-campo-a-traves-alcala-enero-2027",
+    "Campo a través en Alcalá: final provincial el 16 de enero",
+    "Alcalá de Guadaíra acoge el 16 de enero de 2027 la final del Circuito Provincial de Campo a Través, con salida en el Puente del Dragón y once carreras.",
+    [
+     "campo a través",
+     "Circuito Provincial",
+     "Diputación de Sevilla",
+     "Puente del Dragón",
+     "Club Piealegre",
+     "atletismo",
+     "Alcalá+Deporte"
+    ]
+   ]
+  },
+  {
+   "id": "amor-en-sevilla-comedia-del-arte-centro-san-miguel-19-diciembre",
+   "sec": "cultura",
+   "kicker": "Teatro",
+   "iso": "2026-12-15",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10079/la-improvisacion-y-el-humor-toman-este-sabado-el-centro-san-miguel-con-la-obra-%60amor-en-sevilla",
+   "title": "«Amor en Sevilla» lleva la comedia del arte italiana al Centro San Miguel el sábado 19, con entrada libre",
+   "sub": "La función, en parte improvisada, pertenece a un festival internacional que seguirá en enero con una compañía de Trieste y se cerrará en febrero",
+   "caption": "Presentación de la programación del Festival Internacional de Comedia del Arte, que se celebra en el Centro San Miguel de Alcalá de Guadaíra.",
+   "foto": "amor-en-sevilla-comedia-del-arte-san-miguel-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Centro San Miguel de Alcalá de Guadaíra acoge el sábado 19 de diciembre de 2026, a las 20.00, la obra «Amor en Sevilla».",
+    "La entrada es libre hasta completar aforo.",
+    "Forma parte del Festival Internacional de Comedia del Arte e Integración, que organiza la Asociación Cultural La Sala y dura hasta febrero de 2027.",
+    "Las próximas funciones son «El Kokal», el 16 de enero, y «Somos del TBO», el 17."
+   ],
+   "body": [
+    "El Centro San Miguel de Alcalá de Guadaíra acoge el sábado 19 de diciembre de 2026, a las 20.00, la obra «Amor en Sevilla», una función de comedia del arte italiana con guiños sevillanos. La entrada es libre hasta completar aforo. La cita pertenece al Festival Internacional de Comedia del Arte e Integración, según ha informado el Ayuntamiento.",
+    "La obra cuenta enredos amorosos, engaños y equívocos con personajes clásicos del género, como Arlequino, el Capitano y Pedrolino. La representa la Compañía 41010, con dirección de Michele Salvatori y Luis Miguel Rodríguez Luna, según el programa del festival.",
+    "## Una obra distinta en cada función",
+    "El texto no está cerrado. Los actores parten de un «canovaccio», un esquema con las líneas principales de la historia escrito para esta ocasión, e improvisan los diálogos y parte de las escenas. Por eso cada representación cambia.",
+    "El delegado de Cultura, Christopher Rivas, sostiene que el Centro San Miguel apuesta por «una programación cultural diversa, que dé espacio a distintas disciplinas artísticas y formas de expresión».",
+    "## Un festival hasta febrero",
+    "Organiza el festival la Asociación Cultural La Sala, con la colaboración del Ayuntamiento a través de la Delegación de Cultura. Está vinculado al proyecto europeo CDAI, de intercambio entre España e Italia en la educación de personas adultas, y usa el teatro para trabajar la comunicación, la expresión de las emociones y las relaciones sociales.",
+    "La programación <a href='#centro-san-miguel-flamenco-poesia-comedia-arte-18-22-noviembre'>empezó el 21 y el 22 de noviembre</a> con un taller, una proyección y la obra «Quieto Parao». Seguirá el sábado 16 de enero de 2027 con «El Kokal», de la Associazione Culturale Magnolia, de Trieste, que se representa en italiano y mezcla historia, drama y comedia.",
+    "El domingo 17 de enero llegará «Somos del TBO», una parodia de la historia de Sevilla. El festival se cerrará en febrero con una jornada cuya fecha y programa están por anunciar.",
+    "La función del sábado coincide con otras citas en la ciudad: ese día la <a href='#banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio'>Banda de Alcalá ofrece su Concierto de Navidad</a> en el Auditorio, con sesiones a las 12.00 y a las 19.30.",
+    "<span class='howto'><b>«Amor en Sevilla».</b> Sábado 19 de diciembre de 2026, 20.00. Centro San Miguel, avenida del Águila, 16. Entrada libre hasta completar aforo. <b>Próximas funciones:</b> «El Kokal», sábado 16 de enero, 20.00 (en italiano); «Somos del TBO», domingo 17 de enero, 18.30.</span>"
+   ],
+   "seo": [
+    "amor-en-sevilla-comedia-del-arte-alcala-san-miguel",
+    "«Amor en Sevilla», comedia del arte en Alcalá el día 19",
+    "El Centro San Miguel de Alcalá de Guadaíra acoge el sábado 19 de diciembre a las 20.00 «Amor en Sevilla», comedia del arte improvisada y con entrada libre.",
+    [
+     "Amor en Sevilla",
+     "comedia del arte",
+     "Centro San Miguel",
+     "Asociación Cultural La Sala",
+     "Christopher Rivas",
+     "teatro"
+    ]
+   ]
+  },
+  {
+   "id": "coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-15",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "AFAR (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1613408637490232&set=a.358022096362232",
+   "title": "La Coral de Jesús Nazareno canta el domingo 20 en Santiago a beneficio de AFAR",
+   "sub": "El concierto de Navidad, que dirige Manuel Ángel Cano, empieza a las 12.30 en la parroquia de Santiago",
+   "caption": "Cartel del Concierto de Navidad de la Coral Polifónica Nuestro Padre Jesús Nazareno a beneficio de AFAR.",
+   "foto": "coral-jesus-nazareno-concierto-navidad-afar-cartel-of.jpg",
+   "fotocredito": "Facebook de AFAR",
+   "encuadre": "contain",
+   "claves": [
+    "La Coral Polifónica Nuestro Padre Jesús Nazareno de Alcalá de Guadaíra ofrece su Concierto de Navidad el domingo 20 de diciembre de 2026.",
+    "Será a las 12.30 en la parroquia de Santiago, a beneficio de la Asociación Nacional AFAR.",
+    "Dirige la coral Manuel Ángel Cano."
+   ],
+   "body": [
+    "La Coral Polifónica Nuestro Padre Jesús Nazareno de Alcalá de Guadaíra ofrecerá su Concierto de Navidad el domingo 20 de diciembre de 2026, a las 12.30, en la parroquia de Santiago. La cita es a beneficio de la Asociación Nacional AFAR, que la ha anunciado este martes en su perfil de Facebook.",
+    "Dirige la coral Manuel Ángel Cano. La asociación presenta el concierto como una forma de apoyar su trabajo a través de la música navideña. El anuncio y el cartel no indican el repertorio ni si hay que pagar entrada o hacer un donativo para asistir.",
+    "## A quién ayuda",
+    "AFAR tiene su sede en Alcalá y trabaja con personas en situación de vulnerabilidad. La entidad cumplirá 40 años en 2027 y empezó a celebrarlo en noviembre con <a href='#afar-almuerzo-benefico-2026-cuarenta-anos'>su almuerzo benéfico en la Hacienda de La Andrada</a>. El sacerdote alcalareño Adrián Sanabria es el padrino del aniversario.",
+    "La Hermandad de Jesús Nazareno explica en su web que los beneficios de la coral son íntegramente para AFAR, a la que define como la obra social y caritativa de la corporación.",
+    "## Un fin de semana de música en Alcalá",
+    "El concierto de Santiago cierra unos días con varias citas musicales en la ciudad. El viernes 18, a las 20.30, Cantores de Híspalis actúa en el Auditorio Riberas del Guadaíra <a href='#cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre'>con invitación</a>. El sábado 19, en el mismo auditorio, la <a href='#banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio'>Banda de Alcalá ofrece su Concierto de Navidad</a> en dos sesiones, a las 12.00 y a las 19.30. Esa noche, a las 21.00, el coro del Dulce Nombre celebra <a href='#dulce-nombre-coro-recital-villancicos-pavo-turron-19-diciembre'>su recital de villancicos en San Sebastián</a>.",
+    "<span class='howto'><b>Concierto de Navidad a beneficio de AFAR.</b> Quién: Coral Polifónica Nuestro Padre Jesús Nazareno. Cuándo: domingo 20 de diciembre de 2026, 12.30. Dónde: parroquia de Santiago, Alcalá de Guadaíra.</span>"
+   ],
+   "seo": [
+    "coral-jesus-nazareno-concierto-navidad-afar-santiago",
+    "Concierto de Navidad a beneficio de AFAR en Santiago",
+    "La Coral Polifónica Nuestro Padre Jesús Nazareno canta el domingo 20 de diciembre a las 12.30 en la parroquia de Santiago de Alcalá, a beneficio de AFAR.",
+    [
+     "AFAR",
+     "Coral Polifónica Nuestro Padre Jesús Nazareno",
+     "Manuel Ángel Cano",
+     "parroquia de Santiago",
+     "concierto de Navidad",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero",
+   "sec": "hermandades",
+   "kicker": "Semana Santa",
+   "iso": "2026-12-15",
+   "hora": "22:15",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad Servita de Jesús Cautivo (Facebook)",
+   "fuente_url": "https://www.facebook.com/cautivoalcala/posts/pfbid0ShBoKxLwwPqNu6hSEkNGQLtiZ4HgYrRfiPnZx8Q8Q9hW94xAmptY9pikhbubwNrDl",
+   "title": "El Cautivo y el Soberano Poder convocan a sus costaleros para las igualás de enero en Alcalá",
+   "sub": "Las dos hermandades han publicado los calendarios de 2027, con igualás entre el 13 y el 17 de enero y ensayos hasta marzo",
+   "caption": "Calendarios de las cuadrillas de costaleros del Cautivo y de la Esperanza para la Semana Santa de 2027.",
+   "foto": "cautivo-esperanza-costaleros-2027-calendario-of.jpg",
+   "fotocredito": "Facebook de la Hermandad Servita de Jesús Cautivo",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Cautivo de Alcalá de Guadaíra celebra la igualá de la Esperanza el miércoles 13 de enero de 2027 y la del Cautivo, el domingo 17.",
+    "La Hermandad del Soberano Poder iguala el paso del Señor el 13 de enero y el de la Virgen de la Caridad el 14.",
+    "Las dos hermandades admiten aspirantes a costalero en sus igualás.",
+    "El Soberano Poder exige ser hermano, mayor de edad y llevar el calzado blanco de salida."
+   ],
+   "body": [
+    "Las hermandades del Cautivo y del Soberano Poder de Alcalá de Guadaíra han convocado a sus costaleros para las igualás de la Semana Santa de 2027, que se celebrarán entre el 13 y el 17 de enero. Las dos corporaciones han publicado los calendarios este martes 15 de diciembre en sus perfiles de Facebook y admiten aspirantes.",
+    "La igualá es la reunión en la que los capataces miden a los costaleros y los reparten por altura bajo las trabajaderas del paso. De ella sale la cuadrilla que después participa en los ensayos.",
+    "## El Cautivo, en la calle San Sebastián",
+    "La Hermandad Servita de Jesús Cautivo iguala primero el paso de Nuestra Señora de la Esperanza, el miércoles 13 de enero a las 20.30. El del Cautivo será el domingo 17 a las 11.00. Los ensayos del Cristo son los viernes 22 y 29 de enero y 12, 19 y 26 de febrero, a las 21.00, con las cuadrillas alta y baja por turnos. Los de la Virgen, los miércoles 27 de enero, 10 y 24 de febrero y, como fecha de reserva, 3 de marzo, a las 20.30.",
+    "Las mudás de los dos pasos serán el miércoles 17 de marzo y las desarmás, el lunes 29. La hermandad hace estación de penitencia el Miércoles Santo, 24 de marzo. El calzado de salida es obligatorio: negro para la cuadrilla del Cautivo y blanco para la de la Esperanza. El capataz del paso del Cautivo es José Luis Jiménez Díaz, <a href='#cautivo-vestidor-david-del-toro-nombramientos-capataces'>nombrado en noviembre</a>.",
+    "## El Soberano Poder, en San Mateo",
+    "La Hermandad del Soberano Poder iguala el paso de Nuestro Padre Jesús del Soberano Poder el miércoles 13 de enero y el de María Santísima de la Caridad, el jueves 14, ambos a las 20.30 en la parroquia de San Mateo. Los aspirantes tienen que acudir a la igualá del paso en el que quieran entrar, ser hermanos, mayores de edad y llevar el calzado blanco de salida.",
+    "Los ensayos del Señor serán los miércoles 3 y 17 de febrero y 3 de marzo, a las 20.30. Los de la Caridad coinciden el 3 de febrero y el 3 de marzo. El cartel incluye otro ensayo de la Virgen el «domingo 27 de febrero» a las 9.30, pero ese día es sábado, así que habrá que esperar a que la hermandad aclare la fecha.",
+    "Otras hermandades ya tienen fecha. El Perdón celebrará <a href='#perdon-iguala-cristo-angustias-enero-2027'>las suyas el 17 y el 24 de enero</a>.",
+    "<span class='howto'><b>Igualás de enero de 2027.</b> Miércoles 13, 20.30: Esperanza (casa hermandad del Cautivo, calle San Sebastián, 25) y Soberano Poder (parroquia de San Mateo). Jueves 14, 20.30: Caridad (San Mateo). Domingo 17, 11.00: Cautivo (calle San Sebastián, 25).</span>"
+   ],
+   "seo": [
+    "igualas-costaleros-2027-cautivo-soberano-poder-alcala",
+    "Igualás de costaleros 2027: Cautivo y Soberano Poder",
+    "Las hermandades del Cautivo y del Soberano Poder de Alcalá de Guadaíra fijan las igualás de costaleros entre el 13 y el 17 de enero de 2027. Horarios.",
+    [
+     "costaleros",
+     "igualá",
+     "Hermandad del Cautivo",
+     "Hermandad del Soberano Poder",
+     "Semana Santa 2027",
+     "Nuestra Señora de la Esperanza",
+     "María Santísima de la Caridad"
+    ]
+   ]
+  },
   {
    "id": "lluvia-vuelve-alcala-aemet-16-19-diciembre-2026",
    "sec": "alcala",
