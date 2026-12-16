@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint",
-    "fecha": "2026-12-01"
-   },
    {
     "id": "escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo",
     "fecha": "2026-12-02"
@@ -60,10 +56,28 @@ window.EP = {
    {
     "id": "banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio",
     "fecha": "2026-12-15"
+   },
+   {
+    "id": "afar-vivienda-acogida-reforma-obramat-voluntarios-alcala",
+    "fecha": "2026-12-16"
    }
   ]
  },
  "agenda": [
+  {
+   "cuando": "Jue 17 dic, 19.00",
+   "que": "Presentación del libro «Cuentos de la memoria. Alcalá de Guadaíra», con Antonio Rodríguez Almodóvar",
+   "donde": "Biblioteca Editor José Manuel Lara",
+   "noticia": "cuentos-de-la-memoria-diego-magdaleno-virginia-ogalla-biblioteca-17-diciembre",
+   "hasta": "2026-12-17"
+  },
+  {
+   "cuando": "Hasta el mar 22 dic, 12.00",
+   "que": "Inscripción en el Aula Concilia en Navidad (cuidado gratuito, de 3 a 12 años)",
+   "donde": "En línea; el servicio es en el Centro de la Igualdad",
+   "noticia": "aula-concilia-navidad-cuidado-gratuito-menores-centro-igualdad",
+   "hasta": "2026-12-22"
+  },
   {
    "cuando": "Sáb 19 dic, 20.00",
    "que": "«Amor en Sevilla», comedia del arte (entrada libre hasta completar aforo)",
@@ -119,13 +133,6 @@ window.EP = {
    "donde": "Peña Flamenca La Soleá",
    "noticia": null,
    "hasta": "2027-01-16"
-  },
-  {
-   "cuando": "Mar 15 dic, 21.00",
-   "que": "Igualá general de costaleros de la Virgen del Dulce Nombre",
-   "donde": "Sede del Consejo de Hermandades (Ntra. Sra. del Águila, 30)",
-   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
-   "hasta": "2026-12-15"
   },
   {
    "cuando": "16 dic, 19.00",
@@ -350,6 +357,196 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "tranvia-alcala-2027-plan-transporte-metropolitano-sevilla-munoz-atanet",
+   "sec": "alcala",
+   "kicker": "Transporte",
+   "iso": "2026-12-16",
+   "hora": "07:06",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "La Junta mantiene 2027 para el tranvía de Alcalá y prevé aprobar ese año el plan de transporte metropolitano",
+   "sub": "El consejero de Fomento, Mario Muñoz-Atanet, repasó en Sevilla los proyectos de movilidad de la provincia; la obra estaba al 75 % en agosto",
+   "caption": "Visita técnica de la Consejería de Fomento y Movilidad a las obras del tranvía de Alcalá de Guadaíra, en agosto de 2026.",
+   "foto": "tranvia-alcala-cocheras-visita-agosto-2026-of.jpg",
+   "fotocredito": "Junta de Andalucía",
+   "claves": [
+    "La Junta de Andalucía mantiene en 2027 la puesta en servicio del tranvía de Alcalá de Guadaíra, sin concretar el mes.",
+    "La Consejería de Fomento y Movilidad prevé aprobar también en 2027 el Plan de Transporte Metropolitano de Sevilla.",
+    "El último dato oficial de ejecución de la obra del tranvía es del 28 de agosto de 2026: un 75 %.",
+    "Los trabajos suman 178 millones de euros, cofinanciados con fondos europeos."
+   ],
+   "body": [
+    "La Junta de Andalucía mantiene en 2027 la puesta en servicio del tranvía de Alcalá de Guadaíra y prevé aprobar ese mismo año el Plan de Transporte Metropolitano de Sevilla. El consejero de Fomento y Movilidad, Mario Muñoz-Atanet, repasó ambos proyectos el martes 15 de diciembre de 2026 en un foro sobre infraestructuras celebrado en Sevilla.",
+    "El calendario no cambia respecto al que dio el presidente andaluz, Juanma Moreno, que <a href='#moreno-mitin-pp-alcala-tranvia-2027-29n'>situó en 2027 el estreno del tranvía en un mitin en Alcalá</a> durante la campaña de las generales. La Junta no ha precisado en qué mes del año empezarán a circular los trenes con viajeros. Hasta este otoño, la fecha anunciada era el último trimestre de 2026.",
+    "El plan metropolitano es el documento con el que la administración autonómica ordena el transporte público del área de Sevilla, de la que Alcalá forma parte. El consejero defendió en su intervención que la planificación debe ir por delante de las infraestructuras y que las administraciones tienen que coordinarse.",
+    "## Lo que falta en el tranvía de Alcalá",
+    "El último balance oficial de la obra es del 28 de agosto. La Consejería <a href='https://www.juntadeandalucia.es/organismos/fomentoymovilidad/servicios/actualidad/noticias/detalle/681283.html'>cifró entonces la ejecución en el 75 %</a>, con una inversión de 178 millones de euros cofinanciada con los fondos europeos Feder y Next Generation. Antes de 2019 se habían gastado otros 113 millones, según la misma nota.",
+    "En agosto, la catenaria estaba instalada casi por completo y las vías interiores de los talleres se encontraban cerca de acabarse. Los sistemas ferroviarios estaban avanzados, sin concluir, e incluyen las comunicaciones, la señalización, la información al viajero y la videovigilancia. Los accesos y acabados solo se habían completado en parte de las estaciones y paradas.",
+    "La flota será de seis trenes. Los dos primeros se usaron en las pruebas dinámicas de la primavera pasada. La Junta destinó además 4,3 millones de euros a reparar los daños causados por expolios, robos y actos vandálicos.",
+    "## Permisos y presupuesto",
+    "En noviembre, la Junta de Gobierno Local de Alcalá <a href='#junta-gobierno-tranvia-linea-alta-tension-procesadora-carnaval'>autorizó a la Junta a llevar por terrenos municipales la línea de alta tensión</a> que necesita el tranvía, una de las obras eléctricas pendientes. El proyecto de presupuesto autonómico para 2027 reserva 25,9 millones de euros a la infraestructura.",
+    "El retraso ha sido motivo de debate político en la ciudad. El portavoz del PP de Alcalá, Esaú Pérez, <a href='#pp-tribuna-tranvia-vive-bomberos-apagones-san-rafael'>lo atribuyó en noviembre a la complejidad técnica</a> de la segunda fase, la de sistemas y seguridad. Adelante Andalucía criticó durante la campaña que se hablara de inauguraciones de un tranvía que los vecinos todavía no pueden usar.",
+    "Cuando funcione, el tranvía unirá Alcalá con la Línea 1 del Metro de Sevilla."
+   ],
+   "seo": [
+    "tranvia-alcala-guadaira-2027-plan-transporte-metropolitano",
+    "Tranvía de Alcalá: la Junta mantiene 2027 para su estreno",
+    "La Junta mantiene en 2027 el estreno del tranvía de Alcalá de Guadaíra y prevé aprobar ese año el Plan de Transporte Metropolitano de Sevilla.",
+    [
+     "tranvía de Alcalá",
+     "Mario Muñoz-Atanet",
+     "Consejería de Fomento y Movilidad",
+     "Plan de Transporte Metropolitano de Sevilla",
+     "Metro de Sevilla",
+     "Junta de Andalucía"
+    ]
+   ]
+  },
+  {
+   "id": "aula-concilia-navidad-cuidado-gratuito-menores-centro-igualdad",
+   "sec": "alcala",
+   "kicker": "Conciliación",
+   "iso": "2026-12-16",
+   "hora": "07:06",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/agenda/2026/diciembre/2191/servicio-municipal-de-cuidado-gratuito-de-menores-en-el-centro-de-la-iguald",
+   "title": "Alcalá abre la inscripción del servicio gratuito de cuidado de niños para siete días de Navidad",
+   "sub": "El Aula Concilia atenderá a menores de 3 a 12 años en el Centro de la Igualdad, de 8.00 a 15.00; el plazo termina el martes 22 a las 12.00",
+   "caption": "Cartel del programa «Aula Concilia en Navidad: La Guardia de Invierno», en el Centro de la Igualdad.",
+   "foto": "aula-concilia-navidad-cartel-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra ofrece un servicio gratuito de cuidado para niños de 3 a 12 años los días 28, 29 y 30 de diciembre y 4, 5, 7 y 8 de enero.",
+    "El horario es de 8.00 a 15.00 en el Centro de la Igualdad, por jornada completa o en dos turnos.",
+    "La inscripción es obligatoria y puede hacerse hasta las 12.00 del martes 22 de diciembre de 2026.",
+    "Las plazas son limitadas y se asignan según la renta y los colectivos prioritarios del Plan Corresponsables."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha abierto la inscripción de su servicio gratuito de cuidado de menores para las vacaciones de Navidad. Atenderá a niños de entre 3 y 12 años en el Centro de la Igualdad durante siete días no lectivos, de 8.00 a 15.00. El plazo termina el martes 22 de diciembre de 2026 a las 12.00.",
+    "El programa se llama «Aula Concilia en Navidad: La Guardia de Invierno» y funcionará los días 28, 29 y 30 de diciembre y 4, 5, 7 y 8 de enero. Las familias pueden pedir la jornada completa o uno de los dos turnos: de 8.00 a 12.00 o de 12.00 a 15.00.",
+    "## Cómo se reparten las plazas",
+    "La inscripción previa es obligatoria porque el aforo está limitado. El Ayuntamiento asignará las plazas según el nivel de renta y los colectivos prioritarios que fija el Plan Corresponsables, de modo que apuntarse no garantiza la admisión. La información municipal no indica cuántas plazas hay ni cuándo se publicará la lista de admitidos.",
+    "Según el cartel del programa, pueden participar los nacidos entre 2014 y 2023.",
+    "## Qué harán los niños",
+    "La programación incluye talleres de cocina navideña, manualidades, regalos hechos a mano, juegos cooperativos, cuentos y la elaboración de postales para personas mayores. Terminará con una fiesta final llamada «La Gran Hogaza».",
+    "El Plan Corresponsables lo impulsa el Ministerio de Igualdad y en Alcalá participan también la Junta de Andalucía y el Ayuntamiento, a través de la Delegación de Igualdad. El servicio ya se ofreció en la Navidad de 2024, con el nombre de «Días sin clases», y se ha repetido en otras fechas no lectivas, como la Semana Santa y el puente de mayo de 2025 o el jueves de la Feria de este año.",
+    "Las familias tienen otra opción municipal para esas mañanas, las <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>Actividades Multideportivas de Navidad</a>, para niños de 4 a 14 años en los complejos de Malasmañanas y Distrito Sur. Coinciden en seis de los siete días: el campus deportivo no abre el 5 de enero.",
+    "<span class='howto'><b>Aula Concilia en Navidad.</b> Para niños de 3 a 12 años. Días: 28, 29 y 30 de diciembre y 4, 5, 7 y 8 de enero. Horario: de 8.00 a 15.00, completo o por turnos (8.00-12.00 y 12.00-15.00). Lugar: Centro de la Igualdad, calle Antonio Guerra Ojeda, 2. Precio: gratuito. Inscripción: hasta el martes 22 de diciembre a las 12.00, en el <a href='https://docs.google.com/forms/d/e/1FAIpQLSeGIsPwMEaywrVq48C4_C5_M-FgMviinJQyA9y_cg_Zu5wFHA/viewform'>formulario en línea del Ayuntamiento</a>. Información: sevilla@somosfika.com.</span>"
+   ],
+   "seo": [
+    "aula-concilia-navidad-cuidado-gratuito-ninos-alcala",
+    "Cuidado gratuito de niños en Navidad en Alcalá: inscripción",
+    "El Ayuntamiento de Alcalá de Guadaíra cuida gratis a niños de 3 a 12 años siete mañanas de Navidad. La inscripción, hasta el 22 de diciembre.",
+    [
+     "Aula Concilia",
+     "Centro de la Igualdad",
+     "Plan Corresponsables",
+     "conciliación",
+     "vacaciones de Navidad",
+     "Delegación de Igualdad"
+    ]
+   ]
+  },
+  {
+   "id": "afar-vivienda-acogida-reforma-obramat-voluntarios-alcala",
+   "sec": "alcala",
+   "kicker": "Solidaridad",
+   "iso": "2026-12-16",
+   "hora": "07:06",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Obramat",
+   "fuente_url": "https://conoce.obramat.es/obramat-y-afar-rehabilitan-un-piso-de-acogida-en-alcala-de-guadaira-con-criterios-de-eficiencia-energetica/",
+   "title": "AFAR convierte una casa heredada en Alcalá en vivienda de acogida con materiales donados y voluntarios",
+   "sub": "La asociación la destinará a personas que terminan su proceso en sus centros y buscan vivir por su cuenta; Obramat ha donado los materiales de la reforma",
+   "caption": "Dos voluntarios trabajan en la reforma de la vivienda de acogida de AFAR en Alcalá de Guadaíra.",
+   "foto": "afar-vivienda-reforma-obramat-voluntarios-of.jpg",
+   "fotocredito": "Facebook de la Asociación Nacional AFAR / Obramat",
+   "claves": [
+    "La Asociación Nacional AFAR ha reformado en Alcalá de Guadaíra una casa recibida en herencia para usarla como vivienda de acogida temporal.",
+    "La vivienda es para personas que acaban su proceso en los centros de AFAR y preparan su vida independiente.",
+    "Obramat ha donado los materiales y en la obra, hecha entre octubre y noviembre de 2026, han participado trabajadores voluntarios de la empresa y algunos clientes."
+   ],
+   "body": [
+    "La Asociación Nacional AFAR ha convertido una casa que recibió en herencia en Alcalá de Guadaíra en una vivienda de acogida temporal para personas en situación de vulnerabilidad. La reforma integral se hizo entre octubre y noviembre de 2026 con materiales donados por la empresa Obramat y trabajo voluntario, según anunciaron ambas entidades el martes 15 de diciembre.",
+    "AFAR explica en su perfil de Facebook que la casa será para personas que finalizan su proceso en los centros de la asociación. Desde ella podrán ganar autonomía y buscar empleo antes de vivir por su cuenta.",
+    "«En AFAR sabemos que la inserción no termina cuando una persona sale de un centro. Es entonces cuando comienza uno de los mayores retos: encontrar su lugar en la sociedad», afirma el gerente de la asociación, Ángel Ramírez, en la nota difundida por la empresa.",
+    "## Dos meses de obra con voluntarios",
+    "En los trabajos participaron sobre todo empleados voluntarios de los almacenes de Obramat en Alcalá y Bormujos. También ayudaron equipos de Córdoba, Málaga, Los Barrios y Jerez, y algunos clientes de la empresa aportaron sus servicios profesionales.",
+    "La cocina y el salón forman ahora un solo espacio. Se han renovado el baño, los suelos, las puertas interiores, la pintura y las instalaciones de agua y electricidad. La cubierta tiene un nuevo aislamiento térmico y la casa cuenta con tres equipos de climatización y placas solares para autoconsumo.",
+    "Ninguna de las dos entidades ha informado del coste de la reforma, del número de plazas ni de la fecha en que entrarán los primeros residentes. La empresa señala que un nuevo certificado energético permitirá comparar la vivienda con su estado anterior.",
+    "Obramat abrió en Alcalá su primer almacén en España, en 2006, y cumple este año su 20 aniversario en el país.",
+    "## AFAR, a las puertas de sus 40 años",
+    "La asociación, con sede en Alcalá, gestiona recursos de acogida para personas sin hogar. <a href='#afar-almuerzo-benefico-2026-cuarenta-anos'>Cumplirá 40 años en 2027</a> y empezó a celebrarlo en noviembre con su almuerzo benéfico.",
+    "Su próxima cita es el domingo 20 de diciembre, a las 12.30, en la parroquia de Santiago: el <a href='#coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre'>Concierto de Navidad de la Coral de Jesús Nazareno</a>, cuyos beneficios son para la asociación."
+   ],
+   "seo": [
+    "afar-vivienda-acogida-alcala-obramat-reforma",
+    "AFAR reforma una casa en Alcalá como vivienda de acogida",
+    "AFAR reforma una casa heredada en Alcalá de Guadaíra para acoger a personas vulnerables, con materiales donados por Obramat y trabajo voluntario.",
+    [
+     "AFAR",
+     "Obramat",
+     "vivienda de acogida",
+     "Ángel Ramírez",
+     "personas sin hogar",
+     "voluntariado"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "cuentos-de-la-memoria-diego-magdaleno-virginia-ogalla-biblioteca-17-diciembre",
+   "sec": "cultura",
+   "kicker": "Libros",
+   "iso": "2026-12-16",
+   "hora": "07:06",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/agenda/2026/diciembre/2170/libro-cuentos-de-la-memoria-alcala-de-guadaira",
+   "title": "«Cuentos de la memoria» vuelve con los recuerdos de Alcalá y lo presenta Rodríguez Almodóvar el jueves 17",
+   "sub": "El narrador Diego Magdaleno y la ilustradora Virginia Ogalla llevan a la Biblioteca Editor José Manuel Lara la nueva edición, ampliada, del libro de 2021",
+   "caption": "Cartel de la presentación de «Cuentos de la memoria. Alcalá de Guadaíra», con sus autores y Antonio Rodríguez Almodóvar.",
+   "foto": "cuentos-memoria-alcala-presentacion-cartel-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "La Biblioteca Editor José Manuel Lara de Alcalá de Guadaíra acoge el jueves 17 de diciembre de 2026, a las 19.00, la presentación de «Cuentos de la memoria».",
+    "El libro es obra del narrador Diego Magdaleno y la ilustradora Virginia Ogalla, y parte de historias y anécdotas contadas por vecinos de Alcalá.",
+    "Lo presentará el escritor alcalareño Antonio Rodríguez Almodóvar."
+   ],
+   "body": [
+    "La Biblioteca Pública Editor José Manuel Lara, en Alcalá de Guadaíra, acoge el jueves 17 de diciembre de 2026, a las 19.00, la presentación de «Cuentos de la memoria. Alcalá de Guadaíra», del narrador Diego Magdaleno y la ilustradora Virginia Ogalla. El encargado de presentarlo será el escritor alcalareño Antonio Rodríguez Almodóvar.",
+    "Se trata de una reedición ampliada del libro que el Ayuntamiento publicó a finales de 2021. La nueva edición la firma Andariega Editorial, según el cartel del acto. La agenda municipal lo describe como un libro para toda la familia, con cuentos y recuerdos sobre Alcalá.",
+    "## Historias contadas por los vecinos",
+    "Los textos nacieron de lo que contaban los propios alcalareños. Magdaleno los escribió a partir de historias y anécdotas de vecinas y vecinos de la ciudad, <a href='http://www.virginiaogalla.com/cuentosdelamemoria'>según explica la ilustradora en su web</a>. Aquella primera edición incluía además dos audiocuentos con música de Gustavo Olmedo.",
+    "El trabajo venía de antes. En marzo de 2021 la biblioteca municipal organizó «La memoria de los cuentos», una sesión en la que Magdaleno narró historias basadas en la experiencia y las tradiciones de los mayores de los clubes de lectura de Alcalá. El libro se presentó el 11 de enero de 2022 en el Teatro Gutiérrez de Alba.",
+    "Diego Magdaleno es un habitual de las actividades de la biblioteca. Este otoño ha participado en La Hora del Cuento, el ciclo municipal de narración, con varias sesiones en octubre, una de ellas por el Día de las Bibliotecas.",
+    "## Un presentador ligado al cuento popular",
+    "Antonio Rodríguez Almodóvar, nacido en Alcalá, es conocido por sus estudios sobre los cuentos de tradición oral y por sus recopilaciones de cuentos populares españoles. Da nombre a un colegio de la ciudad y fue el primer autor del cuento de la Cabalgata de Reyes Magos, que este año <a href='#cabalgata-cuento-los-ninos-de-oro-30-edicion-4000-ejemplares'>ha llegado a su edición número 30 con «Los niños de oro»</a>.",
+    "La presentación se suma a la <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programación navideña de la ciudad</a>.",
+    "<span class='howto'><b>Presentación de «Cuentos de la memoria. Alcalá de Guadaíra».</b> Autores: Diego Magdaleno y Virginia Ogalla. Presenta: Antonio Rodríguez Almodóvar. Cuándo: jueves 17 de diciembre de 2026, 19.00. Dónde: Biblioteca Pública Editor José Manuel Lara, Alcalá de Guadaíra.</span>"
+   ],
+   "seo": [
+    "cuentos-de-la-memoria-alcala-diego-magdaleno-biblioteca",
+    "«Cuentos de la memoria» de Alcalá, el 17 en la biblioteca",
+    "Diego Magdaleno y Virginia Ogalla presentan la reedición de «Cuentos de la memoria» el jueves 17 de diciembre en la biblioteca de Alcalá de Guadaíra.",
+    [
+     "Diego Magdaleno",
+     "Virginia Ogalla",
+     "Antonio Rodríguez Almodóvar",
+     "Biblioteca Editor José Manuel Lara",
+     "Andariega Editorial",
+     "cuentos populares"
+    ]
+   ]
+  },
   {
    "id": "presupuesto-municipal-2027-161-millones-junta-gobierno",
    "sec": "politica",
@@ -648,33 +845,33 @@ window.EP = {
    "elaboracion": "ia",
    "src": "AEMET",
    "fuente_url": "https://www.aemet.es/es/eltiempo/prediccion/municipios/alcala-de-guadaira-id41004",
-   "title": "La lluvia vuelve a Alcalá el miércoles por la tarde y se mantendrá hasta el fin de semana, según la AEMET",
-   "sub": "La probabilidad llega al 100 % el miércoles 16 y el viernes 18, día en que se esperan rachas de viento de 50 kilómetros por hora",
+   "title": "La lluvia llega a Alcalá al final de la tarde del miércoles y seguirá hasta el sábado, según la AEMET",
+   "sub": "La predicción retrasa el inicio del agua y sitúa las rachas más fuertes, de 55 kilómetros por hora, el sábado 19",
    "caption": "Vehículos en una glorieta de Alcalá de Guadaíra durante las lluvias de la borrasca Charles, en noviembre de 2026.",
    "foto": "lluvia-alcala-borrasca-noviembre-glorieta-tv.jpg",
    "fotocredito": "MiGuadaíraTV",
    "claves": [
-    "La Agencia Estatal de Meteorología prevé lluvia en Alcalá de Guadaíra desde la tarde del miércoles 16 de diciembre de 2026.",
-    "La probabilidad de precipitación es del 100 % el miércoles 16 y el viernes 18, del 90 % el jueves 17 y del 80 % el sábado 19.",
-    "El viernes 18 y el domingo 20 se esperan rachas de viento de 50 kilómetros por hora.",
-    "El domingo 20, con «La ciudad de los cuentos de Navidad» en la Harinera, la probabilidad baja al 40 %."
+    "La Agencia Estatal de Meteorología prevé lluvia en Alcalá de Guadaíra desde la tarde-noche del miércoles 16 de diciembre de 2026.",
+    "La probabilidad de precipitación es del 100 % a partir de las 18.00 del miércoles 16 y también el jueves 17, el viernes 18 y el sábado 19.",
+    "Se esperan rachas de viento de 45 kilómetros por hora el viernes 18 y de 55 el sábado 19.",
+    "El domingo 20, con «La ciudad de los cuentos de Navidad» en la Harinera, la probabilidad baja al 20 %."
    ],
    "body": [
-    "La Agencia Estatal de Meteorología (AEMET) prevé que la lluvia vuelva a Alcalá de Guadaíra en la tarde del miércoles 16 de diciembre de 2026 y que continúe, con distinta intensidad, hasta el sábado 19. La probabilidad de precipitación es del 100 % el miércoles y el viernes, según la predicción para el municipio elaborada la noche del lunes 14.",
-    "El martes 15 será el último día seco de la semana laboral, con nubes altas, una máxima de 18 grados y una mínima de 5. El miércoles amanecerá muy nuboso, pero la AEMET no espera agua antes del mediodía. A partir de las 12.00 la probabilidad pasa del 0 al 100 %.",
-    "El jueves 17 habrá intervalos nubosos con lluvia durante todo el día, con una probabilidad del 90 %. Será la jornada más fresca hasta el sábado: la máxima se quedará en 16 grados.",
-    "## Viento el viernes",
-    "La predicción vuelve a dar un 100 % de probabilidad de lluvia el viernes 18, con el cielo muy nuboso y viento del suroeste de 25 kilómetros por hora, con rachas de 50. Las temperaturas subirán hasta los 19 grados. El sábado 19 la lluvia será escasa, aunque la probabilidad sigue en el 80 %, y la máxima llegará a 20 grados.",
-    "El domingo 20 la probabilidad baja al 40 %, con intervalos nubosos. Volverán las rachas de 50 kilómetros por hora, esta vez con viento del oeste. Las mínimas pasarán de los 5 grados del martes a unos 9 entre el jueves y el sábado.",
+    "La Agencia Estatal de Meteorología (AEMET) prevé que la lluvia llegue a Alcalá de Guadaíra en la tarde-noche del miércoles 16 de diciembre de 2026 y que continúe, con distinta intensidad, hasta el sábado 19. La probabilidad de precipitación es del 100 % a partir de las 18.00 del miércoles, según la predicción para el municipio elaborada la noche del martes 15.",
+    "La previsión retrasa unas horas la entrada del agua respecto a la del lunes, que la situaba desde el mediodía. El miércoles amanecerá despejado y la probabilidad entre las 12.00 y las 18.00 es del 15 %. La máxima será de 19 grados y la mínima, de 5.",
+    "El jueves 17 la lluvia será más probable por la mañana, con un 85 % y posibles tormentas, y bajará al 40 % por la tarde. Será la jornada más fresca: la máxima se quedará en 16 grados.",
+    "## Viento el viernes y el sábado",
+    "El viernes 18 lloverá sobre todo en la primera mitad del día, con un 100 % de probabilidad hasta las 12.00 y un 25 % después, y rachas de 45 kilómetros por hora. El sábado 19 la probabilidad vuelve a ser del 100 %, con viento del suroeste de 25 kilómetros por hora y rachas de 55. La máxima llegará a 20 grados.",
+    "El domingo 20 la probabilidad baja al 20 %, con intervalos nubosos y una máxima de 17 grados. El lunes 21 la AEMET no espera lluvia.",
     "## Las citas navideñas al aire libre",
     "El cambio de tiempo coincide con varios actos en la calle. El sábado 19, a las 16.30, la Hermandad de la Tercera Palabra reparte en La Plazuela su <a href='#rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre'>Rosco de Reyes Solidario</a>. El domingo 20 están previstas la <a href='#i-marcha-papa-noel-el-naranjo-20-diciembre-nocla'>I Marcha Papá Noel</a>, a las 10.30 desde el Parque de la Nocla, y «La ciudad de los cuentos de Navidad», de 12.00 a 20.00 en el exterior de la Harinera. Sus organizadores no han anunciado cambios por la previsión.",
     "El último episodio destacado de lluvia y viento en la ciudad fue el de la borrasca Charles, el miércoles 11 de noviembre. El Ayuntamiento cerró entonces los parques, los jardines, el recinto del Castillo y las instalaciones deportivas. El temporal pasó con cortes de luz en algunos puntos del centro y caída de ramas en la zona de Los Pinos, sin daños importantes.",
-    "<span class='howto'>Previsión de la AEMET para Alcalá de Guadaíra. Martes 15: 0 % de lluvia, de 5 a 18 grados. Miércoles 16: 100 % desde las 12.00, de 6 a 19. Jueves 17: 90 %, de 9 a 16. Viernes 18: 100 %, de 9 a 19, rachas de 50 km/h. Sábado 19: 80 %, de 9 a 20. Domingo 20: 40 %, de 7 a 17, rachas de 50 km/h. La predicción se actualiza varias veces al día en aemet.es.</span>"
+    "<span class='howto'>Previsión de la AEMET para Alcalá de Guadaíra. Miércoles 16: 15 % de lluvia de 12.00 a 18.00 y 100 % desde las 18.00, de 5 a 19 grados. Jueves 17: 100 %, de 8 a 16. Viernes 18: 100 %, de 9 a 18, rachas de 45 km/h. Sábado 19: 100 %, de 9 a 20, rachas de 55 km/h. Domingo 20: 20 %, de 8 a 17. Lunes 21: 0 %, de 6 a 17. La predicción se actualiza varias veces al día en aemet.es.</span>"
    ],
    "seo": [
     "lluvia-alcala-guadaira-aemet-16-19-diciembre",
     "Lluvia en Alcalá de Guadaíra: previsión hasta el domingo",
-    "La AEMET prevé lluvia en Alcalá de Guadaíra desde la tarde del miércoles 16 hasta el sábado 19 de diciembre, con rachas de 50 km/h el viernes 18.",
+    "La AEMET prevé lluvia en Alcalá de Guadaíra desde la tarde-noche del miércoles 16 hasta el sábado 19 de diciembre, con rachas de hasta 55 km/h.",
     [
      "AEMET",
      "lluvia",
@@ -683,7 +880,8 @@ window.EP = {
      "viento",
      "borrasca Charles"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-16T07:06"
   },
   {
    "id": "banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio",
@@ -729,8 +927,7 @@ window.EP = {
      "Coral Polifónica",
      "Navidad 2026"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "facua-denuncia-emasesa-787-correos-proteccion-datos",
