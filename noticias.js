@@ -65,6 +65,41 @@ window.EP = {
  },
  "agenda": [
   {
+   "cuando": "Mar 22 dic, 20.00",
+   "que": "XIX Pregón Salesiano de Navidad, por Alberto Mallado Expósito",
+   "donde": "Capilla de Nuestra Señora del Carmen",
+   "noticia": "pregon-salesiano-navidad-alberto-mallado-22-diciembre-capilla-carmen",
+   "hasta": "2026-12-22"
+  },
+  {
+   "cuando": "Lun 4 ene, 18.30",
+   "que": "Heraldos Reales a caballo",
+   "donde": "Salida: plaza del Derribo",
+   "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
+   "hasta": "2027-01-04"
+  },
+  {
+   "cuando": "Mar 5 ene, 17.00",
+   "que": "Cabalgata de Reyes Magos de Alcalá",
+   "donde": "Salida: calle Escultor Duque Cornejo",
+   "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
+   "hasta": "2027-01-05"
+  },
+  {
+   "cuando": "Mié 6 ene, 11.30",
+   "que": "Cabalgata del Campo de las Beatas",
+   "donde": "Salida: calle Reyes Católicos",
+   "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
+   "hasta": "2027-01-06"
+  },
+  {
+   "cuando": "Hasta el lun 18 ene",
+   "que": "Plazo para optar a la concesión del Hotel Oromana",
+   "donde": "Plataforma de Contratación del Sector Público",
+   "noticia": "hotel-oromana-tercera-licitacion-concesion-plazo-18-enero",
+   "hasta": "2027-01-18"
+  },
+  {
    "cuando": "Jue 17 dic, 19.00",
    "que": "Presentación del libro «Cuentos de la memoria. Alcalá de Guadaíra», con Antonio Rodríguez Almodóvar",
    "donde": "Biblioteca Editor José Manuel Lara",
@@ -141,10 +176,10 @@ window.EP = {
    "hasta": "2026-12-16"
   },
   {
-   "cuando": "17 dic",
+   "cuando": "Jue 17 dic, 20.00",
    "que": "Estreno de los cortos de los Talleres de Cine para Jóvenes",
    "donde": "Teatro Gutiérrez de Alba",
-   "noticia": null,
+   "noticia": "cortos-jovenes-alcala-gala-talleres-cine-gutierrez-alba-17-diciembre",
    "hasta": "2026-12-17"
   },
   {
@@ -286,11 +321,11 @@ window.EP = {
    "hasta": "2026-12-19"
   },
   {
-   "cuando": "Dom 20 dic, 12.00-20.00",
-   "que": "«La ciudad de los cuentos de Navidad»: talleres, nevada y espectáculo de luces",
+   "cuando": "Dom 27 dic, 12.00-20.00",
+   "que": "«La ciudad de los cuentos de Navidad»: talleres, nevada y espectáculo de luces (aplazada del día 20 por la lluvia)",
    "donde": "Exterior de la Harinera del Guadaíra",
-   "noticia": "zambomba-flamenca-castillo-guadaira-big-band-plazuela-navidad-cultura",
-   "hasta": "2026-12-20"
+   "noticia": "ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia",
+   "hasta": "2026-12-27"
   },
   {
    "cuando": "Desde el vie 11 dic",
@@ -349,14 +384,521 @@ window.EP = {
    "hasta": "2026-12-19"
   },
   {
-   "cuando": "Mié 6 ene",
-   "que": "Cabalgata ReyeSilos (recorrido y horario por anunciar)",
-   "donde": "Barrio de Silos",
-   "noticia": "reyesilos-presenta-carrozas-cortejo-real-6-enero-2027",
+   "cuando": "Mié 6 ene, 17.00",
+   "que": "Cabalgata ReyeSilos",
+   "donde": "Salida: avenida Mar Mediterráneo",
+   "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
    "hasta": "2027-01-06"
   }
  ],
  "noticias": [
+  {
+   "id": "plaza-vicente-romero-munoz-santuario-aguila-pleno",
+   "sec": "alcala",
+   "kicker": "Callejero",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=qLMt4HBb4n0&t=345s",
+   "title": "La plaza situada frente al Santuario del Águila llevará el nombre de Vicente Romero Muñoz",
+   "sub": "El Pleno acuerda el homenaje al investigador de la historia de Alcalá y antiguo concejal, fallecido en enero de 2024",
+   "caption": "Vicente Romero Muñoz, en un salón de actos, en una imagen de archivo.",
+   "foto": "vicente-romero-munoz-plaza-santuario-aguila-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El Pleno de Alcalá de Guadaíra acordó el 15 de diciembre de 2026 dedicar a Vicente Romero Muñoz la plaza situada frente al Santuario del Águila.",
+    "La propuesta partió de los ciudadanos y la Comisión de Nomenclátor la aprobó por unanimidad.",
+    "Romero Muñoz, fallecido en enero de 2024, fue concejal de UCD, catedrático de Derecho e investigador de la historia local.",
+    "El mismo Pleno dio nombre a otro espacio, la plaza de los Pintores Paisajistas."
+   ],
+   "body": [
+    "El Pleno del Ayuntamiento de Alcalá de Guadaíra acordó el martes 15 de diciembre de 2026 poner el nombre de Vicente Romero Muñoz a la plaza situada frente al Santuario de Nuestra Señora del Águila. El homenajeado, que falleció en enero de 2024, dedicó buena parte de su vida a investigar la historia de la ciudad y fue concejal durante la Transición.",
+    "La iniciativa es una propuesta ciudadana que llegó a la Comisión de Nomenclátor en diciembre de 2025. Los miembros de esa comisión, que estudia los nombres de calles y plazas, la aprobaron por unanimidad. Faltaba el acuerdo del Pleno, que es el que se adoptó el martes.",
+    "## Por qué junto al santuario",
+    "La elección del lugar responde a la relación de Romero Muñoz con el Águila. «Aquella fue su segunda casa», afirmó la portavoz socialista y delegada de Hacienda, Mª Ángeles Ballesteros (PSOE), al explicar el acuerdo en declaraciones a El Panadero. Según Ballesteros, pasó allí numerosas horas de su vida y era miembro honorario de la Hermandad del Águila.",
+    "La portavoz repasó también su trayectoria pública y académica. Fue concejal del Ayuntamiento de Alcalá en la Transición por la Unión de Centro Democrático (UCD), profesor y catedrático de Derecho en la universidad e investigador de la historia del municipio. Esta última faceta es, a su juicio, por la que más se le reconoce.",
+    "El delegado de Cultura, Patrimonio y Museos y portavoz de Andalucía Por Sí, Christopher Rivas, valoró de forma positiva la decisión. Destacó que la plaza será «un lugar de recuerdo» relacionado con la labor que Romero Muñoz desempeñó en la ciudad.",
+    "## Otra plaza para los pintores paisajistas",
+    "El Pleno dio nombre en la misma sesión a otro espacio, la plaza de los Pintores Paisajistas, según citó el portavoz de Vox, Pedro Navarro. El edil lo mencionó al criticar que el gobierno municipal llevara pocos asuntos de gestión al orden del día: los dos nombres y una autorización para que un funcionario dé clases en la universidad.",
+    "En la sesión se debatieron además varias mociones de los grupos. Una de ellas, del PP, pide <a href='#pleno-ordenanza-cesion-espacios-municipales-pp-dia-constitucion'>una ordenanza para ceder espacios municipales a asociaciones</a> y salió adelante por unanimidad.",
+    "El siguiente paso es colocar el rótulo con el nuevo nombre. El Ayuntamiento no ha comunicado la fecha en la que lo hará."
+   ],
+   "seo": [
+    "plaza-vicente-romero-munoz-santuario-aguila-alcala",
+    "Plaza Vicente Romero Muñoz junto al Águila, en Alcalá",
+    "El Pleno de Alcalá de Guadaíra dedica la plaza del Santuario del Águila a Vicente Romero Muñoz, investigador local y antiguo concejal de UCD.",
+    [
+     "Vicente Romero Muñoz",
+     "Santuario del Águila",
+     "Hermandad del Águila",
+     "Pleno de Alcalá",
+     "callejero",
+     "historia de Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
+   "sec": "alcala",
+   "kicker": "Reyes Magos",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10080/%E2%80%8Bel-ayuntamiento-coordina-el-operativo-para-las-salidas-de-las-cabalgatas-de-reyes-magos",
+   "title": "Horarios y recorridos de las tres cabalgatas de Reyes de Alcalá y de los Heraldos, del 4 al 6 de enero",
+   "sub": "La principal sale el martes 5 a las 17.00; el día de Reyes desfilan la del Campo de las Beatas por la mañana y la de Silos por la tarde",
+   "caption": "Reunión del «Plan Caramelos», con la delegada de Fiestas Mayores, Rocío Bastida, representantes de las cabalgatas y de los servicios municipales.",
+   "foto": "cabalgatas-2027-plan-caramelos-reunion-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Los Heraldos Reales saldrán a caballo por el centro de Alcalá de Guadaíra el lunes 4 de enero de 2027, a las 18.30.",
+    "La Cabalgata de Reyes Magos recorrerá la ciudad el martes 5 de enero, de 17.00 a 21.00.",
+    "La del Campo de las Beatas saldrá el miércoles 6 a las 11.30 y la de Silos, el mismo día a las 17.00.",
+    "El Ayuntamiento ha reunido a las entidades y a los servicios municipales para preparar la seguridad, el tráfico y la limpieza."
+   ],
+   "body": [
+    "Alcalá de Guadaíra tendrá tres cabalgatas de Reyes Magos y un cortejo de Heraldos Reales entre el 4 y el 6 de enero de 2027. El Ayuntamiento ha publicado los horarios y los recorridos tras reunir a las entidades organizadoras con la Policía Local, Protección Civil, la empresa municipal Aira y los servicios de tráfico y equipamientos urbanos.",
+    "La reunión, que el Ayuntamiento llama «Plan Caramelos», la presidió la delegada de Fiestas Mayores, Rocío Bastida (PSOE). En ella se trataron los recorridos, los dispositivos de seguridad y limpieza, los cortes de tráfico, los aparcamientos, la altura de los cables, el apoyo sanitario y las inspecciones previas. El Ayuntamiento no ha detallado todavía los cortes ni las zonas donde se prohibirá aparcar.",
+    "## Lunes 4: los Heraldos Reales",
+    "El cortejo a caballo de la Asociación Amigos de los Reyes Magos sale a las 18.30 de la plaza del Derribo. Pasa por José Lafita, plaza del Duque, La Mina, Cervantes, la Plazuela, Mairena, Santa Ana, San Sebastián, plaza de la Almazara y Pepe Luces. Llega a la Casa de la Cultura a las 20.30.",
+    "## Martes 5: la Cabalgata de Reyes Magos",
+    "La misma asociación, que lleva <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>meses construyendo sus carrozas</a>, organiza la comitiva principal. Sale a las 17.00 de la calle Escultor Duque Cornejo y entra a las 21.00 en el mismo punto.",
+    "El itinerario incluye, por este orden, avenida Escultora la Roldana, Antonio Maura, Sagasta, 28 de Febrero, Pepe Corzo, Antón de Medellín, Alonso Gascón, Princesa Sofía, Federico García Lorca, Jorge Guillén, Esperanza Macarena, Los Claveles, Ortega y Gasset, Malasmañanas, Garci Pérez de Vargas, Fernando Arias de Saavedra, Joaquín Hazañas, General Prim, Pepe Luces y San Sebastián.",
+    "Sigue por Cristo del Amor, Gutiérrez de Alba, plaza del Paraíso, La Plata, Alcalá y Ortí, Herreros, La Mina, plaza de Cervantes, la Plazuela, Antonio Mairena, rotonda de Beca, 28 de Febrero, Salud Gutiérrez, Zuloaga y Escultora la Roldana.",
+    "## Miércoles 6: Campo de las Beatas y Silos",
+    "La Asociación Reyes Magos Campo de las Beatas recorre la zona sur de 11.30 a 14.30. Sale por Reyes Católicos y pasa, entre otras calles, por Francisco Pizarro, Diego de Almagro, Martín Alonso Pinzón, Rábida, Bernal Díaz del Castillo, Cardenal Amigo Vallejo, Machu Pichu, Hernán Cortés, Cuba, Pedro de Valdivia, Puerto de Palos, Santa María y Rodrigo de Triana.",
+    "Por la tarde sale la Cabalgata ReyeSilos, que <a href='#reyesilos-presenta-carrozas-cortejo-real-6-enero-2027'>presentó sus carrozas el sábado 12</a>. Parte a las 17.00 de la avenida Mar Mediterráneo y termina a las 21.00 en Mar Egeo. Cruza la avenida de la Constitución, Lope de Vega, Silos, Trigo, plaza Conde de Colombí, Luis Romera Ojeda, Isaac Albéniz, Centeno, Espiga, Maíz, plaza de España, Gestoso, Rafael de los Santos, Pescadería, plaza de Cervantes, La Plata, plaza del Paraíso, plaza de San Mateo, Barrio Obrero y Atilano de Acevedo.",
+    "<span class='howto'>Heraldos Reales: lunes 4 de enero, 18.30, plaza del Derribo. Cabalgata de Reyes Magos: martes 5, 17.00, calle Escultor Duque Cornejo. Campo de las Beatas: miércoles 6, 11.30, Reyes Católicos. ReyeSilos: miércoles 6, 17.00, avenida Mar Mediterráneo. Los recorridos completos, calle a calle, están en <a href='https://www.alcaladeguadaira.es/noticias/10080/%E2%80%8Bel-ayuntamiento-coordina-el-operativo-para-las-salidas-de-las-cabalgatas-de-reyes-magos'>la web del Ayuntamiento</a>.</span>"
+   ],
+   "seo": [
+    "cabalgatas-reyes-magos-alcala-guadaira-2027-recorridos",
+    "Cabalgatas de Reyes 2027 en Alcalá: horarios y recorridos",
+    "Horarios y recorridos de las tres cabalgatas de Reyes Magos de Alcalá de Guadaíra y de los Heraldos Reales: salidas del 4 al 6 de enero de 2027.",
+    [
+     "Cabalgata de Reyes Magos",
+     "Heraldos Reales",
+     "ReyeSilos",
+     "Campo de las Beatas",
+     "Navidad 2026",
+     "Rocío Bastida"
+    ]
+   ]
+  },
+  {
+   "id": "pleno-ordenanza-cesion-espacios-municipales-pp-dia-constitucion",
+   "sec": "politica",
+   "kicker": "Pleno",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=qLMt4HBb4n0&t=733s",
+   "title": "El Pleno pide por unanimidad una ordenanza que regule la cesión de espacios municipales a asociaciones",
+   "sub": "La propuesta es del PP, que no logró en cambio el apoyo del gobierno para fijar un programa anual por el Día de la Constitución",
+   "caption": "El portavoz del PP de Alcalá, Esaú Pérez, durante su valoración del Pleno de diciembre.",
+   "foto": "pleno-diciembre-pp-cesion-espacios-esau-perez-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El Pleno de Alcalá de Guadaíra aprobó por unanimidad el 15 de diciembre de 2026 la moción del PP para regular la cesión permanente de espacios municipales.",
+    "La normativa municipal solo regula ahora la cesión temporal, según el PP.",
+    "La segunda moción popular, un programa fijo de actos por el Día de la Constitución, no salió adelante."
+   ],
+   "body": [
+    "El Pleno de Alcalá de Guadaíra aprobó por unanimidad el martes 15 de diciembre de 2026 la propuesta del PP para crear una ordenanza que regule la cesión permanente de espacios municipales a asociaciones, entidades y colectivos. La segunda moción del grupo, sobre el Día de la Constitución, no reunió los votos necesarios.",
+    "El portavoz popular, Esaú Pérez, explicó en declaraciones a El Panadero que la normativa municipal solo contempla la cesión temporal de los locales. La nueva norma debe fijar las condiciones de las cesiones indefinidas. A su juicio, servirá para que el patrimonio público se ponga a disposición de las entidades «de una forma reglada» y no dependa del gobierno de cada momento ni de la afinidad con él.",
+    "Los dos socios del gobierno apoyaron la moción. La portavoz socialista, Mª Ángeles Ballesteros (PSOE), afirmó que el equipo de gobierno actualiza de forma continua sus ordenanzas y que está abierto a nuevas normas que den más garantías a quien quiera usar esos espacios.",
+    "El portavoz de Andalucía Por Sí, Christopher Rivas, defendió que haya además un registro público en el que se puedan consultar las condiciones y las características de cada cesión. No se ha anunciado cuándo estará el texto de la ordenanza.",
+    "## Desacuerdo por el 6 de diciembre",
+    "El PP proponía un calendario fijo de actividades para conmemorar cada año el Día de la Constitución. Pérez sostuvo que el contenido de la jornada se ha ido «devaluando» en los últimos años y pidió el mismo empeño que se pone en otras fechas, como el Día de la Bandera. También reclamó llevar la Constitución a colegios y entidades vecinales.",
+    "Rivas, responsable del Área de Identidad, respondió que el Ayuntamiento organiza para el 6 de diciembre lo mismo que para el 28 de febrero: un concierto de la Banda de Música en la Plazuela. Añadió que los dos ediles andalucistas fueron los únicos concejales presentes en el acto de este año.",
+    "El delegado recordó también que PP y Vox votaron en noviembre en contra de actividades con escolares, en referencia a <a href='#pleno-noviembre-mociones-tomillar-protocolo-obras'>la moción de Vox sobre los actos con menores</a>, y calificó de «dislate» que ahora las pidan para la Constitución. El portavoz de Vox, Pedro Navarro, aprovechó el debate para criticar al PSOE por normas que el Tribunal Constitucional ha anulado total o parcialmente.",
+    "## Críticas por la falta de asuntos de gestión",
+    "PP y Vox coincidieron en reprochar al gobierno municipal que llevara pocos puntos propios al Pleno. Navarro los redujo a los nombres de dos espacios públicos, entre ellos <a href='#plaza-vicente-romero-munoz-santuario-aguila-pleno'>la plaza dedicada a Vicente Romero Muñoz</a>, y una autorización para que un funcionario dé clases en la universidad. El concejal no adscrito, Manuel Araujo, definió la sesión como un «paripé».",
+    "El gobierno prevé llevar al Pleno antes de que acabe el mes <a href='#presupuesto-municipal-2027-161-millones-junta-gobierno'>el presupuesto de 2027, de 161 millones de euros</a>."
+   ],
+   "seo": [
+    "ordenanza-cesion-espacios-municipales-asociaciones-alcala",
+    "Alcalá regulará la cesión de espacios a asociaciones",
+    "El Pleno de Alcalá de Guadaíra aprueba por unanimidad la moción del PP para una ordenanza que regule la cesión permanente de espacios municipales.",
+    [
+     "Pleno de Alcalá",
+     "PP de Alcalá",
+     "Esaú Pérez",
+     "asociaciones",
+     "Christopher Rivas",
+     "Día de la Constitución"
+    ]
+   ]
+  },
+  {
+   "id": "pleno-mociones-vpo-tanteo-alcala-nos-importa-vox-gasto-diseminados",
+   "sec": "politica",
+   "kicker": "Pleno",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=qLMt4HBb4n0&t=1273s",
+   "title": "Sale adelante la moción de Alcalá Nos Importa para que el Ayuntamiento compre viviendas protegidas en venta",
+   "sub": "El gobierno se abstuvo; el Pleno rechazó incorporar el presupuesto alternativo del grupo y la propuesta de Vox para bajar impuestos",
+   "caption": "El portavoz de Alcalá Nos Importa, José Luis Roldán, en su valoración del Pleno de diciembre.",
+   "foto": "pleno-diciembre-mociones-vivienda-roldan-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El Pleno de Alcalá de Guadaíra dio el visto bueno el 15 de diciembre de 2026 al programa «Alcalá recupera vivienda», con la abstención del gobierno.",
+    "La moción plantea que el Ayuntamiento use su derecho preferente para comprar VPO que se pongan a la venta y destinarlas a alquiler asequible.",
+    "No salieron adelante el presupuesto alternativo de Alcalá Nos Importa ni la moción de Vox sobre gasto e impuestos."
+   ],
+   "body": [
+    "El Pleno de Alcalá de Guadaíra dio el visto bueno el martes 15 de diciembre de 2026 a la moción de Alcalá Nos Importa para crear el programa «Alcalá recupera vivienda», que busca ampliar el parque público de alquiler asequible. El gobierno municipal, formado por PSOE y Andalucía Por Sí, se abstuvo, según explicó el portavoz del grupo, José Luis Roldán.",
+    "La propuesta consiste en que el Ayuntamiento compre viviendas de protección oficial (VPO) ya construidas. La ley permite a la administración adelantarse a otros compradores cuando un propietario pone a la venta un piso protegido, una vez cumplidos los años en que no puede venderlo.",
+    "## Los números de Roldán",
+    "Roldán sostuvo en declaraciones a El Panadero que esa línea ya figuraba en el plan municipal de vivienda 2018-2023 y que el Ayuntamiento apenas la ha usado. Según sus datos, desde que Ana Isabel Jiménez es alcaldesa se han vendido 1.462 viviendas de este tipo y el Consistorio ha adquirido tres. «Si hubiéramos comprado nada más que la mitad, tendríamos 731 viviendas», afirmó.",
+    "El concejal cree que con la inversión prevista para las 191 viviendas protegidas en marcha se podrían haber comprado muchas más. La cifra equivale a la suma de las <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>107 en venta de Mar Mediterráneo</a> y las <a href='#zacatin-84-viviendas-alquiler-adjudicacion-31-diciembre'>84 de alquiler del Zacatín</a>, las dos promociones de la empresa municipal Vive Alcalá.",
+    "El Pleno rechazó la otra moción del grupo, que pedía estudiar e incorporar a las cuentas de 2027 las medidas de <a href='#alcala-nos-importa-presupuesto-alternativo-2027-145-millones'>su presupuesto alternativo, «Cada euro cuenta»</a>. Roldán aseguró que no pretendía sustituir el documento del gobierno. Entre sus propuestas citó un intercambiador junto al cementerio, con aparcamientos disuasorios y lanzaderas para conectar los barrios con el tranvía, Sevilla, los hospitales y las universidades.",
+    "## Vox pide menos impuestos y menos gasto",
+    "Tampoco prosperó la moción de Vox. La concejala Carmen Loscertales explicó que planteaba reducir tasas e impuestos municipales y compensarlo con recortes en los gastos que no sean servicios directos a los vecinos, como los de marketing o las actividades que su grupo considera ideológicas. Criticó además que el gobierno no negocie los presupuestos con la oposición y que los aprobara en Junta de Gobierno el mismo día del Pleno.",
+    "El portavoz de Andalucía Por Sí, Christopher Rivas, reprochó a Vox que no aportara «ni un solo dato» sobre el ahorro que supondría. En su opinión, ese partido llama gasto ideológico a todo el que no defiende su modelo de sociedad.",
+    "## Los diseminados y las urbanizaciones",
+    "El concejal no adscrito, Manuel Araujo, llevó al Pleno una propuesta para mejorar las infraestructuras, los servicios y la atención municipal en diseminados, urbanizaciones y núcleos periféricos. Denunció que en algunas de esas zonas faltan servicios básicos, como el autobús, y que los actos se concentran en el centro, lo que a su juicio perjudica al pequeño comercio y a la hostelería de las barriadas.",
+    "En la misma sesión se aprobó por unanimidad <a href='#pleno-ordenanza-cesion-espacios-municipales-pp-dia-constitucion'>una moción del PP sobre la cesión de espacios a asociaciones</a>."
+   ],
+   "seo": [
+    "mocion-compra-vpo-ayuntamiento-alcala-recupera-vivienda",
+    "Alcalá: luz verde a la moción para comprar VPO en venta",
+    "El Pleno de Alcalá de Guadaíra respalda el programa «Alcalá recupera vivienda» para que el Ayuntamiento compre VPO en venta y las destine a alquiler.",
+    [
+     "Alcalá Nos Importa",
+     "José Luis Roldán",
+     "vivienda protegida",
+     "Pleno de Alcalá",
+     "Vox Alcalá",
+     "Manuel Araujo",
+     "presupuesto 2027"
+    ]
+   ]
+  },
+  {
+   "id": "hotel-oromana-tercera-licitacion-concesion-plazo-18-enero",
+   "sec": "economia",
+   "kicker": "Hotel Oromana",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=qLMt4HBb4n0&t=718s",
+   "title": "Las empresas interesadas en el Hotel Oromana tienen hasta el 18 de enero para presentarse",
+   "sub": "Es el tercer intento de adjudicar la concesión, tras dos recursos que obligaron al Ayuntamiento a corregir los pliegos",
+   "caption": "Exterior del Hotel Oromana, en Alcalá de Guadaíra.",
+   "foto": "hotel-oromana-tercera-licitacion-18-enero-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El nuevo plazo para optar a la concesión del Hotel Oromana de Alcalá de Guadaíra termina el 18 de enero de 2027.",
+    "Es la tercera convocatoria, después de que el tribunal de recursos contractuales de la Junta estimara en parte dos recursos.",
+    "El contrato prevé 40 años de explotación y un valor estimado de casi 30 millones de euros."
+   ],
+   "body": [
+    "Las empresas interesadas en rehabilitar y explotar el Hotel Oromana, en Alcalá de Guadaíra, pueden presentarse a la nueva licitación hasta el 18 de enero de 2027. El delegado de Turismo, Christopher Rivas (Andalucía Por Sí), informó de la apertura del proceso en el Pleno celebrado el martes 15 de diciembre de 2026.",
+    "Es la tercera vez que el Ayuntamiento saca la concesión. El Tribunal Administrativo de Recursos Contractuales de Andalucía <a href='#hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion'>estimó en parte un segundo recurso</a> el 18 de noviembre y ordenó corregir los pliegos y conceder un plazo completo a los candidatos.",
+    "## Qué ha cambiado en los pliegos",
+    "El tribunal anuló los apartados que puntuaban las inversiones adicionales de los licitadores, porque no explicaban con claridad cómo se convertían esas cantidades en puntos. También mandó suprimir las mejoras libres y ajustar las condiciones técnicas a los criterios administrativos. La Junta de Gobierno aprobó los cambios a principios de diciembre.",
+    "Rivas explicó la semana pasada, en declaraciones a El Panadero, que los dos recursos los presentó la misma empresa y que los pliegos los redactan los servicios municipales. Dijo entonces que <a href='#vox-plan-turismo-oromana-museo-rivas-responde-cuestiones-tecnicas'>confiaba en que esta licitación fuera la definitiva</a>. Vox atribuye los retrasos a la falta de planificación del gobierno municipal.",
+    "## Cómo será el proceso",
+    "El 18 de enero acaba la primera fase. Con las solicitudes recibidas, el Ayuntamiento preseleccionará hasta cinco candidatos, que después presentarán su proyecto, según detalló el delegado. Por tanto, la adjudicación no será inmediata. El Ayuntamiento no ha dado una fecha para resolverla.",
+    "La concesión incluye la rehabilitación, la modernización y la posible ampliación del edificio, con el objetivo de que sea un hotel de cuatro estrellas. El contrato dura 40 años y su valor estimado es de casi 30 millones de euros.",
+    "Alcalá espera además la reapertura de otro hotel. La cadena AZZ Hoteles <a href='#hacienda-la-boticaria-reabre-17-marzo-2027-azz-hoteles'>abrirá la Hacienda La Boticaria el 17 de marzo de 2027</a>.",
+    "<span class='howto'>Qué: licitación de la concesión para rehabilitar y explotar el Hotel Oromana. Plazo de solicitudes: hasta el 18 de enero de 2027. Duración del contrato: 40 años. Dónde consultar los pliegos: Plataforma de Contratación del Sector Público (contrataciondelestado.es), en el perfil del Ayuntamiento de Alcalá de Guadaíra.</span>"
+   ],
+   "seo": [
+    "hotel-oromana-licitacion-concesion-18-enero-2027",
+    "Hotel Oromana: nueva licitación hasta el 18 de enero",
+    "El Ayuntamiento de Alcalá de Guadaíra abre por tercera vez la licitación del Hotel Oromana: 40 años de concesión y plazo hasta el 18 de enero.",
+    [
+     "Hotel Oromana",
+     "Christopher Rivas",
+     "contratación pública",
+     "turismo",
+     "concesión",
+     "Tribunal Administrativo de Recursos Contractuales de Andalucía"
+    ]
+   ]
+  },
+  {
+   "id": "ave-madrid-sevilla-reapertura-17-diciembre-60-por-ciento-trenes",
+   "sec": "alcala",
+   "kicker": "Transporte",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Adif",
+   "fuente_url": "https://www.adif.es/w/adif_restablece_17_diciembre_circulacion_linea_alta_velocidad_madrid-sevilla",
+   "title": "El AVE entre Sevilla y Madrid vuelve el jueves 17 con el 60 % de los trenes tras siete semanas cortado",
+   "sub": "Adif calcula que la línea tardará unos dos meses en recuperar todos los servicios; Renfe empieza con 117 circulaciones a la semana",
+   "caption": "Viajeros en una estación de la red de alta velocidad.",
+   "foto": "ave-madrid-sevilla-reapertura-estacion-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La línea de alta velocidad Madrid-Sevilla reabre el jueves 17 de diciembre de 2026, según Adif.",
+    "La programación inicial será de en torno al 60 % de los trenes habituales y llegará al 100 % en unos dos meses.",
+    "La línea estaba cortada desde el accidente de Urda (Toledo), del 28 de octubre, en el que murió una vecina de Alcalá."
+   ],
+   "body": [
+    "La línea de alta velocidad entre Madrid y Sevilla, la que usan los vecinos de Alcalá de Guadaíra para viajar a la capital desde Santa Justa, reabre el jueves 17 de diciembre de 2026. Adif, el administrador público de las vías, la mantenía cortada desde el accidente ferroviario de Urda (Toledo), ocurrido el 28 de octubre.",
+    "El servicio no volverá completo. La programación inicial será de en torno al 60 % de los trenes habituales, para vigilar de cerca el funcionamiento de la vía, y crecerá poco a poco hasta el 100 % en un plazo aproximado de dos meses. Renfe ha programado para empezar 117 circulaciones semanales entre Madrid y Sevilla, sumando los dos sentidos.",
+    "La reducción coincide con las vacaciones de Navidad. Quien tenga previsto viajar esos días encontrará menos horarios que antes del accidente y conviene que los consulte con su compañía.",
+    "## Qué se ha reparado y qué cambia",
+    "Adif asegura que ha terminado la reparación de la vía, la electrificación y la señalización del tramo afectado. También ha hecho inspecciones y simulacros en toda la línea, y todas las operadoras han circulado en pruebas sin viajeros. El fabricante del LZB, el sistema automático que protege a los trenes, lo ha revisado por completo.",
+    "Desde el 9 de diciembre se aplica además un procedimiento nuevo para cuando falle ese sistema. Antes de autorizar el paso de un tren habrá que comprobar que el tramo siguiente está libre. Si se pierde la comunicación y el convoy se detiene, deberá reanudar la marcha «a la vista» hasta la siguiente señal.",
+    "El corte se ha aprovechado para intensificar el mantenimiento entre Madrid y Córdoba, lo que ha permitido eliminar 15 limitaciones temporales de velocidad. Tras la reapertura, Adif inspeccionará la vía con trenes de medición dos veces al mes.",
+    "## El accidente, en el Pleno de Alcalá",
+    "Una vecina de Alcalá murió en el accidente de Urda. El Pleno municipal aprobó en noviembre <a href='#pleno-noviembre-mociones-tomillar-protocolo-obras'>una moción de Alcalá Nos Importa</a> que pide garantías en la modernización de la línea Madrid-Sevilla y que se aclaren las causas del siniestro.",
+    "<span class='howto'>Reapertura: jueves 17 de diciembre de 2026. Oferta inicial: en torno al 60 % de los trenes; 117 circulaciones semanales de Renfe entre Madrid y Sevilla. Servicio completo: en unos dos meses. Horarios y billetes: en las webs de cada compañía. Estado de la red: adif.es.</span>"
+   ],
+   "seo": [
+    "ave-madrid-sevilla-reapertura-17-diciembre-trenes",
+    "AVE Sevilla-Madrid: reabre el 17 con el 60 % de trenes",
+    "La línea de alta velocidad Madrid-Sevilla reabre el jueves 17 de diciembre de 2026 con en torno al 60 % de los trenes habituales, según informa Adif.",
+    [
+     "AVE Madrid-Sevilla",
+     "Adif",
+     "Renfe",
+     "accidente de Urda",
+     "alta velocidad",
+     "Santa Justa"
+    ]
+   ]
+  },
+  {
+   "id": "ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10084/el-ayuntamiento-aplaza-%E2%80%9Cla-ciudad-de-los-cuentos-de-navidad%E2%80%9D-al-domingo-27-de-diciembre-ante-la-prevision-de-lluvia-de-este-fin-de-semana",
+   "title": "Alcalá aplaza «La ciudad de los cuentos de Navidad» al domingo 27 por la previsión de lluvia",
+   "sub": "La jornada infantil de la Harinera del Guadaíra mantiene el horario, de 12.00 a 20.00, con talleres, cuentacuentos, luces y nevada",
+   "caption": "Cartel de «La ciudad de los cuentos de Navidad», con la nueva fecha del 27 de diciembre.",
+   "foto": "ciudad-cuentos-navidad-aplazada-27-diciembre-cartel-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "«La ciudad de los cuentos de Navidad» pasa del domingo 20 al domingo 27 de diciembre de 2026 por la previsión de lluvia.",
+    "Se celebrará en el exterior de la Harinera del Guadaíra, en Alcalá, de 12.00 a 20.00.",
+    "Habrá talleres, cuentacuentos, un concurso de postales, un castillo hinchable, un espectáculo de luces y una nevada."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha aplazado al domingo 27 de diciembre de 2026 «La ciudad de los cuentos de Navidad», la jornada infantil prevista para el domingo 20 en el exterior de la Harinera del Guadaíra. El motivo es la previsión de lluvia para este fin de semana. El horario no cambia: de 12.00 a 20.00.",
+    "La actividad se hace al aire libre. La Agencia Estatal de Meteorología <a href='#lluvia-vuelve-alcala-aemet-16-19-diciembre-2026'>prevé agua en Alcalá hasta el sábado 19</a>, con rachas fuertes de viento ese día. Para el domingo 20 la probabilidad baja, según la última predicción que recogió este periódico.",
+    "## Qué habrá en la Harinera",
+    "El programa se mantiene y el Ayuntamiento ha añadido detalles. Los niños podrán rellenar miniroscones de Reyes, participar en un concurso de postales navideñas, escuchar cuentacuentos y subir a un castillo hinchable. Habrá también representaciones, juegos y proyecciones infantiles.",
+    "Con la tarde avanzada llegarán un espectáculo de luces y una nevada. Durante el día funcionarán un puesto de buñuelos y una furgoneta de comida.",
+    "Organizan la cita las delegaciones de Cultura, Patrimonio y Museos y de Turismo, de las que es responsable Christopher Rivas (Andalucía Por Sí). Forma parte del <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa municipal de Navidad</a>.",
+    "## Otras citas del fin de semana",
+    "El cambio solo afecta a esta actividad. Se mantienen en el programa, bajo techo, los dos pases del <a href='#banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio'>Concierto de Navidad de la Banda de Alcalá</a>, el sábado 19 a las 12.00 y a las 19.30 en el Auditorio, y la comedia <a href='#amor-en-sevilla-comedia-del-arte-centro-san-miguel-19-diciembre'>«Amor en Sevilla»</a>, ese mismo día a las 20.00 en el Centro San Miguel.",
+    "Al cierre de esta información no constan cambios en otras citas en la calle, como el Rosco de Reyes Solidario del sábado 19 en la Plazuela o <a href='#i-marcha-papa-noel-el-naranjo-20-diciembre-nocla'>la I Marcha Papá Noel</a> del domingo 20.",
+    "<span class='howto'>«La ciudad de los cuentos de Navidad». Nueva fecha: domingo 27 de diciembre de 2026, de 12.00 a 20.00. Lugar: exterior de la Harinera del Guadaíra.</span>"
+   ],
+   "seo": [
+    "ciudad-cuentos-navidad-aplazada-27-diciembre-harinera",
+    "La Ciudad de los Cuentos de Alcalá, aplazada al día 27",
+    "La lluvia obliga a aplazar «La ciudad de los cuentos de Navidad» de Alcalá de Guadaíra al domingo 27 de diciembre, de 12.00 a 20.00, en la Harinera.",
+    [
+     "La ciudad de los cuentos de Navidad",
+     "Harinera del Guadaíra",
+     "Navidad 2026",
+     "actividades infantiles",
+     "Delegación de Cultura"
+    ]
+   ]
+  },
+  {
+   "id": "cortos-jovenes-alcala-gala-talleres-cine-gutierrez-alba-17-diciembre",
+   "sec": "cultura",
+   "kicker": "Cine",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10081/los-jovenes-muestran-su-talento-cinematografico-en-la-gala-de-clausura-de-los-talleres-de-cortos-de-la-delegacion-de-juventud",
+   "title": "Los jóvenes de Alcalá estrenan el jueves 17 cuatro cortos en el Teatro Gutiérrez de Alba",
+   "sub": "«La pantalla», «Circo web», «The Office» y «Pequeños conflictos» salen de los talleres de verano, con un grupo desde los ocho años por primera vez",
+   "caption": "Presentación de los talleres de cine de 2026 de la Delegación de Juventud de Alcalá de Guadaíra.",
+   "foto": "talleres-cine-jovenes-cortos-gala-2026-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Teatro Gutiérrez de Alba de Alcalá de Guadaíra estrena cuatro cortometrajes de jóvenes el jueves 17 de diciembre de 2026, a las 20.00.",
+    "Los han hecho los participantes en los talleres de la Delegación de Juventud, con la productora Arcuria.",
+    "La edición de 2026 ha tenido por primera vez un grupo para niños desde los ocho años."
+   ],
+   "body": [
+    "El Teatro Gutiérrez de Alba de Alcalá de Guadaíra acoge el jueves 17 de diciembre de 2026, a las 20.00, el estreno de cuatro cortometrajes escritos, rodados e interpretados por jóvenes de la ciudad. Son el resultado de los talleres de cine que organizó este verano la Delegación municipal de Juventud.",
+    "Los participantes trabajaron por grupos de edad con la productora Arcuria. Escribieron sus guiones, ensayaron, rodaron con material semiprofesional en distintos lugares de Alcalá y se encargaron del montaje y la posproducción.",
+    "## Los cuatro cortos",
+    "«La pantalla», de diez participantes de 8 a 12 años, cuenta la historia de unos chicos atrapados en la pantalla de un cine, donde se cruzan con personajes inquietantes. El argumento funciona como advertencia sobre el uso de las pantallas.",
+    "«Circo web» lo firman once alumnos de 8 a 14 años. Su protagonista es un circo que se rinde al atractivo de las redes sociales y pierde su identidad por el camino.",
+    "Los mayores, once jóvenes de 15 a 18 años, son los compañeros de trabajo de «The Office», una comedia ácida sobre las mentiras cotidianas.",
+    "El cuarto, «Pequeños conflictos», reúne a doce participantes de varias edades en el aula de convivencia de un instituto, con el amor, los celos y el poder como trasfondo.",
+    "## Dos novedades este año",
+    "La edición de 2026 ha usado por primera vez salas de la Casa de la Juventud, donde también se expusieron carteles y cuadros sobre los ocho años de los talleres. La otra novedad es el grupo para los más pequeños, desde los ocho años. La delegada de Juventud, Paula Fuster (PSOE), asegura que tuvo «una gran demanda», aunque el Ayuntamiento no ha dado la cifra de solicitudes.",
+    "El cine alcalareño coincide estos días con otra noticia: <a href='#premios-carmen-alcalarenos-nominados-rivera-la-casa-mejias-mantecon'>cuatro profesionales de la ciudad optan a los Premios Carmen</a> del cine andaluz, que se entregan el 30 de enero en Sevilla.",
+    "<span class='howto'>Gala de clausura de los talleres de cortometrajes 2026. Cuándo: jueves 17 de diciembre de 2026, 20.00. Dónde: Teatro Gutiérrez de Alba. El Ayuntamiento no ha indicado en su nota si hace falta invitación.</span>"
+   ],
+   "seo": [
+    "cortos-jovenes-alcala-teatro-gutierrez-alba-talleres-cine",
+    "Cuatro cortos de jóvenes de Alcalá se estrenan el 17",
+    "El Teatro Gutiérrez de Alba de Alcalá de Guadaíra estrena el 17 de diciembre los cuatro cortos de los talleres de cine de Juventud de este año.",
+    [
+     "talleres de cine",
+     "Teatro Gutiérrez de Alba",
+     "cortometrajes",
+     "Delegación de Juventud",
+     "Casa de la Juventud",
+     "Paula Fuster"
+    ]
+   ]
+  },
+  {
+   "id": "gecor-incidencias-urbanas-alcala-30-por-ciento-arreglos-whatsapp",
+   "sec": "alcala",
+   "kicker": "Servicios",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Alcaldesa de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1133014189741831/",
+   "title": "Alcalá sumará un asistente virtual y otro de WhatsApp al sistema de avisos de averías en la calle",
+   "sub": "La alcaldesa cifra en un 30 % el aumento de los arreglos terminados en el último año; no hay fecha ni coste de las mejoras",
+   "caption": "Fotograma del vídeo difundido por la alcaldesa sobre los avisos de incidencias urbanas en Alcalá.",
+   "foto": "gecor-avisos-incidencias-whatsapp-of.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra incorporará un asistente virtual y otro de WhatsApp a Gecor, su sistema de avisos de incidencias urbanas.",
+    "Según la alcaldesa, en el último año se terminó un 30 % más de arreglos.",
+    "No se ha informado del número de avisos, del coste de las mejoras ni de la fecha en que estarán listas."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra incorporará un asistente virtual y otro de WhatsApp a Gecor, la plataforma con la que los vecinos avisan de desperfectos en calles y espacios públicos. Lo ha anunciado la alcaldesa, Ana Isabel Jiménez (PSOE), en un vídeo publicado el miércoles 16 de diciembre de 2026 en su perfil de Facebook.",
+    "Según la alcaldesa, el sistema ha mejorado durante el último año: los arreglos finalizados han crecido un 30 % y el 70 % de los usuarios valora el servicio de forma muy positiva. La publicación no dice cuántos avisos se recibieron, cuántos siguen pendientes ni cuánto se tarda de media en resolverlos.",
+    "## Qué va a cambiar",
+    "Las mejoras anunciadas son cuatro: una plataforma más intuitiva, un programa automático que atenderá a los usuarios, un asistente de WhatsApp y la conexión de los avisos con el sistema de tramitación administrativa del Ayuntamiento. El objetivo declarado es facilitar la comunicación y agilizar la respuesta.",
+    "Jiménez no ha concretado cuándo estarán disponibles ni cuánto costarán.",
+    "Gecor sirve para comunicar averías o desperfectos en la vía pública y en otros elementos urbanos que necesitan una reparación o una mejora. En el vídeo aparece también un número de WhatsApp, el 955 796 011, rotulado como canal para la comunicación de incidencias urbanas.",
+    "## Una queja entre los comentarios",
+    "Entre las respuestas a la publicación hay alguna queja. Una usuaria asegura que lleva tres años avisando de un agujero en la calzada en la calle Cuba, en la subida hacia Bartolomé de las Casas, y que sigue sin arreglar. Es su versión: este periódico no ha comprobado el estado de ese punto.",
+    "El mantenimiento de calles y edificios es una de las partidas que crecen en el <a href='#presupuesto-municipal-2027-161-millones-junta-gobierno'>proyecto de presupuesto para 2027</a>. El gobierno municipal reserva 49,3 millones de euros para servicios públicos, un 7,5 % más, y vincula la subida a la conservación de edificios y espacios nuevos.",
+    "<span class='howto'>Para avisar de un desperfecto en la calle: plataforma municipal Gecor o WhatsApp 955 796 011, según el vídeo del Ayuntamiento. Centralita municipal: 955 796 000.</span>"
+   ],
+   "seo": [
+    "gecor-alcala-incidencias-urbanas-whatsapp-asistente",
+    "Alcalá: WhatsApp y asistente virtual para avisar de averías",
+    "El Ayuntamiento de Alcalá de Guadaíra añadirá un asistente virtual y otro de WhatsApp a Gecor, su sistema para avisar de averías en la calle.",
+    [
+     "Gecor",
+     "incidencias urbanas",
+     "Ana Isabel Jiménez",
+     "mantenimiento urbano",
+     "atención ciudadana"
+    ]
+   ]
+  },
+  {
+   "id": "club-natacion-alcala-ana-perez-presidenta-junta-directiva-mujeres",
+   "sec": "deportes",
+   "kicker": "Natación",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Banquillo",
+   "fuente_url": "https://elbanquilloweb.com/2026/12/16/ana-perez-nueva-presidenta-del-club-natacion-alcala/",
+   "title": "Ana Pérez asume la presidencia del Club Natación Alcalá con una junta directiva formada solo por mujeres",
+   "sub": "El relevo llega en un mes en el que el club ha ganado 16 medallas en el Campeonato de Andalucía de invierno",
+   "caption": "Acto de presentación de la temporada 2026/2027 del Club Natación Alcalá en la Casa de la Juventud.",
+   "foto": "club-natacion-alcala-ana-perez-presidenta-of.jpg",
+   "fotocredito": "El Banquillo",
+   "claves": [
+    "Ana Pérez es la nueva presidenta del Club Natación Alcalá.",
+    "Su junta directiva está formada solo por mujeres.",
+    "El club ha sumado en diciembre de 2026 16 medallas en el Campeonato de Andalucía Infantil y Júnior de Invierno."
+   ],
+   "body": [
+    "Ana Pérez es la nueva presidenta del Club Natación Alcalá, de Alcalá de Guadaíra. La acompaña una junta directiva en la que solo hay mujeres, según ha informado El Banquillo el miércoles 16 de diciembre de 2026.",
+    "No se han difundido los nombres del resto de la directiva ni la duración del mandato.",
+    "## Un club que acaba de ganar 16 medallas",
+    "El relevo se conoce dos días después del balance de la última gran cita de la temporada. El club <a href='#club-natacion-alcala-16-medallas-campeonato-andalucia-invierno'>cerró el Campeonato de Andalucía Infantil y Júnior de Invierno con 16 medallas</a>: cinco oros, seis platas y cinco bronces. Su equipo infantil masculino fue segundo en la clasificación general.",
+    "La nueva etapa coincide también con el cambio de imagen. El 3 de diciembre, la entidad <a href='#club-natacion-alcala-nueva-equipacion-temporada-2026-2027'>presentó en la Casa de la Juventud su equipación para la temporada 2026/2027</a>, entregó las camisetas a los nadadores de todas las categorías y reconoció a los que han destacado en campeonatos de Andalucía y de España.",
+    "En aquel acto, el club dio a conocer su proyecto deportivo y agradeció el apoyo de los patrocinadores, que ayudan a sostener su crecimiento. Estaba prevista la presencia del Ayuntamiento, de la Federación Andaluza de Natación y del Louletano, un club portugués.",
+    "## Campaña solidaria hasta el viernes",
+    "El club mantiene abierta hasta el viernes 18 de diciembre <a href='#club-natacion-alcala-recogida-solidaria-ropero-socorro'>una recogida de productos infantiles para el Ropero del Socorro</a>, la obra social de la Hermandad de Jesús. Pide pañales, leche, cereales y artículos de higiene para familias con niños de hasta cinco años.",
+    "<span class='howto'>Recogida solidaria del Club Natación Alcalá: hasta el viernes 18 de diciembre de 2026. Las donaciones se entregan a los monitores o entrenadores del club, de lunes a viernes.</span>"
+   ],
+   "seo": [
+    "ana-perez-presidenta-club-natacion-alcala",
+    "Ana Pérez, nueva presidenta del Club Natación Alcalá",
+    "Ana Pérez preside el Club Natación Alcalá con una junta directiva solo de mujeres, tras las 16 medallas en el Campeonato de Andalucía de invierno.",
+    [
+     "Club Natación Alcalá",
+     "Ana Pérez",
+     "natación",
+     "deporte femenino",
+     "Ropero del Socorro"
+    ]
+   ]
+  },
+  {
+   "id": "pregon-salesiano-navidad-alberto-mallado-22-diciembre-capilla-carmen",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-16",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Alberto Mallado pronunciará el XIX Pregón Salesiano de Navidad de Alcalá el martes 22 de diciembre",
+   "sub": "El acto empieza a las 20.00 en la capilla de Nuestra Señora del Carmen; el cartel lleva un dibujo de una alumna de 1.º de ESO",
+   "caption": "Cartel del XIX Pregón Salesiano de Navidad de Alcalá de Guadaíra.",
+   "foto": "pregon-salesiano-navidad-2026-cartel-of.jpg",
+   "fotocredito": "Salesianos Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "Alberto Mallado Expósito pronunciará el XIX Pregón Salesiano de Navidad de Alcalá de Guadaíra.",
+    "Será el martes 22 de diciembre de 2026, a las 20.00, en la capilla de Nuestra Señora del Carmen.",
+    "El cartel está ilustrado con el dibujo de una alumna de 1.º de ESO."
+   ],
+   "body": [
+    "Alberto Mallado Expósito pronunciará el XIX Pregón Salesiano de Navidad de Alcalá de Guadaíra el martes 22 de diciembre de 2026, a las 20.00, en la capilla de Nuestra Señora del Carmen. El acto lo convocan los Salesianos de Alcalá, como recoge el cartel de esta edición.",
+    "El cartel está ilustrado con un dibujo de una alumna de 1.º de Educación Secundaria Obligatoria. Muestra a una niña de espaldas que contempla el alumbrado navideño de una calle.",
+    "## Otros pregones de esta Navidad",
+    "Es la segunda cita de este tipo en diez días. El domingo 13, el tesorero del Consejo de Hermandades, Luis Giráldez, <a href='#luis-giraldez-xlii-pregon-navidad-ciudad-san-juan-de-dios'>pronunció el XLII Pregón de Navidad de la Ciudad San Juan de Dios</a>.",
+    "El pregón llega tras un fin de semana con varios conciertos. El colegio Salesianos participa en uno de ellos: sus alumnos actúan el sábado 19 en <a href='#banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio'>el Concierto de Navidad de la Banda de Alcalá</a>, en el Auditorio Riberas del Guadaíra. El domingo 20, la Coral de Jesús Nazareno <a href='#coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre'>canta en Santiago a beneficio de AFAR</a>.",
+    "<span class='howto'>XIX Pregón Salesiano de Navidad, a cargo de Alberto Mallado Expósito. Cuándo: martes 22 de diciembre de 2026, 20.00. Dónde: capilla de Nuestra Señora del Carmen, Alcalá de Guadaíra.</span>"
+   ],
+   "seo": [
+    "pregon-salesiano-navidad-alcala-alberto-mallado",
+    "Alberto Mallado, pregonero salesiano de Navidad en Alcalá",
+    "Alberto Mallado pronuncia el 22 de diciembre, a las 20.00, el XIX Pregón Salesiano de Navidad de Alcalá de Guadaíra en la capilla del Carmen.",
+    [
+     "Pregón Salesiano",
+     "Alberto Mallado",
+     "Salesianos Alcalá",
+     "capilla del Carmen",
+     "Navidad 2026"
+    ]
+   ]
+  },
   {
    "id": "tranvia-alcala-2027-plan-transporte-metropolitano-sevilla-munoz-atanet",
    "sec": "alcala",
@@ -864,7 +1406,7 @@ window.EP = {
     "El viernes 18 lloverá sobre todo en la primera mitad del día, con un 100 % de probabilidad hasta las 12.00 y un 25 % después, y rachas de 45 kilómetros por hora. El sábado 19 la probabilidad vuelve a ser del 100 %, con viento del suroeste de 25 kilómetros por hora y rachas de 55. La máxima llegará a 20 grados.",
     "El domingo 20 la probabilidad baja al 20 %, con intervalos nubosos y una máxima de 17 grados. El lunes 21 la AEMET no espera lluvia.",
     "## Las citas navideñas al aire libre",
-    "El cambio de tiempo coincide con varios actos en la calle. El sábado 19, a las 16.30, la Hermandad de la Tercera Palabra reparte en La Plazuela su <a href='#rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre'>Rosco de Reyes Solidario</a>. El domingo 20 están previstas la <a href='#i-marcha-papa-noel-el-naranjo-20-diciembre-nocla'>I Marcha Papá Noel</a>, a las 10.30 desde el Parque de la Nocla, y «La ciudad de los cuentos de Navidad», de 12.00 a 20.00 en el exterior de la Harinera. Sus organizadores no han anunciado cambios por la previsión.",
+    "El cambio de tiempo coincide con varios actos en la calle. El sábado 19, a las 16.30, la Hermandad de la Tercera Palabra reparte en La Plazuela su <a href='#rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre'>Rosco de Reyes Solidario</a>. El domingo 20 está prevista la <a href='#i-marcha-papa-noel-el-naranjo-20-diciembre-nocla'>I Marcha Papá Noel</a>, a las 10.30 desde el Parque de la Nocla. El Ayuntamiento ha aplazado por la previsión de lluvia <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>«La ciudad de los cuentos de Navidad»</a>, que pasa del domingo 20 al domingo 27, también de 12.00 a 20.00 en el exterior de la Harinera. De las otras dos citas no constan cambios.",
     "El último episodio destacado de lluvia y viento en la ciudad fue el de la borrasca Charles, el miércoles 11 de noviembre. El Ayuntamiento cerró entonces los parques, los jardines, el recinto del Castillo y las instalaciones deportivas. El temporal pasó con cortes de luz en algunos puntos del centro y caída de ramas en la zona de Los Pinos, sin daños importantes.",
     "<span class='howto'>Previsión de la AEMET para Alcalá de Guadaíra. Miércoles 16: 15 % de lluvia de 12.00 a 18.00 y 100 % desde las 18.00, de 5 a 19 grados. Jueves 17: 100 %, de 8 a 16. Viernes 18: 100 %, de 9 a 18, rachas de 45 km/h. Sábado 19: 100 %, de 9 a 20, rachas de 55 km/h. Domingo 20: 20 %, de 8 a 17. Lunes 21: 0 %, de 6 a 17. La predicción se actualiza varias veces al día en aemet.es.</span>"
    ],
@@ -881,7 +1423,7 @@ window.EP = {
      "borrasca Charles"
     ]
    ],
-   "actualizada": "2026-12-16T07:06"
+   "actualizada": "2026-12-16T22:12"
   },
   {
    "id": "banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio",
@@ -910,10 +1452,10 @@ window.EP = {
     "## Más de 160 años de banda",
     "El delegado de Cultura, Christopher Rivas (Andalucía Por Sí), ha presentado el concierto como «una oportunidad para deleitarse con la trayectoria y experiencia musical de más de 160 años de la Banda y con nuevas formaciones de gran calidad que siguen haciendo crecer este proyecto».",
     "La banda pertenece a la Asociación Musical Nuestra Señora del Águila, que tiene además coral, orquesta de cámara, banda académica y escuela de música. Todas esas formaciones compartieron escenario el 29 de noviembre en el <a href='#concierto-santa-cecilia-auditorio-riberas-29-noviembre'>concierto de Santa Cecilia</a>, en el mismo auditorio. El pasado sábado 12, otra de sus agrupaciones, la Guadaíra Big Band, <a href='#zambomba-flamenca-castillo-guadaira-big-band-plazuela-navidad-cultura'>tocó jazz en La Plazuela</a>.",
-    "## El domingo, cuentos y nevada en la Harinera",
-    "El programa cultural del fin de semana sigue el domingo 20 de diciembre con «La ciudad de los cuentos de Navidad», en el exterior de la Harinera del Guadaíra, de 12.00 a 20.00. Habrá representaciones, talleres, juegos navideños, un concurso de postales y proyecciones para niños, además de un espectáculo de luces y una nevada. El cartel anuncia también visitas guiadas a la Harinera.",
+    "## Los cuentos de la Harinera pasan al día 27",
+    "La otra cita cultural del fin de semana, <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>«La ciudad de los cuentos de Navidad»</a>, se ha aplazado por la previsión de lluvia del domingo 20 al domingo 27 de diciembre. Será en el exterior de la Harinera del Guadaíra, de 12.00 a 20.00. Habrá representaciones, talleres, juegos navideños, un concurso de postales y proyecciones para niños, además de un espectáculo de luces y una nevada. El cartel anuncia también visitas guiadas a la Harinera.",
     "La víspera del concierto, el viernes 18 a las 20.30, el mismo auditorio acoge a Cantores de Híspalis, con <a href='#cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre'>invitaciones que se reparten en los distritos</a>.",
-    "<span class='howto'>Concierto de Navidad de la Banda de Alcalá. Cuándo: sábado 19 de diciembre de 2026, a las 12.00 y a las 19.30. Dónde: Auditorio Riberas del Guadaíra. Entradas para las dos sesiones: entradas.alcaladeguadaira.es. «La ciudad de los cuentos de Navidad»: domingo 20, de 12.00 a 20.00, exterior de la Harinera del Guadaíra.</span>"
+    "<span class='howto'>Concierto de Navidad de la Banda de Alcalá. Cuándo: sábado 19 de diciembre de 2026, a las 12.00 y a las 19.30. Dónde: Auditorio Riberas del Guadaíra. Entradas para las dos sesiones: entradas.alcaladeguadaira.es. «La ciudad de los cuentos de Navidad»: aplazada al domingo 27, de 12.00 a 20.00, exterior de la Harinera del Guadaíra.</span>"
    ],
    "seo": [
     "banda-alcala-concierto-navidad-2026-auditorio-riberas",
@@ -927,7 +1469,8 @@ window.EP = {
      "Coral Polifónica",
      "Navidad 2026"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-16T22:12"
   },
   {
    "id": "facua-denuncia-emasesa-787-correos-proteccion-datos",
@@ -1054,9 +1597,9 @@ window.EP = {
     "David Martínez Naranjo encarnará a Melchor; Álvaro Gómez García, a Gaspar, y Diego Fuentes Cruz, a Baltasar. Ángela Harana Sánchez será la Estrella de la Ilusión. Los cuatro fueron coronados el 21 de noviembre en un almuerzo en la Hacienda La Caridad.",
     "El programa del sábado incluía el encendido del cortejo, la visita del Cartero Real, música y un ambigú a precios populares, tal como <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>había anunciado la asociación</a>.",
     "## Dos cabalgatas en dos días",
-    "La de Silos sale el día de Reyes, un día después de la Cabalgata de Reyes Magos de Alcalá, que recorre la ciudad la tarde del 5 de enero y que también <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>construye sus carrozas desde hace meses</a>. ReyeSilos no ha publicado todavía en sus redes el recorrido ni el horario de 2027.",
+    "La de Silos sale el día de Reyes, un día después de la Cabalgata de Reyes Magos de Alcalá, que recorre la ciudad la tarde del 5 de enero y que también <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>construye sus carrozas desde hace meses</a>. ReyeSilos saldrá a las 17.00 de la avenida Mar Mediterráneo y terminará a las 21.00 en Mar Egeo, según <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>los horarios y recorridos de las tres cabalgatas</a> que ha publicado el Ayuntamiento.",
     "La entidad mantiene abierta su campaña de captación de socios, con los que financia la actividad de todo el año.",
-    "<span class='howto'>Cabalgata ReyeSilos: miércoles 6 de enero de 2027; recorrido y horario, pendientes de anuncio. Información para hacerse socio: 687 05 26 76.</span>"
+    "<span class='howto'>Cabalgata ReyeSilos: miércoles 6 de enero de 2027, de 17.00 a 21.00, con salida de la avenida Mar Mediterráneo. Información para hacerse socio: 687 05 26 76.</span>"
    ],
    "seo": [
     "cabalgata-reyesilos-carrozas-6-enero-2027",
@@ -1070,7 +1613,8 @@ window.EP = {
      "Navidad 2026",
      "Estrella de la Ilusión"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-16T22:12"
   },
   {
    "id": "san-mateo-v-zambomba-vecinos-cartero-real-balance",
