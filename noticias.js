@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo",
-    "fecha": "2026-12-02"
-   },
    {
     "id": "tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista",
     "fecha": "2026-12-03"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "afar-vivienda-acogida-reforma-obramat-voluntarios-alcala",
     "fecha": "2026-12-16"
+   },
+   {
+    "id": "tunel-tren-panaderos-lumbrera-1873-estaciones-punto-san-francisco",
+    "fecha": "2026-12-17"
    }
   ]
  },
@@ -170,12 +170,6 @@ window.EP = {
    "hasta": "2027-01-16"
   },
   {
-   "cuando": "16 dic, 19.00",
-   "que": "Conversaciones de Vida: conferencia de Isabel Rojas Estapé (aplazada)",
-   "donde": "Teatro Auditorio Riberas del Guadaíra",
-   "hasta": "2026-12-16"
-  },
-  {
    "cuando": "Jue 17 dic, 20.00",
    "que": "Estreno de los cortos de los Talleres de Cine para Jóvenes",
    "donde": "Teatro Gutiérrez de Alba",
@@ -241,7 +235,7 @@ window.EP = {
    "cuando": "Hasta 31 dic",
    "que": "Plazo para entregar la documentación y optar a las 84 viviendas de alquiler del Zacatín",
    "donde": "VIVE Alcalá y sede electrónica",
-   "noticia": "zacatin-84-viviendas-alquiler-adjudicacion-31-diciembre",
+   "noticia": null,
    "hasta": "2026-12-31"
   },
   {
@@ -349,13 +343,6 @@ window.EP = {
    "hasta": "2027-01-17"
   },
   {
-   "cuando": "Mié 16 dic, 20.00",
-   "que": "VII Zambomba Flamenca «Los Flamencos adoran al Mesías» (invitación en Oleum, avda. de Dos Hermanas, 3A)",
-   "donde": "Teatro Gutiérrez de Alba",
-   "noticia": "cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre",
-   "hasta": "2026-12-16"
-  },
-  {
    "cuando": "Sáb 19 dic, 20.30",
    "que": "«Aidalai», tributo a Mecano (entradas por internet)",
    "donde": "Teatro Gutiérrez de Alba",
@@ -389,9 +376,315 @@ window.EP = {
    "donde": "Salida: avenida Mar Mediterráneo",
    "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
    "hasta": "2027-01-06"
+  },
+  {
+   "cuando": "Sáb 19 dic, 11.30-13.00",
+   "que": "Cartero Real y taller de tarjetas de Navidad de la Hermandad del Rosario",
+   "donde": "Casa de hermandad del Rosario",
+   "noticia": "san-mateo-huchas-imagen-san-fernando-campana-cartero-real-rosario",
+   "hasta": "2026-12-19"
+  },
+  {
+   "cuando": "Dom 27 dic, 12.00",
+   "que": "Misa solemne de San Juan Evangelista de la Hermandad de la Borriquita",
+   "donde": "Hermandad de la Borriquita",
+   "noticia": "san-mateo-huchas-imagen-san-fernando-campana-cartero-real-rosario",
+   "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "Desde el vie 18 dic, 20 días",
+   "que": "Reclamaciones a la revisión de las tarifas del taxi para 2027",
+   "donde": "Secretaría del Ayuntamiento, plaza del Duque, 1",
+   "noticia": "taxi-alcala-tarifas-2027-informacion-publica-reclamaciones",
+   "hasta": "2027-01-19"
   }
  ],
  "noticias": [
+  {
+   "id": "bomberos-alcala-promocion-interna-32-plazas-admitidos-bop",
+   "sec": "alcala",
+   "kicker": "Empleo público",
+   "iso": "2026-12-17",
+   "hora": "07:19",
+   "src": "Boletín Oficial de la Provincia de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-provisional-de-personas-admitidas-y-excluidas-y-composicion-del-tribunal-de-la-convocatoria-para-la-provision-por-promocion-interna-de-veinticinco-plazas-de-Bombero-vacantes-en-la-plantilla-d/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá admite a 32 aspirantes para las 32 plazas de promoción interna de sus bomberos",
+   "sub": "El BOP publica las listas provisionales para 25 plazas de bombero, seis de jefe de dotación y una de subinspector, sin ningún excluido",
+   "caption": "Camión de los bomberos de Alcalá de Guadaíra.",
+   "foto": "bomberos-promocion-interna-32-plazas-camion-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El BOP de Sevilla publica el 17 de diciembre de 2026 las listas provisionales de tres procesos de promoción interna de los bomberos de Alcalá de Guadaíra.",
+    "Son 32 plazas: 25 de bombero, seis de jefe de dotación y una de subinspector. Hay 32 admitidos y ningún excluido.",
+    "La promoción interna está reservada a funcionarios, así que estos procesos no suman efectivos nuevos al parque.",
+    "Quien no figure en las listas tiene diez días hábiles para reclamar."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha admitido a 32 aspirantes para las 32 plazas de promoción interna convocadas en el servicio de bomberos: 25 de bombero, seis de jefe de dotación y una de subinspector. Las listas provisionales, sin ningún excluido, se publican este jueves 17 de diciembre de 2026 en el Boletín Oficial de la Provincia (BOP) de Sevilla.",
+    "En los tres procesos hay tantos candidatos como puestos. Las <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-provisional-de-personas-admitidas-y-excluidas-y-composicion-del-tribunal-de-la-convocatoria-para-la-provision-por-promocion-interna-de-veinticinco-plazas-de-Bombero-vacantes-en-la-plantilla-d/'>25 plazas de bombero</a> y las <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-provisional-de-personas-admitidas-y-excluidas-y-composicion-del-tribunal-de-la-convocatoria-para-la-provision-por-promocion-interna-de-seis-plazas-de-Jefatura-de-Dotacion-vacantes-en-la-plant/'>seis de jefe de dotación</a> son del subgrupo C1, y la <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-provisional-de-personas-admitidas-y-excluidas-y-composicion-del-tribunal-de-la-convocatoria-para-la-provision-por-promocion-interna-de-una-plaza-de-Subinspector-vacante-en-la-plantilla-de-per/'>plaza de subinspector</a>, del subgrupo B. Todas corresponden a la oferta de empleo público de 2026.",
+    "## Un cambio de categoría, sin efectivos nuevos",
+    "La promoción interna permite a un funcionario pasar a un grupo superior sin competir con aspirantes de fuera. Por eso estas 32 plazas mejoran la categoría de quienes ya trabajan en el Ayuntamiento, pero no aumentan la plantilla. Los cabos de bomberos que forman parte de los tribunales figuran en los anuncios en el subgrupo C2, por debajo del C1 de las plazas de bombero y de jefe de dotación.",
+    "La reclasificación al grupo C1 es una de las peticiones que la plantilla <a href='#bomberos-alcala-denuncian-falta-plantilla-vehiculo-altura'>expuso a El Panadero el 19 de noviembre</a>. Los bomberos sostenían entonces que la normativa andaluza de emergencias obliga a aplicarla antes de marzo de 2027 y que seguía sin fecha.",
+    "## La petición de más personal sigue abierta",
+    "Los bomberos <a href='#bomberos-concentracion-patio-ayuntamiento-plantilla-pagos'>se concentraron en el patio del Ayuntamiento</a> la semana pasada para pedir más efectivos y un calendario de pago de los servicios extraordinarios. En noviembre cifraron en 31 los bomberos operativos del parque, tres de ellos interinos, y reclamaron llegar al menos a 40.",
+    "Los puestos nuevos dependen de otro proceso: la oposición libre a <a href='#bomberos-oposicion-cinco-plazas-primera-prueba-2-diciembre'>cinco plazas de bombero</a>, que empezó el 2 de diciembre con 409 aspirantes admitidos.",
+    "El siguiente paso de la promoción interna es aprobar las listas definitivas y poner fecha a las pruebas. Los anuncios no la incluyen. Sí fijan el orden de actuación, que empezará por los apellidos que comiencen por la letra «Ñ» o, si no hay ninguno, por la «O».",
+    "<span class='howto'><b>Reclamaciones.</b> Plazo: diez días hábiles desde el día siguiente a la publicación en el BOP del 17 de diciembre de 2026. Pueden reclamar quienes no aparezcan ni como admitidos ni como excluidos. Las listas completas están también en el tablón de anuncios y en el Portal de Transparencia, en ciudadalcala.sedelectronica.es.</span>"
+   ],
+   "seo": [
+    "bomberos-alcala-promocion-interna-32-plazas",
+    "Bomberos de Alcalá: 32 admitidos para 32 plazas internas",
+    "El BOP publica las listas de la promoción interna de los bomberos de Alcalá de Guadaíra: 32 aspirantes para 32 plazas y ningún excluido de momento.",
+    [
+     "bomberos de Alcalá",
+     "promoción interna",
+     "empleo público",
+     "BOP de Sevilla",
+     "oferta de empleo 2026",
+     "Ayuntamiento de Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "taxi-alcala-tarifas-2027-informacion-publica-reclamaciones",
+   "sec": "economia",
+   "kicker": "Movilidad",
+   "iso": "2026-12-17",
+   "hora": "07:19",
+   "src": "Boletín Oficial de la Provincia de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Informacion-publica-del-expediente-de-revision-de-tarifas-del-servicio-de-auto-taxi-del-ejercicio-2027/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá somete a reclamaciones la revisión de las tarifas del taxi para 2027",
+   "sub": "Los taxistas han aportado una nueva memoria económica; el anuncio no dice qué precios proponen",
+   "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra, en la plaza del Duque, donde se puede consultar el expediente.",
+   "foto": "ayuntamiento-alcala-plaza-del-duque-tarifas-taxi-of.jpg",
+   "fotocredito": "CarlosVdeHabsburgo / Wikimedia Commons (CC BY-SA 4.0)",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra tramita la revisión de las tarifas del taxi para 2027 a petición de las asociaciones de taxistas de la ciudad.",
+    "El expediente sale a información pública durante veinte días desde el 18 de diciembre de 2026.",
+    "El anuncio del BOP no detalla los nuevos precios ni el porcentaje de cambio.",
+    "El expediente se consulta en la Secretaría municipal, en la plaza del Duque, 1."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha sacado a información pública la revisión de las tarifas del taxi para 2027. El <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Informacion-publica-del-expediente-de-revision-de-tarifas-del-servicio-de-auto-taxi-del-ejercicio-2027/'>anuncio</a>, publicado este jueves 17 de diciembre de 2026 en el Boletín Oficial de la Provincia (BOP) de Sevilla, abre un plazo de veinte días para consultar el expediente y presentar reclamaciones o sugerencias.",
+    "La revisión la han pedido la Unión Local de Autónomos del Taxi y Radio Taxi de Alcalá de Guadaíra, que han aportado al expediente una nueva memoria económica. Ese documento es el que justifica los precios que se proponen. El anuncio, firmado el 14 de diciembre por el secretario general del Ayuntamiento, José Antonio Bonilla Ruiz, no recoge las tarifas planteadas ni cuánto cambiarían respecto a las actuales.",
+    "## Quién puede opinar",
+    "La audiencia se dirige a las asociaciones del sector del taxi, a las de consumidores y usuarios y a los sindicatos con representación en Alcalá. Es un trámite obligatorio según el artículo 58.2 del reglamento andaluz del taxi, aprobado por el Decreto 35/2012, antes de que se aprueben precios nuevos.",
+    "Mientras el expediente no termine, siguen en vigor las tarifas actuales. El Ayuntamiento no ha indicado cuándo prevé aplicar las nuevas.",
+    "## Un servicio en discusión",
+    "La revisión llega dos semanas después de que la Federación de Industriales y Comerciantes de Alcalá (FICA) y la Asociación de Hosteleros <a href='#taxis-alcala-28-de-46-licencias-operativas-fica-hosteleros'>pidieran medidas por la falta de taxis</a>. Según sus datos, solo 28 de las 46 licencias concedidas en el municipio están en servicio. El anuncio del BOP trata únicamente de los precios y no menciona el número de licencias.",
+    "El plazo empieza a contar el viernes 18 de diciembre. El texto no aclara si los veinte días son hábiles o naturales. La ley de procedimiento administrativo establece que son hábiles cuando no se dice otra cosa; con ese cómputo, terminaría el martes 19 de enero de 2027.",
+    "<span class='howto'><b>Cómo consultar el expediente.</b> Número: 18544/2026. Dónde: Secretaría del Ayuntamiento de Alcalá de Guadaíra, plaza del Duque, 1, en horario de oficina. Plazo: veinte días desde el 18 de diciembre de 2026. Se pueden presentar reclamaciones y sugerencias.</span>"
+   ],
+   "seo": [
+    "tarifas-taxi-alcala-guadaira-2027",
+    "Tarifas del taxi en Alcalá para 2027: plazo para alegar",
+    "El Ayuntamiento de Alcalá de Guadaíra somete a información pública durante veinte días la revisión de las tarifas del taxi para el año 2027.",
+    [
+     "taxi",
+     "tarifas 2027",
+     "Radio Taxi Alcalá",
+     "Ayuntamiento de Alcalá",
+     "BOP de Sevilla",
+     "movilidad"
+    ]
+   ]
+  },
+  {
+   "id": "emasesa-arterias-ranilla-adufe-expropiacion-31-fincas-alcala",
+   "sec": "alcala",
+   "kicker": "Agua",
+   "iso": "2026-12-17",
+   "hora": "07:19",
+   "src": "Boletín Oficial de la Provincia de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Expediente-de-expropiacion-forzosa-urgente-de-los-bienes-afectados-por-el-Proyecto-de-sustitucion-de-arterias-O533-y-O800-desde-la-segunda-cintura-hasta-Adufe-Bajo-y-aprobacion-inicial-de-la-relacio/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá inicia la expropiación urgente de terrenos en 31 fincas para renovar una gran tubería de Emasesa",
+   "sub": "La obra entre la depuradora de Ranilla y la zona de Adufe se adjudicó en abril a Azvi por 3,8 millones; los afectados tienen veinte días para alegar",
+   "caption": "Patio de la sede central de Emasesa, en Sevilla, en una imagen de archivo.",
+   "foto": "emasesa-sede-sevilla-patio-of.jpg",
+   "fotocredito": "Seviwiki / Wikimedia Commons (CC BY-SA 3.0)",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha iniciado la expropiación urgente de terrenos para el proyecto de Emasesa que sustituye una gran tubería entre Ranilla y Adufe Bajo.",
+    "La relación publicada en el BOP incluye 31 fincas. La mayor parte de la superficie se ocupará solo durante la obra.",
+    "Emasesa adjudicó el primer tramo a Azvi el 27 de abril de 2026 por 3,83 millones de euros.",
+    "Los interesados tienen veinte días para presentar alegaciones desde el 18 de diciembre de 2026."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha iniciado la expropiación forzosa, por el procedimiento de urgencia, de los terrenos que Emasesa necesita para renovar una de sus grandes tuberías entre la depuradora de Ranilla y la zona de Adufe Bajo. El <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Expediente-de-expropiacion-forzosa-urgente-de-los-bienes-afectados-por-el-Proyecto-de-sustitucion-de-arterias-O533-y-O800-desde-la-segunda-cintura-hasta-Adufe-Bajo-y-aprobacion-inicial-de-la-relacio/'>anuncio</a> sale este jueves 17 de diciembre de 2026 en el Boletín Oficial de la Provincia (BOP) con la relación de bienes afectados.",
+    "La Junta de Gobierno Local acordó abrir el expediente el 16 de octubre. Emasesa, la empresa metropolitana de aguas, será la beneficiaria. El proyecto forma parte de su plan de obras en Alcalá para 2026 y 2027, que la misma Junta aprobó el 17 de abril.",
+    "## Casi todo el suelo se ocupa de forma temporal",
+    "La lista incluye 31 fincas: parcelas de labor, terrenos previstos para urbanizar, vías férreas y cauces. Según la suma hecha por El Panadero con los datos del anuncio, solo 1.223 metros cuadrados se expropian en pleno dominio. Otros 16.538 quedan con servidumbre de acueducto, que obliga a permitir el paso de la tubería, y 58.467 se ocupan mientras duren los trabajos.",
+    "Entre los titulares hay particulares y empresas, y también administraciones y entidades públicas: el propio Ayuntamiento, la Junta de Andalucía, Adif y la Confederación Hidrográfica del Guadalquivir.",
+    "## Una obra ya adjudicada",
+    "El expediente corresponde al primer tramo, que va de Ranilla a la conexión con la avenida de Andalucía. Emasesa lo sacó a concurso en septiembre de 2025 por 5,14 millones de euros, sin IVA, y lo adjudicó el 27 de abril de 2026 a Azvi por 3.831.363 euros, según la <a href='https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DkLUkVMXBuoeC9GJQOEBkQ%3D%3D'>Plataforma de Contratación del Sector Público</a>. Se presentaron doce ofertas. Los trabajos consisten en cambiar la conducción de 533 milímetros de diámetro por otra de 600, de fundición dúctil, desde la depuradora hasta Hacienda Dolores.",
+    "La depuradora de Ranilla es también el lugar donde Emasesa <a href='#emasesa-agua-regenerada-edar-ranilla-775000-m3'>ha pedido permiso para producir agua regenerada</a>. El anuncio del BOP no da fecha para el comienzo de las obras de la tubería.",
+    "La información pública dura veinte días desde el viernes 18 de diciembre. Si se cuentan como hábiles, que es lo que marca la ley cuando el anuncio no lo precisa, acabaría el martes 19 de enero de 2027.",
+    "<span class='howto'><b>Cómo alegar.</b> Expediente: 13633/2025. Dónde: Servicio de Urbanismo del Ayuntamiento, calle Bailén, 6, en horario de oficina, y en el Portal de Transparencia y el tablón electrónico municipal. Plazo: veinte días desde el 18 de diciembre de 2026.</span>"
+   ],
+   "seo": [
+    "emasesa-expropiacion-fincas-tuberia-ranilla-adufe",
+    "Emasesa: expropiación de 31 fincas en Alcalá por una tubería",
+    "El Ayuntamiento de Alcalá de Guadaíra abre la expropiación urgente de terrenos en 31 fincas para renovar la tubería de Emasesa entre Ranilla y Adufe.",
+    [
+     "Emasesa",
+     "expropiación",
+     "Adufe",
+     "depuradora de Ranilla",
+     "Azvi",
+     "Junta de Gobierno Local",
+     "BOP de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "tunel-tren-panaderos-lumbrera-1873-estaciones-punto-san-francisco",
+   "sec": "cultura",
+   "kicker": "Patrimonio",
+   "iso": "2026-12-17",
+   "hora": "07:19",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=LwvxZK0JQlc&t=428s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Una torre junto al Castillo da luz desde 1873 al túnel del tren de los panaderos",
+   "sub": "Los vendedores de pan subían con sus mulos en El Punto y los viajeros, en San Francisco; la línea SAC llegaba hasta Carmona",
+   "caption": "Una persona entra en el túnel del tren de los panaderos por la boca de la plaza del Perejil, en Alcalá de Guadaíra.",
+   "foto": "tunel-tren-panaderos-boca-perejil-lumbrera-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El túnel del tren de los panaderos conserva una lumbrera de 1873 que se ve desde la explanada del aparcamiento del Castillo de Alcalá de Guadaíra.",
+    "Los panaderos subían al tren en El Punto, a un lado del túnel, y los viajeros en la estación de San Francisco, al otro.",
+    "La línea se conocía como SAC, por Sevilla, Alcalá y Carmona, y tenía más de 40 kilómetros.",
+    "El último viaje con repartidores de pan fue el 31 de julio de 1962."
+   ],
+   "body": [
+    "Una torre cuadrada de unos tres metros de lado, situada junto a la explanada del aparcamiento del Castillo de Alcalá de Guadaíra, ilumina y ventila desde 1873 el túnel del tren de los panaderos. Es la lumbrera de la galería, que reabrió el 5 de diciembre de 2026 como paso para peatones y ciclistas, y se reconoce por la rejilla que la cubre.",
+    "Lo ha explicado un informador turístico del Ayuntamiento de Alcalá en declaraciones a El Panadero, durante un recorrido por los más de 350 metros que el túnel avanza bajo el cerro del Castillo. Por dentro, la lumbrera queda más o menos a mitad de camino, entre paredes de albero.",
+    "## Dos estaciones, una a cada lado",
+    "El túnel separaba dos maneras de usar el tren. Los panaderos cargaban en El Punto, cerca de donde hoy está el Auditorio Riberas del Guadaíra. Los viajeros subían al otro lado, en la estación de San Francisco, que ocupaba el entorno del antiguo convento, donde ahora están el parque y los pisos del mismo nombre. Por eso, precisó el informador, no era habitual que los mulos con el pan cruzaran la galería.",
+    "La línea se denominaba SAC, por las iniciales de Sevilla, Alcalá y Carmona. Tenía más de 40 kilómetros y daba servicio también a Gandul, Mairena del Alcor y El Viso del Alcor. En Sevilla, los panaderos bajaban en la zona de San Bernardo y la Enramadilla y repartían el pan por la ciudad con mulos cargados de angarillas.",
+    "El 31 de julio de 1962 fue el último viaje en el que montaron los repartidores de pan. El tren siguió después como transporte de viajeros. Buena parte del trazado es hoy la Vía Verde de los Alcores.",
+    "## Un cruce de rutas a pie y en bicicleta",
+    "El túnel une ahora el entorno del auditorio con la plaza del Perejil y evita rodear el cerro. Enlaza además con la Ruta de los Molinos, el Corredor de la Puerta Verde y la Vía Augusta, y es el comienzo del <a href='#tunel-tren-panaderos-inaugurado-paso-peatonal-ciclista-carril-bici-upo'>carril bici que llegará a la Universidad Pablo de Olavide</a>, todavía en obras.",
+    "Según el informador municipal, en los primeros días de apertura ya han pasado por la oficina de turismo visitantes y ciclistas que venían de conocerlo. El paso cuenta con iluminación, cámaras de vigilancia y bolardos que impiden la entrada de coches. Antes de la reforma, las bocas del túnel habían sufrido actos vandálicos y hubo que limpiarlas en varias ocasiones.",
+    "<span class='howto'><b>Para visitarlo.</b> Entradas: entorno del Auditorio Riberas del Guadaíra y plaza del Perejil. Longitud: unos 370 metros, con carril bici y zona para peatones. La lumbrera se ve por fuera junto al aparcamiento del Castillo.</span>"
+   ],
+   "seo": [
+    "tunel-tren-panaderos-lumbrera-1873-historia",
+    "Túnel del tren de los panaderos: la lumbrera de 1873",
+    "El túnel del tren de los panaderos de Alcalá de Guadaíra conserva una lumbrera de 1873 junto al Castillo. Así funcionaban sus dos estaciones y la línea.",
+    [
+     "Tren de los Panaderos",
+     "Castillo de Alcalá",
+     "patrimonio ferroviario",
+     "Vía Verde de los Alcores",
+     "El Punto",
+     "turismo",
+     "historia de Alcalá"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "lineas-66-kv-solar-quintos-los-canos-autorizacion-junta-alcala",
+   "sec": "economia",
+   "kicker": "Energía",
+   "iso": "2026-12-17",
+   "hora": "07:19",
+   "src": "Junta de Andalucía (BOP de Sevilla)",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Resolucion-de-autorizaciones-administrativas-y-ambiental-unificada-de-la-infraestructura-de-evacuacion-de-la-linea-aereo-subterranea-SET-PSFV-Quintos-Centro-de-seccionamiento-Los-Canos-Expte-295/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La Junta autoriza dos líneas eléctricas, de 16 kilómetros en total, para evacuar energía solar desde Alcalá",
+   "sub": "Engie llevará la producción de la planta Quintos hasta una subestación nueva en Los Caños, conectada después con Dos Hermanas y Sevilla",
+   "caption": "Torres eléctricas junto a un polígono industrial de Alcalá de Guadaíra, en una imagen de archivo.",
+   "foto": "lineas-electricas-poligono-alcala-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La Junta de Andalucía ha autorizado dos líneas de 66 kilovoltios para evacuar energía solar desde Alcalá de Guadaíra.",
+    "La primera, de Engie, mide unos 11,8 kilómetros y discurre entera por Alcalá; la segunda, de 4,3, llega a la subestación Quintos por Dos Hermanas y Sevilla.",
+    "Unos 10,7 de los 16 kilómetros irán bajo tierra.",
+    "Las autorizaciones no sustituyen a las licencias municipales."
+   ],
+   "body": [
+    "La Junta de Andalucía ha autorizado la construcción de dos líneas de 66 kilovoltios que sacarán de Alcalá de Guadaíra la electricidad de plantas solares. Suman unos 16 kilómetros y se unirán en una subestación nueva, Los Caños, también en el término de Alcalá. Las resoluciones, firmadas el 24 de noviembre, se publican este jueves 17 de diciembre de 2026 en el Boletín Oficial de la Provincia (BOP).",
+    "## De la planta Quintos a Los Caños",
+    "La <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Resolucion-de-autorizaciones-administrativas-y-ambiental-unificada-de-la-infraestructura-de-evacuacion-de-la-linea-aereo-subterranea-SET-PSFV-Quintos-Centro-de-seccionamiento-Los-Canos-Expte-295/'>primera línea</a> es de Engie Proyecto Quintos. Une la subestación de la planta fotovoltaica Quintos con Los Caños y pasa solo por suelo de Alcalá. Mide unos 11,8 kilómetros, de los que cerca de 7,5 irán enterrados y 4,3 serán aéreos, repartidos en cinco tramos.",
+    "La planta a la que da salida tiene reconocida una potencia máxima de evacuación de 42,6 megavatios, según la resolución. Se proyectó en el <a href='https://juntadeandalucia.es/boja/2021/218/BOJA21-218-00004-17691-01_00250043.pdf'>polígono 33 de rústica</a> de Alcalá, en las mismas parcelas donde nace la línea.",
+    "## Hasta la subestación Quintos",
+    "La <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Resolucion-de-autorizaciones-administrativas-y-ambiental-unificada-de-la-infraestructura-de-evacuacion-Linea-de-66-kV-desde-la-subestacion-de-maniobra-Los-Canos-a-subestacion-Quintos-y-subestacion-de/'>segunda autorización</a> es para la sociedad Posición Quintos Dos Hermanas II e incluye la subestación de Los Caños y una línea de 4,3 kilómetros. El primer tramo, de 1,1 kilómetros, es aéreo y va por Alcalá y Dos Hermanas. Los 3,2 restantes son subterráneos y pasan por Dos Hermanas y Sevilla hasta la subestación Quintos, de E-Distribución. Esta infraestructura la compartirán dos plantas solares: Quintos y Dos Hermanas II.",
+    "Las dos empresas pidieron los permisos el 1 de diciembre de 2023. Los proyectos se sometieron a información pública entre agosto y septiembre de 2025 y no hubo alegaciones. La línea de Engie cuenta con informe ambiental favorable de la Junta desde el 11 de mayo de 2026.",
+    "## Lo que falta",
+    "Las resoluciones advierten de que no sustituyen a las licencias municipales ni al resto de permisos que hagan falta. Tampoco fijan una fecha para el comienzo de las obras ni recogen su coste. Al terminar, las empresas deberán comunicarlo a la Junta, que tiene que dar el visto bueno para la puesta en servicio.",
+    "<span class='howto'><b>Las dos líneas.</b> Planta Quintos–Los Caños: expediente 295.249, unos 11,8 kilómetros, en Alcalá de Guadaíra. Los Caños–Quintos: expediente 291.677, 4,3 kilómetros, en Alcalá, Dos Hermanas y Sevilla. Contra las resoluciones cabe recurso de alzada.</span>"
+   ],
+   "seo": [
+    "lineas-electricas-66-kv-planta-solar-quintos-alcala",
+    "Dos líneas eléctricas para la energía solar de Alcalá",
+    "La Junta autoriza dos líneas de 66 kV, de 16 km en total, y una subestación en Los Caños para evacuar la energía solar de Alcalá de Guadaíra.",
+    [
+     "energía solar",
+     "Engie",
+     "planta Quintos",
+     "Los Caños",
+     "Junta de Andalucía",
+     "líneas eléctricas",
+     "Dos Hermanas"
+    ]
+   ]
+  },
+  {
+   "id": "san-mateo-huchas-imagen-san-fernando-campana-cartero-real-rosario",
+   "sec": "hermandades",
+   "kicker": "Hermandades",
+   "iso": "2026-12-17",
+   "hora": "07:19",
+   "src": "Hermandad de San Mateo (Facebook)",
+   "fuente_url": "https://www.facebook.com/HdadSanMateo/posts/pfbid02NE2ju36hKoDTJB9RdDrBiixHzz8FhyvRurx9hMwwLXN1EsrDGAz9yzRBbSmTRrFDl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "San Mateo lanza una campaña de huchas para costear la imagen de San Fernando que quiere incorporar",
+   "sub": "La cofradía del patrón de Alcalá pide ayuda a hermanos y devotos; el Rosario recibe al Cartero Real el sábado 19",
+   "caption": "Cartel de la campaña de huchas de la Hermandad de San Mateo a favor de la imagen de San Fernando.",
+   "foto": "san-fernando-huchas-campana-san-mateo-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad de San Mateo",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de San Mateo de Alcalá de Guadaíra ha lanzado una campaña de huchas para recaudar fondos para una imagen de San Fernando.",
+    "La hermandad no ha publicado el coste de la imagen, su autor ni la fecha de llegada.",
+    "La Hermandad del Rosario recibe al Cartero Real el sábado 19 de diciembre de 2026, de 11.30 a 13.00, en su casa de hermandad."
+   ],
+   "body": [
+    "La Hermandad de San Mateo de Alcalá de Guadaíra ha puesto en marcha una campaña de huchas para pagar la imagen de San Fernando que quiere incorporar como titular. <a href='https://www.facebook.com/HdadSanMateo/posts/pfbid02NE2ju36hKoDTJB9RdDrBiixHzz8FhyvRurx9hMwwLXN1EsrDGAz9yzRBbSmTRrFDl'>Lo anunció en su perfil de Facebook</a> el miércoles 16 de diciembre de 2026, con un mensaje en el que pide la colaboración de hermanos y devotos.",
+    "El texto habla de «la próxima venida» de la imagen, sin fecha. Tampoco indica quién es el autor, cuánto cuesta ni dónde se recogen las huchas.",
+    "## Por qué San Fernando",
+    "La hermandad vincula la devoción con el origen del patronazgo: recuerda que San Mateo es patrón de Alcalá desde 1246 gracias a San Fernando. Las tropas de Fernando III tomaron la ciudad el 21 de septiembre de ese año, día de San Mateo, según <a href='https://www.alcaladeguadaira.es/contenidos/web/0/233-las-caras-del-castillo-.pdf'>la documentación municipal sobre el Castillo</a>. La fecha se celebra cada año como fiesta local.",
+    "El proyecto ya había dado un paso en noviembre, cuando la cofradía <a href='#soberano-poder-antonio-leon-hermano-mayor-via-crucis-consejo-reglas'>se reunió con el delegado diocesano de Hermandades</a>, Marcelino Manzano, para tratar la incorporación de la imagen.",
+    "## Próximas citas de las hermandades",
+    "San Mateo, que el sábado 12 reunió al barrio en <a href='#san-mateo-v-zambomba-vecinos-cartero-real-balance'>su V Zambomba Navideña</a>, celebra este domingo 20 una misa de hermandad seguida de convivencia. No ha publicado la hora.",
+    "La Hermandad del Rosario recibe el sábado 19 al Cartero Real en su casa de hermandad, de 11.30 a 13.00. Los niños podrán entregar sus cartas a los Reyes Magos y participar en un taller de tarjetas de Navidad, según ha publicado en Facebook.",
+    "La Borriquita ha convocado en la misma red la misa solemne del día de San Juan Evangelista para el domingo 27 de diciembre, a las 12.00, con su grupo joven.",
+    "<span class='howto'><b>Agenda.</b> Sábado 19, de 11.30 a 13.00: Cartero Real y taller de tarjetas, casa de hermandad del Rosario. Domingo 20: misa y convivencia de San Mateo. Domingo 27, 12.00: misa de San Juan Evangelista de la Borriquita.</span>"
+   ],
+   "seo": [
+    "san-mateo-huchas-imagen-san-fernando-alcala",
+    "San Mateo: huchas para la imagen de San Fernando en Alcalá",
+    "La Hermandad de San Mateo de Alcalá de Guadaíra inicia una campaña de huchas para recaudar fondos para la imagen de San Fernando que quiere incorporar.",
+    [
+     "Hermandad de San Mateo",
+     "San Fernando",
+     "Hermandad del Rosario",
+     "Cartero Real",
+     "Hermandad de la Borriquita",
+     "patrón de Alcalá"
+    ]
+   ]
+  },
   {
    "id": "plaza-vicente-romero-munoz-santuario-aguila-pleno",
    "sec": "alcala",
@@ -560,7 +853,7 @@ window.EP = {
     "La propuesta consiste en que el Ayuntamiento compre viviendas de protección oficial (VPO) ya construidas. La ley permite a la administración adelantarse a otros compradores cuando un propietario pone a la venta un piso protegido, una vez cumplidos los años en que no puede venderlo.",
     "## Los números de Roldán",
     "Roldán sostuvo en declaraciones a El Panadero que esa línea ya figuraba en el plan municipal de vivienda 2018-2023 y que el Ayuntamiento apenas la ha usado. Según sus datos, desde que Ana Isabel Jiménez es alcaldesa se han vendido 1.462 viviendas de este tipo y el Consistorio ha adquirido tres. «Si hubiéramos comprado nada más que la mitad, tendríamos 731 viviendas», afirmó.",
-    "El concejal cree que con la inversión prevista para las 191 viviendas protegidas en marcha se podrían haber comprado muchas más. La cifra equivale a la suma de las <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>107 en venta de Mar Mediterráneo</a> y las <a href='#zacatin-84-viviendas-alquiler-adjudicacion-31-diciembre'>84 de alquiler del Zacatín</a>, las dos promociones de la empresa municipal Vive Alcalá.",
+    "El concejal cree que con la inversión prevista para las 191 viviendas protegidas en marcha se podrían haber comprado muchas más. La cifra equivale a la suma de las <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>107 en venta de Mar Mediterráneo</a> y las 84 de alquiler del Zacatín, las dos promociones de la empresa municipal Vive Alcalá.",
     "El Pleno rechazó la otra moción del grupo, que pedía estudiar e incorporar a las cuentas de 2027 las medidas de <a href='#alcala-nos-importa-presupuesto-alternativo-2027-145-millones'>su presupuesto alternativo, «Cada euro cuenta»</a>. Roldán aseguró que no pretendía sustituir el documento del gobierno. Entre sus propuestas citó un intercambiador junto al cementerio, con aparcamientos disuasorios y lanzaderas para conectar los barrios con el tranvía, Sevilla, los hospitales y las universidades.",
     "## Vox pide menos impuestos y menos gasto",
     "Tampoco prosperó la moción de Vox. La concejala Carmen Loscertales explicó que planteaba reducir tasas e impuestos municipales y compensarlo con recortes en los gastos que no sean servicios directos a los vecinos, como los de marketing o las actividades que su grupo considera ideológicas. Criticó además que el gobierno no negocie los presupuestos con la oposición y que los aprobara en Junta de Gobierno el mismo día del Pleno.",
@@ -1024,7 +1317,7 @@ window.EP = {
     "Ninguna de las dos entidades ha informado del coste de la reforma, del número de plazas ni de la fecha en que entrarán los primeros residentes. La empresa señala que un nuevo certificado energético permitirá comparar la vivienda con su estado anterior.",
     "Obramat abrió en Alcalá su primer almacén en España, en 2006, y cumple este año su 20 aniversario en el país.",
     "## AFAR, a las puertas de sus 40 años",
-    "La asociación, con sede en Alcalá, gestiona recursos de acogida para personas sin hogar. <a href='#afar-almuerzo-benefico-2026-cuarenta-anos'>Cumplirá 40 años en 2027</a> y empezó a celebrarlo en noviembre con su almuerzo benéfico.",
+    "La asociación, con sede en Alcalá, gestiona recursos de acogida para personas sin hogar. Cumplirá 40 años en 2027 y empezó a celebrarlo en noviembre con su almuerzo benéfico.",
     "Su próxima cita es el domingo 20 de diciembre, a las 12.30, en la parroquia de Santiago: el <a href='#coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre'>Concierto de Navidad de la Coral de Jesús Nazareno</a>, cuyos beneficios son para la asociación."
    ],
    "seo": [
@@ -1039,8 +1332,7 @@ window.EP = {
      "personas sin hogar",
      "voluntariado"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "cuentos-de-la-memoria-diego-magdaleno-virginia-ogalla-biblioteca-17-diciembre",
@@ -1308,7 +1600,7 @@ window.EP = {
     "La Coral Polifónica Nuestro Padre Jesús Nazareno de Alcalá de Guadaíra ofrecerá su Concierto de Navidad el domingo 20 de diciembre de 2026, a las 12.30, en la parroquia de Santiago. La cita es a beneficio de la Asociación Nacional AFAR, que la ha anunciado este martes en su perfil de Facebook.",
     "Dirige la coral Manuel Ángel Cano. La asociación presenta el concierto como una forma de apoyar su trabajo a través de la música navideña. El anuncio y el cartel no indican el repertorio ni si hay que pagar entrada o hacer un donativo para asistir.",
     "## A quién ayuda",
-    "AFAR tiene su sede en Alcalá y trabaja con personas en situación de vulnerabilidad. La entidad cumplirá 40 años en 2027 y empezó a celebrarlo en noviembre con <a href='#afar-almuerzo-benefico-2026-cuarenta-anos'>su almuerzo benéfico en la Hacienda de La Andrada</a>. El sacerdote alcalareño Adrián Sanabria es el padrino del aniversario.",
+    "AFAR tiene su sede en Alcalá y trabaja con personas en situación de vulnerabilidad. La entidad cumplirá 40 años en 2027 y empezó a celebrarlo en noviembre con su almuerzo benéfico en la Hacienda de La Andrada. El sacerdote alcalareño Adrián Sanabria es el padrino del aniversario.",
     "La Hermandad de Jesús Nazareno explica en su web que los beneficios de la coral son íntegramente para AFAR, a la que define como la obra social y caritativa de la corporación.",
     "## Un fin de semana de música en Alcalá",
     "El concierto de Santiago cierra unos días con varias citas musicales en la ciudad. El viernes 18, a las 20.30, Cantores de Híspalis actúa en el Auditorio Riberas del Guadaíra <a href='#cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre'>con invitación</a>. El sábado 19, en el mismo auditorio, la <a href='#banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio'>Banda de Alcalá ofrece su Concierto de Navidad</a> en dos sesiones, a las 12.00 y a las 19.30. Esa noche, a las 21.00, el coro del Dulce Nombre celebra <a href='#dulce-nombre-coro-recital-villancicos-pavo-turron-19-diciembre'>su recital de villancicos en San Sebastián</a>.",
@@ -1387,28 +1679,28 @@ window.EP = {
    "elaboracion": "ia",
    "src": "AEMET",
    "fuente_url": "https://www.aemet.es/es/eltiempo/prediccion/municipios/alcala-de-guadaira-id41004",
-   "title": "La lluvia llega a Alcalá al final de la tarde del miércoles y seguirá hasta el sábado, según la AEMET",
-   "sub": "La predicción retrasa el inicio del agua y sitúa las rachas más fuertes, de 55 kilómetros por hora, el sábado 19",
+   "title": "La lluvia seguirá en Alcalá hasta el sábado, con una tregua en la tarde del jueves, según la AEMET",
+   "sub": "La previsión da agua el viernes y el sábado, con rachas de hasta 55 kilómetros por hora, y tiempo seco desde el domingo",
    "caption": "Vehículos en una glorieta de Alcalá de Guadaíra durante las lluvias de la borrasca Charles, en noviembre de 2026.",
    "foto": "lluvia-alcala-borrasca-noviembre-glorieta-tv.jpg",
    "fotocredito": "MiGuadaíraTV",
    "claves": [
-    "La Agencia Estatal de Meteorología prevé lluvia en Alcalá de Guadaíra desde la tarde-noche del miércoles 16 de diciembre de 2026.",
-    "La probabilidad de precipitación es del 100 % a partir de las 18.00 del miércoles 16 y también el jueves 17, el viernes 18 y el sábado 19.",
-    "Se esperan rachas de viento de 45 kilómetros por hora el viernes 18 y de 55 el sábado 19.",
-    "El domingo 20, con «La ciudad de los cuentos de Navidad» en la Harinera, la probabilidad baja al 20 %."
+    "La AEMET mantiene la previsión de lluvia en Alcalá de Guadaíra hasta el sábado 19 de diciembre de 2026.",
+    "El jueves 17 lloverá de madrugada y la probabilidad baja al 0 % desde las 6.00.",
+    "El viernes 18 la lluvia será más probable por la tarde y el sábado 19 durante todo el día, con rachas de hasta 55 kilómetros por hora.",
+    "Desde el domingo 20 la probabilidad no pasa del 5 %."
    ],
    "body": [
-    "La Agencia Estatal de Meteorología (AEMET) prevé que la lluvia llegue a Alcalá de Guadaíra en la tarde-noche del miércoles 16 de diciembre de 2026 y que continúe, con distinta intensidad, hasta el sábado 19. La probabilidad de precipitación es del 100 % a partir de las 18.00 del miércoles, según la predicción para el municipio elaborada la noche del martes 15.",
-    "La previsión retrasa unas horas la entrada del agua respecto a la del lunes, que la situaba desde el mediodía. El miércoles amanecerá despejado y la probabilidad entre las 12.00 y las 18.00 es del 15 %. La máxima será de 19 grados y la mínima, de 5.",
-    "El jueves 17 la lluvia será más probable por la mañana, con un 85 % y posibles tormentas, y bajará al 40 % por la tarde. Será la jornada más fresca: la máxima se quedará en 16 grados.",
+    "La Agencia Estatal de Meteorología (AEMET) prevé que la lluvia continúe en Alcalá de Guadaíra hasta el sábado 19 de diciembre de 2026, con una pausa desde la mañana del jueves 17. La predicción para el municipio, elaborada la noche del miércoles 16, retrasa al viernes por la tarde el tramo más lluvioso de esa jornada.",
+    "El jueves 17 la probabilidad es del 100 % hasta las 6.00, con posibles tormentas, y cae al 0 % a partir de esa hora. La tarde será nubosa, con niebla por la noche. La máxima llegará a 17 grados y la mínima será de 8.",
+    "El viernes 18 el cielo estará cubierto, con un 70 % de probabilidad de lluvia hasta las 12.00 y un 100 % después.",
     "## Viento el viernes y el sábado",
-    "El viernes 18 lloverá sobre todo en la primera mitad del día, con un 100 % de probabilidad hasta las 12.00 y un 25 % después, y rachas de 45 kilómetros por hora. El sábado 19 la probabilidad vuelve a ser del 100 %, con viento del suroeste de 25 kilómetros por hora y rachas de 55. La máxima llegará a 20 grados.",
-    "El domingo 20 la probabilidad baja al 20 %, con intervalos nubosos y una máxima de 17 grados. El lunes 21 la AEMET no espera lluvia.",
+    "La AEMET espera el viernes rachas de 35 kilómetros por hora por la tarde. El sábado 19 la probabilidad de lluvia es del 100 % durante todo el día, con viento del suroeste de 20 kilómetros por hora y rachas de hasta 55. Será la jornada más templada, con 21 grados de máxima.",
+    "El domingo 20 la probabilidad baja al 5 %, con una máxima de 17 grados. El lunes 21 no se espera lluvia y el martes 22 la probabilidad es del 5 %.",
     "## Las citas navideñas al aire libre",
     "El cambio de tiempo coincide con varios actos en la calle. El sábado 19, a las 16.30, la Hermandad de la Tercera Palabra reparte en La Plazuela su <a href='#rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre'>Rosco de Reyes Solidario</a>. El domingo 20 está prevista la <a href='#i-marcha-papa-noel-el-naranjo-20-diciembre-nocla'>I Marcha Papá Noel</a>, a las 10.30 desde el Parque de la Nocla. El Ayuntamiento ha aplazado por la previsión de lluvia <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>«La ciudad de los cuentos de Navidad»</a>, que pasa del domingo 20 al domingo 27, también de 12.00 a 20.00 en el exterior de la Harinera. De las otras dos citas no constan cambios.",
     "El último episodio destacado de lluvia y viento en la ciudad fue el de la borrasca Charles, el miércoles 11 de noviembre. El Ayuntamiento cerró entonces los parques, los jardines, el recinto del Castillo y las instalaciones deportivas. El temporal pasó con cortes de luz en algunos puntos del centro y caída de ramas en la zona de Los Pinos, sin daños importantes.",
-    "<span class='howto'>Previsión de la AEMET para Alcalá de Guadaíra. Miércoles 16: 15 % de lluvia de 12.00 a 18.00 y 100 % desde las 18.00, de 5 a 19 grados. Jueves 17: 100 %, de 8 a 16. Viernes 18: 100 %, de 9 a 18, rachas de 45 km/h. Sábado 19: 100 %, de 9 a 20, rachas de 55 km/h. Domingo 20: 20 %, de 8 a 17. Lunes 21: 0 %, de 6 a 17. La predicción se actualiza varias veces al día en aemet.es.</span>"
+    "<span class='howto'>Previsión de la AEMET para Alcalá de Guadaíra, elaborada a las 20.53 del miércoles 16. Jueves 17: lluvia hasta las 6.00, de 8 a 17 grados. Viernes 18: 100 %, de 7 a 18, rachas de 35 km/h. Sábado 19: 100 %, de 10 a 21, rachas de 55 km/h. Domingo 20: 5 %, de 8 a 17. Lunes 21: 0 %, de 5 a 16. Martes 22: 5 %, de 8 a 20. La predicción se actualiza varias veces al día en aemet.es.</span>"
    ],
    "seo": [
     "lluvia-alcala-guadaira-aemet-16-19-diciembre",
@@ -1423,7 +1715,7 @@ window.EP = {
      "borrasca Charles"
     ]
    ],
-   "actualizada": "2026-12-16T22:12"
+   "actualizada": "2026-12-17T07:19"
   },
   {
    "id": "banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio",
@@ -7188,7 +7480,7 @@ window.EP = {
     "No habrá cambios en los cargos de confianza: siguen los mismos capataces y el mismo vestidor. Otero, según León, quiere volcarse ahora en su cuadrilla como capataz. León quiere que la carga se reparta para que nadie se desgaste: «Si el listón lo subes muy alto, todo el mundo no está dispuesto a hipotecar su vida».",
     "## Más citas cofrades",
     "Un grupo de 83 personas de la hermandad viaja este fin de semana a Fátima, y el 4 de diciembre la corporación organiza una zambomba con Cáritas parroquial de San Mateo. En otras hermandades, la de San Mateo ha informado en su perfil de Facebook de que se reunió con el delegado diocesano de Hermandades y Cofradías, Marcelino Manzano, para tratar la futura incorporación de una nueva imagen de San Fernando. La Divina Misericordia celebra este sábado su XIII zambomba en el Cortijo Payar, y el Santo Entierro traslada a este sábado 28 su misa de hermandad, que coincide con la de San Judas Tadeo.",
-    "<span class='howto'><b>Hermandad del Soberano Poder.</b> Sede: parroquia de San Mateo (Pablo VI). Hermano mayor: Antonio León Donoso, desde el 15 de noviembre de 2026. Próximas citas: zambomba con Cáritas parroquial de San Mateo, 4 de diciembre; primera reunión con el resto de hermanos mayores, 17 de diciembre. La toma de posesión, en <a href='#cautivo-soberano-poder-toma-posesion-juntas'>esta información</a>. Entrevista completa en el canal de YouTube de MiGuadaíraTV (Alcalá Cofrade, 26 de noviembre, parte 3).</span>"
+    "<span class='howto'><b>Hermandad del Soberano Poder.</b> Sede: parroquia de San Mateo (Pablo VI). Hermano mayor: Antonio León Donoso, desde el 15 de noviembre de 2026. Próximas citas: zambomba con Cáritas parroquial de San Mateo, 4 de diciembre; primera reunión con el resto de hermanos mayores, 17 de diciembre. La toma de posesión, en esta información. Entrevista completa en el canal de YouTube de MiGuadaíraTV (Alcalá Cofrade, 26 de noviembre, parte 3).</span>"
    ],
    "seo": [
     "soberano-poder-antonio-leon-hermano-mayor-prioridades",
@@ -7729,7 +8021,7 @@ window.EP = {
     "Pérez aseguró que en las últimas semanas se repiten los cortes de luz en distintos barrios, según las quejas de los vecinos en redes sociales. Admitió que el suministro no depende del Ayuntamiento, pero propuso que el municipio disponga de entre 25 y 30 generadores para atender a personas conectadas a respiradores o que usan sillas de ruedas eléctricas. Según sus cálculos, costarían menos de 20.000 euros. El PP ya lo planteó, dijo, tras el apagón general.",
     "En cuanto a los bomberos, el portavoz consideró prioritario atender la petición de más personal y medios que <a href='#bomberos-alcala-denuncian-falta-plantilla-vehiculo-altura'>hicieron públicas los representantes del colectivo</a>. Según esa denuncia, el servicio llega en unos cinco minutos a cualquier emergencia de la ciudad, pero si hace falta el camión de altura la respuesta sube a 15. Pérez recordó que los propietarios de viviendas pagan una tasa municipal para sostener el servicio de extinción de incendios.",
     "## Vivienda y VIVE Alcalá",
-    "Sobre las <a href='#zacatin-84-viviendas-alquiler-adjudicacion-31-diciembre'>84 viviendas de alquiler del Zacatín</a>, cuyas obras ya han empezado, el portavoz dijo que el PP no celebrará nada hasta que estén entregadas y habitadas, y atribuyó el calendario a la cercanía de las elecciones municipales de 2027. Criticó además los nuevos préstamos a la sociedad municipal VIVE Alcalá <a href='#pleno-noviembre-led-vive-piscina-cabeza-hermosa'>aprobados en el Pleno de noviembre</a>: a su juicio, la empresa se creó para limitar la responsabilidad económica del Ayuntamiento y ese objetivo no se cumple si el Consistorio la financia. El gobierno municipal ha defendido en el Pleno que el préstamo de las 107 viviendas de VIVE se trasladará a los compradores.",
+    "Sobre las 84 viviendas de alquiler del Zacatín, cuyas obras ya han empezado, el portavoz dijo que el PP no celebrará nada hasta que estén entregadas y habitadas, y atribuyó el calendario a la cercanía de las elecciones municipales de 2027. Criticó además los nuevos préstamos a la sociedad municipal VIVE Alcalá <a href='#pleno-noviembre-led-vive-piscina-cabeza-hermosa'>aprobados en el Pleno de noviembre</a>: a su juicio, la empresa se creó para limitar la responsabilidad económica del Ayuntamiento y ese objetivo no se cumple si el Consistorio la financia. El gobierno municipal ha defendido en el Pleno que el préstamo de las 107 viviendas de VIVE se trasladará a los compradores.",
     "Pérez se refirió también al <a href='#pleno-noviembre-mociones-tomillar-protocolo-obras'>protocolo para reparar el entorno de las grandes obras</a>, aprobado por unanimidad a propuesta del PP, y puso como ejemplo el deterioro del acerado y los alcorques de la calle San Francisco tras las obras de la plaza del Duque. Pidió además que los delegados del gobierno expliquen sus propuestas en el primer turno de los debates del Pleno.",
     "## San Rafael y preguntas",
     "El portavoz reclamó para la barriada de San Rafael los mismos servicios que el resto de la ciudad, en limpieza, recogida de basura y atención a las quejas vecinales. A la pregunta de la portavoz del PSOE, Mª Ángeles Ballesteros, sobre la división interna de su partido, respondió que el trabajo de los seis concejales populares no se ve afectado.",
@@ -7874,7 +8166,7 @@ window.EP = {
     "El acto reunió a miembros de la corporación municipal y a vecinos. La lectura del manifiesto institucional corrió a cargo de Alba Guisado Olivares, creadora de contenido alcalareña que trabaja temas de concienciación social. El texto pide a toda la sociedad, «especialmente a los hombres y a los jóvenes», su máxima implicación contra la desigualdad y la violencia de género.",
     "Alumnas del IES Cristóbal de Monroy hablaron de los celos y del control en las relaciones de pareja jóvenes, y usuarios de la Asociación Alcalareña de Educación Especial (AAEE) pusieron el foco en las mujeres con discapacidad. «Pedimos que ninguna mujer con o sin discapacidad tenga que vivir la violencia en silencio», dijeron en su intervención.",
     "## Un juzgado específico",
-    "La alcaldesa, Ana Isabel Jiménez (PSOE), explicó a El Panadero que el Ayuntamiento trabaja con los juzgados, la Fiscalía y la Policía Nacional y que está solicitando «un juzgado específico de violencia de género en Alcalá». Según el Ayuntamiento, la alcaldesa insistió además en la prevención en el entorno digital, el más usado por los jóvenes. La delegada de Igualdad, Abril Castillo Sarmiento (PSOE), recordó la programación <a href='#alcala-actua-violencia-genero-25n-2026'>«Alcalá Actúa contra la Violencia de Género»</a>, financiada con fondos del Pacto de Estado.",
+    "La alcaldesa, Ana Isabel Jiménez (PSOE), explicó a El Panadero que el Ayuntamiento trabaja con los juzgados, la Fiscalía y la Policía Nacional y que está solicitando «un juzgado específico de violencia de género en Alcalá». Según el Ayuntamiento, la alcaldesa insistió además en la prevención en el entorno digital, el más usado por los jóvenes. La delegada de Igualdad, Abril Castillo Sarmiento (PSOE), recordó la programación «Alcalá Actúa contra la Violencia de Género», financiada con fondos del Pacto de Estado.",
     "Andalucía por Sí, por su parte, ha pedido con motivo del 25N reforzar las plantillas y los medios del Partido Judicial de Alcalá, de la Fiscalía especializada y de las unidades policiales del sistema VioGén, aplicar el Plan Municipal de Igualdad y dar una dotación estable al Centro Municipal de Información a la Mujer.",
     "## La marcha de los colegios",
     "En la marcha educativa, escolares de distintos centros confluyeron en el Parque Centro, donde interpretaron en lengua de signos el estribillo de la canción «Ni una más». El Ayuntamiento colabora con la cesión de camisetas.",
@@ -9644,7 +9936,7 @@ window.EP = {
    "sec": "cultura",
    "kicker": "Cabalgata de Reyes",
    "iso": "2026-11-21",
-   "hora": "07:24",
+   "hora": "07:19",
    "src": "Cabalgata de Reyes Magos de Alcalá (Facebook)",
    "fuente_url": "https://www.facebook.com/1852796172875241/posts/1858451555643036",
    "firma": "Redacción El Panadero",
@@ -9666,7 +9958,7 @@ window.EP = {
     "Según la descripción de la propia asociación, la imagen recoge una escena que reconoce cualquier vecino: niños pequeños recogiendo los caramelos que han dejado a su paso los Reyes Magos. Al fondo aparecen las siluetas de Melchor, Gaspar y Baltasar, una estrella que ilumina el camino y la luz cálida de una farola. La asociación la define como «una estampa llena de nostalgia y ternura» que transmite la Navidad «sin necesidad de mostrar demasiado».",
     "En su publicación, la entidad agradece también a Bodega Góngora su colaboración con la cabalgata, que mantiene un año más. La Hermandad de San Mateo, de la que el autor es hermano, lo ha felicitado en sus redes junto a la asociación por una obra que, a juicio de la hermandad, «representa la ilusión de los niños».",
     "## Las próximas citas de la cabalgata",
-    "El cartel llega después de que la asociación comunicara a principios de noviembre, con visitas por sorpresa a sus casas, quiénes serán Melchor, Gaspar y Baltasar. Su siguiente cita es el domingo 22 de noviembre, cuando representa en el Auditorio Riberas del Guadaíra <a href='#cenicienta-musical-solidario-cabalgata-22-noviembre'>un musical solidario de «La Cenicienta»</a> para recaudar fondos para su obra social. Las entradas cuestan 15 euros y se venden en la plataforma Giglon y en la taquilla del auditorio el mismo día.",
+    "El cartel llega después de que la asociación comunicara a principios de noviembre, con visitas por sorpresa a sus casas, quiénes serán Melchor, Gaspar y Baltasar. Su siguiente cita es el domingo 22 de noviembre, cuando representa en el Auditorio Riberas del Guadaíra un musical solidario de «La Cenicienta» para recaudar fondos para su obra social. Las entradas cuestan 15 euros y se venden en la plataforma Giglon y en la taquilla del auditorio el mismo día.",
     "Las cabalgatas de barrio también avanzan en sus preparativos. La de Silos, ReyeSilos, celebra este sábado 21 de noviembre su almuerzo de coronación en la Hacienda La Caridad, y la del Campo de las Beatas <a href='#cabalgatas-beduinos-campo-beatas-almuerzo-coronacion-reyesilos'>repartió esta semana las papeletas de sitio para sus beduinos</a>. La asociación no ha detallado si el original del cartel se expondrá al público.",
     "<span class='howto'><b>Cabalgata de Reyes Magos de Alcalá de Guadaíra 2027.</b> Desfile: tarde del martes 5 de enero de 2027. Cartel: obra de Mariano Fernández Goncer. Próxima cita: musical solidario «La Cenicienta», domingo 22 de noviembre, Auditorio Riberas del Guadaíra; entradas a 15 euros en Giglon y en taquilla.</span>"
    ],
@@ -9689,7 +9981,7 @@ window.EP = {
    "sec": "hermandades",
    "kicker": "Dulce Nombre",
    "iso": "2026-11-21",
-   "hora": "07:24",
+   "hora": "07:19",
    "src": "El Panadero",
    "fuente_url": "https://www.youtube.com/watch?v=bD3RUmxfiaE&t=0s",
    "firma": "Redacción El Panadero",
@@ -9997,7 +10289,7 @@ window.EP = {
     "El PP celebrará el domingo 22 de noviembre a las 12.00 un acto de campaña con Juanma Moreno en Celebraciones Zambra, bajo el lema «El cambio necesario», según ha anunciado el PP de Alcalá en su perfil de Facebook.",
     "El sábado 21, la candidata del PP a la Alcaldía, Sandra González García, visitó a las monjas clarisas y la empresa Aluminios Galisur con las números dos y seis de la lista popular al Congreso por Sevilla, Sol Cruz-Guzmán y Alicia Martínez, según ha publicado el PP de Alcalá en su perfil de Facebook. El partido hizo campaña también en la zona de Silos con Lourdes Fuster, número cuatro de la candidatura.",
     "Vox reunió el viernes 20 en La Plazuela a sus candidatos Reyes Romero, cabeza de lista al Congreso por Sevilla, y Fernando Rodríguez Galisteo, número dos. Romero acusó a los gobiernos socialistas de mantener Alcalá en una «parálisis urbanística y residencial», resumió su balance en «nueve años y cero viviendas protegidas» y sostuvo que el acceso a la vivienda depende de la voluntad política del gobierno municipal. «En materia de vivienda, Alcalá tiene mucho que aprender de la gestión de Vox en Bormujos», afirmó.",
-    "El Ayuntamiento tiene abierto el proceso para adjudicar <a href='#zacatin-84-viviendas-alquiler-adjudicacion-31-diciembre'>84 viviendas protegidas de alquiler</a> que la empresa pública VIVE Alcalá construye en la Cornisa del Zacatín, y el Pleno aprobó el 17 de noviembre <a href='#pleno-noviembre-led-vive-piscina-cabeza-hermosa'>un préstamo de 11 millones de euros</a> para que la sociedad levante otras 107.",
+    "El Ayuntamiento tiene abierto el proceso para adjudicar 84 viviendas protegidas de alquiler que la empresa pública VIVE Alcalá construye en la Cornisa del Zacatín, y el Pleno aprobó el 17 de noviembre <a href='#pleno-noviembre-led-vive-piscina-cabeza-hermosa'>un préstamo de 11 millones de euros</a> para que la sociedad levante otras 107.",
     "El PSOE celebró esta semana su propio acto con candidatos y con la alcaldesa, Ana Isabel Jiménez, como recogió El Panadero en la información sobre <a href='#junta-electoral-pp-carteles-calle-arahal-campana-29n'>los carteles retirados por orden de la Junta Electoral</a>."
    ],
    "seo": [
@@ -10311,7 +10603,7 @@ window.EP = {
     "## Flamenco en las aulas",
     "Uno de los docentes que acompañó a los alumnos valoró la iniciativa porque, señaló, trabajar el flamenco en los centros educativos «es un poco complicado» y no siempre hay profesionales formados para impartirlo. Por eso considera útil llevar a los estudiantes a los lugares «donde el flamenco se vive».",
     "La jornada combinó divulgación y música en directo para mostrar a los jóvenes los distintos estilos del flamenco, declarado Patrimonio Cultural Inmaterial de la Humanidad por la Unesco el 16 de noviembre de 2010, la fecha que da origen a su día internacional.",
-    "Alcalá celebró esa efeméride el domingo 15 con <a href='#dia-flamenco-auditorio-lleno-encuentro-penas-2026'>el Auditorio Riberas del Guadaíra lleno para ver a María Terremoto, Caracafé y El Petete</a>. Esta semana el flamenco sigue también en el Centro San Miguel, que <a href='#centro-san-miguel-flamenco-poesia-comedia-arte-18-22-noviembre'>programa talleres y un recital de Elvira Ponce</a> el sábado 21 a las 13.00."
+    "Alcalá celebró esa efeméride el domingo 15 con el Auditorio Riberas del Guadaíra lleno para ver a María Terremoto, Caracafé y El Petete. Esta semana el flamenco sigue también en el Centro San Miguel, que <a href='#centro-san-miguel-flamenco-poesia-comedia-arte-18-22-noviembre'>programa talleres y un recital de Elvira Ponce</a> el sábado 21 a las 13.00."
    ],
    "seo": [
     "pena-flamenca-solea-alumnos-institutos-dia-flamenco",
@@ -10353,7 +10645,7 @@ window.EP = {
     "## Qué hacer ante un caso",
     "Ante una sospecha, lo primero es asesorarse para no revictimizar al menor y proteger su seguridad y la de la madre. Ese asesoramiento se puede pedir en el 016 o en los teléfonos de atención a la mujer y a la infancia y la adolescencia. La ponente explicó que esta violencia genera en la mujer «incertidumbre, miedo, malestar y sobre todo control», y que es una forma de mantener la relación tras una ruptura.",
     "La asociación ofrece además juegos coeducativos gratuitos a los centros escolares que los soliciten.",
-    "El programa municipal <a href='#alcala-actua-violencia-genero-25n-2026'>«Alcalá Actúa contra la Violencia de Género»</a> reúne estos días talleres, encuentros y teatro en torno a la misma fecha.",
+    "El programa municipal «Alcalá Actúa contra la Violencia de Género» reúne estos días talleres, encuentros y teatro en torno a la misma fecha.",
     "<span class='howto'><b>Próximas citas de Transformando Entre Mujeres.</b> Miércoles 25 de noviembre, 19.30: manifestación del Movimiento Feminista en Sevilla, desde la plaza de San Francisco; la asociación es una de las entidades organizadoras. Viernes 27 de noviembre, 17.30: marcha sufragista por Alcalá, con salida desde la avenida de la Constitución. Ayuda y asesoramiento: 016, gratuito y disponible las 24 horas.</span>"
    ],
    "seo": [
@@ -10442,7 +10734,7 @@ window.EP = {
     "La papeleta cuesta 30 euros, a los que se suma una fianza de otros 30 euros que la asociación devuelve cuando se entrega el traje después del desfile.",
     "## ReyeSilos corona a sus Reyes",
     "La Cabalgata ReyeSilos, la del barrio de Silos, coronó el sábado 21 de noviembre a sus Reyes Magos y a su Estrella para 2027, en un acto en el que los monarcas salientes les entregaron las coronas, según ha informado el Ayuntamiento en sus redes sociales. Al acto asistieron representantes de la Corporación municipal, encabezados por la alcaldesa, Ana Isabel Jiménez. David Martínez Naranjo será el rey Melchor; Álvaro Gómez García, Gaspar, y Diego Fuentes Cruz, Baltasar. La Estrella de Oriente será Ángela Harana Sánchez. La asociación había anunciado que el almuerzo de coronación sería en la Hacienda Caridad, y atiende a sus socios todos los miércoles, de 18.00 a 20.00, en su sede de la calle Cabalgata ReyeSilos.",
-    "Las cabalgatas de barrio completan en Alcalá el desfile principal de la tarde del 5 de enero, el que organiza la Asociación de la Cabalgata de Reyes, que comunicó a principios de noviembre quiénes serán Melchor, Gaspar y Baltasar. Esa asociación representa además el domingo 22 de noviembre <a href='#cenicienta-musical-solidario-cabalgata-22-noviembre'>un musical solidario de «La Cenicienta»</a> para recaudar fondos.",
+    "Las cabalgatas de barrio completan en Alcalá el desfile principal de la tarde del 5 de enero, el que organiza la Asociación de la Cabalgata de Reyes, que comunicó a principios de noviembre quiénes serán Melchor, Gaspar y Baltasar. Esa asociación representa además el domingo 22 de noviembre un musical solidario de «La Cenicienta» para recaudar fondos.",
     "Otras entidades preparan también la noche de Reyes: el Grupo Joven de la Hermandad del Perdón <a href='#perdon-reyes-magos-visitan-casas-5-enero-2027'>organiza visitas de los Reyes Magos a domicilio</a> el 5 de enero.",
     "<span class='howto'><b>Papeletas de beduino de la Cabalgata del Campo de las Beatas.</b> Jueves 19 y viernes 20 de noviembre, de 17.00 a 19.30. Local de la calle Rápida, 33. Precio: 30 euros más 30 euros de fianza, que se devuelven al entregar el traje.</span>"
    ],
@@ -10488,7 +10780,7 @@ window.EP = {
     "## Preparación en Tailandia",
     "El deportista ha pasado los últimos tres meses preparándose en Tailandia para este combate, que Alcalá+Deporte describe como uno de los mayores retos de su carrera.",
     "Más allá del resultado del domingo, Silva busca el apoyo de empresas, entidades y patrocinadores que le permitan seguir con su preparación y su trayectoria internacional, según recoge el portal municipal.",
-    "Los deportes de combate alcalareños cierran un buen otoño: el <a href='#milu-luchas-olimpicas-subcampeon-liga-iberdrola-2026'>Club de Luchas Olímpicas Milu acabó la temporada como subcampeón de la Liga Iberdrola</a>.",
+    "Los deportes de combate alcalareños cierran un buen otoño: el Club de Luchas Olímpicas Milu acabó la temporada como subcampeón de la Liga Iberdrola.",
     "<span class='howto'><b>Combate por el título mundial de K1.</b> Diogo Miguel Silva contra Fabio Loisi. Domingo 22 de noviembre, velada CFNT, El Puerto de Santa María (Cádiz). Las empresas interesadas en patrocinar al deportista pueden contactar a través de Alcalá+Deporte (info@alcalamasdeporte.com).</span>"
    ],
    "seo": [
@@ -10627,7 +10919,7 @@ window.EP = {
     "Sobre los bomberos, Loscertales afirmó que el colectivo lleva años pidiendo más efectivos y que la falta de plantilla obliga a pagar horas extra, que a su juicio se abonan con retraso, y provoca cansancio en el servicio. Es la misma reclamación que el Sindicato Andaluz de Bomberos dirigió al Ayuntamiento a principios de noviembre. El gobierno municipal ha anunciado nuevas plazas para 2027, sin concretar cuántas.",
     "Navarro describió San Rafael como un barrio con carencias de alumbrado, limpieza y mobiliario urbano, con árboles caídos y una sede vecinal en mal estado. Trasladó además la petición de los vecinos de un autobús urbano diario que los conecte con el centro y con los servicios municipales. Según el portavoz, el gobierno argumenta que esa línea sería deficitaria; Vox sostiene que es un servicio público que debe prestarse igualmente.",
     "## Obras, hotel y Casa Ibarra",
-    "El portavoz criticó los retrasos de las obras del centro y de Malas Mañanas, que atribuyó al calendario electoral, y se refirió de nuevo a la <a href='#vox-tala-arboles-castillo-ayuntamiento-88-ejemplares'>tala de árboles en el entorno del Castillo</a>. Loscertales dudó de que haya empresas interesadas en la nueva licitación del Hotel Oromana por el coste de las reformas exigidas; el delegado de Turismo, Christopher Rivas, ha defendido que los cambios en los pliegos fueron técnicos. El plazo para presentar candidaturas termina el 27 de noviembre.",
+    "El portavoz criticó los retrasos de las obras del centro y de Malas Mañanas, que atribuyó al calendario electoral, y se refirió de nuevo a la tala de árboles en el entorno del Castillo. Loscertales dudó de que haya empresas interesadas en la nueva licitación del Hotel Oromana por el coste de las reformas exigidas; el delegado de Turismo, Christopher Rivas, ha defendido que los cambios en los pliegos fueron técnicos. El plazo para presentar candidaturas termina el 27 de noviembre.",
     "Sobre el accidente laboral de la Casa Ibarra, en el que murieron dos personas, Loscertales pidió respetar las decisiones judiciales y reclamó que se reactive la comisión municipal creada para informar a los grupos, que según Vox lleva tiempo paralizada.",
     "El programa incluyó preguntas de los demás grupos. La próxima semana participará el Partido Popular."
    ],
@@ -11013,7 +11305,7 @@ window.EP = {
    "sec": "cultura",
    "kicker": "Cine",
    "iso": "2026-11-18",
-   "hora": "07:24",
+   "hora": "07:19",
    "src": "El Panadero",
    "fuente_url": "https://www.youtube.com/watch?v=vfa9QI5-D1o",
    "firma": "Redacción El Panadero",
@@ -11060,7 +11352,7 @@ window.EP = {
    "sec": "hermandades",
    "kicker": "Rocío",
    "iso": "2026-11-18",
-   "hora": "07:24",
+   "hora": "07:19",
    "src": "Alcalá+Deporte",
    "fuente_url": "https://www.alcalamasdeporte.com/noticias/8441/alcala-presenta-en-sicab-el-ii-concurso-de-doma-vaquera-y-enganches-ciudad-de-alcala",
    "firma": "Redacción El Panadero",
@@ -11263,7 +11555,7 @@ window.EP = {
     "## Colegios y especies",
     "El colegio Antonio Machado recibirá 20 árboles, y los centros Antonio Rodríguez Almodóvar, Oromana y Cervantes, 10 cada uno; el resto se repartirá entre otros 12 colegios. Se plantarán 63 almeces, 43 moreras sin fruto, seis jacarandas y tres algarrobos. Los trabajos incluyen la preparación del terreno, la plantación, los tutores y el primer riego. La actuación se suma al plan Alcalá + Verde, que prevé plantar más de 5.000 árboles entre 2024 y 2027 y que, según el Ayuntamiento, lleva ya 4.300.",
     "## En plena polémica por las talas",
-    "El anuncio llega en medio de la controversia por la retirada de árboles en el entorno del Castillo y del santuario de la Virgen del Águila. Vox ha denunciado <a href='#vox-tala-arboles-castillo-ayuntamiento-88-ejemplares'>la tala de ejemplares en esa zona</a> y su portavoz municipal, Pedro Navarro, responsabiliza a la alcaldesa, Ana Isabel Jiménez, y a la delegada de Medio Ambiente, Luisa Campos.",
+    "El anuncio llega en medio de la controversia por la retirada de árboles en el entorno del Castillo y del santuario de la Virgen del Águila. Vox ha denunciado la tala de ejemplares en esa zona y su portavoz municipal, Pedro Navarro, responsabiliza a la alcaldesa, Ana Isabel Jiménez, y a la delegada de Medio Ambiente, Luisa Campos.",
     "En declaraciones a El Panadero, Navarro sostuvo que en el lugar «faltan 15 árboles sanos» y que, según le han trasladado los vecinos, en todo el entorno se han cortado 35. También criticó el estado de los naranjos de la plaza del Cabildo y de las palmeras de la plazuela y de la plaza del Duque durante las obras. Vox reclama que el Ayuntamiento haga público el inventario técnico que justifica las talas y que reponga los árboles con ejemplares de mayor porte, porque considera que los jóvenes no compensan la pérdida.",
     "Según los datos que facilitó el Ayuntamiento cuando Vox presentó su denuncia, en esa zona se han retirado 18 árboles en distintos momentos, la mayoría por roturas o caídas causadas por fenómenos meteorológicos; el inventario municipal cuenta hoy 88 árboles en el entorno, 40 de ellos plantados en los últimos años, y el gobierno local prevé un proyecto de revegetación cuando terminen los trabajos pendientes.",
     "<span class='howto'><b>Plantación en colegios.</b> 115 árboles en 16 colegios públicos de Alcalá de Guadaíra. Presupuesto máximo: 39.800 euros. Estado: en licitación. Plazo: tres meses desde la formalización; previsión, marzo de 2027. Especies: almez, morera sin fruto, jacaranda y algarrobo.</span>"
@@ -11451,7 +11743,7 @@ window.EP = {
     "Los cultos terminarán el domingo 22 de noviembre, a las 11.00, con la función solemne en honor a Cristo Rey, presidida por la misma imagen. La música correrá a cargo del Coro de Nuestra Señora del Dulce Nombre de María. La hermandad invita a sus hermanos y a los fieles a participar.",
     "## Primeros cultos de la nueva junta",
     "Será el primer gran culto de la hermandad tras el relevo en su gobierno. El sábado 14 de noviembre tomó posesión, tras la misa de las 20.00 en su capilla, la nueva junta de gobierno encabezada por el hermano mayor José David Cobos Martínez, en un acto al que asistió el párroco y director espiritual, Álvaro Montilla González.",
-    "Cobos ganó el cabildo de elecciones del 25 de octubre frente a la candidatura de Juan Carlos Navarro, lo que supone una renovación completa de la junta, como contó este periódico al informar de <a href='#cautivo-soberano-poder-toma-posesion-juntas'>las tomas de posesión del Cautivo y del Soberano Poder</a>. La hermandad ha agradecido la presencia en el acto del vicepresidente del Consejo General de Hermandades y Cofradías, Alejandro Redondo.",
+    "Cobos ganó el cabildo de elecciones del 25 de octubre frente a la candidatura de Juan Carlos Navarro, lo que supone una renovación completa de la junta, como contó este periódico al informar de las tomas de posesión del Cautivo y del Soberano Poder. La hermandad ha agradecido la presencia en el acto del vicepresidente del Consejo General de Hermandades y Cofradías, Alejandro Redondo.",
     "La Hermandad Servita da culto a Nuestro Padre Jesús Cautivo y Rescatado, María Santísima de los Dolores y Nuestra Señora de la Esperanza, y hace estación de penitencia el Miércoles Santo, que en 2027 será el 24 de marzo.",
     "<span class='howto'><b>Cultos de Cristo Rey del Universo.</b> Triduo: 19, 20 y 21 de noviembre, 20.00. Función solemne: domingo 22 de noviembre, 11.00. Parroquia de San Sebastián, Alcalá de Guadaíra. Música: Coro de Nuestra Señora del Dulce Nombre de María.</span>"
    ],
@@ -11496,7 +11788,7 @@ window.EP = {
     "## Una semana intensa en Oromana",
     "El éxito llega en una semana de mucha actividad para el Club de Tenis Oromana, que acoge del 16 al 21 de noviembre el XVI Senior International Champion MT200, una prueba del circuito internacional de veteranos de la Federación Internacional de Tenis (ITF).",
     "El club dedicó además la jornada de menores del XXII Torneo Ciudad de Alcalá a la Cabalgata de Reyes Magos, según ha agradecido la propia Cabalgata en su perfil de Facebook.",
-    "El tenis de base suma así otro resultado a una temporada de buenos datos para el deporte femenino alcalareño, después de que <a href='#cp-aguila-femenino-campeon-espana-petanca-2026'>el equipo femenino del C.P. Águila se proclamara campeón de España de petanca</a> y de que <a href='#milu-luchas-olimpicas-subcampeon-liga-iberdrola-2026'>el Club de Luchas Olímpicas Milu cerrara la temporada como subcampeón de la Liga Iberdrola</a>."
+    "El tenis de base suma así otro resultado a una temporada de buenos datos para el deporte femenino alcalareño, después de que el equipo femenino del C.P. Águila se proclamara campeón de España de petanca y de que el Club de Luchas Olímpicas Milu cerrara la temporada como subcampeón de la Liga Iberdrola."
    ],
    "seo": [
     "tenis-oromana-subcampeonas-andalucia-dobles-sub13",
@@ -11589,7 +11881,7 @@ window.EP = {
     "Iza centró su intervención en la emancipación de los jóvenes y en los vecinos que, según la formación, se ven obligados a plantearse dejar sus municipios por el precio del alquiler. Adelante Andalucía pide que el derecho a la vivienda sea efectivo y que figure entre las prioridades de las administraciones. La visita se enmarca en su campaña, que el partido presenta con el lema «Coraje y esperanza».",
     "La formación no ha precisado quién promovía las viviendas previstas en el solar ni en qué año se proyectaron.",
     "## Qué hace el Ayuntamiento",
-    "El gobierno municipal tiene en marcha dos promociones públicas a través de la empresa VIVE Alcalá: las 84 viviendas de alquiler de la Cornisa del Zacatín, a 350 euros al mes, cuyo <a href='#zacatin-84-viviendas-alquiler-adjudicacion-31-diciembre'>proceso de adjudicación está abierto hasta el 31 de diciembre</a>, y las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo, que se sortearán próximamente.",
+    "El gobierno municipal tiene en marcha dos promociones públicas a través de la empresa VIVE Alcalá: las 84 viviendas de alquiler de la Cornisa del Zacatín, a 350 euros al mes, cuyo proceso de adjudicación está abierto hasta el 31 de diciembre, y las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo, que se sortearán próximamente.",
     "Begoña Iza ya llevó a la agenda de la formación otro asunto alcalareño este mes, cuando <a href='#adelante-andalucia-tranvia-retraso-explicaciones'>pidió a la Junta una fecha definitiva para el tranvía</a>.",
     "<span class='howto'><b>Elecciones generales.</b> Domingo 29 de noviembre. Los integrantes de las mesas electorales de Alcalá se sortearon en el pleno del 30 de octubre.</span>"
    ],
@@ -11677,7 +11969,7 @@ window.EP = {
     "Según el Atlético Oromana, Juan Rodríguez compite esta temporada entre el Juvenil de División de Honor y el Betis C, dos de los escalones de la cantera verdiblanca. El club le ha felicitado por la oportunidad de participar en una sesión del primer equipo y le anima a «seguir trabajando y disfrutando de cada oportunidad».",
     "## Visita al Soberano Poder",
     "El nombre de Juan Rodríguez apareció ese mismo lunes en otra publicación alcalareña. La Hermandad del Soberano Poder, del barrio de Pablo VI, contó en sus redes sociales que había recibido por la mañana en su capilla a Jesús Rodríguez Caraballo, hermano de la corporación y jugador del Como 1907 italiano, acompañado de su hermano Juan Rodríguez y de Miguel Cuevas, a los que describió como futbolistas de la cantera del Real Betis.",
-    "La hermandad agradeció a los tres la visita a Nuestro Padre Jesús del Soberano Poder y a María Santísima de la Caridad y deseó a Jesús Rodríguez una pronta recuperación. La corporación acaba de <a href='#cautivo-soberano-poder-toma-posesion-juntas'>estrenar junta de gobierno</a>, presidida por Antonio J. León.",
+    "La hermandad agradeció a los tres la visita a Nuestro Padre Jesús del Soberano Poder y a María Santísima de la Caridad y deseó a Jesús Rodríguez una pronta recuperación. La corporación acaba de estrenar junta de gobierno, presidida por Antonio J. León.",
     "## Cantera alcalareña",
     "El Atlético Oromana es uno de los clubes de fútbol base de Alcalá y suele difundir en sus redes los pasos de sus jugadores, desde los debuts de sus categorías inferiores hasta los saltos a clubes profesionales. Ese mismo lunes celebró también el debut de un jugador con su equipo alevín de tercera.",
     "El club no ha precisado en qué día se celebró el entrenamiento con el primer equipo bético ni si habrá nuevas convocatorias."
@@ -11723,7 +12015,7 @@ window.EP = {
     "La hermandad no ha detallado en su anuncio si la visita tiene coste, cuántas citas puede atender ni en qué zonas de la ciudad se realiza, detalles para los que remite a esos teléfonos.",
     "## Una hermandad franciscana",
     "La Hermandad Franciscana del Perdón y Sacramental de la Inmaculada da culto al Santísimo Cristo del Perdón y a Nuestra Señora de las Angustias. Su Grupo Joven reúne a los hermanos más jóvenes de la corporación, que mantienen esta actividad navideña desde hace década y media.",
-    "La visita a domicilio se suma a otras citas que preparan la Navidad en Alcalá. La Asociación de la Cabalgata de Reyes ya comunicó a principios de mes quiénes serán Melchor, Gaspar y Baltasar en el desfile del 5 de enero, y recauda fondos para su obra social con el <a href='#cenicienta-musical-solidario-cabalgata-22-noviembre'>musical «Cenicienta, la Leyenda»</a>, que se representa el domingo 22 de noviembre en el Auditorio Riberas del Guadaíra.",
+    "La visita a domicilio se suma a otras citas que preparan la Navidad en Alcalá. La Asociación de la Cabalgata de Reyes ya comunicó a principios de mes quiénes serán Melchor, Gaspar y Baltasar en el desfile del 5 de enero, y recauda fondos para su obra social con el musical «Cenicienta, la Leyenda», que se representa el domingo 22 de noviembre en el Auditorio Riberas del Guadaíra.",
     "<span class='howto'><b>Visita de los Reyes Magos a domicilio.</b> Noche del martes 5 de enero de 2027. Organiza: Grupo Joven de la Hermandad del Perdón. Información y citas: 619 33 21 47 y 667 89 17 07.</span>"
    ],
    "seo": [
@@ -11740,409 +12032,6 @@ window.EP = {
     ]
    ],
    "encuadre": "contain"
-  },
-  {
-   "id": "zacatin-84-viviendas-alquiler-adjudicacion-31-diciembre",
-   "sec": "alcala",
-   "kicker": "Vivienda",
-   "iso": "2026-11-16",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1604771005028573",
-   "title": "Abierto el proceso para adjudicar las 84 viviendas de alquiler del Zacatín, a 350 euros al mes",
-   "sub": "Los inscritos en el registro municipal de demandantes en modalidad de alquiler participan directamente; quienes aún no hayan entregado la documentación tienen hasta el 31 de diciembre",
-   "caption": "Representantes municipales y provinciales, en la parcela de la Cornisa del Zacatín junto a los paneles del proyecto de VIVE Alcalá, en una imagen de archivo.",
-   "foto": "zacatin-obras-alquiler-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha abierto el proceso para adjudicar las 84 viviendas de alquiler que VIVE Alcalá construye en la Cornisa del Zacatín.",
-    "El alquiler previsto es de 350 euros al mes.",
-    "Quienes ya figuran en el Registro Municipal de Demandantes de Vivienda en la modalidad de alquiler participan de forma directa.",
-    "Las personas que todavía no han presentado la documentación tienen de plazo hasta el 31 de diciembre."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha abierto el proceso para adjudicar las 84 viviendas protegidas de alquiler que la empresa pública VIVE Alcalá construye en la Cornisa del Zacatín, con un alquiler de 350 euros al mes. Así lo ha anunciado el Ayuntamiento en su perfil de Facebook este domingo, 15 de noviembre. La puerta de entrada es el registro municipal de demandantes de vivienda.",
-    "Según la publicación municipal, las personas que ya están inscritas en el Registro Municipal de Demandantes de Vivienda en la modalidad de alquiler participan directamente en el proceso, sin tener que hacer ningún trámite más. Quienes todavía no han presentado la documentación tienen hasta el 31 de diciembre para hacerlo.",
-    "## Quién puede optar",
-    "La web de <a href='https://vivealcaladeguadaira.es/promociones/cornisa-del-zacatin/'>VIVE Alcalá</a> explica que para participar en esta promoción es necesario estar inscrito en el registro de demandantes de vivienda protegida y cumplir las condiciones económicas, familiares y personales que se fijen para ella. Las viviendas se adjudicarán, según la empresa pública, conforme a la normativa de vivienda protegida y a las bases específicas que apruebe el Ayuntamiento.",
-    "Para inscribirse en el registro, la empresa pública pide con carácter general ser mayor de edad o estar emancipado, no tener una vivienda en propiedad, salvo las excepciones que recoge la normativa, tener vinculación con Alcalá por empadronamiento, trabajo o arraigo familiar y cumplir los requisitos económicos. La documentación básica es el DNI o NIE, el certificado de empadronamiento y la justificación de los ingresos.",
-    "El Ayuntamiento no ha detallado todavía el sistema con el que se ordenará a los solicitantes ni la fecha en la que se conocerán los adjudicatarios.",
-    "## Cómo son las viviendas",
-    "Las 84 viviendas se reparten en tres bloques en la calle Castillo de Marchenilla. Según VIVE Alcalá, todas tienen dos dormitorios, plaza de garaje y trastero, y se levantan con madera contralaminada, una técnica de construcción industrializada.",
-    "Las obras empezaron en octubre, adjudicadas a BILBA Construcción e Infraestructuras por 12,2 millones de euros, con un plazo anunciado de 14 meses. La promoción tiene una inversión total de 15,9 millones, de los que la Diputación de Sevilla aporta 7,97 millones y los fondos europeos Next Generation EU, 3,79 millones. La financiación municipal del proyecto ha sido objeto de debate: Izquierda Alcalareña pidió un informe público sobre cómo afecta a las cuentas del Ayuntamiento.",
-    "<span class='howto'><b>Cómo participar.</b> Si ya está inscrito en el Registro Municipal de Demandantes de Vivienda en modalidad de alquiler, participa directamente. Si no ha presentado la documentación, tiene hasta el 31 de diciembre. Inscripción: por vía telemática en la sede electrónica o con cita presencial en la oficina de VIVE Alcalá (plaza de la Plazuela, 10; teléfono 854 52 62 32). Más información en <a href='https://vivealcaladeguadaira.es/'>vivealcaladeguadaira.es</a>.</span>"
-   ],
-   "seo": [
-    "84-viviendas-alquiler-zacatin-alcala-adjudicacion",
-    "84 viviendas de alquiler del Zacatín: plazo hasta el 31",
-    "Alcalá de Guadaíra abre el proceso para adjudicar las 84 viviendas de alquiler del Zacatín a 350 euros al mes. Documentación hasta el 31 de diciembre.",
-    [
-     "Alcalá de Guadaíra",
-     "vivienda",
-     "alquiler asequible",
-     "VIVE Alcalá",
-     "Cornisa del Zacatín",
-     "vivienda protegida"
-    ]
-   ],
-   "elaboracion": "ia",
-   "hora": "12:07"
-  },
-  {
-   "id": "alcala-actua-violencia-genero-25n-2026",
-   "sec": "alcala",
-   "kicker": "Igualdad",
-   "iso": "2026-11-16",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1605821044923569",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá arranca «Alcalá Actúa contra la Violencia de Género», su programa de actividades en torno al 25N",
-   "sub": "Los talleres y actos se celebrarán sobre todo en el Centro de la Igualdad durante noviembre y diciembre; las entradas para el teatro se recogen allí y en la Casa de la Cultura",
-   "caption": "Cartel del programa municipal «Alcalá actúa» contra la violencia de género.",
-   "foto": "alcala-actua-25n-programa-cartel-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "encuadre": "contain",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha puesto en marcha el programa «Alcalá Actúa contra la Violencia de Género» con motivo del 25 de noviembre.",
-    "Las actividades se celebrarán principalmente en el Centro de la Igualdad durante noviembre y diciembre.",
-    "Se dirigen a la ciudadanía en general y a grupos concretos como la comunidad educativa, las entidades sociales, las mujeres, los hombres y los jóvenes.",
-    "Las entradas para la obra de teatro del programa están disponibles en el Centro de la Igualdad y en la Casa de la Cultura."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha puesto en marcha este lunes 16 de noviembre de 2026 el programa «Alcalá Actúa contra la Violencia de Género», una serie de actividades de sensibilización organizadas en torno al 25 de noviembre, Día Internacional de la Eliminación de la Violencia contra las Mujeres, que se celebrarán en noviembre y diciembre.",
-    "Así lo ha comunicado el Ayuntamiento en su perfil de Facebook, donde explica que la mayor parte de las actividades tendrán lugar en el Centro de la Igualdad. Según la nota municipal, el programa reúne acciones que promueven la igualdad de oportunidades y la prevención de la violencia de género.",
-    "Las actividades están dirigidas a la ciudadanía alcalareña en general y también a grupos concretos: la comunidad educativa, las entidades sociales, las mujeres, los hombres y los jóvenes, entre otros, según detalla el Ayuntamiento.",
-    "La alcaldesa, Ana Isabel Jiménez, ha difundido también el programa en sus redes sociales. En su publicación menciona talleres para mujeres, jóvenes, familias y colectivos sociales, y sostiene que «frente a la violencia machista, la respuesta tiene que ser colectiva».",
-    "## Teatro con entrada en dos puntos",
-    "El programa incluye una representación teatral. Las entradas pueden recogerse en el Centro de la Igualdad y en la Casa de la Cultura. En la información difundida este lunes, el Ayuntamiento no ha detallado el calendario completo de actividades ni la fecha de la obra; remite a la nota publicada en la web municipal.",
-    "En la edición de 2024, según el <a href='https://alcaladeguadaira.es/contenidos/web/1/584-cartel-25-n-programacion-(1).pdf'>cartel que el Ayuntamiento publicó entonces</a>, el programa del 25N incluyó talleres en el Centro de la Igualdad con servicio de ludoteca, un acto institucional con lectura de manifiesto el mismo 25 de noviembre, marchas escolares hasta los parques de la ciudad y una obra de teatro en el Teatro Gutiérrez de Alba.",
-    "<span class='howto'>Programa: «Alcalá Actúa contra la Violencia de Género», noviembre y diciembre de 2026. Lugar principal: Centro de la Igualdad. Entradas para el teatro: Centro de la Igualdad y Casa de la Cultura. Información: alcaladeguadaira.es. Atención a víctimas de violencia de género: teléfono 016, gratuito y disponible las 24 horas.</span>"
-   ],
-   "seo": [
-    "alcala-actua-violencia-genero-25n-programa",
-    "Alcalá Actúa contra la Violencia de Género: programa 25N",
-    "El Ayuntamiento de Alcalá de Guadaíra pone en marcha su programa del 25N con talleres y actos en el Centro de la Igualdad en noviembre y diciembre.",
-    [
-     "25N",
-     "violencia de género",
-     "Centro de la Igualdad",
-     "Ayuntamiento de Alcalá de Guadaíra",
-     "igualdad",
-     "Casa de la Cultura"
-    ]
-   ],
-   "hora": "22:24"
-  },
-  {
-   "id": "milu-luchas-olimpicas-subcampeon-liga-iberdrola-2026",
-   "sec": "deportes",
-   "kicker": "Luchas olímpicas",
-   "iso": "2026-11-16",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8437/el-club-de-luchas-olimpicas-milu-cierra-una-brillante-temporada-como-subcampeon-de-la-liga-iberdrola",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El Club de Luchas Olímpicas Milu cierra la temporada como subcampeón de la Liga Iberdrola por equipos",
-   "sub": "Yasmin Alonso se cuelga el oro como primera de la Liga en su peso y África Sánchez logra el bronce en su categoría",
-   "caption": "Deportistas y técnicos del Club Milu, con la bandera del club.",
-   "foto": "milu-luchas-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "El equipo femenino del Club de Luchas Olímpicas Milu, de Alcalá de Guadaíra, ha terminado subcampeón de la Liga Iberdrola por equipos.",
-    "Yasmin Alonso ha ganado el oro como primera de la Liga en su peso y África Sánchez, el bronce en su categoría.",
-    "En la misma temporada el club ha sido subcampeón de la Copa de la Reina y campeón de España por equipos."
-   ],
-   "body": [
-    "El equipo femenino del Club de Luchas Olímpicas Milu, de Alcalá de Guadaíra, ha cerrado la temporada como subcampeón de la Liga Iberdrola por equipos y con dos medallas individuales: el oro de Yasmin Alonso y el bronce de África Sánchez, según ha informado este lunes 16 de noviembre de 2026 Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
-    "Yasmin Alonso ha terminado como primera de la Liga en su peso, lo que le da la medalla de oro individual. África Sánchez se ha hecho con el bronce en su categoría. El portal municipal no ha detallado los pesos en los que compitieron ni los resultados de cada combate.",
-    "## Tres podios por equipos",
-    "El segundo puesto en la Liga Iberdrola completa una temporada con tres podios por equipos para el club alcalareño. Según el balance de Alcalá+Deporte, las luchadoras del Milu han sido subcampeonas de la Copa de la Reina, campeonas de España por equipos y, ahora, subcampeonas de la Liga Iberdrola.",
-    "El portal deportivo municipal ha felicitado a las deportistas y al cuerpo técnico del club por la temporada, y presenta el resultado como un nuevo éxito del deporte alcalareño en competiciones de ámbito nacional.",
-    "No es el único éxito nacional reciente del deporte femenino alcalareño. Este fin de semana, <a href='#cp-aguila-femenino-campeon-espana-petanca-2026'>el equipo femenino del C.P. Águila se proclamó campeón de España de petanca</a> en la Liga Nacional de Clubes de Primera Categoría.",
-    "Las luchas olímpicas agrupan las modalidades de lucha libre y lucha grecorromana, ambas en el programa de los Juegos Olímpicos; en categoría femenina solo se compite en lucha libre. La Liga Iberdrola es la denominación que reciben las competiciones femeninas de varias federaciones españolas por el patrocinio de esa compañía."
-   ],
-   "seo": [
-    "club-luchas-olimpicas-milu-subcampeon-liga-iberdrola",
-    "El Milu de Alcalá, subcampeón de la Liga Iberdrola de lucha",
-    "El equipo femenino del Club de Luchas Olímpicas Milu de Alcalá de Guadaíra acaba segundo en la Liga Iberdrola, con oro de Yasmin Alonso y bronce de África.",
-    [
-     "Club de Luchas Olímpicas Milu",
-     "Liga Iberdrola",
-     "luchas olímpicas",
-     "Yasmin Alonso",
-     "África Sánchez",
-     "deporte femenino"
-    ]
-   ],
-   "hora": "22:24"
-  },
-  {
-   "id": "cenicienta-musical-solidario-cabalgata-22-noviembre",
-   "sec": "cultura",
-   "kicker": "Musical solidario",
-   "iso": "2026-11-16",
-   "src": "Cabalgata de Reyes Magos de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1852796172875241/posts/1853377882817070",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El musical «Cenicienta, la Leyenda» llega el domingo 22 al Auditorio a beneficio de la obra social de la Cabalgata",
-   "sub": "La función familiar empieza a las 12.00 en el Auditorio Riberas del Guadaíra y las entradas se venden en giglon.com",
-   "caption": "Una escena del musical «Cenicienta, la Leyenda».",
-   "foto": "cenicienta-musical-of.jpg",
-   "fotocredito": "Facebook de la Cabalgata de Reyes Magos de Alcalá",
-   "claves": [
-    "El musical «Cenicienta, la Leyenda» se representa el domingo 22 de noviembre de 2026 a las 12.00 en el Auditorio Riberas del Guadaíra.",
-    "La recaudación es a beneficio de la obra social de la Cabalgata de Reyes Magos de Alcalá de Guadaíra.",
-    "El espectáculo es apto para todos los públicos y las entradas se venden en giglon.com."
-   ],
-   "body": [
-    "El musical «Cenicienta, la Leyenda» se representa el domingo 22 de noviembre de 2026, a las 12.00, en el Auditorio Riberas del Guadaíra, en una función familiar a beneficio de la obra social de la Cabalgata de Reyes Magos de Alcalá de Guadaíra.",
-    "Así lo ha anunciado la Cabalgata en su perfil de Facebook, donde presenta el espectáculo como un musical con música y fantasía para disfrutar en familia y señala que es apto para todos los públicos. La asociación anima a los vecinos a acudir para colaborar con su labor solidaria.",
-    "Las entradas se venden en la plataforma giglon.com. La Cabalgata no ha detallado en su publicación el precio de las localidades ni la compañía que pone en escena el musical.",
-    "La función ya figuraba en la programación de noviembre del Auditorio, junto a los conciertos de Joana Jiménez y de Rancapino Chico. Lo que añade ahora la Cabalgata es el destino de la recaudación, que irá a su obra social.",
-    "## La Cabalgata suma apoyos",
-    "Ese mismo lunes, la Cabalgata ha agradecido en sus redes al Club de Tenis Oromana que haya dedicado a la asociación la jornada de menores del XXII Torneo Ciudad de Alcalá, un gesto con el que, según la asociación, el club contribuye a mantener viva la ilusión de los niños.",
-    "La asociación ya trabaja en la cabalgata de 2027. A comienzos de noviembre comunicó por sorpresa quiénes serán los Reyes Magos de la próxima edición, que recorrerá la ciudad la tarde del 5 de enero.",
-    "<span class='howto'>«Cenicienta, la Leyenda»: domingo 22 de noviembre de 2026, 12.00. Lugar: Auditorio Riberas del Guadaíra. Público: todos los públicos. Entradas: giglon.com. A beneficio de la obra social de la Cabalgata de Reyes Magos de Alcalá de Guadaíra.</span>"
-   ],
-   "seo": [
-    "cenicienta-la-leyenda-musical-auditorio-cabalgata",
-    "Cenicienta, la Leyenda: musical solidario en Alcalá",
-    "El musical «Cenicienta, la Leyenda» llega el 22 de noviembre a las 12.00 al Auditorio Riberas del Guadaíra a beneficio de la obra social de la Cabalgata.",
-    [
-     "Cabalgata de Reyes Magos",
-     "Auditorio Riberas del Guadaíra",
-     "musical",
-     "Cenicienta",
-     "obra social",
-     "teatro familiar"
-    ]
-   ],
-   "hora": "22:24"
-  },
-  {
-   "id": "cautivo-soberano-poder-toma-posesion-juntas",
-   "sec": "hermandades",
-   "kicker": "Hermandades",
-   "iso": "2026-11-16",
-   "src": "Consejo General de Hermandades y Cofradías",
-   "fuente_url": "https://www.consejohermandadesalcala.es/2026/11/15/nueva-junta-de-la-hermandad-de-jesus-cautivo/",
-   "title": "El Cautivo y el Soberano Poder estrenan juntas de gobierno con José David Cobos y Antonio J. León",
-   "sub": "Las dos hermandades celebraron este fin de semana la toma de posesión de sus nuevos hermanos mayores, que sustituyen a Juan Carlos Navarro y Jaime Otero",
-   "caption": "Una de las imágenes marianas de la Hermandad del Cautivo, en una imagen de archivo.",
-   "foto": "cautivo-elecciones-david-cobos.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "José David Cobos Martínez y su junta tomaron posesión el sábado 14 de noviembre al frente de la Hermandad del Cautivo.",
-    "Antonio J. León Donoso hizo lo propio el domingo 15 en la Hermandad del Soberano Poder, durante la eucaristía en la parroquia de San Mateo.",
-    "El Consejo de Hermandades asistió a los dos actos y agradeció a los hermanos mayores salientes, Juan Carlos Navarro y Jaime Otero, su trabajo en la Junta Superior.",
-    "La Hermandad de Jesús organiza el jueves 19 una conferencia sobre donación y trasplantes."
-   ],
-   "body": [
-    "Dos hermandades de penitencia de Alcalá de Guadaíra han cambiado de gobierno este fin de semana. La Hermandad del Cautivo celebró el sábado 14 de noviembre la toma de posesión de la junta que encabeza José David Cobos Martínez, y la del Soberano Poder hizo lo mismo el domingo 15 con la de Antonio J. León Donoso. Así lo han informado las propias hermandades y el Consejo General de Hermandades y Cofradías de la ciudad.",
-    "## El Cautivo, tras la misa del sábado",
-    "Según ha publicado la Hermandad del Cautivo en su perfil de Facebook, la nueva Junta de Gobierno juró sus cargos tras la misa de las 20.00 horas en su capilla, con la presencia del párroco y director espiritual, Álvaro Montilla González. La hermandad encomendó la nueva etapa a sus titulares: María Santísima de los Dolores, Nuestro Padre Jesús Cautivo y Rescatado y Nuestra Señora de la Esperanza.",
-    "Cobos ganó el cabildo de elecciones del 25 de octubre con 335 votos frente a los 252 de la candidatura del hermano mayor saliente, Juan Carlos Navarro. Al acto asistió el vicepresidente del Consejo de Hermandades, Alejandro Redondo, que según la <a href='https://www.consejohermandadesalcala.es/2026/11/15/nueva-junta-de-la-hermandad-de-jesus-cautivo/'>nota del Consejo</a> deseó a la nueva junta un mandato fructífero y agradeció a Navarro su trabajo en la Junta Superior.",
-    "## El Soberano Poder, en San Mateo",
-    "La Hermandad del Soberano Poder, con sede en la barriada de Pablo VI, celebró la toma de posesión el domingo 15 durante la eucaristía en la parroquia de San Mateo. Según ha publicado la hermandad en Facebook, Antonio J. León, como hermano mayor, y los miembros de la nueva Junta de Gobierno asumieron sus cargos ante Nuestro Padre Jesús del Soberano Poder y María Santísima de la Caridad.",
-    "En este caso acudió el presidente del Consejo, Enrique Ruiz, que, según la <a href='https://www.consejohermandadesalcala.es/2026/11/16/nueva-junta-de-la-hermandad-de-jesus-del-soberano-poder/'>nota del Consejo</a>, agradeció al hermano mayor saliente, Jaime Otero, su labor en la Junta Superior. La alcaldesa, Ana Isabel Jiménez, felicitó a las dos nuevas juntas en sus redes sociales.",
-    "## Agenda cofrade de la semana",
-    "La Hermandad de Jesús celebra el próximo jueves, 19 de noviembre, dentro de sus jornadas culturales, la conferencia «Trasplantes, el gran milagro de la generosidad», con testimonios de donantes y trasplantados y moderada por José Pérez Bernal, según ha anunciado la hermandad en Facebook.",
-    "El Consejo de Hermandades ha puesto a la venta los décimos del número 41500 de la Lotería de Navidad, cuyos beneficios van a su obra social; se pueden comprar en las hermandades y en comercios colaboradores. Y el grupo joven de la Hermandad del Perdón ha abierto por decimosexto año las peticiones para que los Reyes Magos visiten los hogares la noche del 5 de enero, en los teléfonos 619 33 21 47 y 667 89 17 07."
-   ],
-   "seo": [
-    "cautivo-soberano-poder-toma-posesion-alcala",
-    "Cautivo y Soberano Poder estrenan juntas de gobierno",
-    "José David Cobos y Antonio J. León toman posesión como hermanos mayores del Cautivo y del Soberano Poder en Alcalá de Guadaíra el fin de semana.",
-    [
-     "Alcalá de Guadaíra",
-     "hermandades",
-     "Hermandad del Cautivo",
-     "Soberano Poder",
-     "Consejo de Hermandades",
-     "Semana Santa"
-    ]
-   ],
-   "elaboracion": "ia",
-   "hora": "12:07"
-  },
-  {
-   "id": "dia-flamenco-auditorio-lleno-encuentro-penas-2026",
-   "sec": "cultura",
-   "kicker": "Flamenco",
-   "iso": "2026-11-16",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1605726984932975",
-   "title": "El Auditorio se llena para el Día del Flamenco con María Terremoto, Caracafé y El Petete",
-   "sub": "Alcalá cerró el domingo el ciclo «Sevilla Flamenca» de la Diputación y acogió el Encuentro Provincial de Peñas, con representantes de entidades flamencas de la provincia",
-   "caption": "Presentación de la gala del Día Internacional del Flamenco, con el cartel de la clausura de «Sevilla Flamenca» en Alcalá, en una imagen de archivo.",
-   "foto": "dia-flamenco-2026-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "encuadre": "contain",
-   "claves": [
-    "El Auditorio Riberas del Guadaíra se llenó el domingo 15 de noviembre para la gala del Día Internacional del Flamenco, según el Ayuntamiento.",
-    "Actuaron María Terremoto, Emilio Caracafé, El Petete y Jóvenes de las 3.000.",
-    "La gala cerró el ciclo «Sevilla Flamenca» de la Diputación de Sevilla y coincidió con el Encuentro Provincial de Peñas."
-   ],
-   "body": [
-    "Alcalá de Guadaíra celebró el domingo 15 de noviembre el Día Internacional del Flamenco con el Auditorio Riberas del Guadaíra completamente lleno, según ha publicado el Ayuntamiento en su perfil de Facebook. Sobre el escenario actuaron María Terremoto, Emilio Caracafé, El Petete y Jóvenes de las 3.000, en la gala que cerró el ciclo «Sevilla Flamenca» de la Diputación de Sevilla.",
-    "La jornada sirvió también para celebrar el Encuentro Provincial de Peñas, que organiza la Federación Provincial de Entidades Flamencas y que este año ha terminado en Alcalá. Representantes de peñas de distintos municipios sevillanos pasaron el día en la ciudad. El Ayuntamiento no ha facilitado una cifra de asistentes.",
-    "## Cómo fue el día",
-    "Tal y como anunció El Panadero, el programa empezó a las 10.00 horas con la recepción de las entidades flamencas, cuyos representantes hicieron una visita turístico-cultural guiada por la ciudad. La gala comenzó a las 13.00 horas, con entrada mediante invitación gratuita, que se repartió desde el 5 de noviembre.",
-    "El cartel unió a artistas consagrados con una formación joven. María Terremoto, cantaora jerezana de la saga de los Terremoto, encabezó la gala junto al cantaor Emilio Caracafé y El Petete. Jóvenes de las 3.000 completó el programa.",
-    "La víspera, el viernes 13, la Peña Flamenca El Arrabal acogió la actuación de Gloria del Rosario, la cita alcalareña dentro del mismo ciclo.",
-    "## Un ciclo provincial",
-    "«Sevilla Flamenca» es la programación de la Diputación de Sevilla para el Día Internacional del Flamenco, que se celebra cada 16 de noviembre desde que la UNESCO declaró el flamenco Patrimonio Cultural Inmaterial de la Humanidad en 2010. El ciclo se impulsa a través de Prodetur, la sociedad de promoción de la Diputación, y en Alcalá ha contado con la participación de las delegaciones municipales de Cultura y de Turismo.",
-    "El delegado de Cultura, Christopher Rivas, había defendido en la presentación del programa el papel de las peñas como espacios para mantener vivo el flamenco. La agenda cultural de noviembre sigue en el Auditorio con otras citas de música y artes escénicas."
-   ],
-   "seo": [
-    "dia-flamenco-alcala-2026-auditorio-lleno",
-    "Día del Flamenco en Alcalá: lleno en el Auditorio",
-    "María Terremoto, Caracafé, El Petete y Jóvenes de las 3.000 llenan el Auditorio de Alcalá de Guadaíra en la clausura del ciclo Sevilla Flamenca 2026.",
-    [
-     "Alcalá de Guadaíra",
-     "flamenco",
-     "Día Internacional del Flamenco",
-     "María Terremoto",
-     "Sevilla Flamenca",
-     "peñas flamencas"
-    ]
-   ],
-   "elaboracion": "ia",
-   "hora": "12:07"
-  },
-  {
-   "id": "vox-tala-arboles-castillo-ayuntamiento-88-ejemplares",
-   "sec": "politica",
-   "kicker": "Arbolado",
-   "iso": "2026-11-16",
-   "src": "VOX Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/reel/2202732623641455/",
-   "title": "Vox denuncia la tala de árboles en el entorno del Castillo y el Ayuntamiento habla de 18 retiradas",
-   "sub": "El grupo pide el informe técnico y una reposición con árboles de mayor porte; según los datos municipales, la zona tiene hoy 88 árboles y ha sumado 40 en los últimos años",
-   "caption": "Copas de árboles. Imagen de recurso",
-   "foto": "arbolado-stock.jpg",
-   "fotocredito": "Unsplash",
-   "claves": [
-    "Vox denuncia la tala de árboles de más de 50 años en el entorno del Castillo y del Santuario de la Virgen del Águila y pide el informe técnico que la respalde.",
-    "Según los datos facilitados por el Ayuntamiento, en esa zona se han retirado 18 árboles en distintos momentos, la mayoría por roturas o caídas por fenómenos meteorológicos.",
-    "El inventario municipal cuenta hoy 88 árboles en el entorno y 40 plantados en los últimos años.",
-    "El Ayuntamiento prevé un proyecto de revegetación cuando terminen los trabajos pendientes."
-   ],
-   "body": [
-    "Vox ha denunciado la tala de árboles de más de 50 años en el entorno del Castillo de Alcalá de Guadaíra y del Santuario de la Virgen del Águila. Según ha publicado el grupo municipal en su perfil de Facebook, su portavoz, Pedro Navarro, exige que se paralicen esas actuaciones, que se entregue el informe técnico que las respalda y que se repongan los ejemplares de forma digna.",
-    "El Ayuntamiento, por su parte, sostiene que los árboles retirados en esa zona lo fueron en distintos momentos y, en la mayoría de los casos, por roturas o caídas causadas por fenómenos meteorológicos o por el mal estado de los ejemplares, según los datos que ha facilitado la Delegación de Medio Ambiente.",
-    "## La posición de Vox",
-    "En su publicación, Vox califica de «masacre» lo ocurrido en el entorno del Castillo y lo compara con lo sucedido en la plaza del Cabildo y en otras zonas de la ciudad. El grupo responsabiliza a la alcaldesa, Ana Isabel Jiménez, y a sus socios de gobierno de Andalucía Por Sí, y también a la delegada de Medio Ambiente, Luisa Campos. Vox reprocha al gobierno municipal que utilice el número de nuevas plantaciones para justificar la pérdida de árboles adultos y reclama que la reposición se haga con ejemplares de mayor porte.",
-    "No es la primera vez que el grupo plantea el asunto: en agosto pidió explicaciones por los naranjos de la plaza del Cabildo durante las obras de remodelación, como recogió El Panadero en su información sobre el plan director del arbolado.",
-    "## Las cifras del Ayuntamiento",
-    "Según el inventario municipal, el entorno del Castillo y del Santuario del Águila tiene hoy 88 árboles: 45 naranjos, 17 paraísos, 14 moreras, diez jacarandas, una palmera y un olmo. En los últimos años se han plantado 40: 14 dentro del programa Alcalá Más Verde y 26 naranjos en la reciente intervención junto al Centro de Interpretación del Castillo.",
-    "Los retirados suman 18, siempre según los datos municipales: diez paraísos, seis moreras, una jacaranda y una palmera. El Ayuntamiento no ha precisado en qué fechas se quitó cada uno.",
-    "## Lo que viene",
-    "La Delegación de Medio Ambiente prevé revisar el estado de los árboles de la zona y preparar un proyecto de revegetación cuando terminen los trabajos pendientes en el entorno. En la plaza del Cabildo está prevista la reposición de los naranjos afectados por las obras.",
-    "El Ayuntamiento trabaja además en el primer Plan Director del Arbolado, que la Junta de Gobierno Local sacó a licitación por 72.539 euros y que deberá analizar unos 90.000 árboles de titularidad y gestión municipal para fijar cómo conservarlos, mejorarlos y ampliarlos."
-   ],
-   "seo": [
-    "vox-tala-arboles-castillo-alcala-ayuntamiento",
-    "Vox denuncia talas junto al Castillo de Alcalá",
-    "Vox denuncia la tala de árboles en el entorno del Castillo de Alcalá de Guadaíra. El Ayuntamiento cifra en 18 las retiradas y en 88 los árboles actuales.",
-    [
-     "Alcalá de Guadaíra",
-     "Vox",
-     "arbolado",
-     "Castillo de Alcalá",
-     "Medio Ambiente",
-     "Santuario del Águila"
-    ]
-   ],
-   "elaboracion": "ia",
-   "hora": "12:07"
-  },
-  {
-   "id": "afar-almuerzo-benefico-2026-cuarenta-anos",
-   "sec": "alcala",
-   "kicker": "Solidaridad",
-   "iso": "2026-11-16",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1605018591670481",
-   "title": "AFAR celebra su almuerzo benéfico y abre la cuenta atrás de sus 40 años, que cumplirá en 2027",
-   "sub": "La cita, en la Hacienda de La Andrada, reunió a representantes municipales, hermandades y entidades; el sacerdote alcalareño Adrián Sanabria será padrino del aniversario",
-   "caption": "Asistentes al almuerzo benéfico de AFAR, ante el photocall de la asociación.",
-   "foto": "afar-almuerzo-2026-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "La Asociación AFAR celebró el domingo 15 de noviembre su tradicional almuerzo benéfico para recaudar fondos con los que ayudar a personas necesitadas.",
-    "La cita marcó el inicio de la celebración de los 40 años de la asociación, que se cumplen en 2027.",
-    "El sacerdote alcalareño Adrián Sanabria será el padrino del aniversario.",
-    "AFAR participó además este fin de semana en la Gran Recogida de Alimentos."
-   ],
-   "body": [
-    "La Asociación AFAR celebró el domingo 15 de noviembre su tradicional almuerzo benéfico en Alcalá de Guadaíra, con el que recauda fondos para ayudar a personas necesitadas. Así lo ha informado el Ayuntamiento en su perfil de Facebook. La cita tuvo lugar en la Hacienda de La Andrada, según el Consejo de Hermandades, que participó y colaboró en la organización.",
-    "Este año el almuerzo tuvo un significado añadido. Según ha explicado la alcaldesa, Ana Isabel Jiménez, en sus redes sociales, la cita marca el inicio de la celebración de los 40 años de AFAR, que se cumplen en 2027. El padrino del aniversario será Adrián Sanabria, sacerdote alcalareño.",
-    "## Una cita con la ciudad",
-    "Al almuerzo acudieron representantes del gobierno municipal y de distintas entidades. La alcaldesa destacó el trabajo de Manuel Ángel Cano y de su equipo en favor de la inclusión y la dignidad de las personas. Además del Consejo de Hermandades, hermandades como la del Perdón estuvieron representadas, según han publicado en sus redes.",
-    "AFAR es una asociación con sede en Alcalá que trabaja con personas en situación de vulnerabilidad. Durante el mismo fin de semana, según ha publicado la entidad en Facebook, su equipo y personas usuarias de sus distintos recursos participaron como voluntarios en la Gran Recogida de Alimentos, la campaña anual a beneficio del Banco de Alimentos.",
-    "El Ayuntamiento no ha facilitado la cantidad recaudada en el almuerzo ni el número de asistentes.",
-    "## Otras citas solidarias",
-    "El almuerzo de AFAR se suma a otras iniciativas solidarias de estas semanas en la ciudad, como la primera San Silvestre Solidaria, prevista para el 27 de diciembre, y la convocatoria municipal de <a href='#subvenciones-sedes-entidades-sociales-2026-63400'>ayudas para equipar las sedes de las entidades sociales</a>, dotada con 63.400 euros, cuyo plazo sigue abierto hasta el 26 de noviembre, según ha recordado el Ayuntamiento."
-   ],
-   "seo": [
-    "afar-almuerzo-benefico-alcala-2026",
-    "AFAR celebra su almuerzo benéfico en Alcalá",
-    "La Asociación AFAR celebra en Alcalá de Guadaíra su almuerzo benéfico, que abre la celebración de sus 40 años en 2027 con Adrián Sanabria como padrino.",
-    [
-     "Alcalá de Guadaíra",
-     "AFAR",
-     "solidaridad",
-     "almuerzo benéfico",
-     "asociaciones",
-     "Banco de Alimentos"
-    ]
-   ],
-   "elaboracion": "ia",
-   "hora": "12:07"
-  },
-  {
-   "id": "cp-aguila-femenino-campeon-espana-petanca-2026",
-   "sec": "deportes",
-   "kicker": "Petanca",
-   "iso": "2026-11-16",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8436/el-equipo-femenino-del-cp-aguila-se-proclama-campeon-de-espana-de-petanca",
-   "title": "El equipo femenino del C.P. Águila, campeón de España de petanca",
-   "sub": "Las alcalareñas ganan la Liga Nacional de Clubes de Primera Categoría, disputada del 13 al 15 de noviembre",
-   "caption": "El equipo femenino del C.P. Águila, con las medallas de campeón de España.",
-   "foto": "cp-aguila-petanca-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "El equipo femenino del Club de Petanca Águila se ha proclamado campeón de España de la Liga Nacional de Clubes de Primera Categoría.",
-    "La competición se disputó los días 13, 14 y 15 de noviembre.",
-    "El equipo lo forman Gemma María Romero, Cristina García, Rocío Román, Leire Romero, Estefanía Sánchez, Adriana Sánchez, Laura Villaecija y María Esmeralda Espinosa, con Jorge Fernández en la dirección técnica."
-   ],
-   "body": [
-    "El equipo femenino del Club de Petanca Águila de Alcalá de Guadaíra se ha proclamado campeón de España de la Liga Nacional de Clubes de Primera Categoría, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento. La competición se disputó los días 13, 14 y 15 de noviembre.",
-    "Con este título, el club alcalareño se sitúa en lo más alto de la competición femenina por clubes de la petanca española esta temporada.",
-    "## Las campeonas",
-    "El equipo campeón lo forman Gemma María Romero, Cristina García, Rocío Román, Leire Romero, Estefanía Sánchez, Adriana Sánchez, Laura Villaecija y María Esmeralda Espinosa. La dirección técnica corresponde a Jorge Fernández.",
-    "Alcalá+Deporte ha felicitado a las jugadoras, al cuerpo técnico y al resto del club por el campeonato. El portal municipal no ha detallado los resultados de cada eliminatoria ni la clasificación final del resto de equipos.",
-    "## Una temporada de títulos",
-    "El triunfo del C.P. Águila se suma a otros éxitos recientes del deporte alcalareño que ha recogido El Panadero, como las <a href='#cd-qalat-copa-diputacion-granada-kickboxing-siete-medallas'>siete medallas del CD Qalat en la Copa Diputación de Granada de kickboxing</a>. Alcalá acogerá además los días 21 y 22 de noviembre la <a href='#copa-andalucia-escalada-bloque-wiseclimb-21-22-noviembre'>segunda prueba de la Copa de Andalucía de Escalada en Bloque</a>."
-   ],
-   "seo": [
-    "cp-aguila-campeon-espana-petanca-femenino-alcala",
-    "El C.P. Águila femenino, campeón de España de petanca",
-    "El equipo femenino del Club de Petanca Águila de Alcalá de Guadaíra gana la Liga Nacional de Clubes de Primera Categoría, disputada del 13 al 15 de noviembre.",
-    [
-     "Alcalá de Guadaíra",
-     "petanca",
-     "C.P. Águila",
-     "campeonas de España",
-     "deporte femenino",
-     "Alcalá+Deporte"
-    ]
-   ],
-   "elaboracion": "ia",
-   "hora": "12:07"
   }
  ]
 };
