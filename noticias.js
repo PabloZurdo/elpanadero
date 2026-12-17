@@ -65,6 +65,20 @@ window.EP = {
  },
  "agenda": [
   {
+   "cuando": "Lun 28 dic, 10.00",
+   "que": "Manifestación de las trabajadoras de la ayuda a domicilio, convocada por CCOO",
+   "donde": "Salida: sede de Servicios Sociales; final: Ayuntamiento",
+   "noticia": "ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala",
+   "hasta": "2026-12-28"
+  },
+  {
+   "cuando": "Sáb 19 dic, 10.00",
+   "que": "Alcalá Cup 2026 Alevín Internacional, con 24 equipos (final, 17.30)",
+   "donde": "Campos municipales y Nuevo Estadio Ciudad de Alcalá",
+   "noticia": "alcala-cup-2026-alevin-19-diciembre-barcelona-athletic-betis-sevilla",
+   "hasta": "2026-12-19"
+  },
+  {
    "cuando": "Mar 22 dic, 20.00",
    "que": "XIX Pregón Salesiano de Navidad, por Alberto Mallado Expósito",
    "donde": "Capilla de Nuestra Señora del Carmen",
@@ -400,6 +414,376 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "aparcamiento-arca-trabajadores-ayuntamiento-frena-ausa-alegaciones",
+   "sec": "alcala",
+   "kicker": "Empleo",
+   "iso": "2026-12-17",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10087/el-ayuntamiento-trabaja-con-la-empresa-contratista-para-garantizar-la-continuidad-de-los-trabajadores-del-parking-de-arca",
+   "title": "El Ayuntamiento frena el cambio de empresa en el aparcamiento de Arca hasta aclarar el futuro de la plantilla",
+   "sub": "La actual contratista seguirá mientras se resuelven las alegaciones al nuevo contrato; los trabajadores llevaron su protesta al Pleno de diciembre",
+   "caption": "Entrada al aparcamiento subterráneo del edificio Arca, en Alcalá de Guadaíra.",
+   "foto": "aparcamiento-arca-entrada-trabajadores-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha pedido a la empresa que gestiona el aparcamiento de Arca que continúe hasta que se resuelvan las alegaciones al nuevo contrato.",
+    "La nueva adjudicataria, Aussa, no debe empezar hasta que se aclare la situación laboral de los empleados, según el Consistorio.",
+    "Cinco trabajadores están afectados y pidieron conservar su puesto en el Pleno de diciembre.",
+    "Alcalá Nos Importa sostiene que el nuevo contrato sustituye la atención presencial por cámaras."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha pedido a la empresa que gestiona el aparcamiento subterráneo de Arca que siga prestando el servicio hasta que se resuelvan las alegaciones presentadas al nuevo contrato. La nueva adjudicataria no empezará hasta que se aclare la situación laboral de los empleados, según una nota municipal del jueves 17 de diciembre de 2026.",
+    "El gobierno municipal asegura que pondrá «todos los medios» para que la plantilla continúe en las instalaciones y que habla con la actual contratista para resolver las cuestiones que ha planteado la empresa. Los servicios jurídicos estudian el expediente para encontrar una salida que respete los derechos de los empleados y mantenga el servicio. El Consistorio no ha dado una fecha para resolver las alegaciones.",
+    "## Cinco trabajadores pendientes del contrato",
+    "El cambio de empresa afecta a cinco trabajadores. Son cuatro fijos y un quinto que cubre una baja por paternidad, según el portavoz de Alcalá Nos Importa, José Luis Roldán. Varios asistieron al Pleno de diciembre con carteles en los que se leía: «Esta Navidad no pedimos regalos, solo queremos conservar el empleo». Reclaman garantías por escrito.",
+    "Roldán afirma, en declaraciones a El Panadero, que algunos llevan 14 años en el aparcamiento y que varios se acercan a los 60 de edad. Sostiene además que el Ayuntamiento acumula ocho meses de pagos pendientes con la actual empresa y critica que se haya abaratado el contrato en más de 200.000 euros en lugar de mantener los puestos.",
+    "## Tres aparcamientos en un solo contrato",
+    "La Junta de Gobierno Local adjudicó el nuevo contrato a Aparcamientos Urbanos, Servicios y Sistemas (Aussa). Reúne la gestión de tres aparcamientos municipales: el del Centro, que es el del edificio Arca; el de la Casa de la Juventud, en la Callejuela del Carmen, y el de la plaza de los Pintores Paisajistas, entre las calles San Francisco y Nicolás Alpériz. La duración inicial es de dos años.",
+    "Roldán mantiene que el pliego prevé vigilancia por cámaras, sin personal físico, y que no recoge a los trabajadores actuales. La descripción de la licitación, con expediente C-2026/020, incluye atención remota desde un centro de control e instalación de cámaras, y cita también la «atención personal y supervisión presencial de equipamiento». No precisa cuántas personas harán ese trabajo.",
+    "El delegado de Urbanismo y Planificación Estratégica, Jesús Mora, responde en la nota municipal que «no se puede hacer demagogia ni utilizar a las personas para generar confrontación con el Gobierno municipal sin conocer las actuaciones que se están llevando a cabo».",
+    "En la misma sesión plenaria salió adelante <a href='#pleno-mociones-vpo-tanteo-alcala-nos-importa-vox-gasto-diseminados'>la moción de Alcalá Nos Importa sobre la compra de viviendas protegidas</a>. El siguiente paso en el aparcamiento es la respuesta del Ayuntamiento a las alegaciones."
+   ],
+   "seo": [
+    "aparcamiento-arca-alcala-trabajadores-nuevo-contrato",
+    "Aparcamiento de Arca en Alcalá: freno al cambio de empresa",
+    "El Ayuntamiento de Alcalá mantiene a la actual empresa del aparcamiento de Arca hasta resolver las alegaciones y aclarar el futuro de cinco empleados.",
+    [
+     "aparcamiento Arca",
+     "Aussa",
+     "Jesús Mora",
+     "José Luis Roldán",
+     "Alcalá Nos Importa",
+     "empleo",
+     "aparcamientos municipales"
+    ]
+   ]
+  },
+  {
+   "id": "pp-ausente-comisiones-presupuesto-2027-vox-plazos-convocatoria",
+   "sec": "politica",
+   "kicker": "Presupuestos",
+   "iso": "2026-12-17",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=zoi_f_wLTPc&t=139s",
+   "title": "El PP no acude a las comisiones sobre el presupuesto de Alcalá y Vox se queja de los plazos",
+   "sub": "Los populares piden repetir las dos reuniones del jueves con más tiempo y documentación; Vox critica que se citaran con 15 minutos de diferencia",
+   "caption": "Pleno ordinario de diciembre de 2026 del Ayuntamiento de Alcalá de Guadaíra.",
+   "foto": "pleno-diciembre-comisiones-presupuesto-2027-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El PP de Alcalá de Guadaíra no asistió el jueves 17 de diciembre de 2026 a las comisiones económicas sobre el presupuesto municipal de 2027.",
+    "Su presidenta, Sandra González, pide que se convoquen de nuevo con más antelación y toda la documentación.",
+    "Vox critica que la comisión de presupuestos y la de un suplemento de crédito se fijaran para las 10.15 y las 10.30 del mismo día.",
+    "El proyecto de presupuesto asciende a 161 millones de euros y tiene que pasar por el Pleno."
+   ],
+   "body": [
+    "El Partido Popular de Alcalá de Guadaíra no asistió el jueves 17 de diciembre de 2026 a las comisiones económicas convocadas para tratar el presupuesto municipal de 2027, de 161 millones de euros. La presidenta local del partido, Sandra González, justificó la ausencia por la falta de garantías para estudiar y controlar las cuentas.",
+    "El PP pide al gobierno de PSOE y Andalucía por Sí que vuelva a convocar las dos comisiones con antelación suficiente y con todos los documentos a disposición de los grupos. «Nuestra ausencia de hoy es una protesta institucional», afirma la formación en una nota publicada en su perfil de Facebook.",
+    "González sostiene que el gobierno municipal quiere aprobar las cuentas «en unas condiciones que impiden una fiscalización rigurosa» y que la mayoría absoluta «no es un cheque en blanco». El partido asegura que seguirá estudiando la documentación económica.",
+    "## Las fechas de las dos convocatorias",
+    "Vox también criticó la forma de convocar. El grupo municipal explica en un comunicado que recibió la documentación del presupuesto la tarde del lunes 14 de diciembre, con la citación para la comisión del jueves a las 10.15. La segunda convocatoria, sobre un suplemento de crédito, le llegó el miércoles 16 a las 17.30 para las 10.30 del día siguiente.",
+    "El PP habla en su nota de comisiones convocadas «de ayer para hoy». Según las fechas que da Vox, ese plazo corresponde a la reunión del suplemento de crédito, mientras que la del presupuesto se había citado tres días antes.",
+    "El portavoz de Vox, Pedro Navarro, considera que ese margen no permite analizar los expedientes ni preparar enmiendas. Se queja además de que los concejales del gobierno tienen dedicación para estos asuntos y los portavoces de la oposición no.",
+    "## En qué punto está el presupuesto",
+    "La Junta de Gobierno Local aprobó esta semana <a href='#presupuesto-municipal-2027-161-millones-junta-gobierno'>el proyecto de presupuesto de 2027</a>, un 6,3 % superior al de 2026. El gobierno municipal, que tiene mayoría absoluta, prevé llevarlo al Pleno antes de que acabe diciembre para su aprobación inicial.",
+    "Alcalá Nos Importa, también en la oposición, registró el 1 de diciembre <a href='#alcala-nos-importa-presupuesto-alternativo-2027-145-millones'>un presupuesto alternativo de 145 millones</a>. Su portavoz, José Luis Roldán, se quejó en declaraciones a El Panadero de que el Pleno rechazara que los técnicos municipales lo valorasen y de que, la noche del miércoles, su grupo aún no tenía las cuentas del gobierno.",
+    "Si el Pleno aprueba el presupuesto, se publicará en el Boletín Oficial de la Provincia y se abrirá un plazo de 15 días hábiles para presentar reclamaciones."
+   ],
+   "seo": [
+    "pp-vox-comisiones-presupuesto-alcala-2027",
+    "Presupuesto de Alcalá 2027: el PP no va a las comisiones",
+    "El PP de Alcalá no asiste a las comisiones del presupuesto de 2027 y pide repetirlas con más plazo. Vox critica dos citas con 15 minutos de diferencia.",
+    [
+     "presupuesto municipal 2027",
+     "PP Alcalá",
+     "Sandra González",
+     "Vox Alcalá",
+     "Pedro Navarro",
+     "Pleno municipal"
+    ]
+   ]
+  },
+  {
+   "id": "ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala",
+   "sec": "alcala",
+   "kicker": "Servicios sociales",
+   "iso": "2026-12-17",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Las trabajadoras de la ayuda a domicilio de Alcalá se manifiestan el lunes 28 de diciembre",
+   "sub": "CCOO denuncia atrasos tras el cambio de empresa, pide desbloquear el convenio y reclama que el Ayuntamiento gestione el servicio",
+   "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra, donde terminará la manifestación del 28 de diciembre.",
+   "foto": "ayuda-domicilio-manifestacion-28-diciembre-ayuntamiento-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "CCOO convoca una manifestación de las trabajadoras del Servicio de Ayuda a Domicilio de Alcalá de Guadaíra el lunes 28 de diciembre de 2026.",
+    "La marcha saldrá a las 10.00 de la sede de Servicios Sociales y terminará ante el Ayuntamiento, adonde prevé llegar a las 11.50.",
+    "El sindicato denuncia descansos, vacaciones, horas complementarias y atrasos salariales sin regularizar tras el cambio de empresa."
+   ],
+   "body": [
+    "Las trabajadoras del Servicio de Ayuda a Domicilio de Alcalá de Guadaíra se manifestarán el lunes 28 de diciembre de 2026, convocadas por Comisiones Obreras (CCOO). La marcha saldrá a las 10.00 de la sede de Servicios Sociales y terminará frente al Ayuntamiento, en la plaza del Duque, adonde prevé llegar a las 11.50.",
+    "La ayuda a domicilio atiende en su casa a personas mayores y dependientes. En Alcalá es un servicio municipal que presta una empresa contratada por el Ayuntamiento. CCOO califica de «límite e insostenible» la situación de la plantilla y la relaciona con el reciente cambio de adjudicataria.",
+    "## Qué reclaman",
+    "Según el sindicato, la nueva empresa tiene pendientes de regularizar descansos, vacaciones, horas complementarias y atrasos salariales, y ha respondido a las reclamaciones con «silencio absoluto». El comunicado no detalla las cantidades ni a cuántas trabajadoras afectan.",
+    "CCOO pide también que se desbloquee la negociación del convenio colectivo, parada desde hace casi un año, y responsabiliza de ello a la patronal. Afirma que el sector sufre una parcialidad alta y que muchos salarios quedan por debajo del salario mínimo interprofesional (SMI).",
+    "La otra reivindicación se dirige al Ayuntamiento: que asuma la gestión directa del servicio. «Mientras haya intermediarios cuyo único fin es el ánimo de lucro, no habrá ni mejoría en el servicio de Ayuda a Domicilio ni evolución laboral», sostiene el sindicato.",
+    "Las trabajadoras aseguran que la falta de personal llega a los usuarios, con casos en los que no acude ningún profesional o nadie atiende el teléfono. Añaden que en periodos de vacaciones ha habido personas sin atención.",
+    "## Un contrato de más de 15 millones",
+    "La Junta de Gobierno Local ya dio luz verde al nuevo contrato, de más de 15 millones de euros para dos años. El servicio atiende a más de un millar de personas, según la Delegación de Servicios Sociales, que informó de ello al anunciar <a href='#contrato-comidas-domicilio-2-millones-58944-comidas'>la adjudicación de las comidas a domicilio</a>.",
+    "El PP de Alcalá ha respaldado las quejas en su perfil de Facebook, donde acusa al gobierno de PSOE y Andalucía por Sí de «ninguneo» a las trabajadoras.",
+    "<span class='howto'>Manifestación de la ayuda a domicilio. Cuándo: lunes 28 de diciembre de 2026. Salida: 10.00, sede de Servicios Sociales. Parada: 11.00, ante la oficina de la empresa concesionaria. Final: de 11.50 a 12.30, frente al Ayuntamiento, en la plaza del Duque. Convoca: CCOO. Lema: «¡No maltrates las manos que te cuidan!».</span>"
+   ],
+   "seo": [
+    "ayuda-domicilio-alcala-manifestacion-28-diciembre",
+    "Ayuda a domicilio en Alcalá: manifestación el día 28",
+    "CCOO convoca a las trabajadoras de la ayuda a domicilio de Alcalá de Guadaíra el lunes 28 de diciembre, de Servicios Sociales al Ayuntamiento.",
+    [
+     "Servicio de Ayuda a Domicilio",
+     "CCOO",
+     "manifestación",
+     "convenio colectivo",
+     "Servicios Sociales",
+     "dependencia"
+    ]
+   ]
+  },
+  {
+   "id": "la-procesadora-doce-empresas-entrega-llaves-alojamiento-empresarial",
+   "sec": "economia",
+   "kicker": "Empresas",
+   "iso": "2026-12-17",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=zoi_f_wLTPc&t=904s",
+   "title": "Doce empresas reciben las llaves de sus locales en La Procesadora, el centro municipal de Alcalá",
+   "sub": "Salen de la segunda convocatoria de alojamiento, abierta en mayo de 2025, con precios de 30 a 250 euros al mes el primer año",
+   "caption": "Participantes en la entrega de llaves en La Procesadora, el jueves 17 de diciembre.",
+   "foto": "procesadora-doce-empresas-entrega-llaves-of.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "claves": [
+    "Doce empresas recibieron el jueves 17 de diciembre de 2026 las llaves de sus espacios en La Procesadora, el centro municipal de innovación de Alcalá de Guadaíra.",
+    "Proceden de la segunda convocatoria de alojamiento empresarial, aprobada en mayo de 2025.",
+    "La autorización dura un máximo de tres años y el precio del primero va de 30 a 250 euros al mes, según el espacio."
+   ],
+   "body": [
+    "Doce empresas recibieron el jueves 17 de diciembre de 2026 las llaves de los espacios que ocuparán en La Procesadora, el centro municipal de innovación para la industria de Alcalá de Guadaíra. La alcaldesa, Ana Isabel Jiménez, que asistió al acto, dio la cifra en su perfil de Facebook.",
+    "Las firmas llegan por la segunda convocatoria de alojamiento empresarial. La Junta de Gobierno Local la aprobó el 9 de mayo de 2025, amplió en julio el plazo para presentarse y publicó en enero de 2026 la lista de solicitudes. El Ayuntamiento no ha difundido la relación de las doce empresas ni su actividad.",
+    "## Qué ofrece el centro",
+    "La Procesadora está en el parque empresarial Alcalá X, junto a la A-92. El folleto municipal de la convocatoria cita 20 puestos de trabajo compartido, 13 oficinas de unos 37 metros cuadrados y cuatro naves de 180 metros cuadrados de media. También hay salas de reuniones y zonas para presentaciones.",
+    "Pueden optar los emprendedores que vayan a crear una empresa, las que tengan menos de dos años y las pequeñas y medianas con proyectos de investigación, innovación o industria 4.0. Deben tener el domicilio fiscal en Alcalá, y no se admiten actividades ruidosas o peligrosas. La autorización dura como máximo tres años.",
+    "## Cuánto pagan",
+    "El precio sube con el tiempo. Un puesto compartido cuesta 30 euros al mes el primer año y 50 los dos siguientes. Una oficina, 150 euros los dos primeros años y 450 el tercero. Una nave, 250 euros los dos primeros y 550 el último. Las empresas nuevas y las de reciente creación no pagan los seis primeros meses.",
+    "En su intervención, la alcaldesa defendió que las administraciones deben «quitarle todos los obstáculos» a quien emprende. Cifró en 5.000 las empresas de Alcalá, más de 3.000 de ellas en sus 21 parques empresariales.",
+    "El Pleno creó este servicio público en abril de 2019. El Ayuntamiento reparte además <a href='#parques-empresariales-euc-un-millon-venta-liebre-cabeza-hermosa'>ayudas para conservar los parques empresariales</a>, por más de un millón de euros.",
+    "<span class='howto'>Alojamiento en La Procesadora. Precio mensual del primer año: 30 euros el puesto compartido, 150 la oficina y 250 la nave. Duración: hasta tres años. Dirección: parque empresarial Alcalá X, carretera Sevilla-Málaga, kilómetro 6,3. Información: 689 580 456 y laprocesadora@alcalaguadaira.org.</span>"
+   ],
+   "seo": [
+    "la-procesadora-alcala-doce-empresas-alojamiento",
+    "La Procesadora de Alcalá suma doce empresas",
+    "Doce empresas reciben las llaves en La Procesadora de Alcalá de Guadaíra. Pagarán de 30 a 250 euros al mes el primer año, con un máximo de tres años.",
+    [
+     "La Procesadora",
+     "Ana Isabel Jiménez",
+     "emprendedores",
+     "alojamiento empresarial",
+     "parque empresarial Alcalá X",
+     "pymes"
+    ]
+   ]
+  },
+  {
+   "id": "alcala-cup-2026-alevin-19-diciembre-barcelona-athletic-betis-sevilla",
+   "sec": "deportes",
+   "kicker": "Fútbol base",
+   "iso": "2026-12-17",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8468/alcala-de-guadaira-reune-a-grandes-canteras-del-futbol-nacional-en-la-alcala-cup-2026-alevin-internacional",
+   "title": "Barcelona, Athletic, Betis y Sevilla juegan el sábado en Alcalá un torneo alevín con 24 equipos",
+   "sub": "La Alcalá Cup 2026 empieza a las 10.00 en cuatro campos municipales y la final será a las 17.30 en el Estadio Ciudad de Alcalá",
+   "caption": "Presentación de la Alcalá Cup 2026 Alevín Internacional en el Nuevo Estadio Ciudad de Alcalá.",
+   "foto": "alcala-cup-2026-presentacion-estadio-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Alcalá Cup 2026 Alevín Internacional reúne a 24 equipos el sábado 19 de diciembre de 2026 en Alcalá de Guadaíra.",
+    "Participan canteras como las del FC Barcelona, Athletic Club, Real Betis, Sevilla FC, Villarreal o Rayo Vallecano, y seis clubes de Alcalá.",
+    "La fase de grupos es de 10.00 a 13.30 y la final, a las 17.30 en el Nuevo Estadio Ciudad de Alcalá."
+   ],
+   "body": [
+    "Las canteras del FC Barcelona, el Athletic Club, el Real Betis y el Sevilla FC jugarán el sábado 19 de diciembre de 2026 en Alcalá de Guadaíra la Alcalá Cup 2026 Alevín Internacional. El torneo, que organiza la Delegación de Deportes del Ayuntamiento, reúne a 24 equipos de jugadores nacidos en 2015 y empieza a las 10.00.",
+    "Seis de los equipos son de la ciudad: CD Mosquito, CD Pablo VI, CD Alcalá, Estrella San Agustín, ADA y CD Atlético Oromana. También vienen Villarreal, Espanyol, Rayo Vallecano, Málaga, Cádiz, Granada, Elche y Almería, además de las academias de Toni Kroos y David Villa.",
+    "## Cuatro grupos por la mañana",
+    "Los equipos se reparten en cuatro grupos de seis y cada uno jugará cinco partidos de 20 minutos. El Mosquito comparte grupo con el Betis y el Athletic. El Pablo VI y el CD Alcalá están en el del Barcelona y el Málaga, y se enfrentan entre ellos a las 12.30.",
+    "En Oromana, el Atlético Oromana recibe al Cádiz, el Rayo, el Espanyol, el Jaén y el Badajoz. En Rabesa, el Estrella San Agustín abre contra el Sevilla a las 10.00 y juega contra el ADA a las 12.30. El CD Alcalá se mide al Barcelona a las 10.30 y el Mosquito, al Betis a las 12.30.",
+    "## La fase final, en el estadio",
+    "Los dos primeros de cada grupo pasan a los cuartos de final, que se jugarán a las 15.30 y a las 16.00 en el Nuevo Estadio Ciudad de Alcalá. Las semifinales serán a las 16.45 y la final, a las 17.30. Antes, a las 15.00, Rafa Budó, del Instituto Andaluz para la Prevención del Acoso Escolar, dará una charla sobre este problema en el mismo estadio.",
+    "El delegado de Deportes, Pedro Gracia, destaca el papel del deporte para transmitir respeto, compañerismo y juego limpio.",
+    "La Agencia Estatal de Meteorología <a href='#lluvia-vuelve-alcala-aemet-16-19-diciembre-2026'>prevé lluvia para todo el sábado</a>. La organización no ha anunciado cambios en el programa.",
+    "<span class='howto'>Alcalá Cup 2026. Cuándo: sábado 19 de diciembre. Fase de grupos, de 10.00 a 13.30: grupo A, campo del Mosquito (la nota municipal lo sitúa en Malasmañanas); grupo B, Pablo VI; grupo C, Oromana; grupo D, Rabesa. Fase final: desde las 15.30 en el Nuevo Estadio Ciudad de Alcalá. Trofeos: hacia las 18.00. El <a href='https://www.alcaladeguadaira.es/contenidos/noticias/20/10090-sedes-equipos-y-calendario-alcala-cup-2026.pdf'>calendario completo</a> está en la web municipal.</span>"
+   ],
+   "seo": [
+    "alcala-cup-2026-alevin-equipos-horarios",
+    "Alcalá Cup 2026: equipos, campos y horarios del sábado",
+    "La Alcalá Cup 2026 trae el sábado 19 de diciembre a Alcalá de Guadaíra a 24 equipos alevines, con Barcelona, Athletic, Betis y Sevilla. Final, 17.30.",
+    [
+     "Alcalá Cup 2026",
+     "fútbol base",
+     "FC Barcelona",
+     "Real Betis",
+     "Sevilla FC",
+     "CD Alcalá",
+     "Pedro Gracia"
+    ]
+   ]
+  },
+  {
+   "id": "camion-accidente-a92-alcala-lluvia-17-diciembre-bomberos",
+   "sec": "sucesos",
+   "kicker": "Tráfico",
+   "iso": "2026-12-17",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Un camión articulado se accidenta en la A-92 en Alcalá durante la noche de lluvia, sin heridos",
+   "sub": "El vehículo ocupó parte del carril derecho en sentido Málaga; el Consorcio de Bomberos gestionó 17 avisos en la provincia",
+   "caption": "Estado en que quedó el camión accidentado en la A-92, en la madrugada del jueves 17 de diciembre.",
+   "foto": "camion-a92-accidente-lluvia-17-diciembre-of.jpg",
+   "fotocredito": "Diputación de Sevilla",
+   "claves": [
+    "Un camión articulado sufrió un accidente en la A-92, en Alcalá de Guadaíra, en la madrugada del jueves 17 de diciembre de 2026.",
+    "El conductor no necesitó asistencia sanitaria, según el Consorcio de Bomberos de la provincia de Sevilla.",
+    "El Consorcio gestionó 17 incidencias en 15 municipios durante la noche, entre ellas un incendio en la zona de Venta La Liebre."
+   ],
+   "body": [
+    "Un camión articulado sufrió un accidente en la A-92 a su paso por Alcalá de Guadaíra en la madrugada del jueves 17 de diciembre de 2026. El vehículo quedó ocupando parte del carril derecho en sentido Málaga. El conductor estaba en buen estado y no necesitó asistencia sanitaria, según el Consorcio de Bomberos de la provincia de Sevilla.",
+    "Acudieron bomberos de los parques de Alcalá y Mairena del Alcor, que trabajaron en coordinación con la Guardia Civil de Tráfico, el servicio de mantenimiento de la carretera y el 112. El Consorcio no ha informado del punto kilométrico ni de las causas del accidente, que enmarca en una noche de lluvias.",
+    "## Otro aviso en Venta La Liebre",
+    "El balance recoge también un incendio en la zona de Venta La Liebre, en Alcalá. No detalla qué ardió ni si hubo daños.",
+    "Entre la tarde del miércoles 16 y la madrugada del jueves, el centro de coordinación del Consorcio atendió 17 incidencias en 15 municipios. Hubo inundaciones leves en viviendas y carreteras, problemas eléctricos y caída de elementos a la vía pública. En la A-49, a la altura de Sanlúcar la Mayor, volcó un turismo. En Huévar del Aljarafe, tres personas tuvieron dificultades para salir de una casa por la acumulación de agua.",
+    "## Más lluvia hasta el sábado",
+    "La Agencia Estatal de Meteorología (AEMET) <a href='#lluvia-vuelve-alcala-aemet-16-19-diciembre-2026'>mantiene la previsión de lluvia en Alcalá</a> para el viernes 18, sobre todo por la tarde, y para todo el sábado 19, con rachas de viento de hasta 55 kilómetros por hora. El domingo mejora el tiempo.",
+    "En noviembre, también en la A-92 en Alcalá, los bomberos <a href='#rescate-conductor-furgoneta-a92-km12-bomberos'>rescataron al conductor de una furgoneta</a> que se salió de la vía.",
+    "<span class='howto'>En caso de emergencia, el teléfono es el 112. El estado de las carreteras se puede consultar en la web de la DGT y en el 011.</span>"
+   ],
+   "seo": [
+    "camion-accidente-a92-alcala-guadaira-lluvia",
+    "Accidente de un camión en la A-92 en Alcalá, sin heridos",
+    "Un camión articulado sufre un accidente en la A-92 en Alcalá de Guadaíra en la madrugada del 17 de diciembre. El conductor no necesitó asistencia.",
+    [
+     "A-92",
+     "accidente de tráfico",
+     "bomberos",
+     "Consorcio de Bomberos de Sevilla",
+     "lluvia",
+     "Venta La Liebre"
+    ]
+   ]
+  },
+  {
+   "id": "alcala-y-punto-nuevo-partido-marcos-sanchez-municipales-2027",
+   "sec": "politica",
+   "kicker": "Municipales 2027",
+   "iso": "2026-12-17",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=zoi_f_wLTPc&t=695s",
+   "title": "Alcalá y Punto, un partido surgido del ámbito sindical, se prepara para las municipales de 2027",
+   "sub": "Su presidente, Marcos Sánchez Gómez, rechaza las etiquetas ideológicas y propone un convenio común para las contratas municipales",
+   "caption": "Marcos Sánchez Gómez, presidente de Alcalá y Punto, junto al logotipo del partido.",
+   "foto": "alcala-y-punto-marcos-sanchez-entrevista-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Alcalá y Punto, nuevo partido local de Alcalá de Guadaíra, ya está constituido y registrado y quiere concurrir a las elecciones municipales de 2027.",
+    "Lo preside Marcos Sánchez Gómez, con un equipo que procede del ámbito sindical.",
+    "Propone un convenio colectivo común para los trabajadores de las empresas que prestan servicios al Ayuntamiento."
+   ],
+   "body": [
+    "Alcalá y Punto, un nuevo partido de ámbito local, quiere presentarse a las elecciones municipales de 2027 en Alcalá de Guadaíra. La formación ya está constituida y registrada como partido político, según explicó su presidente, Marcos Sánchez Gómez, en declaraciones a El Panadero difundidas el jueves 17 de diciembre de 2026.",
+    "Sánchez asegura que cuenta con un equipo que lleva años en el ámbito sindical y que es conocido por muchos vecinos. «La gente nos conoce, la gente sabe lo que hay detrás de este equipo y detrás de este proyecto», afirmó. No detalló quién encabezará la candidatura ni cuántas personas la forman.",
+    "## Limpieza, dependencia y contratas",
+    "El partido quiere centrarse en los problemas cotidianos, como el alumbrado y la limpieza. Sánchez opina que Alcalá no está lo limpia que debería y lo achaca a la falta de personal, no a los empleados. Sostiene que había más plantilla cuando el servicio dependía de la Mancomunidad de Los Alcores.",
+    "Sobre la dependencia, afirma que pueden pasar hasta dos años desde que una persona pide la ayuda a domicilio hasta que la recibe, y cree que el Ayuntamiento debería intervenir en esos casos. Las trabajadoras de ese servicio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>se manifestarán el 28 de diciembre</a>.",
+    "En materia laboral, critica que se externalicen servicios municipales y las diferencias de condiciones entre los empleados públicos y los de las contratas. Propone negociar un convenio colectivo común para los trabajadores de las empresas privadas que prestan servicios al Ayuntamiento.",
+    "## Sin etiquetas y con pocos recursos",
+    "El presidente de Alcalá y Punto dice que la formación no se identifica con etiquetas ideológicas y que apoyará las propuestas que considere útiles, vengan de donde vengan. Como ejemplo de lo que no haría, citó la idea de nombrar a San Mateo alcalde perpetuo: «Eso soluciona muy pocos problemas de los alcalareños».",
+    "Sánchez reconoce que el partido tiene poco dinero y una infraestructura limitada. Prevé hacer campaña en las redes sociales, en los medios de comunicación y en la calle.",
+    "## Quién está ahora en el Pleno",
+    "El Ayuntamiento lo gobierna una coalición de PSOE y Andalucía por Sí, con 13 de los 25 concejales. En la oposición están PP, Vox y Alcalá Nos Importa, otro partido de ámbito local que ha presentado <a href='#alcala-nos-importa-presupuesto-alternativo-2027-145-millones'>un presupuesto alternativo para 2027</a>. Las elecciones municipales son en mayo."
+   ],
+   "seo": [
+    "alcala-y-punto-partido-municipales-2027",
+    "Alcalá y Punto, nuevo partido para las municipales de 2027",
+    "Alcalá y Punto, partido local presidido por Marcos Sánchez Gómez, quiere concurrir a las elecciones municipales de 2027 en Alcalá de Guadaíra.",
+    [
+     "Alcalá y Punto",
+     "Marcos Sánchez Gómez",
+     "elecciones municipales 2027",
+     "contratas municipales",
+     "limpieza",
+     "dependencia"
+    ]
+   ]
+  },
+  {
+   "id": "isabel-rojas-estape-cierra-conversaciones-de-vida-auditorio",
+   "sec": "cultura",
+   "kicker": "Conferencias",
+   "iso": "2026-12-17",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10086/la-conferencia-de-isabel-rojas-estape-%E2%80%9Cconocerte-cambia-todo%E2%80%9D-cierra-el-iii-ciclo-de-conversaciones-de-vida-elige-ser-feliz",
+   "title": "La psicóloga Isabel Rojas Estapé cierra en Alcalá el tercer ciclo de charlas «Conversaciones de Vida»",
+   "sub": "La autora de «La neurona exploradora» habló en el Auditorio Riberas del Guadaíra sobre la felicidad y los vínculos con los demás",
+   "caption": "La alcaldesa, Ana Isabel Jiménez, y la psicóloga Isabel Rojas Estapé, ante el cartel del ciclo.",
+   "foto": "isabel-rojas-estape-conversaciones-vida-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La psicóloga y periodista Isabel Rojas Estapé ha clausurado en Alcalá de Guadaíra la tercera edición del ciclo «Conversaciones de Vida. Elige ser feliz».",
+    "La conferencia, «Conocerte cambia todo», fue en el Auditorio Riberas del Guadaíra.",
+    "Rojas Estapé defendió que la capacidad de conectar con los demás es lo que más felicidad da a las personas."
+   ],
+   "body": [
+    "La psicóloga y periodista Isabel Rojas Estapé ha cerrado la tercera edición del ciclo municipal «Conversaciones de Vida. Elige ser feliz», en el Auditorio Riberas del Guadaíra de Alcalá de Guadaíra. Su conferencia llevaba por título «Conocerte cambia todo», según informó el Ayuntamiento el jueves 17 de diciembre de 2026.",
+    "La charla repasó distintas ideas de la felicidad, desde Platón hasta el psiquiatra austriaco Viktor Frankl. Rojas Estapé sostuvo, a partir de estudios hechos con cientos de personas, que lo que más feliz hace al ser humano es su capacidad de conectar con los demás. Habló también de la relación entre la cabeza, el corazón y el cuerpo.",
+    "## Quién es la conferenciante",
+    "Rojas Estapé trabaja en la Clínica Rojas-Estapé, donde atiende a personas y familias en asuntos como la ansiedad, la autoestima y la gestión de las emociones. Es autora de «La neurona exploradora», una colección infantil que explica a los niños emociones como la tristeza, la alegría, la rabia y el miedo.",
+    "La alcaldesa, Ana Isabel Jiménez, asistió con otros miembros del gobierno municipal. «Hay conversaciones que te dejan pensando y que te recuerdan la importancia de parar, escucharnos y dedicar tiempo a conocernos mejor», señaló.",
+    "## Los otros invitados del ciclo",
+    "El ciclo lleva al Auditorio a psicólogos y conferenciantes que hablan de salud emocional. Entre los participantes han estado Luis Galindo, la psicóloga Alba Cardalda y Juan José Martín «Sabas». El Ayuntamiento no ha informado de cuántas personas asistieron a la última sesión ni de si habrá una cuarta edición.",
+    "La salud emocional y el bienestar han centrado otras citas recientes en la ciudad. A principios de diciembre, el foro <a href='#foro-8000-dias-gutierrez-de-alba-carmena-piqueras'>«8.000 días»</a> reunió en el Teatro Gutiérrez de Alba a Manuela Carmena y Pedro Piqueras para hablar de la vida después de los 60 años.",
+    "El Auditorio sigue con su programación de Navidad. El viernes 18, a las 20.30, acoge <a href='#cantores-hispalis-concierto-navidad-invitaciones-distritos-14-diciembre'>el concierto de Cantores de Híspalis</a>, gratuito y con invitación, y el sábado 19, los dos pases del <a href='#banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio'>Concierto de Navidad de la Banda de Alcalá</a>."
+   ],
+   "seo": [
+    "isabel-rojas-estape-alcala-conversaciones-de-vida",
+    "Isabel Rojas Estapé cierra «Conversaciones de Vida»",
+    "La psicóloga Isabel Rojas Estapé clausura en el Auditorio Riberas del Guadaíra de Alcalá el tercer ciclo «Conversaciones de Vida. Elige ser feliz».",
+    [
+     "Isabel Rojas Estapé",
+     "Conversaciones de Vida",
+     "Auditorio Riberas del Guadaíra",
+     "salud emocional",
+     "Ana Isabel Jiménez"
+    ]
+   ]
+  },
   {
    "id": "bomberos-alcala-promocion-interna-32-plazas-admitidos-bop",
    "sec": "alcala",
@@ -933,19 +1317,20 @@ window.EP = {
    "elaboracion": "ia",
    "src": "Adif",
    "fuente_url": "https://www.adif.es/w/adif_restablece_17_diciembre_circulacion_linea_alta_velocidad_madrid-sevilla",
-   "title": "El AVE entre Sevilla y Madrid vuelve el jueves 17 con el 60 % de los trenes tras siete semanas cortado",
+   "title": "El AVE entre Sevilla y Madrid vuelve a circular con el 60 % de los trenes tras siete semanas cortado",
    "sub": "Adif calcula que la línea tardará unos dos meses en recuperar todos los servicios; Renfe empieza con 117 circulaciones a la semana",
    "caption": "Viajeros en una estación de la red de alta velocidad.",
    "foto": "ave-madrid-sevilla-reapertura-estacion-tv.jpg",
    "fotocredito": "MiGuadaíraTV",
    "claves": [
-    "La línea de alta velocidad Madrid-Sevilla reabre el jueves 17 de diciembre de 2026, según Adif.",
-    "La programación inicial será de en torno al 60 % de los trenes habituales y llegará al 100 % en unos dos meses.",
+    "La línea de alta velocidad Madrid-Sevilla reabrió el jueves 17 de diciembre de 2026.",
+    "La programación inicial es de en torno al 60 % de los trenes habituales y llegará al 100 % en unos dos meses.",
     "La línea estaba cortada desde el accidente de Urda (Toledo), del 28 de octubre, en el que murió una vecina de Alcalá."
    ],
    "body": [
-    "La línea de alta velocidad entre Madrid y Sevilla, la que usan los vecinos de Alcalá de Guadaíra para viajar a la capital desde Santa Justa, reabre el jueves 17 de diciembre de 2026. Adif, el administrador público de las vías, la mantenía cortada desde el accidente ferroviario de Urda (Toledo), ocurrido el 28 de octubre.",
-    "El servicio no volverá completo. La programación inicial será de en torno al 60 % de los trenes habituales, para vigilar de cerca el funcionamiento de la vía, y crecerá poco a poco hasta el 100 % en un plazo aproximado de dos meses. Renfe ha programado para empezar 117 circulaciones semanales entre Madrid y Sevilla, sumando los dos sentidos.",
+    "La línea de alta velocidad entre Madrid y Sevilla, la que usan los vecinos de Alcalá de Guadaíra para viajar a la capital desde Santa Justa, volvió a funcionar el jueves 17 de diciembre de 2026. Estaba cortada desde el accidente ferroviario de Urda (Toledo), ocurrido el 28 de octubre. Adif, el administrador público de las vías, autorizó la reapertura.",
+    "La primera jornada tuvo una incidencia. Un AVE que había salido de Madrid hacia Sevilla se detuvo unos 20 minutos cerca de Adamuz (Córdoba) por un problema técnico y después siguió el viaje.",
+    "El servicio no ha vuelto completo. La programación inicial es de en torno al 60 % de los trenes habituales, para vigilar de cerca el funcionamiento de la vía, y crecerá poco a poco hasta el 100 % en un plazo aproximado de dos meses. Renfe ha programado para empezar 117 circulaciones semanales entre Madrid y Sevilla, sumando los dos sentidos.",
     "La reducción coincide con las vacaciones de Navidad. Quien tenga previsto viajar esos días encontrará menos horarios que antes del accidente y conviene que los consulte con su compañía.",
     "## Qué se ha reparado y qué cambia",
     "Adif asegura que ha terminado la reparación de la vía, la electrificación y la señalización del tramo afectado. También ha hecho inspecciones y simulacros en toda la línea, y todas las operadoras han circulado en pruebas sin viajeros. El fabricante del LZB, el sistema automático que protege a los trenes, lo ha revisado por completo.",
@@ -957,8 +1342,8 @@ window.EP = {
    ],
    "seo": [
     "ave-madrid-sevilla-reapertura-17-diciembre-trenes",
-    "AVE Sevilla-Madrid: reabre el 17 con el 60 % de trenes",
-    "La línea de alta velocidad Madrid-Sevilla reabre el jueves 17 de diciembre de 2026 con en torno al 60 % de los trenes habituales, según informa Adif.",
+    "AVE Sevilla-Madrid: vuelve con el 60 % de los trenes",
+    "La línea de alta velocidad Madrid-Sevilla reabrió el jueves 17 de diciembre de 2026 con en torno al 60 % de los trenes habituales, según Adif.",
     [
      "AVE Madrid-Sevilla",
      "Adif",
@@ -967,7 +1352,8 @@ window.EP = {
      "alta velocidad",
      "Santa Justa"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-17T22:18"
   },
   {
    "id": "ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia",
