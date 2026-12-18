@@ -6,10 +6,6 @@ window.EP = {
   "apertura": 2,
   "destacado_historial": [
    {
-    "id": "tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista",
-    "fecha": "2026-12-03"
-   },
-   {
     "id": "juan-manuel-mantecon-premio-lorca-banda-sonora-ganivet",
     "fecha": "2026-12-04"
    },
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "tunel-tren-panaderos-lumbrera-1873-estaciones-punto-san-francisco",
     "fecha": "2026-12-17"
+   },
+   {
+    "id": "isidoro-villalba-40-cabalgatas-director-artistico",
+    "fecha": "2026-12-18"
    }
   ]
  },
@@ -112,13 +112,6 @@ window.EP = {
    "donde": "Plataforma de Contratación del Sector Público",
    "noticia": "hotel-oromana-tercera-licitacion-concesion-plazo-18-enero",
    "hasta": "2027-01-18"
-  },
-  {
-   "cuando": "Jue 17 dic, 19.00",
-   "que": "Presentación del libro «Cuentos de la memoria. Alcalá de Guadaíra», con Antonio Rodríguez Almodóvar",
-   "donde": "Biblioteca Editor José Manuel Lara",
-   "noticia": "cuentos-de-la-memoria-diego-magdaleno-virginia-ogalla-biblioteca-17-diciembre",
-   "hasta": "2026-12-17"
   },
   {
    "cuando": "Hasta el mar 22 dic, 12.00",
@@ -182,13 +175,6 @@ window.EP = {
    "donde": "Peña Flamenca La Soleá",
    "noticia": null,
    "hasta": "2027-01-16"
-  },
-  {
-   "cuando": "Jue 17 dic, 20.00",
-   "que": "Estreno de los cortos de los Talleres de Cine para Jóvenes",
-   "donde": "Teatro Gutiérrez de Alba",
-   "noticia": "cortos-jovenes-alcala-gala-talleres-cine-gutierrez-alba-17-diciembre",
-   "hasta": "2026-12-17"
   },
   {
    "cuando": "Hasta 18 dic",
@@ -411,9 +397,443 @@ window.EP = {
    "donde": "Secretaría del Ayuntamiento, plaza del Duque, 1",
    "noticia": "taxi-alcala-tarifas-2027-informacion-publica-reclamaciones",
    "hasta": "2027-01-19"
+  },
+  {
+   "cuando": "Sáb 19 dic, 18.00",
+   "que": "Zambomba «La Navidad de Tío Parrilla» (gratis)",
+   "donde": "La Plazuela",
+   "noticia": "fin-de-semana-19-20-diciembre-planes-lluvia",
+   "hasta": "2026-12-19"
+  },
+  {
+   "cuando": "Dom 20 dic, 12.00",
+   "que": "CD Alcalá – Camas CF (jornada 16 de Primera Andaluza)",
+   "donde": "Estadio Ciudad de Alcalá",
+   "noticia": "cd-alcala-camas-jornada-16-primera-andaluza",
+   "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "Dom 20 dic, 19.00",
+   "que": "«Corta el cable rojo», comedia de improvisación (entradas en giglon.com)",
+   "donde": "Auditorio Riberas del Guadaíra",
+   "noticia": "fin-de-semana-19-20-diciembre-planes-lluvia",
+   "hasta": "2026-12-20"
+  },
+  {
+   "cuando": "21, 22 y 23 dic, 17.00-20.00",
+   "que": "Segundo plazo de pago y recogida de caramelos para participantes en la Cabalgata",
+   "donde": "Sede de la Cabalgata, Escultor Duque Cornejo, 4",
+   "noticia": "cabalgata-reyes-2027-cortejo-carrozas-horas-paso",
+   "hasta": "2026-12-23"
+  },
+  {
+   "cuando": "Hasta el dom 10 ene",
+   "que": "Consulta de San Mateo sobre la Romería de 2027",
+   "donde": "Hermandad de San Mateo",
+   "noticia": "san-mateo-consulta-romeria-2027-cambio-sabado",
+   "hasta": "2027-01-10"
+  },
+  {
+   "cuando": "Hasta el sáb 23 ene",
+   "que": "Inscripción en el XXXIX Concurso de Agrupaciones del Carnaval",
+   "donde": "concursoscarnaval.es",
+   "noticia": "concurso-agrupaciones-carnaval-2027-bases-premios-inscripcion",
+   "hasta": "2027-01-23"
   }
  ],
  "noticias": [
+  {
+   "id": "cabalgata-reyes-2027-cortejo-carrozas-horas-paso",
+   "sec": "alcala",
+   "kicker": "Reyes Magos",
+   "iso": "2026-12-18",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Cabalgata de Reyes Magos de Alcalá de Guadaíra",
+   "fuente_url": "https://cabalgatalcala.es/wp-content/uploads/2026/12/Heraldo-2027.pdf",
+   "title": "Harry Potter y el Principito van en la Cabalgata de Alcalá, que pasará por La Mina a las 19.45",
+   "sub": "La Cabalgata publica el orden de las carrozas y las horas de paso del 5 de enero, y abre del 21 al 23 de diciembre el segundo plazo para recoger caramelos",
+   "caption": "La carroza de la Estrella de la Ilusión, en la Cabalgata de Reyes Magos de Alcalá de enero de 2026.",
+   "foto": "cabalgata-estrella-ilusion-2026-of.jpg",
+   "fotocredito": "Asociación Amigos de los Reyes Magos de Alcalá",
+   "claves": [
+    "La Cabalgata de Reyes Magos de Alcalá de Guadaíra saldrá el martes 5 de enero de 2027 a las 17.00 y terminará a las 21.00.",
+    "El cortejo lleva 15 carrozas temáticas, además de las de la Estrella, el Gran Visir y los tres Reyes, y cinco formaciones musicales.",
+    "Está previsto que pase por Malasmañanas a las 18.20, por La Mina a las 19.45 y por la calle Mairena a las 20.10.",
+    "El segundo plazo de pago y recogida de caramelos será los días 21, 22 y 23 de diciembre, de 17.00 a 20.00."
+   ],
+   "body": [
+    "La Cabalgata de Reyes Magos de Alcalá de Guadaíra sacará a la calle el martes 5 de enero de 2027 un cortejo con 15 carrozas temáticas, entre ellas las de Harry Potter, el Principito y la selección española campeona del mundo. El orden completo y las horas de paso figuran en la revista anual que la asociación publicó el jueves 17 de diciembre.",
+    "La comitiva sale a las 17.00 de la calle Escultor Duque Cornejo y vuelve al mismo punto a las 21.00. Media hora después, los Reyes repartirán juguetes a los niños beneficiarios de la obra social en la capilla de los Salesianos.",
+    "## A qué hora pasa por cada zona",
+    "Según el plano de la revista, el cortejo llegará a Pepe Corzo a las 17.43, a Esperanza Macarena a las 18.00, a Malasmañanas a las 18.20 y a General Prim a las 18.34. Estará en Cristo del Amor a las 19.10 y en La Mina, oficialmente Nuestra Señora del Águila, a las 19.45. Después pasará por la calle Mairena a las 20.10 y por Zuloaga a las 20.44.",
+    "El plano incluye en la zona de Malasmañanas la avenida de la Asunción, Esperanza de la Trinidad y Escultor Ruiz Gijón. El <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>recorrido que difundió el Ayuntamiento</a> cita en ese tramo Los Claveles y Ortega y Gasset. La hora de salida y la de llegada coinciden en los dos.",
+    "## El orden de las carrozas",
+    "Abre la Estrella de la Ilusión, seguida del Nacimiento, dedicado este año al Dulce Nombre de Alcalá, los Pájaros de Colores y la carroza de la academia Gran Allegro, que cumple 25 años. Tras el Gran Visir irán «Toy Story 5», la Floristería de Oromana, Harry Potter y «Chitty Chitty Bang Bang».",
+    "Detrás de Melchor desfilarán el Principito, España campeona del mundo, «20.000 leguas de viaje submarino» y la Historia de Alcalá. A Gaspar le siguen la Sinfonía del Mar, África, la Cenicienta y el Embrujo de Alcalá, inspirada en el Castillo. Baltasar cierra el cortejo. <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>Las carrozas se construyen desde hace meses</a> en el taller de la asociación.",
+    "Pondrán la música las agrupaciones Discípulos de San Juan, de Puertollano; Nuestro Señor de la Resurrección, de Granada, y Santísimo Cristo de la Bondad, de Alcalá, además de las bandas juveniles de Nuestra Señora del Águila y de Cruz Roja de Sevilla.",
+    "## La mañana de los Reyes",
+    "Antes del desfile, los Reyes visitarán el Santuario del Águila a las 12.30 y recibirán las llaves de la ciudad en el Ayuntamiento a las 13.15. También pasarán por el convento de las Clarisas, por cuatro residencias de mayores, por la unidad de estancia diurna Las Moreras y por la parroquia de la Inmaculada, donde está San Mateo.",
+    "<span class='howto'><b>Caramelos, segundo plazo.</b> Pago y recogida para los participantes: 21, 22 y 23 de diciembre, de 17.00 a 20.00, en la sede de la asociación (calle Escultor Duque Cornejo, 4). <b>Revista.</b> Es gratuita: se puede leer en la web de la Cabalgata y se repartirá en los comercios colaboradores.</span>"
+   ],
+   "seo": [
+    "cabalgata-reyes-alcala-2027-carrozas-horas-de-paso",
+    "Cabalgata de Alcalá 2027: carrozas y horas de paso",
+    "La Cabalgata de Reyes de Alcalá de Guadaíra saldrá el 5 de enero a las 17.00 con 15 carrozas temáticas. Consulta las horas de paso por cada calle.",
+    [
+     "Cabalgata de Reyes Magos",
+     "Reyes Magos 2027",
+     "carrozas",
+     "La Mina",
+     "Malasmañanas",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "psoe-vox-apertura-la-mina-cabildo-navidad-comerciantes",
+   "sec": "politica",
+   "kicker": "Obras del centro",
+   "iso": "2026-12-18",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "PSOE de Alcalá",
+   "fuente_url": "https://psoealcala.com/la-posicion-de-vox-sobre-la-calle-la-mina-y-la-plaza-del-cabildo-perjudica-a-los-alcalarenos-y-a-los-comerciantes-del-centro-urbanos/",
+   "title": "El PSOE defiende que abrir La Mina y el Cabildo en Navidad lo pidieron los comerciantes y critica a Vox",
+   "sub": "Jesús Mora acusa al grupo de Pedro Navarro de ser «ajeno» a los vecinos; Vox había reprochado que la calle se abra sin acabar las obras",
+   "caption": "Peatones en la calle La Mina, con vallas de obra al fondo, en una imagen difundida por el PSOE de Alcalá.",
+   "foto": "la-mina-peatones-navidad-psoe-of.jpg",
+   "fotocredito": "Facebook del PSOE de Alcalá",
+   "claves": [
+    "El PSOE de Alcalá de Guadaíra sostiene que los comerciantes pidieron abrir la calle La Mina y la Plaza del Cabildo en Navidad.",
+    "El partido responde así a Vox, que criticó el lunes 14 de diciembre la apertura antes de terminar las obras.",
+    "La decisión se tomó de acuerdo con la asociación de la Cabalgata, para que el cortejo recupere su recorrido, según los socialistas.",
+    "El paso peatonal se abrirá a partir del 23 de diciembre y las obras seguirán hasta febrero de 2027, según el calendario municipal."
+   ],
+   "body": [
+    "El PSOE de Alcalá de Guadaíra ha defendido la apertura provisional de la calle La Mina y la Plaza del Cabildo durante la Navidad y ha criticado a Vox por cuestionarla. En un comunicado publicado en su web el jueves 17 de diciembre de 2026, el partido asegura que fueron los propios comerciantes quienes pidieron usar la calle en estas fechas.",
+    "Según los socialistas, esa petición se hizo aunque falten elementos del mobiliario urbano, el ornato o la iluminación definitiva. El partido argumenta que la Navidad es la época de más ventas y que la apertura beneficia al comercio de todo el centro. También permitirá, añade, celebrar el 24 y el 31 de diciembre en la zona.",
+    "El comunicado no precisa qué comerciantes o qué asociación hicieron la solicitud.",
+    "## «Ajeno a los intereses de los comerciantes»",
+    "Jesús Mora, vicesecretario general del PSOE local y delegado de Urbanismo y Planificación, afirma en la nota que «el grupo Vox es ajeno a los intereses de los comerciantes y alcalareños». A su juicio, a la formación le habría gustado que la calle siguiera sin uso «para poder confrontar con el gobierno local».",
+    "El PSOE atribuye a Vox la intención de impedir que los vecinos disfruten de estas calles. El mensaje de Vox que dio pie a la polémica, difundido en Facebook el lunes 14, <a href='#vox-critica-apertura-cabildo-la-mina-obras-sin-terminar'>criticaba que se abriera antes de acabar los trabajos</a> y pedía información sobre los retrasos, el coste final y los posibles sobrecostes.",
+    "En aquel texto, su portavoz, Pedro Navarro, reprochaba al gobierno local que actúe «en clave electoral, sin pensar en el perjuicio real para vecinos y comerciantes». Vox cifra la remodelación en seis millones de euros y recuerda que tenía un plazo inicial de 15 meses.",
+    "## El recorrido de la Cabalgata",
+    "Los socialistas sostienen que la decisión se tomó de forma consensuada con la Asociación de Amigos de los Reyes Magos, para que el cortejo del 5 de enero pueda recuperar su itinerario tradicional. La entidad ya ha incluido La Mina en el plano de su revista: <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>prevé pasar por allí a las 19.45</a>.",
+    "## Qué abre y qué queda por terminar",
+    "El Ayuntamiento anunció el sábado 12 de diciembre que <a href='#cabildo-la-mina-uso-peatonal-navidad-23-diciembre'>habilitaría los dos espacios al paso peatonal</a> a partir del 23 de diciembre. La pavimentación de La Mina debe quedar lista el 24, cuando se retirarán las vallas. El elevador, el alumbrado definitivo, la fuente y el mobiliario se colocarán después de Reyes.",
+    "<span class='howto'><b>Calendario municipal.</b> Paso peatonal: desde el 23 de diciembre. Fin de la pavimentación de La Mina y retirada de vallas: 24 de diciembre. Final de las obras: febrero de 2027.</span>"
+   ],
+   "seo": [
+    "psoe-vox-apertura-calle-la-mina-cabildo-navidad",
+    "PSOE y Vox chocan por la apertura de La Mina en Alcalá",
+    "El PSOE de Alcalá de Guadaíra dice que los comerciantes pidieron abrir La Mina y el Cabildo en Navidad y critica a Vox por cuestionar la medida.",
+    [
+     "PSOE de Alcalá",
+     "Vox Alcalá",
+     "calle La Mina",
+     "Plaza del Cabildo",
+     "Jesús Mora",
+     "comercio local"
+    ]
+   ]
+  },
+  {
+   "id": "concurso-agrupaciones-carnaval-2027-bases-premios-inscripcion",
+   "sec": "cultura",
+   "kicker": "Carnaval 2027",
+   "iso": "2026-12-18",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Asociación Alcalareña de Carnaval (Facebook)",
+   "fuente_url": "https://www.facebook.com/asociacioncarnavalalcala",
+   "title": "El Carnaval de Alcalá abre la inscripción de su concurso, con primeros premios de 3.000 euros",
+   "sub": "El plazo termina el 23 de enero y las bases fijan un máximo de 60 agrupaciones; el jurado no usará puntuación numérica",
+   "caption": "Actuación de una agrupación en el Carnaval de Alcalá de 2026.",
+   "foto": "concurso-agrupaciones-carnaval-2026-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El plazo para inscribirse en el XXXIX Concurso de Agrupaciones del Carnaval de Alcalá va del 17 de diciembre de 2026 al 23 de enero de 2027.",
+    "El primer premio de comparsas y el de chirigotas son de 3.000 euros cada uno; el de cuartetos, de 700.",
+    "Las bases admiten un máximo de 60 agrupaciones y piden una fianza de 50 euros.",
+    "El concurso se celebra del 28 de enero al 6 de febrero de 2027."
+   ],
+   "body": [
+    "La Asociación Alcalareña de Carnaval ha abierto la inscripción del XXXIX Concurso de Agrupaciones Carnavalescas de Alcalá de Guadaíra, que se celebrará del 28 de enero al 6 de febrero de 2027. El plazo empezó el jueves 17 de diciembre y termina el sábado 23 de enero, según ha publicado la entidad en su perfil de Facebook junto con las bases.",
+    "Podrán participar hasta 60 grupos entre chirigotas, comparsas y cuartetos. La inscripción se hace en la plataforma concursoscarnaval.es o por correo postal, con una fianza de 50 euros que se devuelve tras la primera actuación.",
+    "## Los premios",
+    "Los primeros premios de comparsas y de chirigotas son de 3.000 euros. De esa cantidad, 600 dependen de que el grupo ganador actúe el domingo 7 de febrero, en la fiesta del hornazo. Los segundos reciben 1.700 euros, los terceros 1.000 y los cuartos 600. En cuartetos hay dos premios, de 700 y 400 euros.",
+    "Las bases añaden tres accésits de 200, 150 y 100 euros en comparsas y chirigotas. También habrá 200 euros para el mejor pasodoble de crítica social y otros 200 para el mejor cuplé original.",
+    "Los grupos de fuera de Alcalá cobrarán una ayuda por el desplazamiento: 50 euros si vienen de menos de 45 kilómetros, 100 entre 45 y 90 kilómetros y 150 si la distancia es mayor.",
+    "## Un jurado sin baremo numérico",
+    "El reglamento indica que no habrá un sistema de puntuación numérica ni criterios cuantificados. Cada vocal valorará las actuaciones según su criterio artístico y el fallo se adoptará por mayoría simple en cada modalidad. La valoración de las semifinales cuenta para la final.",
+    "A esa última fase pasarán como máximo cuatro comparsas, cuatro chirigotas y dos cuartetos, con pasodobles y cuplés inéditos. Cada actuación puede durar hasta 30 minutos.",
+    "## Sorteo y calendario",
+    "El orden de actuación se sorteará el domingo 24 de enero a las 12.00 en el Teatro Gutiérrez de Alba, aunque las bases señalan el lugar como previsión. Habrá al menos una agrupación local en cada sesión de semifinales.",
+    "El concurso forma parte del <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>calendario del Carnaval 2027</a>, que empieza el 8 de enero e incluye el día 16 el pregón de Juan Manuel Moreno Gandul y la entrega de la <a href='#mascara-oro-carnaval-2027-carlos-javier-garcia-pichon'>Máscara de Oro a Carlos García, «Pichón»</a>.",
+    "<span class='howto'><b>Cómo inscribirse.</b> Hasta el 23 de enero de 2027, en concursoscarnaval.es o por correo a la calle Conde de Guadalhorce, 41 (41500 Alcalá de Guadaíra). Hace falta el boletín firmado, copia del DNI del director y del representante y el justificante de la fianza de 50 euros. <a href='https://drive.google.com/drive/folders/1nmnFO0CymbQ_f_ysrbfgiHLqwhZb9lme'>Bases y boletín</a>. Información: info@carnavaldealcala.es.</span>"
+   ],
+   "seo": [
+    "concurso-agrupaciones-carnaval-alcala-2027-bases",
+    "Concurso de Carnaval de Alcalá 2027: bases y premios",
+    "El Carnaval de Alcalá de Guadaíra abre hasta el 23 de enero la inscripción de su concurso de agrupaciones, con primeros premios de 3.000 euros.",
+    [
+     "Carnaval de Alcalá 2027",
+     "Concurso de Agrupaciones",
+     "comparsas",
+     "chirigotas",
+     "Asociación Alcalareña de Carnaval",
+     "Teatro Gutiérrez de Alba"
+    ]
+   ]
+  },
+  {
+   "id": "isidoro-villalba-40-cabalgatas-director-artistico",
+   "sec": "cultura",
+   "kicker": "Cabalgata de Reyes",
+   "iso": "2026-12-18",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Cabalgata de Reyes Magos de Alcalá de Guadaíra",
+   "fuente_url": "https://cabalgatalcala.es/wp-content/uploads/2026/12/Heraldo-2027.pdf",
+   "title": "Isidoro Villalba cumplirá el 5 de enero 40 cabalgatas como director artístico de los Reyes Magos de Alcalá",
+   "sub": "Tomó el relevo de su tío, Pepe Corzo Casanova, en 1987; la revista de la asociación le dedica un homenaje escrito por su primo",
+   "caption": "Isidoro Villalba Corzo, director artístico de la Cabalgata de Reyes Magos de Alcalá, en la imagen que publica la revista de la asociación.",
+   "foto": "isidoro-villalba-40-cabalgatas-of.jpg",
+   "fotocredito": "Asociación Amigos de los Reyes Magos de Alcalá",
+   "claves": [
+    "Isidoro Villalba Corzo dirige desde 1987 el diseño artístico de la Cabalgata de Reyes Magos de Alcalá de Guadaíra.",
+    "El 5 de enero de 2027 completará 40 cabalgatas, según la revista anual de la asociación.",
+    "Sucedió a su tío, Pepe Corzo Casanova, uno de los fundadores y primer director artístico del desfile.",
+    "En 1984 ya había diseñado el logotipo oficial que la Cabalgata sigue usando."
+   ],
+   "body": [
+    "Isidoro Villalba Corzo completará el 5 de enero de 2027 cuarenta cabalgatas como director artístico de los Reyes Magos de Alcalá de Guadaíra. Lo recuerda la revista anual de la asociación, publicada el jueves 17 de diciembre, que le dedica dos páginas firmadas por su primo Pepe Corzo.",
+    "Villalba asumió el cargo en 1987, con 26 años, tras la muerte de su tío Pepe Corzo Casanova, uno de los fundadores de la Cabalgata junto a Francisco Calderón y Julio García y su primer director artístico. El autor del homenaje, hijo del fundador, tenía entonces 13 años y cuenta que fue Isidoro quien lo acompañó aquella tarde de marzo por la cuesta del Águila.",
+    "Tres años antes, en 1984, su tío ya le había encargado el logotipo oficial, el que la asociación sigue utilizando.",
+    "## Del tablero a la calle",
+    "El texto describe su forma de trabajar: dibuja a lápiz directamente sobre la madera y ese trazo es el que después se corta, se pinta y desfila. Conserva además un libro que perteneció a su tío, la «Historia del traje en Occidente», de François Boucher, que le sirve para dibujar los trajes de los niños.",
+    "La revista subraya que todo se hace con medios limitados y con voluntarios, muchos de ellos jubilados. Las piezas se reutilizan de un año a otro. El caballo de Blancanieves pasó a ser alado y terminó como montura de don Quijote, y un barco vikingo fue después nave pirata y la nao Victoria.",
+    "Un equipo de costureras confecciona cada año más de 300 trajes. Para la cabalgata de 2026 lo hizo en poco más de dos meses.",
+    "## «Cuarenta años a su lado»",
+    "«Para la Cabalgata de Alcalá, eso es ser un grandísimo artista», escribe Corzo, que lleva cuatro décadas colaborando con él. En el taller trabaja ya la siguiente generación: Isidoro Villalba Hernández, hijo del director, asume buena parte de la decoración de las carrozas.",
+    "La asociación le rindió homenaje el 25 de octubre en su almuerzo de convivencia, en la Hacienda La Andrada. El presidente, Carlos García Gandul, le entregó la recreación de un pergamino pintado por Pepe Corzo Casanova.",
+    "## Un año de reconocimientos",
+    "El aniversario coincide con la declaración de utilidad pública de la entidad, que el Ministerio del Interior concedió en <a href='https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-17482'>una orden del 30 de julio de 2026</a>. La Cabalgata también ha firmado este curso <a href='#paz-y-bien-cabalgata-reyes-refuerzo-escolar-centros-proteccion'>un convenio con Paz y Bien</a> para el refuerzo escolar de menores tutelados.",
+    "El próximo diseño de Villalba se verá el martes 5 de enero, a partir de las 17.00. Las <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>carrozas y las horas de paso</a> ya se conocen: entre ellas hay una inspirada en el Castillo, el Embrujo de Alcalá."
+   ],
+   "seo": [
+    "isidoro-villalba-40-anos-cabalgata-reyes-alcala",
+    "Isidoro Villalba, 40 cabalgatas de Reyes en Alcalá",
+    "Isidoro Villalba Corzo completa el 5 de enero de 2027 cuarenta cabalgatas como director artístico de los Reyes Magos de Alcalá de Guadaíra.",
+    [
+     "Isidoro Villalba Corzo",
+     "Pepe Corzo Casanova",
+     "Cabalgata de Reyes Magos",
+     "Carlos García Gandul",
+     "carrozas",
+     "utilidad pública"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "fin-de-semana-19-20-diciembre-planes-lluvia",
+   "sec": "cultura",
+   "kicker": "Fin de semana",
+   "iso": "2026-12-18",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/agenda/2026/diciembre/2164/zambomba-la-navidad-de-tio-parrilla",
+   "title": "Zambomba en La Plazuela, dos conciertos de la Banda y teatro: los planes de un sábado con lluvia en Alcalá",
+   "sub": "La AEMET da un 100 % de probabilidad de lluvia para el sábado 19 y un domingo casi seco; las citas en la calle siguen convocadas",
+   "caption": "Cartel de la zambomba «La Navidad de Tío Parrilla», prevista para el sábado 19 de diciembre en La Plazuela.",
+   "foto": "zambomba-tio-parrilla-plazuela-cartel-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La zambomba «La Navidad de Tío Parrilla» está anunciada para el sábado 19 de diciembre de 2026 a las 18.00 en La Plazuela, con acceso gratuito.",
+    "La AEMET prevé lluvia durante todo el sábado en Alcalá de Guadaíra y un 10 % de probabilidad el domingo.",
+    "La Banda de Alcalá da su Concierto de Navidad el sábado a las 12.00 y a las 19.30 en el Auditorio.",
+    "La comedia «Corta el cable rojo» se representa el domingo a las 19.00 en el Auditorio."
+   ],
+   "body": [
+    "La zambomba «La Navidad de Tío Parrilla», que presenta el flautista Juan Parrilla, llega el sábado 19 de diciembre de 2026 a La Plazuela de Alcalá de Guadaíra, a las 18.00 y con acceso gratuito, según la agenda municipal. Es una de las citas de un fin de semana para el que la Agencia Estatal de Meteorología (AEMET) prevé lluvia el sábado y mejoría el domingo.",
+    "El cartel anuncia a seis voces, entre ellas las de Malena, Rocío y Gregorio Parrilla, las guitarras de Rubén Martínez y Faé Ramos Jr. y la percusión de Faé Ramos. Colabora el cantaor Rafa del Calli, Lámpara Minera de 2026.",
+    "## Qué tiempo hará",
+    "La predicción elaborada en la noche del jueves 17 da para el sábado un 100 % de probabilidad de lluvia todo el día, con 21 grados de máxima. El domingo baja al 10 %, con 17 grados. Hasta la mañana de este viernes no se habían anunciado cambios en los actos al aire libre. El único aplazado es <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>«La ciudad de los cuentos de Navidad»</a>, que pasa al domingo 27.",
+    "## Sábado 19",
+    "La <a href='#alcala-cup-2026-alevin-19-diciembre-barcelona-athletic-betis-sevilla'>Alcalá Cup alevín</a> empieza a las 10.00 en cuatro campos, con la final a las 17.30 en el estadio. La Hermandad del Rosario recibe al Cartero Real de 11.30 a 13.00.",
+    "La <a href='#banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio'>Banda de Alcalá</a> ofrece su Concierto de Navidad en el Auditorio Riberas del Guadaíra a las 12.00 y a las 19.30. En La Plazuela, la Tercera Palabra reparte desde las 16.30 su <a href='#rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre'>Rosco de Reyes Solidario</a>.",
+    "Por la noche, bajo techo, el Centro San Miguel acoge a las 20.00 <a href='#amor-en-sevilla-comedia-del-arte-centro-san-miguel-19-diciembre'>«Amor en Sevilla»</a>, con entrada libre. A las 20.30, «Aidalai» rinde tributo a Mecano en el Teatro Gutiérrez de Alba.",
+    "## Domingo 20",
+    "La <a href='#i-marcha-papa-noel-el-naranjo-20-diciembre-nocla'>I Marcha Papá Noel</a> sale a las 10.30 del Parque de la Nocla. A las 12.00, <a href='#cd-alcala-camas-jornada-16-primera-andaluza'>el CD Alcalá recibe al Camas</a> y a las 12.30 la <a href='#coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre'>Coral de Jesús Nazareno</a> canta en Santiago a beneficio de AFAR.",
+    "El Dulce Nombre celebra ese día <a href='#dulce-nombre-zambomba-antonio-canales-20-diciembre-belen'>su primera zambomba, con Antonio Canales</a>. A las 19.00, el Auditorio programa «Corta el cable rojo», una comedia de improvisación en la que el público propone las situaciones.",
+    "<span class='howto'><b>Entradas.</b> Gratis: zambomba de La Plazuela y «Amor en Sevilla» (hasta completar aforo). Con entrada previa: Banda de Alcalá, en entradas.alcaladeguadaira.es; «Corta el cable rojo», en giglon.com; «Aidalai», por internet. Zambomba del Dulce Nombre: donativo de 5 euros.</span>"
+   ],
+   "seo": [
+    "que-hacer-alcala-fin-de-semana-19-20-diciembre",
+    "Qué hacer en Alcalá el 19 y 20 de diciembre",
+    "Zambomba en La Plazuela, conciertos de la Banda, teatro y la Marcha Papá Noel: los planes del fin de semana en Alcalá de Guadaíra, con lluvia el sábado.",
+    [
+     "zambomba Tío Parrilla",
+     "La Plazuela",
+     "Banda de Alcalá",
+     "Auditorio Riberas del Guadaíra",
+     "Navidad 2026",
+     "AEMET"
+    ]
+   ],
+   "encuadre": "contain"
+  },
+  {
+   "id": "san-mateo-consulta-romeria-2027-cambio-sabado",
+   "sec": "hermandades",
+   "kicker": "Hermandad de San Mateo",
+   "iso": "2026-12-18",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad de San Mateo (Facebook)",
+   "fuente_url": "https://www.facebook.com/HdadSanMateo/posts/pfbid0Wm5h4BrLtpGwLgtjeFrhKF4JVvYHoKidnLVNZuHWXMvsKdPgEL2BSfyABEhHDnJ9l",
+   "title": "San Mateo pregunta a los romeros si quieren pasar la Romería de Alcalá del domingo al sábado en 2027",
+   "sub": "La hermandad del patrón recoge opiniones hasta el 10 de enero con un cuestionario de cinco preguntas",
+   "caption": "La imagen de San Mateo en su carreta durante la Romería del 13 de septiembre de 2026.",
+   "foto": "romeria-san-mateo-2026-carreta-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La Hermandad de San Mateo de Alcalá de Guadaíra ha abierto una consulta sobre la organización de la Romería de 2027.",
+    "Una de las preguntas es si conviene celebrarla el sábado en lugar del domingo.",
+    "Las respuestas se pueden entregar hasta el 10 de enero de 2027 en la hermandad, por correo electrónico o por WhatsApp.",
+    "La última Romería se celebró el domingo 13 de septiembre de 2026."
+   ],
+   "body": [
+    "La Hermandad de San Mateo de Alcalá de Guadaíra ha abierto una consulta para decidir cómo mejorar la Romería del patrón y plantea cambiarla del domingo al sábado en 2027. Lo ha anunciado en su perfil de Facebook el jueves 17 de diciembre de 2026, con un cuestionario que se puede entregar hasta el 10 de enero.",
+    "La hermandad se dirige a quienes han participado en la romería, que se celebra cada año, y pide que compartan el formulario con el mayor número posible de personas. El mensaje no dice que el cambio de día esté decidido ni cuándo se tomará la decisión.",
+    "## Qué pregunta la hermandad",
+    "El cuestionario tiene cinco apartados. Los dos primeros piden una valoración de la Romería de 2026 y propuestas para organizarla mejor.",
+    "El tercero va al asunto principal: «¿Ves bien cambiar la Romería al sábado en vez del domingo?». Hay que marcar sí o no y explicar el motivo. El cuarto pregunta si, en caso de que se cambie, el romero acudiría en 2027 con remolque, carreta o caballo, con tres respuestas posibles: sí, no o tal vez.",
+    "El último pide el número de personas que han opinado en cada hoja, de modo que una familia o un grupo puede contestar en un solo formulario. También hay que indicar el nombre, un teléfono y un correo.",
+    "## La última, en septiembre",
+    "La Romería de 2026 fue el domingo 13 de septiembre, una semana antes de la festividad de San Mateo, que es el día 21. La hermandad no ha adelantado la fecha de la próxima.",
+    "La consulta llega en unas semanas de actividad para la cofradía, que ha lanzado <a href='#san-mateo-huchas-imagen-san-fernando-campana-cartero-real-rosario'>una campaña de huchas para costear una imagen de San Fernando</a> y reunió al barrio el sábado 12 en <a href='#san-mateo-v-zambomba-vecinos-cartero-real-balance'>su V Zambomba</a>. Este domingo 20 de diciembre, a las 12.00, celebra misa de hermandad y, después, una convivencia navideña.",
+    "<span class='howto'><b>Cómo participar.</b> El cuestionario está en el Facebook de la hermandad. Se entrega hasta el 10 de enero de 2027 en la sede, en el correo sanmateopatronalcala@gmail.com o por WhatsApp en el 623 39 28 80.</span>"
+   ],
+   "seo": [
+    "romeria-san-mateo-2027-consulta-cambio-sabado",
+    "Romería de San Mateo 2027: consulta para ir al sábado",
+    "La Hermandad de San Mateo de Alcalá de Guadaíra pregunta a los romeros, hasta el 10 de enero, si la Romería de 2027 debe pasar del domingo al sábado.",
+    [
+     "Hermandad de San Mateo",
+     "Romería de San Mateo",
+     "patrón de Alcalá",
+     "Romería 2027",
+     "hermandades"
+    ]
+   ]
+  },
+  {
+   "id": "cd-alcala-camas-jornada-16-primera-andaluza",
+   "sec": "deportes",
+   "kicker": "Primera Andaluza",
+   "iso": "2026-12-18",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Club Deportivo Alcalá (Facebook)",
+   "fuente_url": "https://www.facebook.com/ClubDeportivoAlcala/posts/pfbid02hAo3AYmRL2oy6dhX7ca75QfT6o2cixSvAKhpUwjdwMn5KqRrPnCpm13yHJFQ5eRkl",
+   "title": "El CD Alcalá recibe el domingo al colista Camas para reponerse del 3-0 de Palomares",
+   "sub": "El equipo de Jaime Rodríguez es noveno con 21 puntos y juega a las 12.00 en el Ciudad de Alcalá su partido de la jornada 16",
+   "caption": "El equipo del CD Alcalá en el estadio Ciudad de Alcalá en noviembre, con una pancarta de apoyo a Los Vázquez.",
+   "foto": "cd-alcala-equipo-ciudad-de-alcala-of.jpg",
+   "fotocredito": "Facebook del Club Deportivo Alcalá",
+   "claves": [
+    "El CD Alcalá juega contra el Camas CF el domingo 20 de diciembre de 2026 a las 12.00 en el estadio Ciudad de Alcalá.",
+    "El Alcalá es noveno de la Primera Andaluza de Sevilla con 21 puntos tras 15 jornadas.",
+    "El Camas es último con 10 puntos, los mismos que el Arahal.",
+    "El equipo alcalareño perdió 3-0 en Palomares en la jornada anterior."
+   ],
+   "body": [
+    "El Club Deportivo Alcalá recibe al Camas CF el domingo 20 de diciembre de 2026, a las 12.00, en el estadio Ciudad de Alcalá. Es el partido de la jornada 16 de la Primera Andaluza sénior de Sevilla, y el equipo alcalareño llega después de perder 3-0 en el campo del Palomares.",
+    "El club ha convocado a la afición en su perfil de Facebook con el lema «Volver más fuertes» y habla de «ganas de levantarnos». Enfrente estará el último clasificado: el Camas suma 10 puntos, los mismos que el Arahal Balompié.",
+    "## La derrota en Palomares",
+    "El Alcalá cayó el sábado 12 de diciembre en el polideportivo municipal de Palomares del Río. Benjamín Caro marcó los dos primeros goles, en los minutos 35 y 51, y Joaquín Parrales hizo el tercero en el 90, según el <a href='https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2646996&cod_acta=2646996'>acta de la Real Federación Andaluza de Fútbol</a>.",
+    "Con ese resultado, el Palomares adelantó al Alcalá en la tabla por un punto.",
+    "## Noveno, a doce puntos del segundo",
+    "El equipo que entrena Jaime Rodríguez es noveno con 21 puntos. Ha ganado seis partidos, ha empatado tres y ha perdido seis, con 22 goles a favor y 21 en contra. Lidera la categoría La Barrera, con 36 puntos, por delante del Pilas, que tiene 33, y del San José, con 29.",
+    "El Camas ha perdido 11 de sus 15 encuentros y es el equipo que más goles ha encajado, 35. La jornada anterior perdió en casa por 0-1 con el San José.",
+    "Por abajo, la distancia del Alcalá con el Camas y el Arahal, los dos últimos, es de 11 puntos.",
+    "## Dos días seguidos de fútbol en el estadio",
+    "El partido se juega un día después de que el mismo estadio acoja la fase final de la <a href='#alcala-cup-2026-alevin-19-diciembre-barcelona-athletic-betis-sevilla'>Alcalá Cup alevín</a>, en la que participa la cantera del club. La AEMET prevé lluvia para el sábado. El domingo la probabilidad baja al 10 %.",
+    "<span class='howto'><b>CD Alcalá – Camas CF.</b> Jornada 16 de la Primera Andaluza sénior de Sevilla. Domingo 20 de diciembre, 12.00. Estadio Ciudad de Alcalá.</span>"
+   ],
+   "seo": [
+    "cd-alcala-camas-cf-jornada-16-primera-andaluza",
+    "CD Alcalá - Camas CF: horario y clasificación",
+    "El CD Alcalá, noveno con 21 puntos, recibe al colista Camas CF el domingo 20 de diciembre a las 12.00 en el estadio Ciudad de Alcalá de Guadaíra.",
+    [
+     "CD Alcalá",
+     "Camas CF",
+     "Primera Andaluza",
+     "estadio Ciudad de Alcalá",
+     "Palomares CF",
+     "fútbol"
+    ]
+   ]
+  },
+  {
+   "id": "loteria-nino-2027-hermandades-alcala-numeros",
+   "sec": "hermandades",
+   "kicker": "Lotería",
+   "iso": "2026-12-18",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad de Jesús Cautivo (Facebook)",
+   "fuente_url": "https://www.facebook.com/cautivoalcala",
+   "title": "El Cautivo juega el código postal de Alcalá en el Niño: los números de cuatro hermandades para el 6 de enero",
+   "sub": "Borriquita, Tercera Palabra y Soberano Poder también venden ya sus décimos, a 23 euros con donativo",
+   "caption": "Cartel de la lotería del Niño de la Hermandad Servita de Jesús Cautivo, con el número 41500.",
+   "foto": "loteria-nino-2027-hermandad-cautivo-cartel-of.jpg",
+   "fotocredito": "Facebook de la Hermandad Servita de Jesús Cautivo",
+   "claves": [
+    "El Cautivo juega el 41500, el código postal de Alcalá de Guadaíra, en el sorteo del Niño del 6 de enero de 2027.",
+    "La Borriquita lleva el 83801, la Tercera Palabra el 25750 y el Soberano Poder el 79468.",
+    "Cada décimo cuesta 23 euros: 20 del billete y 3 de donativo para la hermandad."
+   ],
+   "body": [
+    "Cuatro hermandades de Alcalá de Guadaíra han puesto a la venta esta semana sus décimos para el sorteo extraordinario del Niño, que se celebra el 6 de enero de 2027. La Hermandad Servita de Jesús Cautivo juega el 41500, el mismo número que el código postal de la ciudad, según ha anunciado en su perfil de Facebook.",
+    "La Hermandad de la Borriquita participa con el 83801, la de la Tercera Palabra con el 25750 y la del Soberano Poder con el 79468. Las tres lo han publicado también en sus páginas de Facebook entre el martes 15 y el jueves 17 de diciembre.",
+    "## Cuánto cuestan",
+    "El precio es el mismo en las cuatro: 23 euros. De ellos, 20 corresponden al décimo y 3 son un donativo para la hermandad, como detallan los carteles del Cautivo y del Soberano Poder. Solo los 20 euros del décimo entran en el sorteo.",
+    "## Dónde se compran",
+    "El Cautivo vende los suyos en su casa de hermandad, en la calle San Sebastián, 25, a través de los miembros de la Junta de Gobierno y por el WhatsApp de la corporación.",
+    "La Borriquita atiende de lunes a miércoles, de 20.30 a 21.30, en su casa de hermandad. También los ofrece en comercios colaboradores, a través de su junta y en el WhatsApp 633 48 92 98.",
+    "El Soberano Poder y la Tercera Palabra han difundido el número y el precio. Se puede contactar con ellas en los teléfonos que figuran en sus páginas: 654 67 52 67 y 611 80 89 00, respectivamente.",
+    "## Dos sorteos en dos semanas",
+    "Antes del Niño se celebra el sorteo extraordinario de Navidad, el martes 22 de diciembre. La Hermandad del Perdón avisó el miércoles 16 de que le quedaban los últimos décimos para ese día.",
+    "<span class='howto'><b>Los números del Niño.</b> Cautivo: 41500. Borriquita: 83801. Tercera Palabra: 25750. Soberano Poder: 79468. Precio: 23 euros (20 de décimo y 3 de donativo). Sorteo: miércoles 6 de enero de 2027.</span>"
+   ],
+   "seo": [
+    "loteria-del-nino-2027-hermandades-alcala",
+    "Lotería del Niño 2027: números de hermandades de Alcalá",
+    "El Cautivo juega el 41500 en el Niño y la Borriquita, la Tercera Palabra y el Soberano Poder venden ya sus décimos a 23 euros en Alcalá de Guadaíra.",
+    [
+     "Lotería del Niño",
+     "Hermandad del Cautivo",
+     "Hermandad de la Borriquita",
+     "Hermandad de la Tercera Palabra",
+     "Hermandad del Soberano Poder",
+     "código postal 41500"
+    ]
+   ],
+   "encuadre": "contain"
+  },
   {
    "id": "aparcamiento-arca-trabajadores-ayuntamiento-frena-ausa-alegaciones",
    "sec": "alcala",
@@ -1021,8 +1441,7 @@ window.EP = {
      "turismo",
      "historia de Alcalá"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "lineas-66-kv-solar-quintos-los-canos-autorizacion-junta-alcala",
@@ -11829,645 +12248,6 @@ window.EP = {
    ],
    "encuadre": "contain",
    "actualizada": "2026-11-18T22:28"
-  },
-  {
-   "id": "mes-del-pan-2026-record-3000-participantes",
-   "sec": "economia",
-   "kicker": "Turismo",
-   "iso": "2026-11-17",
-   "hora": "22:27",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1606842541488086",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El Mes del Pan supera por primera vez los 3.000 participantes, un 59,3 % más que en 2025",
-   "sub": "El Ayuntamiento atribuye a la programación de los sábados de octubre un aumento del consumo en la hostelería y el comercio, sin detallar todavía la cifra exacta",
-   "caption": "Presentación del Mes del Pan 2026, en una imagen de archivo.",
-   "foto": "mes-del-pan-2026-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Mes del Pan de Alcalá de Guadaíra ha superado en 2026 los 3.000 participantes por primera vez, según el Ayuntamiento.",
-    "La participación ha crecido un 59,3 % respecto a la edición de 2025.",
-    "Las actividades se concentraron en los sábados de octubre.",
-    "El Ayuntamiento no ha detallado la cifra exacta de asistentes ni el coste del programa."
-   ],
-   "body": [
-    "El Mes del Pan de Alcalá de Guadaíra ha superado este año por primera vez los 3.000 participantes, un 59,3 % más que en la edición de 2025. Lo ha comunicado el Ayuntamiento en su perfil de Facebook este martes 17 de noviembre, tras cerrar el balance de la programación celebrada durante los sábados de octubre.",
-    "Según la publicación municipal, el programa «llenó Alcalá» todos los sábados del mes. El Ayuntamiento sostiene que la cita ha generado «dinamismo económico» y consumo en la hostelería y el comercio de la ciudad, y que contribuye a situar el turismo como «un sector productivo en crecimiento» para el municipio.",
-    "## Un récord sin cifra exacta",
-    "El anuncio habla de «más de 3.000 participantes», pero el Ayuntamiento no ha dado en su comunicación la cifra exacta, ni cuántas actividades se programaron, cuántas plazas había disponibles o cuál ha sido el coste de la campaña. Tampoco ha aportado datos que permitan medir el gasto en los negocios locales, más allá de la valoración del propio gobierno municipal.",
-    "## El pan como reclamo",
-    "El Mes del Pan gira en torno a la tradición panadera de Alcalá, que durante siglos abasteció de pan a Sevilla, un papel que la Universidad Pablo de Olavide ha estudiado en sus trabajos sobre los panaderos alcalareños del siglo XVII.",
-    "El oficio sigue teniendo peso en el empleo local: a finales de octubre se conocieron las nuevas tablas salariales del convenio de panadería de Sevilla para 2026, que fijan lo que cobran los trabajadores del sector en la provincia.",
-    "<span class='howto'><b>Mes del Pan 2026.</b> Celebrado los sábados de octubre en Alcalá de Guadaíra. Participantes: más de 3.000, según el Ayuntamiento (+59,3 % sobre 2025). Información de próximas ediciones: web y redes del Ayuntamiento.</span>"
-   ],
-   "seo": [
-    "mes-del-pan-alcala-record-participantes-2026",
-    "Mes del Pan de Alcalá: récord de más de 3.000 participantes",
-    "El Mes del Pan de Alcalá de Guadaíra supera por primera vez los 3.000 participantes en 2026, un 59,3 % más que el año pasado, según el Ayuntamiento.",
-    [
-     "Mes del Pan",
-     "Ayuntamiento de Alcalá de Guadaíra",
-     "turismo",
-     "pan de Alcalá",
-     "hostelería",
-     "comercio local"
-    ]
-   ]
-  },
-  {
-   "id": "atropello-mortal-autobus-cabeza-hermosa",
-   "sec": "sucesos",
-   "kicker": "Sucesos",
-   "iso": "2026-11-17",
-   "hora": "22:27",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=r6oOtDHZnHU&t=1s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Muere un peatón atropellado por un autobús en la urbanización Cabeza Hermosa",
-   "sub": "La víctima quedó atrapada en una zanja de difícil acceso y los bomberos tuvieron que intervenir para llegar hasta ella; la investigación deberá aclarar cómo ocurrió",
-   "caption": "Imagen de archivo de El Panadero.",
-   "foto": "generica-sucesos.jpg",
-   "fotocredito": "Archivo El Panadero",
-   "claves": [
-    "Un peatón murió en la tarde del lunes 16 de noviembre tras ser atropellado por un autobús en la urbanización Cabeza Hermosa, en Alcalá de Guadaíra.",
-    "El accidente ocurrió poco después de las 19.00 en la calle Cuchipanda.",
-    "La víctima quedó atrapada en una zanja de difícil acceso y los bomberos tuvieron que intervenir para llegar hasta ella.",
-    "No han trascendido la identidad de la víctima ni las circunstancias del atropello."
-   ],
-   "body": [
-    "Un peatón murió en la tarde del lunes 16 de noviembre tras ser atropellado por un autobús en la urbanización Cabeza Hermosa, en Alcalá de Guadaíra. El accidente se produjo poco después de las 19.00 en la calle Cuchipanda, y la víctima quedó atrapada en una zanja de difícil acceso, según la información facilitada por los servicios de emergencias.",
-    "Ante la gravedad del aviso, la sala coordinadora de emergencias activó un dispositivo en el que participaron agentes de Tráfico de la Guardia Civil, la Policía Local, el Centro de Emergencias Sanitarias 061 y los bomberos. La intervención de estos últimos fue necesaria para acceder a la zona en la que se encontraba la persona atropellada.",
-    "Fuentes de los bomberos confirmaron que la víctima había fallecido en el mismo lugar del accidente.",
-    "## Sin datos sobre las causas",
-    "Por el momento no han trascendido la identidad ni la edad de la víctima, ni tampoco detalles sobre cómo se produjo el atropello ni sobre el autobús implicado. La investigación deberá esclarecer las causas del accidente.",
-    "El Panadero ampliará esta información cuando las autoridades faciliten nuevos datos sobre las circunstancias del accidente."
-   ],
-   "seo": [
-    "atropello-mortal-autobus-cabeza-hermosa-alcala",
-    "Muere un peatón atropellado por un autobús en Alcalá",
-    "Un peatón muere atropellado por un autobús en la urbanización Cabeza Hermosa de Alcalá de Guadaíra; quedó atrapado en una zanja de difícil acceso.",
-    [
-     "Cabeza Hermosa",
-     "atropello",
-     "Guardia Civil de Tráfico",
-     "Policía Local de Alcalá",
-     "Emergencias 112",
-     "bomberos"
-    ]
-   ]
-  },
-  {
-   "id": "jornada-infancia-xii-paz-y-bien-20-noviembre",
-   "sec": "alcala",
-   "kicker": "Infancia",
-   "iso": "2026-11-17",
-   "hora": "22:27",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=r6oOtDHZnHU",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La XII Jornada por la Infancia reúne el viernes 20 a cientos de escolares en el Polideportivo Distrito Sur",
-   "sub": "La Asociación Paz y Bien organiza la cita con el Ayuntamiento bajo el lema «Ninguna historia crece sola, necesita una red de apoyos»",
-   "caption": "Presentación del cartel de la XII Jornada por la Infancia de la Asociación Paz y Bien.",
-   "foto": "jornada-infancia-xii-paz-y-bien-20-noviembre-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Asociación Paz y Bien celebra el viernes 20 de noviembre la XII Jornada por la Infancia en el Polideportivo Distrito Sur, de 9.30 a 13.30.",
-    "El lema de este año es «Ninguna historia crece sola, necesita una red de apoyos».",
-    "El Ayuntamiento habla de más de 350 menores participantes; la organización cifró en más de 250 los escolares de cinco centros educativos.",
-    "La jornada coincide con el Día Mundial de los Derechos de la Infancia."
-   ],
-   "body": [
-    "La Asociación Paz y Bien celebrará el viernes 20 de noviembre la XII Jornada por la Infancia de Alcalá de Guadaíra, una cita con talleres, actividades culturales y deporte en el Polideportivo Distrito Sur, de 9.30 a 13.30. La jornada coincide con el Día Mundial de los Derechos de la Infancia y este año lleva por lema «Ninguna historia crece sola, necesita una red de apoyos».",
-    "La organizan Paz y Bien y el Ayuntamiento con la colaboración de la Fundación Azvi. Se presentó este martes 17 de noviembre en el Complejo Social San Buenaventura, la instalación de la asociación en Alcalá, con el presidente de Paz y Bien, Israel Montes; la delegada municipal de Servicios Sociales, Rocío Bastida, y la directora de la Fundación Azvi, Pilar Kraan.",
-    "## Cuántos niños participan",
-    "Las cifras de participación no coinciden. El Ayuntamiento ha informado en sus redes de que tomarán parte «más de 350 menores». Desde la organización, en cambio, se habló en la presentación de «más de 250 escolares» de cinco centros educativos del municipio, cuyo compromiso calificaron de «fundamental» para la jornada.",
-    "Los participantes irán pasando por distintas actividades en las que se trabajarán aspectos que la entidad considera claves en esa red de apoyo: la protección, la identidad, el crecimiento, la familia, la seguridad y los sueños propios. Paz y Bien quiere poner el acento en el acompañamiento del entorno para que los niños y adolescentes crezcan «en condiciones de igualdad».",
-    "## Una cita con doce ediciones",
-    "La jornada forma parte de las acciones de sensibilización y defensa de los derechos de la infancia que impulsa Paz y Bien, entidad que trabaja con niños y adolescentes en situación de protección. En la presentación, sus responsables recordaron la frase del pedagogo José Antonio Marina según la cual «para educar a un niño hace falta la tribu entera».",
-    "La asociación es también una de las entidades que participan en <a href='#mesa-capacidades-diez-anos-gala'>la Mesa de las Capacidades</a>, que este mes ha cumplido diez años de trabajo por la inclusión en Alcalá.",
-    "<span class='howto'><b>XII Jornada por la Infancia.</b> Viernes 20 de noviembre, de 9.30 a 13.30. Polideportivo Distrito Sur. Organizan: Asociación Paz y Bien y Ayuntamiento de Alcalá de Guadaíra, con la Fundación Azvi. Dirigida a escolares de centros educativos del municipio.</span>"
-   ],
-   "seo": [
-    "jornada-infancia-paz-y-bien-alcala-2026",
-    "XII Jornada por la Infancia en Alcalá el viernes 20",
-    "Paz y Bien y el Ayuntamiento celebran el 20 de noviembre la XII Jornada por la Infancia en el Polideportivo Distrito Sur de Alcalá con escolares.",
-    [
-     "Asociación Paz y Bien",
-     "Jornada por la Infancia",
-     "Polideportivo Distrito Sur",
-     "Fundación Azvi",
-     "derechos de la infancia",
-     "Rocío Bastida"
-    ]
-   ]
-  },
-  {
-   "id": "arbolado-colegios-115-arboles-16-centros",
-   "sec": "alcala",
-   "kicker": "Medio ambiente",
-   "iso": "2026-11-17",
-   "hora": "22:27",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=vfa9QI5-D1o",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento plantará 115 árboles en 16 colegios públicos para dar sombra a los patios",
-   "sub": "El proyecto, de 39.800 euros como máximo y en licitación, prevé almeces, moreras, jacarandas y algarrobos, y llega en plena polémica por las talas en el entorno del Castillo",
-   "caption": "Presentación del proyecto de plantación de árboles en los centros escolares.",
-   "foto": "arbolado-colegios-presentacion-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Delegación de Medio Ambiente de Alcalá de Guadaíra plantará 115 árboles en 16 colegios públicos de la ciudad.",
-    "El proyecto tiene un presupuesto máximo de 39.800 euros, está en licitación y se ejecutará en tres meses, con la previsión de terminar en marzo.",
-    "El colegio Antonio Machado recibirá 20 árboles, y Antonio Rodríguez Almodóvar, Oromana y Cervantes, 10 cada uno.",
-    "Vox denunció esta semana la tala de árboles en el entorno del Castillo y pide reponerlos con ejemplares de mayor porte."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra plantará 115 árboles en 16 colegios públicos de la ciudad para dar sombra a sus patios, con un presupuesto máximo de 39.800 euros. El proyecto de la Delegación de Medio Ambiente, anunciado el martes 17 de noviembre, está en licitación y tendrá un plazo de ejecución de tres meses una vez formalizado el contrato.",
-    "El gobierno municipal explicó a El Panadero que la previsión es que todos los colegios tengan los árboles plantados en primavera, hacia marzo. La plantación repone ejemplares perdidos, algunos por las danas de los últimos inviernos y otros que habían cumplido su ciclo, ocupa alcorques vacíos y crea nuevas zonas de sombra, sobre todo en los espacios de Infantil. Según el Ayuntamiento, el proyecto responde a las necesidades que plantearon los propios directores de los centros.",
-    "## Colegios y especies",
-    "El colegio Antonio Machado recibirá 20 árboles, y los centros Antonio Rodríguez Almodóvar, Oromana y Cervantes, 10 cada uno; el resto se repartirá entre otros 12 colegios. Se plantarán 63 almeces, 43 moreras sin fruto, seis jacarandas y tres algarrobos. Los trabajos incluyen la preparación del terreno, la plantación, los tutores y el primer riego. La actuación se suma al plan Alcalá + Verde, que prevé plantar más de 5.000 árboles entre 2024 y 2027 y que, según el Ayuntamiento, lleva ya 4.300.",
-    "## En plena polémica por las talas",
-    "El anuncio llega en medio de la controversia por la retirada de árboles en el entorno del Castillo y del santuario de la Virgen del Águila. Vox ha denunciado la tala de ejemplares en esa zona y su portavoz municipal, Pedro Navarro, responsabiliza a la alcaldesa, Ana Isabel Jiménez, y a la delegada de Medio Ambiente, Luisa Campos.",
-    "En declaraciones a El Panadero, Navarro sostuvo que en el lugar «faltan 15 árboles sanos» y que, según le han trasladado los vecinos, en todo el entorno se han cortado 35. También criticó el estado de los naranjos de la plaza del Cabildo y de las palmeras de la plazuela y de la plaza del Duque durante las obras. Vox reclama que el Ayuntamiento haga público el inventario técnico que justifica las talas y que reponga los árboles con ejemplares de mayor porte, porque considera que los jóvenes no compensan la pérdida.",
-    "Según los datos que facilitó el Ayuntamiento cuando Vox presentó su denuncia, en esa zona se han retirado 18 árboles en distintos momentos, la mayoría por roturas o caídas causadas por fenómenos meteorológicos; el inventario municipal cuenta hoy 88 árboles en el entorno, 40 de ellos plantados en los últimos años, y el gobierno local prevé un proyecto de revegetación cuando terminen los trabajos pendientes.",
-    "<span class='howto'><b>Plantación en colegios.</b> 115 árboles en 16 colegios públicos de Alcalá de Guadaíra. Presupuesto máximo: 39.800 euros. Estado: en licitación. Plazo: tres meses desde la formalización; previsión, marzo de 2027. Especies: almez, morera sin fruto, jacaranda y algarrobo.</span>"
-   ],
-   "seo": [
-    "arboles-colegios-publicos-alcala-115",
-    "Alcalá plantará 115 árboles en 16 colegios públicos",
-    "El Ayuntamiento de Alcalá de Guadaíra plantará 115 árboles en 16 colegios públicos para dar sombra a los patios, en plena polémica por las talas.",
-    [
-     "arbolado",
-     "colegios públicos",
-     "Delegación de Medio Ambiente",
-     "Luisa Campos",
-     "Vox Alcalá",
-     "patios escolares"
-    ]
-   ],
-   "actualizada": "2026-11-18T22:28"
-  },
-  {
-   "id": "paseo-matematico-al-andalus-dia-bandera-alba-molina",
-   "sec": "cultura",
-   "kicker": "Día de la Bandera",
-   "iso": "2026-11-17",
-   "hora": "22:27",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=r6oOtDHZnHU",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La Casa de la Cultura abre «Paseo matemático al-Ándalus» y Alba Molina cerrará el Día de la Bandera",
-   "sub": "La exposición de la Fundación Descubre podrá verse hasta el 8 de diciembre; el concierto del 4 de diciembre en el Auditorio tiene entradas a 5 euros",
-   "caption": "Paneles de la exposición sobre las matemáticas del legado andalusí.",
-   "foto": "paseo-matematico-al-andalus-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Casa de la Cultura de Alcalá de Guadaíra acoge desde el lunes 16 de noviembre hasta el 8 de diciembre la exposición «Paseo matemático al-Ándalus».",
-    "La muestra, de la Fundación Descubre y la Junta de Andalucía, tiene 24 paneles sobre la ciencia en la arquitectura andalusí.",
-    "Alba Molina dará un concierto el viernes 4 de diciembre en el Auditorio Riberas del Guadaíra, con entradas a 5 euros.",
-    "El programa incluye el documental «Ellas en la ciudad» el 3 de diciembre y la ruta de Blas Infante el 5 de diciembre."
-   ],
-   "body": [
-    "La Casa de la Cultura de Alcalá de Guadaíra acoge desde el lunes 16 de noviembre la exposición itinerante «Paseo matemático al-Ándalus», un proyecto de la Fundación Descubre y la Junta de Andalucía que explica la arquitectura monumental andalusí desde la ciencia. Es el primer acto de la programación municipal por el Día de la Bandera de Andalucía, que culminará el 4 de diciembre con un concierto de Alba Molina.",
-    "La muestra puede visitarse hasta el 8 de diciembre en el salón Talavera y en el patio de la Casa de la Cultura. Está formada por 24 paneles que recorren edificios como el Alcázar de Sevilla, la Mezquita de Córdoba y la Alhambra de Granada para explicar conceptos como la simetría, la proporción, la jerarquía y el orden.",
-    "La exposición analiza también las influencias entre el arte andalusí y el mudéjar cristiano, y cómo se transmitieron formas, técnicas constructivas y motivos decorativos a lo largo del tiempo. La Fundación Descubre es una entidad sin ánimo de lucro promovida por la Junta de Andalucía que trabaja desde 2010 para acercar la ciencia a la comunidad educativa y a la ciudadanía.",
-    "## Documental, concierto y ruta",
-    "El programa municipal sigue el jueves 3 de diciembre, a las 18.00, con la proyección en la Casa de la Cultura del documental «Ellas en la ciudad», dirigido por la arquitecta y urbanista sevillana Reyes Gallego. La película cuenta la historia de mujeres que lucharon desde los barrios populares de Sevilla por servicios como colegios, institutos, centros de salud o parques.",
-    "El viernes 4 de diciembre, Día de la Bandera, el Auditorio Riberas del Guadaíra acogerá a partir de las 20.30 la entrega de los reconocimientos de la jornada y, a continuación, el concierto de Alba Molina, acompañada por el músico alcalareño Álvaro Gandul. Las entradas cuestan 5 euros y están a la venta en el portal de entradas del Ayuntamiento.",
-    "La programación terminará el sábado 5 de diciembre, a las 11.00, con la ruta de Blas Infante por las calles de Alcalá. La ciudad se ha sumado este año a esta ruta turística, que reúne a una decena de municipios vinculados con la figura de Blas Infante o con la construcción política y cultural de la autonomía andaluza. Las reservas se hacen en el portal municipal.",
-    "La fecha recuerda las manifestaciones del 4 de diciembre de 1977, cuando cientos de miles de andaluces salieron a la calle para reclamar la autonomía.",
-    "<span class='howto'><b>Programa del Día de la Bandera en Alcalá.</b> Exposición «Paseo matemático al-Ándalus»: Casa de la Cultura, del 16 de noviembre al 8 de diciembre. Documental «Ellas en la ciudad»: jueves 3 de diciembre, 18.00, Casa de la Cultura. Reconocimientos y concierto de Alba Molina con Álvaro Gandul: viernes 4 de diciembre, 20.30, Auditorio Riberas del Guadaíra; 5 euros. Ruta de Blas Infante: sábado 5 de diciembre, 11.00; reserva en el portal municipal.</span>"
-   ],
-   "seo": [
-    "paseo-matematico-al-andalus-alba-molina-alcala",
-    "Alcalá: Paseo matemático al-Ándalus y Alba Molina",
-    "La Casa de la Cultura de Alcalá acoge hasta el 8 de diciembre «Paseo matemático al-Ándalus» y Alba Molina actuará el 4 por el Día de la Bandera.",
-    [
-     "Día de la Bandera de Andalucía",
-     "Fundación Descubre",
-     "Casa de la Cultura de Alcalá",
-     "Alba Molina",
-     "Álvaro Gandul",
-     "Blas Infante",
-     "Auditorio Riberas del Guadaíra"
-    ]
-   ]
-  },
-  {
-   "id": "jornadas-diabetes-federacion-al-guadaira-19-noviembre",
-   "sec": "alcala",
-   "kicker": "Salud",
-   "iso": "2026-11-17",
-   "hora": "22:27",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=r6oOtDHZnHU",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Las jornadas sobre diabetes en los barrios terminan el jueves 19 en el Centro Cívico Silos-Zacatín",
-   "sub": "El Centro de Salud Don Paulino García Donas y la Federación de Asociaciones de Vecinos Al-Guadaíra acercan a los vecinos consejos de prevención y autocuidado",
-   "caption": "Profesionales sanitarias atienden a MiGuadaíraTV en la presentación de las jornadas sobre diabetes en los barrios.",
-   "foto": "jornadas-diabetes-federacion-al-guadaira-19-novi-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Las jornadas sobre diabetes que se celebran en noviembre en Alcalá de Guadaíra terminan el jueves 19 a las 9.30 en el Centro Cívico Silos-Zacatín.",
-    "Las organizan el Área de Gestión Sanitaria Sur de Sevilla y el Centro de Salud Don Paulino García Donas, con la Federación Local de Asociaciones de Vecinos Al-Guadaíra y el Ayuntamiento.",
-    "Ya se han celebrado sesiones los días 9, 12 y 16 de noviembre.",
-    "Están abiertas a personas con diabetes, a sus familiares y a cualquier vecino interesado."
-   ],
-   "body": [
-    "Las jornadas sobre diabetes que se celebran este mes en los barrios de Alcalá de Guadaíra terminan el jueves 19 de noviembre con una última sesión a las 9.30 en el Centro Cívico Silos-Zacatín, sede de la Federación Local de Asociaciones de Vecinos Al-Guadaíra. El objetivo es acercar a los vecinos información sobre la prevención, el diagnóstico precoz y el control de la enfermedad.",
-    "La iniciativa la organizan el Área de Gestión Sanitaria Sur de Sevilla y el Centro de Salud Don Paulino García Donas, con la colaboración de la Federación Al-Guadaíra y del Ayuntamiento. Antes de la sesión de cierre se celebraron encuentros los días 9, 12 y 16 de noviembre, en torno al Día Mundial de la Diabetes, que fue el sábado 14.",
-    "## Autocuidado y hábitos saludables",
-    "En las sesiones, los profesionales sanitarios resuelven dudas y dan pautas para mejorar la alimentación, incorporar hábitos saludables y entender la importancia del control de la enfermedad. La diabetes es una enfermedad crónica que afecta a la regulación de la glucosa en la sangre y exige un seguimiento continuado para evitar complicaciones.",
-    "Uno de los sanitarios participantes explicó a El Panadero que la enfermedad afecta a «uno de cada ocho pacientes» y que en la consulta conviven pacientes «volcados en su autocuidado» con otros que lo están menos. Por eso, señaló, las sesiones intentan acercar esos conocimientos también a quienes acaban de recibir el diagnóstico, para que aprendan a cuidarse, que considera «una de las partes más importantes» del tratamiento. La atención primaria, con sus equipos de médicos y enfermeros, es la que hace el seguimiento habitual de estos pacientes.",
-    "## Una asociación por reactivar",
-    "Entre los asistentes también hay quien plantea que la experiencia no se quede aquí. Uno de los participantes recordó a El Panadero que Alcalá tiene una asociación de personas con diabetes que lleva tiempo sin actividad y expresó su intención de reactivarla, con el apoyo de los profesionales sanitarios, y de que haya nuevas sesiones en el futuro.",
-    "Las jornadas están abiertas tanto a personas con diabetes como a sus familiares y a cualquier vecino que quiera conocer mejor la enfermedad y sus factores de riesgo.",
-    "<span class='howto'><b>Última jornada sobre diabetes.</b> Jueves 19 de noviembre, 9.30. Centro Cívico Silos-Zacatín (sede de la Federación de Asociaciones de Vecinos Al-Guadaíra). Abierta a pacientes, familiares y vecinos.</span>"
-   ],
-   "seo": [
-    "jornadas-diabetes-alcala-silos-zacatin",
-    "Jornadas sobre diabetes en Alcalá: cierre el jueves 19",
-    "La última jornada sobre diabetes para vecinos de Alcalá de Guadaíra será el jueves 19 de noviembre a las 9.30 en el Centro Cívico Silos-Zacatín.",
-    [
-     "diabetes",
-     "Centro de Salud Don Paulino García Donas",
-     "Federación Al-Guadaíra",
-     "Área de Gestión Sanitaria Sur de Sevilla",
-     "Centro Cívico Silos-Zacatín",
-     "salud"
-    ]
-   ]
-  },
-  {
-   "id": "amargura-exposicion-cristo-desamparados-18-noviembre",
-   "sec": "hermandades",
-   "kicker": "Patrimonio",
-   "iso": "2026-11-17",
-   "hora": "22:27",
-   "src": "Hermandad de la Amargura (Facebook)",
-   "fuente_url": "https://www.facebook.com/1491046389785408/posts/1492289582994422",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El lienzo restaurado del Cristo de los Desamparados se expone en el Museo de la Ciudad hasta el domingo 22",
-   "sub": "Las pinturas restauradas del Cristo de los Desamparados y del Santo Cristo de Burgos se pueden ver en el Museo de la Ciudad hasta el domingo 22 de noviembre",
-   "caption": "Una sala de exposiciones del Museo de Alcalá de Guadaíra, donde estaba prevista la presentación aplazada, en una imagen de archivo.",
-   "foto": "museo-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El acto, aplazado a finales de octubre por el luto oficial tras el accidente de Urda, forma parte del Ciclo de Conservación Preventiva del Consejo de Hermandades.",
-    "La pintura pertenece al patrimonio de la Hermandad de la Amargura.",
-    "El Consejo de Hermandades precisó que la exposición incluye también el «Santo Cristo de Burgos» y que la conferencia, a las 20.00, sería en el Museo de la Ciudad.",
-    "Las dos pinturas restauradas se exponen en la sala de arte religioso del Museo de la Ciudad hasta el domingo 22 de noviembre."
-   ],
-   "body": [
-    "La Hermandad de la Amargura de Alcalá de Guadaíra anunció que el miércoles 18 de noviembre, a las 19.30, se inauguraría la exposición y se celebraría la conferencia dedicada, entre otras obras, al lienzo restaurado del Santísimo Cristo de los Desamparados, una pintura de su patrimonio. Lo ha comunicado la hermandad en su perfil de Facebook este martes 17.",
-    "La presentación se celebró finalmente el miércoles 18 en el Museo de la Ciudad, y las dos pinturas pueden visitarse en su sala de arte religioso hasta el domingo 22 de noviembre. El conservador Alejandro Redondo explicó a El Panadero que la tabla del Cristo de los Desamparados, procedente del antiguo cementerio de San Rafael y colocada después en la fachada de la parroquia de San Sebastián, exigió un trabajo «bastante meticuloso» sobre todo en el soporte, muy alterado. La hermandad la recuperó y la guarda desde hace unos años. Del Santo Cristo de Burgos, cubierto casi por completo de repintes y capas de barniz, destacó que la limpieza ha devuelto detalles como la llaga del pecho y la definición del rostro.",
-    "El acto forma parte del Ciclo de Conservación Preventiva del Patrimonio que organiza el Consejo General de Hermandades y Cofradías de Alcalá, y llega después de su aplazamiento a finales de octubre.",
-    "El Consejo General de Hermandades y Cofradías completó el miércoles 18 en su perfil de Facebook los detalles del acto: a las 19.30 se inauguraba la exposición de la restauración de las pinturas «Santo Cristo de Burgos» y «Cristo de los Desamparados», y a las 20.00, en el Museo de la Ciudad, el vicepresidente del Consejo y conservador de obras de arte Alejandro Redondo y su equipo ofrecían una conferencia sobre el proceso de intervención.",
-    "## Aplazado por el luto",
-    "La presentación estaba prevista para el jueves 29 de octubre en el Museo de la Ciudad, pero el Consejo la suspendió por los tres días de luto oficial decretado tras el accidente ferroviario de Urda (Toledo). Entonces, el acto incluía la exposición de dos pinturas restauradas, el «Cristo de los Desamparados» de la Amargura y el «Santo Cristo de Burgos» de la parroquia de San Sebastián, y una conferencia sobre su intervención.",
-    "Esa conferencia iba a correr a cargo del conservador de obras de arte Alejandro Redondo, vicepresidente del Consejo y autor de la restauración, y de su equipo: Victoria Fernández Espejo, José Ángel del Valle Serrano y el historiador del arte Enrique Ruiz Portillo.",
-    "## Un ciclo sobre cómo cuidar el patrimonio",
-    "El ciclo, que organizan el Consejo de Hermandades y el Ayuntamiento, busca que las cofradías aprendan a conservar sus bienes antes de tener que restaurarlos. En una de sus sesiones de octubre, el restaurador Pedro Manzano pidió a las hermandades de Alcalá cuidar cómo manipulan su patrimonio. Redondo, por su parte, defendió entonces que cada hermandad tenga un responsable de conservación preventiva.",
-    "La Amargura vive además un año de proyectos patrimoniales: prepara para la próxima Cuaresma la primera fase de su nuevo retablo.",
-    "<span class='howto'><b>Presentación de las pinturas restauradas del Cristo de los Desamparados y del Santo Cristo de Burgos.</b> Miércoles 18 de noviembre. Inauguración de la exposición, 19.30; conferencia de Alejandro Redondo y su equipo, 20.00, en el Museo de la Ciudad de Alcalá de Guadaíra. Ciclo de Conservación Preventiva del Consejo General de Hermandades y Cofradías.</span>"
-   ],
-   "seo": [
-    "cristo-desamparados-lienzo-restaurado-amargura-alcala",
-    "Lienzo restaurado del Cristo de los Desamparados, el 18",
-    "La Hermandad de la Amargura presenta el miércoles 18 en Alcalá el lienzo restaurado del Cristo de los Desamparados, aplazado por el luto de Urda.",
-    [
-     "Hermandad de la Amargura",
-     "Cristo de los Desamparados",
-     "Consejo de Hermandades de Alcalá",
-     "conservación preventiva",
-     "Alejandro Redondo",
-     "restauración"
-    ]
-   ],
-   "actualizada": "2026-11-19T22:34"
-  },
-  {
-   "id": "cautivo-triduo-cristo-rey-19-22-noviembre",
-   "sec": "hermandades",
-   "kicker": "Cultos",
-   "iso": "2026-11-17",
-   "hora": "22:27",
-   "src": "Hermandad Servita de Jesús Cautivo (Facebook)",
-   "fuente_url": "https://www.facebook.com/1160162549992960/posts/1161589559850259",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El Cautivo presidirá el altar mayor de San Sebastián en el triduo de Cristo Rey, del 19 al 22 de noviembre",
-   "sub": "La Hermandad Servita celebra sus primeros cultos con la nueva junta de gobierno de José David Cobos; la función del domingo será a las 11.00",
-   "caption": "Cartel de los cultos de Cristo Rey de la Hermandad Servita, con Nuestro Padre Jesús Cautivo y Rescatado.",
-   "foto": "cautivo-triduo-cristo-rey-19-22-noviembre-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad Servita de Jesús Cautivo",
-   "claves": [
-    "La Hermandad Servita de Jesús Cautivo celebra los días 19, 20 y 21 de noviembre, a las 20.00, un triduo por la festividad de Cristo Rey del Universo.",
-    "Nuestro Padre Jesús Cautivo y Rescatado presidirá el altar mayor de la parroquia de San Sebastián.",
-    "La función solemne será el domingo 22 de noviembre a las 11.00, con el Coro de Nuestra Señora del Dulce Nombre de María.",
-    "Son los primeros cultos tras la toma de posesión, el 14 de noviembre, de la junta de gobierno de José David Cobos."
-   ],
-   "body": [
-    "La Hermandad Servita de Jesús Cautivo de Alcalá de Guadaíra celebrará los días 19, 20 y 21 de noviembre, a las 20.00, un solemne triduo con motivo de la festividad de Cristo Rey del Universo, en el que Nuestro Padre Jesús Cautivo y Rescatado presidirá el altar mayor de la parroquia de San Sebastián. Lo ha anunciado la hermandad en su perfil de Facebook.",
-    "Los cultos terminarán el domingo 22 de noviembre, a las 11.00, con la función solemne en honor a Cristo Rey, presidida por la misma imagen. La música correrá a cargo del Coro de Nuestra Señora del Dulce Nombre de María. La hermandad invita a sus hermanos y a los fieles a participar.",
-    "## Primeros cultos de la nueva junta",
-    "Será el primer gran culto de la hermandad tras el relevo en su gobierno. El sábado 14 de noviembre tomó posesión, tras la misa de las 20.00 en su capilla, la nueva junta de gobierno encabezada por el hermano mayor José David Cobos Martínez, en un acto al que asistió el párroco y director espiritual, Álvaro Montilla González.",
-    "Cobos ganó el cabildo de elecciones del 25 de octubre frente a la candidatura de Juan Carlos Navarro, lo que supone una renovación completa de la junta, como contó este periódico al informar de las tomas de posesión del Cautivo y del Soberano Poder. La hermandad ha agradecido la presencia en el acto del vicepresidente del Consejo General de Hermandades y Cofradías, Alejandro Redondo.",
-    "La Hermandad Servita da culto a Nuestro Padre Jesús Cautivo y Rescatado, María Santísima de los Dolores y Nuestra Señora de la Esperanza, y hace estación de penitencia el Miércoles Santo, que en 2027 será el 24 de marzo.",
-    "<span class='howto'><b>Cultos de Cristo Rey del Universo.</b> Triduo: 19, 20 y 21 de noviembre, 20.00. Función solemne: domingo 22 de noviembre, 11.00. Parroquia de San Sebastián, Alcalá de Guadaíra. Música: Coro de Nuestra Señora del Dulce Nombre de María.</span>"
-   ],
-   "seo": [
-    "cautivo-triduo-cristo-rey-san-sebastian-alcala",
-    "El Cautivo, en el triduo de Cristo Rey de San Sebastián",
-    "La Hermandad Servita de Jesús Cautivo de Alcalá celebra del 19 al 22 de noviembre el triduo y la función de Cristo Rey en la parroquia de San Sebastián.",
-    [
-     "Hermandad del Cautivo",
-     "Jesús Cautivo y Rescatado",
-     "parroquia de San Sebastián",
-     "Cristo Rey",
-     "José David Cobos",
-     "cultos"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "id": "tenis-oromana-subcampeonas-andalucia-dobles-sub13",
-   "sec": "deportes",
-   "kicker": "Tenis",
-   "iso": "2026-11-17",
-   "hora": "22:27",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8438/irene-torres-y-claudia-gavira-subcampeonas-de-andalucia-de-dobles-sub-13",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Irene Torres y Claudia Gavira, del Club de Tenis Oromana, subcampeonas de Andalucía de dobles sub-13",
-   "sub": "Las dos jugadoras alcalareñas llegaron a la final del Campeonato de Andalucía disputado en Córdoba",
-   "caption": "Irene Torres y Claudia Gavira, del Club de Tenis Oromana, en el Campeonato de Andalucía.",
-   "foto": "tenis-oromana-subcampeonas-andalucia-dobles-sub1-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "Irene Torres Gómez y Claudia Gavira Pecino, del Club de Tenis Oromana, son subcampeonas de Andalucía de dobles en la categoría sub-13.",
-    "El campeonato se disputó en Córdoba.",
-    "El club alcalareño acoge esta semana el XVI Senior International Champion MT200."
-   ],
-   "body": [
-    "Las tenistas Irene Torres Gómez y Claudia Gavira Pecino, jugadoras del Club de Tenis Oromana de Alcalá de Guadaíra, se han proclamado subcampeonas de Andalucía de dobles en la categoría sub-13, en el campeonato autonómico disputado en Córdoba. Lo ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento, este martes 17 de noviembre.",
-    "La pareja alcalareña alcanzó la final del torneo y se hizo con el segundo puesto de Andalucía en su categoría. El portal municipal destaca el resultado como un reconocimiento al trabajo de cantera que desarrolla el club de Oromana.",
-    "## Una semana intensa en Oromana",
-    "El éxito llega en una semana de mucha actividad para el Club de Tenis Oromana, que acoge del 16 al 21 de noviembre el XVI Senior International Champion MT200, una prueba del circuito internacional de veteranos de la Federación Internacional de Tenis (ITF).",
-    "El club dedicó además la jornada de menores del XXII Torneo Ciudad de Alcalá a la Cabalgata de Reyes Magos, según ha agradecido la propia Cabalgata en su perfil de Facebook.",
-    "El tenis de base suma así otro resultado a una temporada de buenos datos para el deporte femenino alcalareño, después de que el equipo femenino del C.P. Águila se proclamara campeón de España de petanca y de que el Club de Luchas Olímpicas Milu cerrara la temporada como subcampeón de la Liga Iberdrola."
-   ],
-   "seo": [
-    "tenis-oromana-subcampeonas-andalucia-dobles-sub13",
-    "Tenis Oromana: subcampeonas de Andalucía sub-13 de dobles",
-    "Irene Torres y Claudia Gavira, del Club de Tenis Oromana de Alcalá de Guadaíra, logran el subcampeonato de Andalucía de dobles sub-13 en Córdoba.",
-    [
-     "Club de Tenis Oromana",
-     "tenis",
-     "Campeonato de Andalucía",
-     "sub-13",
-     "deporte femenino",
-     "Alcalá+Deporte"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "id": "medina-de-haro-mobiliario-equipamiento-adjudicado",
-   "sec": "alcala",
-   "kicker": "Equipamientos",
-   "iso": "2026-11-17",
-   "hora": "07:30",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=NopNuWU4Rvw",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El Ayuntamiento adjudica el mobiliario del Centro Cívico Medina de Haro, último trámite antes de abrirlo",
-   "sub": "El suministro, adjudicado por algo más de 67.000 euros, completa un proyecto de casi dos millones cofinanciado con fondos Next Generation; el gobierno municipal no ha dado todavía fecha de apertura",
-   "caption": "Responsables municipales revisan la documentación del equipamiento.",
-   "foto": "medina-de-haro-mobiliario-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha adjudicado el mobiliario y el equipamiento del nuevo Centro Cívico Medina de Haro, en el Distrito Este.",
-    "La Junta de Gobierno Local trató el equipamiento del centro en su sesión del viernes 13 de noviembre.",
-    "El edificio, ya rehabilitado y recepcionado, tendrá uso administrativo y social dentro del plan municipal de descentralización de servicios.",
-    "La adjudicación asciende a algo más de 67.000 euros, según el gobierno municipal, que no ha fijado todavía la fecha de apertura."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha adjudicado el mobiliario y el equipamiento del nuevo Centro Cívico Medina de Haro, el equipamiento del Distrito Este que acaba de terminar sus obras de rehabilitación integral. Lo ha anunciado el propio Ayuntamiento en sus perfiles de Facebook e Instagram este lunes 16 de noviembre.",
-    "Según la publicación municipal, estas dotaciones permitirán que los vecinos usen el edificio para trámites administrativos y actividades sociales. El Ayuntamiento enmarca el centro en lo que llama su proyecto de descentralización de servicios y convivencia ciudadana, que busca acercar la atención municipal a los barrios.",
-    "El asunto pasó por la Junta de Gobierno Local del viernes 13 de noviembre. La alcaldesa, Ana Isabel Jiménez, incluyó en su resumen de esa sesión, publicado en su perfil de Instagram, el «equipamiento del nuevo Distrito Este, Centro Cívico Medina de Haro», junto a otros acuerdos como el servicio de comidas a domicilio y el mantenimiento del Centro Deportivo Distrito Sur.",
-    "## El último paso para abrir",
-    "El mobiliario era lo único que faltaba. A finales de octubre, el gobierno municipal explicó que el Centro Cívico Medina de Haro ya estaba recepcionado y que solo quedaba equiparlo para abrirlo, como recogió este periódico al repasar el calendario de las obras municipales.",
-    "La portavoz del gobierno municipal precisó al dar cuenta de los acuerdos de la Junta de Gobierno Local que el suministro se ha adjudicado por algo más de 67.000 euros e incluye mobiliario para puestos de trabajo y aulas de formación, además de elementos de ajardinamiento para el interior y el exterior del edificio. Esta compra completa un proyecto global de casi dos millones de euros cofinanciado con fondos europeos Next Generation.",
-    "Según explicó, el centro y la nueva Jefatura de la Policía Local abrirán «en breve», con atención a la ciudadanía, registro y espacios para formación y actividades, aunque el Ayuntamiento no ha fijado todavía la fecha de inauguración ni ha detallado las empresas adjudicatarias.",
-    "## Un entorno en obras",
-    "El centro cívico forma parte de una transformación más amplia de esta zona del Distrito Este. En el mismo entorno se construye la nueva Jefatura de la Policía Local, que el gobierno municipal prevé poner en servicio en el primer trimestre de 2027. La plaza junto al centro estrenó además una nueva área de juegos infantiles dentro del plan municipal de renovación de parques, el mismo que ahora llega a la barriada de La Paz.",
-    "La Jefatura de Medina de Haro figura entre las inversiones que el gobierno municipal quiere terminar con el presupuesto de 2027, el último del mandato.",
-    "<span class='howto'><b>Centro Cívico Medina de Haro.</b> Distrito Este de Alcalá de Guadaíra. Uso previsto: servicios administrativos y actividades sociales y vecinales. Fecha de apertura: pendiente de anunciar por el Ayuntamiento.</span>"
-   ],
-   "seo": [
-    "centro-civico-medina-de-haro-mobiliario-adjudicado",
-    "Centro Cívico Medina de Haro: adjudicado el mobiliario",
-    "Alcalá de Guadaíra adjudica por algo más de 67.000 euros el mobiliario del Centro Cívico Medina de Haro, en el Distrito Este, aún sin fecha de apertura.",
-    [
-     "Centro Cívico Medina de Haro",
-     "Distrito Este",
-     "Ayuntamiento de Alcalá de Guadaíra",
-     "Junta de Gobierno Local",
-     "equipamientos municipales",
-     "descentralización"
-    ]
-   ],
-   "actualizada": "2026-11-17T22:27"
-  },
-  {
-   "id": "adelante-andalucia-vivienda-protegida-solar-santa-lucia",
-   "sec": "politica",
-   "kicker": "Elecciones generales",
-   "iso": "2026-11-17",
-   "hora": "07:30",
-   "src": "El Panadero",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Adelante Andalucía pide medidas sobre vivienda ante el solar de Santa Lucía donde se proyectaron cien VPO",
-   "sub": "Luis de los Santos, candidato al Congreso por Sevilla, acusa a PP y PSOE de no frenar la especulación inmobiliaria",
-   "caption": "Representantes de Adelante Andalucía, en Alcalá de Guadaíra.",
-   "foto": "adelante-andalucia-vivienda-santa-lucia-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Adelante Andalucía ha visitado en Alcalá de Guadaíra el solar vacío de la avenida de Santa Lucía, donde se proyectaron más de cien viviendas de protección oficial que nunca se construyeron.",
-    "Su candidato al Congreso por Sevilla, Luis de los Santos, sostiene que ni el PP ni el PSOE han actuado contra la especulación inmobiliaria.",
-    "La visita forma parte de la campaña de Adelante Andalucía para las elecciones generales del domingo 29 de noviembre."
-   ],
-   "body": [
-    "Adelante Andalucía ha llevado su campaña de las elecciones generales del 29 de noviembre al solar vacío de la avenida de Santa Lucía, en Alcalá de Guadaíra, donde se proyectaron más de cien viviendas de protección oficial (VPO) que nunca se construyeron, para reclamar medidas contra la especulación.",
-    "En la visita participaron Luis de los Santos, candidato de Adelante Andalucía al Congreso de los Diputados por la provincia de Sevilla, y la diputada de la formación Begoña Iza. Para el partido, el solar sin edificar es un ejemplo de la falta de respuestas al problema de la vivienda.",
-    "## La posición del partido",
-    "De los Santos sostuvo que ni el PP ni el PSOE han abordado de forma efectiva la especulación inmobiliaria. «No podemos permitir que tener una casa dependa de cuánto dinero tengas en el banco o de la ayuda de tu familia», afirmó el candidato.",
-    "Iza centró su intervención en la emancipación de los jóvenes y en los vecinos que, según la formación, se ven obligados a plantearse dejar sus municipios por el precio del alquiler. Adelante Andalucía pide que el derecho a la vivienda sea efectivo y que figure entre las prioridades de las administraciones. La visita se enmarca en su campaña, que el partido presenta con el lema «Coraje y esperanza».",
-    "La formación no ha precisado quién promovía las viviendas previstas en el solar ni en qué año se proyectaron.",
-    "## Qué hace el Ayuntamiento",
-    "El gobierno municipal tiene en marcha dos promociones públicas a través de la empresa VIVE Alcalá: las 84 viviendas de alquiler de la Cornisa del Zacatín, a 350 euros al mes, cuyo proceso de adjudicación está abierto hasta el 31 de diciembre, y las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo, que se sortearán próximamente.",
-    "Begoña Iza ya llevó a la agenda de la formación otro asunto alcalareño este mes, cuando <a href='#adelante-andalucia-tranvia-retraso-explicaciones'>pidió a la Junta una fecha definitiva para el tranvía</a>.",
-    "<span class='howto'><b>Elecciones generales.</b> Domingo 29 de noviembre. Los integrantes de las mesas electorales de Alcalá se sortearon en el pleno del 30 de octubre.</span>"
-   ],
-   "seo": [
-    "adelante-andalucia-vivienda-protegida-santa-lucia",
-    "Adelante Andalucía pide vivienda en Alcalá ante el 29N",
-    "Adelante Andalucía visita el solar de la avenida de Santa Lucía de Alcalá de Guadaíra, donde se proyectaron más de cien VPO, y pide frenar la especulación.",
-    [
-     "Adelante Andalucía",
-     "Luis de los Santos",
-     "Begoña Iza",
-     "vivienda protegida",
-     "avenida de Santa Lucía",
-     "elecciones generales 2026"
-    ]
-   ]
-  },
-  {
-   "id": "rocio-xliii-aniversario-pregonero-2027-nuevas-reglas",
-   "sec": "hermandades",
-   "kicker": "Rocío",
-   "iso": "2026-11-17",
-   "hora": "07:30",
-   "src": "Hermandad del Rocío de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/permalink.php?story_fbid=pfbid0tU9Y11kEHHUruWiZT3vSX9UwUBXcY6zA65BzNve7WMf2ejaYzr5DqvedrzsyNKsEl&id=61567806238125",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La Hermandad del Rocío celebra su 43 aniversario el sábado 21 y proclamará al pregonero de 2027",
-   "sub": "La hermandad, que acaba de aprobar sus nuevas Reglas en cabildo, homenajeará en la cena a los hermanos que cumplen 25 años",
-   "caption": "Cartel de la cena del XLIII aniversario de la Hermandad del Rocío.",
-   "foto": "rocio-xliii-aniversario-cena-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad del Rocío de Alcalá de Guadaíra",
-   "claves": [
-    "La Hermandad del Rocío de Alcalá de Guadaíra celebra el sábado 21 de noviembre su XLIII aniversario con una misa a las 19.30 en la parroquia de San Agustín.",
-    "En la cena posterior, a las 21.00 en el Salón de Celebraciones Zambra, se proclamará al pregonero de la hermandad para 2027 y se reconocerá a los hermanos con 25 años de pertenencia.",
-    "El cabildo general extraordinario del 7 de noviembre aprobó por amplia mayoría las nuevas Reglas, que deberá sancionar el Arzobispado de Sevilla."
-   ],
-   "body": [
-    "La Hermandad de Nuestra Señora del Rocío de Alcalá de Guadaíra celebra el sábado 21 de noviembre su XLIII aniversario con una misa en la parroquia de San Agustín, su sede, a las 19.30, y una cena en la que proclamará al pregonero de la hermandad para 2027. Lo ha anunciado la propia hermandad en su perfil de Facebook.",
-    "La misa contará con la participación del coro de la hermandad y de su coro infantil. Después, a las 21.00, los hermanos están convocados a la tradicional cena de aniversario en el Salón de Celebraciones Zambra, para la que la hermandad ya ha difundido el menú.",
-    "Durante la cena, según la corporación, se dará a conocer oficialmente quién pronunciará el pregón de la hermandad en 2027. También habrá un reconocimiento a los hermanos que cumplen 25 años de pertenencia. La hermandad no ha adelantado el nombre del pregonero.",
-    "## Nuevas Reglas",
-    "El aniversario llega dos semanas después de un cabildo importante para la vida interna de la hermandad. En el cabildo general extraordinario del sábado 7 de noviembre, celebrado en San Agustín, los hermanos aprobaron por amplia mayoría el proyecto de nuevas Reglas, según comunicó la corporación el domingo 15.",
-    "El nuevo texto adapta el funcionamiento de la hermandad a las normas diocesanas vigentes de la Archidiócesis de Sevilla y al Código de Derecho Canónico. Según la hermandad, moderniza su organización interna e incorpora a los estatutos su título de Hospitalaria. El expediente se enviará a la Delegación Episcopal para los Asuntos Jurídicos de las Hermandades y Cofradías del Arzobispado de Sevilla, que debe darle la sanción definitiva para que entre en vigor.",
-    "Ese mismo día 7, la hermandad tenía previsto celebrar su encuentro «Vivencias del camino», que había aplazado, como recogió este periódico en su agenda cofrade de principios de mes.",
-    "<span class='howto'><b>XLIII aniversario de la Hermandad del Rocío.</b> Sábado 21 de noviembre. Misa: 19.30, parroquia de San Agustín, con el coro de la hermandad y el coro infantil. Cena de aniversario: 21.00, Salón de Celebraciones Zambra, con la proclamación del pregonero de 2027 y el reconocimiento a los hermanos con 25 años de antigüedad.</span>"
-   ],
-   "seo": [
-    "hermandad-rocio-alcala-aniversario-pregonero-2027",
-    "Rocío de Alcalá: 43 aniversario y pregonero de 2027",
-    "La Hermandad del Rocío de Alcalá de Guadaíra celebra su XLIII aniversario el 21 de noviembre en San Agustín y proclamará en la cena al pregonero de 2027.",
-    [
-     "Hermandad del Rocío de Alcalá",
-     "parroquia de San Agustín",
-     "pregonero 2027",
-     "Reglas",
-     "Arzobispado de Sevilla",
-     "aniversario"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "id": "juan-rodriguez-oromana-entrena-primer-equipo-betis",
-   "sec": "deportes",
-   "kicker": "Fútbol",
-   "iso": "2026-11-17",
-   "hora": "07:30",
-   "src": "Atlético Oromana (Facebook)",
-   "fuente_url": "https://www.facebook.com/1836656725129079/posts/1837546255040126",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Juan Rodríguez, del Atlético Oromana, entrena con el primer equipo del Betis a las órdenes de Pellegrini",
-   "sub": "El delantero centro compite esta temporada entre el Juvenil de División de Honor y el Betis C",
-   "caption": "Juan Rodríguez, en una imagen difundida por el Atlético Oromana.",
-   "foto": "juan-rodriguez-oromana-of.jpg",
-   "fotocredito": "Facebook del Atlético Oromana",
-   "claves": [
-    "El delantero Juan Rodríguez, al que el Atlético Oromana presenta como «uno de los nuestros», ha entrenado con el primer equipo del Real Betis a las órdenes de Manuel Pellegrini.",
-    "Esta temporada compite entre el Juvenil de División de Honor y el Betis C.",
-    "El mismo lunes, la Hermandad del Soberano Poder recibió en su capilla a Jesús Rodríguez Caraballo, jugador del Como 1907, a su hermano Juan Rodríguez y a Miguel Cuevas, ambos de la cantera bética."
-   ],
-   "body": [
-    "El futbolista Juan Rodríguez, delantero centro al que el Atlético Oromana de Alcalá de Guadaíra presenta como «uno de los nuestros», ha entrenado con el primer equipo del Real Betis Balompié a las órdenes de Manuel Pellegrini. Lo ha contado el club alcalareño en su perfil de Facebook la noche del lunes 16 de noviembre.",
-    "Según el Atlético Oromana, Juan Rodríguez compite esta temporada entre el Juvenil de División de Honor y el Betis C, dos de los escalones de la cantera verdiblanca. El club le ha felicitado por la oportunidad de participar en una sesión del primer equipo y le anima a «seguir trabajando y disfrutando de cada oportunidad».",
-    "## Visita al Soberano Poder",
-    "El nombre de Juan Rodríguez apareció ese mismo lunes en otra publicación alcalareña. La Hermandad del Soberano Poder, del barrio de Pablo VI, contó en sus redes sociales que había recibido por la mañana en su capilla a Jesús Rodríguez Caraballo, hermano de la corporación y jugador del Como 1907 italiano, acompañado de su hermano Juan Rodríguez y de Miguel Cuevas, a los que describió como futbolistas de la cantera del Real Betis.",
-    "La hermandad agradeció a los tres la visita a Nuestro Padre Jesús del Soberano Poder y a María Santísima de la Caridad y deseó a Jesús Rodríguez una pronta recuperación. La corporación acaba de estrenar junta de gobierno, presidida por Antonio J. León.",
-    "## Cantera alcalareña",
-    "El Atlético Oromana es uno de los clubes de fútbol base de Alcalá y suele difundir en sus redes los pasos de sus jugadores, desde los debuts de sus categorías inferiores hasta los saltos a clubes profesionales. Ese mismo lunes celebró también el debut de un jugador con su equipo alevín de tercera.",
-    "El club no ha precisado en qué día se celebró el entrenamiento con el primer equipo bético ni si habrá nuevas convocatorias."
-   ],
-   "seo": [
-    "juan-rodriguez-atletico-oromana-betis-pellegrini",
-    "Juan Rodríguez, del Oromana al primer equipo del Betis",
-    "El delantero Juan Rodríguez, al que el Atlético Oromana de Alcalá presenta como uno de los suyos, entrena con el primer equipo del Betis de Pellegrini.",
-    [
-     "Atlético Oromana",
-     "Juan Rodríguez",
-     "Real Betis",
-     "Manuel Pellegrini",
-     "Hermandad del Soberano Poder",
-     "fútbol base Alcalá"
-    ]
-   ],
-   "encuadre": "center 22%"
-  },
-  {
-   "id": "perdon-reyes-magos-visitan-casas-5-enero-2027",
-   "sec": "hermandades",
-   "kicker": "Navidad",
-   "iso": "2026-11-17",
-   "hora": "07:30",
-   "src": "Hermandad del Perdón (Facebook)",
-   "fuente_url": "https://www.facebook.com/1653440960158738/posts/1653496803486487",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El Grupo Joven del Perdón abre las citas para que los Reyes Magos visiten casas la noche del 5 de enero",
-   "sub": "La iniciativa de la hermandad franciscana llega a su decimosexta edición; las familias pueden pedir la visita por teléfono",
-   "caption": "Cartel de la visita de los Reyes Magos a domicilio del grupo joven de la Hermandad del Perdón.",
-   "foto": "perdon-reyes-magos-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad del Perdón",
-   "claves": [
-    "El Grupo Joven de la Hermandad del Perdón organiza por decimosexto año la visita de los Reyes Magos a las casas de las familias que lo soliciten la noche del 5 de enero de 2027.",
-    "Las citas se piden en los teléfonos 619 33 21 47 y 667 89 17 07.",
-    "La hermandad no ha detallado el precio ni el número de visitas disponibles."
-   ],
-   "body": [
-    "El Grupo Joven de la Hermandad del Perdón de Alcalá de Guadaíra ha abierto el plazo para que las familias pidan que los Reyes Magos visiten su casa la noche del 5 de enero de 2027. Es la decimosexta edición de esta iniciativa, según ha anunciado la hermandad en su perfil de Facebook este lunes 16 de noviembre.",
-    "La propuesta, que la hermandad titula «Los Reyes Magos visitan tu casa», consiste en que Sus Majestades de Oriente acudan a los domicilios de las familias que lo hayan solicitado, en la misma noche de la víspera de Reyes. Para informarse o reservar la cita, la corporación ha habilitado dos teléfonos de contacto: el 619 33 21 47 y el 667 89 17 07.",
-    "La hermandad no ha detallado en su anuncio si la visita tiene coste, cuántas citas puede atender ni en qué zonas de la ciudad se realiza, detalles para los que remite a esos teléfonos.",
-    "## Una hermandad franciscana",
-    "La Hermandad Franciscana del Perdón y Sacramental de la Inmaculada da culto al Santísimo Cristo del Perdón y a Nuestra Señora de las Angustias. Su Grupo Joven reúne a los hermanos más jóvenes de la corporación, que mantienen esta actividad navideña desde hace década y media.",
-    "La visita a domicilio se suma a otras citas que preparan la Navidad en Alcalá. La Asociación de la Cabalgata de Reyes ya comunicó a principios de mes quiénes serán Melchor, Gaspar y Baltasar en el desfile del 5 de enero, y recauda fondos para su obra social con el musical «Cenicienta, la Leyenda», que se representa el domingo 22 de noviembre en el Auditorio Riberas del Guadaíra.",
-    "<span class='howto'><b>Visita de los Reyes Magos a domicilio.</b> Noche del martes 5 de enero de 2027. Organiza: Grupo Joven de la Hermandad del Perdón. Información y citas: 619 33 21 47 y 667 89 17 07.</span>"
-   ],
-   "seo": [
-    "reyes-magos-visitan-tu-casa-hermandad-perdon",
-    "Reyes Magos a domicilio en Alcalá con el Perdón",
-    "El Grupo Joven de la Hermandad del Perdón de Alcalá de Guadaíra organiza por 16.º año la visita de los Reyes Magos a casas la noche del 5 de enero de 2027.",
-    [
-     "Hermandad del Perdón",
-     "Grupo Joven",
-     "Reyes Magos",
-     "Navidad",
-     "5 de enero",
-     "Alcalá de Guadaíra"
-    ]
-   ],
-   "encuadre": "contain"
   }
  ]
 };
