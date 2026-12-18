@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-17",
+  "actualizado": "2026-12-18",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -459,6 +459,56 @@ window.EP = {
      "Alcalá Nos Importa",
      "empleo",
      "aparcamientos municipales"
+    ]
+   ]
+  },
+  {
+   "id": "coches-electricos-alcala-382-parque-dgt-septiembre-2026",
+   "sec": "alcala",
+   "kicker": "Coches eléctricos",
+   "iso": "2026-12-18",
+   "hora": "04:45",
+   "src": "El Panadero",
+   "fuente_url": "https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Microdatos-de-parque-de-vehiculos-mensual/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá tiene 382 coches eléctricos, un 78,5 % más que hace un año, pero son el 0,9 % de sus turismos",
+   "sub": "El diésel baja del 65,4 % al 55 % de los turismos desde 2015, aunque hay más coches de gasóleo que entonces",
+   "caption": "Gráfico con los turismos eléctricos de batería domiciliados en Alcalá de Guadaíra desde 2017, según la Dirección General de Tráfico.",
+   "foto": "coches-electricos-alcala-382-parque-dgt-septiembre-2026-gfx.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "Alcalá de Guadaíra tenía 382 turismos eléctricos de batería a 30 de septiembre de 2026, 168 más que un año antes, según los ficheros de la Dirección General de Tráfico.",
+    "Suponen el 0,9 % de los 41.788 turismos del municipio, por encima de la provincia (0,8 %) y de Utrera (0,7 %) y por debajo de Dos Hermanas (1,1 %).",
+    "El diésel mueve el 55 % de los turismos de Alcalá, frente al 65,4 % de 2015.",
+    "7.155 turismos, el 17,1 % del total, no tienen derecho a ningún distintivo ambiental."
+   ],
+   "body": [
+    "Alcalá de Guadaíra tenía 382 turismos eléctricos de batería a 30 de septiembre de 2026, un 78,5 % más que un año antes, cuando eran 214, según los datos de la Dirección General de Tráfico (DGT) que ha analizado El Panadero. Son el 0,9 % de los 41.788 turismos domiciliados en el municipio.",
+    "El crecimiento se concentra en los últimos años. A finales de 2015 había un solo turismo eléctrico en Alcalá; a finales de 2020 eran 17 y al cierre de 2023, 111. De los 382 actuales, 310 están a nombre de particulares y 72, de empresas u otras entidades.",
+    "Los híbridos enchufables suman 477, casi el doble que los 253 de septiembre de 2025. Los híbridos que no se enchufan son muchos más: 2.661, el 6,4 % de los turismos. Entre los tres grupos reúnen 3.520 coches, el 8,4 % del total.",
+    "## El diésel pierde peso, pero sigue por delante",
+    "El gasóleo mueve 22.976 turismos en Alcalá, el 55 %. En 2015 eran el 65,4 %. El número total, en cambio, es mayor: hay 845 coches diésel más que entonces, porque el parque ha crecido. El máximo fue el de 2019, con 23.993, y desde ese año el número desciende. La gasolina se mantiene estable, con 14.841 turismos, el 35,5 %.",
+    "En la comparación con otros municipios, los eléctricos de batería pesan más en Dos Hermanas, con el 1,1 % de los turismos, y menos en Utrera, con el 0,7 %. En el conjunto de la provincia de Sevilla son 7.924, el 0,8 %.",
+    "## Casi la mitad, sin etiqueta o con la B",
+    "Por distintivo ambiental, 7.155 turismos de Alcalá no tienen derecho a ninguno, el 17,1 %, y otros 12.803 llevan la etiqueta B, el 30,6 %. La C es la más repetida, con 17.853. La ECO corresponde a 3.121 y la Cero, a 856. A finales de 2017, los turismos sin distintivo eran 13.590.",
+    "Alcalá tiene una <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-definitiva-de-la-ordenanza-municipal-reguladora-de-las-zonas-de-bajas-emisiones-ZBE/'>ordenanza de zona de bajas emisiones publicada en el Boletín Oficial de la Provincia el 18 de diciembre de 2024</a>. Cuando la presentó, el Ayuntamiento explicó que <a href='https://www.alcaladeguadaira.es/noticias/8087/el-gobierno-local-eleva-al-pleno-de-julio-la-ordenanza-reguladora-de-la-zona-de-bajas-emisiones'>no limita el paso según el tipo de vehículo</a>, sino que peatonaliza calles del centro.",
+    "El coche medio de Alcalá tiene 14,5 años, frente a los 15,2 de la provincia. El 45,4 % de los turismos cumple 15 años o más; en 2015 era el 22,9 %.",
+    "<span class='howto'><b>De dónde salen los datos.</b> DGT, <a href='https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Microdatos-de-parque-de-vehiculos-mensual/'>microdatos mensuales del parque de vehículos</a> de septiembre de 2025 y de 2026, que son provisionales, y <a href='https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Microdatos-de-parque-de-vehiculos-Anual/'>ficheros anuales</a> de 2015 a 2025 (a 31 de diciembre). <b>Método:</b> se cuentan los turismos domiciliados en el municipio que no están dados de baja, circulen o no. «Eléctrico» es el de batería; los híbridos van aparte. La edad se calcula desde la primera matriculación.</span>"
+   ],
+   "seo": [
+    "coches-electricos-alcala-guadaira-2026-parque-dgt",
+    "Coches eléctricos en Alcalá: 382, el 0,9 % de los turismos",
+    "Alcalá de Guadaíra suma 382 turismos eléctricos en septiembre de 2026, 168 más que un año antes, mientras el diésel baja al 55 % del parque, según la DGT.",
+    [
+     "coches eléctricos",
+     "parque de vehículos",
+     "Dirección General de Tráfico",
+     "etiqueta ambiental",
+     "diésel",
+     "Dos Hermanas",
+     "Utrera"
     ]
    ]
   },
