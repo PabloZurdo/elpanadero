@@ -390,6 +390,13 @@ window.EP = {
    "donde": "concursoscarnaval.es",
    "noticia": "concurso-agrupaciones-carnaval-2027-bases-premios-inscripcion",
    "hasta": "2027-01-23"
+  },
+  {
+   "cuando": "Hasta el vie 8 ene",
+   "que": "Plazo de ofertas para reparar los molinos de San Juan y del Realaje",
+   "donde": "Plataforma de Contratación del Sector Público",
+   "noticia": "molinos-san-juan-realaje-licitacion-235452-euros-8-enero",
+   "hasta": "2027-01-08"
   }
  ],
  "noticias": [
@@ -486,6 +493,54 @@ window.EP = {
      "Sandra González",
      "PP de Alcalá",
      "Pleno municipal"
+    ]
+   ]
+  },
+  {
+   "id": "molinos-san-juan-realaje-licitacion-235452-euros-8-enero",
+   "sec": "alcala",
+   "kicker": "Patrimonio",
+   "iso": "2026-12-20",
+   "hora": "07:04",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Plataforma de Contratación del Sector Público",
+   "fuente_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BdAvVEdr0R%2FVGIpKDxgsAQ%3D%3D",
+   "title": "Alcalá saca otra vez a concurso la reparación de los molinos de San Juan y el Realaje, por 235.452 euros",
+   "sub": "El presupuesto sube casi un 50 % respecto a la licitación de 2025, que quedó desierta; las empresas tienen hasta el 8 de enero",
+   "caption": "Molino del Realaje, en la ribera del Guadaíra a su paso por Alcalá, en una imagen de archivo de 2008.",
+   "foto": "molino-realaje-alcala-cc.jpg",
+   "fotocredito": "Eldragondelguadaira / Wikimedia Commons (CC BY-SA 3.0 ES)",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha licitado por 235.452,39 euros, IVA incluido, la consolidación y reparación de los molinos de San Juan y del Realaje.",
+    "El plazo para presentar ofertas acaba el 8 de enero de 2027 y las obras durarán cuatro meses.",
+    "El primer concurso, publicado en noviembre de 2025 por 157.616 euros, quedó desierto porque no se presentó ninguna empresa."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha vuelto a sacar a concurso las obras de consolidación y reparación de los molinos de San Juan y del Realaje, dos de los antiguos molinos harineros del río Guadaíra. El presupuesto es de 235.452,39 euros, IVA incluido, y las empresas pueden presentar sus ofertas hasta el 8 de enero de 2027.",
+    "El anuncio se publicó el martes 15 de diciembre de 2026 en la <a href='https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BdAvVEdr0R%2FVGIpKDxgsAQ%3D%3D' target='_blank' rel='noopener'>Plataforma de Contratación del Sector Público</a>. La Junta de Gobierno Local había <a href='#junta-gobierno-molinos-san-juan-realaje-colonias-felinas-merito-academico'>aprobado la reparación de los dos molinos</a> unos días antes, sin dar entonces el importe ni el plazo de las obras.",
+    "## El primer concurso quedó desierto",
+    "Es el segundo intento. El Ayuntamiento licitó estos mismos trabajos el 21 de noviembre de 2025 por 130.261,47 euros sin IVA, unos 157.616 con el impuesto. No se presentó ninguna empresa y el <a href='https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5oU9p2b5Okpq1DdmE7eaXg%3D%3D' target='_blank' rel='noopener'>contrato figura como desierto</a>.",
+    "La nueva licitación parte de 194.588,75 euros sin IVA, 64.327 más que la anterior. La subida es del 49,4 %. Los trabajos se contratan de forma conjunta para los dos edificios.",
+    "## Muros, fachadas y cubiertas",
+    "El proyecto, del arquitecto Alfredo Alonso Sameño, prevé reparar los muros deteriorados, las fachadas y las cubiertas. El objetivo es frenar el deterioro de los edificios, que puede afectar a su estabilidad. El plazo de ejecución es de cuatro meses desde que empiecen las obras.",
+    "El contrato se adjudicará por el procedimiento abierto simplificado. La oferta económica supone el 75 % de la puntuación y la memoria técnica, el 25 % restante. Las empresas tienen que acreditar experiencia en obras parecidas durante los últimos cinco años.",
+    "## Dos edificios de la ribera",
+    "Los dos molinos están dentro del Monumento Natural Riberas del Guadaíra. El del Realaje dejó de moler en el siglo XX y después el Ayuntamiento cedió su uso a pintores paisajistas, según la Guía Digital del Patrimonio Cultural de Andalucía. En su entorno se ha proyectado una de las áreas de descanso del <a href='#tunel-tren-panaderos-inaugurado-paso-peatonal-ciclista-carril-bici-upo'>itinerario que aprovecha el túnel del tren de los panaderos</a>.",
+    "El Ayuntamiento tramita otra actuación en la misma zona: la <a href='#monumento-natural-riberas-accesibilidad-12-accesos-47607-euros'>adaptación de 12 accesos del Monumento Natural</a> para personas con movilidad reducida, por 47.607 euros.",
+    "<span class='howto'><b>La licitación.</b> Expediente 6351/2026 (C-2026/065). Presupuesto: 235.452,39 euros con IVA. Ofertas: por vía electrónica, hasta las 23.59 del viernes 8 de enero de 2027. Plazo de las obras: cuatro meses.</span>"
+   ],
+   "seo": [
+    "molinos-san-juan-realaje-licitacion-obras-alcala",
+    "Molinos de San Juan y el Realaje: obras por 235.452 €",
+    "Alcalá de Guadaíra licita de nuevo, por 235.452 euros, la reparación de los molinos de San Juan y del Realaje. Hay plazo hasta el 8 de enero.",
+    [
+     "Molino del Realaje",
+     "Molino de San Juan",
+     "Riberas del Guadaíra",
+     "patrimonio de Alcalá",
+     "licitación",
+     "Ayuntamiento de Alcalá de Guadaíra"
     ]
    ]
   },
@@ -1012,34 +1067,33 @@ window.EP = {
    "hora": "06:48",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=-g47mHNzD58&t=984s",
-   "title": "La Hermandad de Jesús presenta a sus hermanos la reforma integral del palio de la Virgen del Socorro",
-   "sub": "El proyecto, de Javier Sánchez de los Reyes, prevé bordados nuevos y empezará por las bambalinas, con la intención de conservar el aspecto del paso",
-   "caption": "María Santísima del Socorro, titular de la Hermandad de Jesús Nazareno de Alcalá de Guadaíra.",
-   "foto": "virgen-socorro-hermandad-jesus-fb.jpg",
-   "fotocredito": "Gonzalo Álvarez / Facebook de la Hermandad de Jesús",
-   "encuadre": "contain",
+   "src": "Hermandad de Jesús (Facebook)",
+   "fuente_url": "https://www.facebook.com/jesusdealcala/posts/pfbid024RETtamYvzxLfC7v9Y8WqUC9rpY96kgBddHXERogiANN1144ita8EPnUP2TkvJsRl",
+   "title": "La Hermandad de Jesús aprueba el diseño del nuevo palio de la Virgen del Socorro de Alcalá",
+   "sub": "El proyecto, de Javier Sánchez de los Reyes, renovará las proporciones, las bambalinas, los respiraderos y la orfebrería del paso",
+   "caption": "Diseño de Javier Sánchez de los Reyes para las bambalinas del paso de palio de la Virgen del Socorro.",
+   "foto": "palio-virgen-socorro-diseno-bambalinas-fb.jpg",
+   "fotocredito": "Facebook de la Hermandad de Jesús",
    "claves": [
-    "La Hermandad de Jesús Nazareno de Alcalá de Guadaíra convocó el jueves 17 de diciembre de 2026 un cabildo extraordinario para presentar la reforma integral del paso de palio de la Virgen del Socorro.",
-    "El proyecto es de Javier Sánchez de los Reyes y se hará por fases.",
+    "El cabildo extraordinario de la Hermandad de Jesús Nazareno de Alcalá de Guadaíra aprobó el jueves 17 de diciembre de 2026 el diseño de la remodelación del palio de la Virgen del Socorro.",
+    "El proyecto es de Javier Sánchez de los Reyes y renovará proporciones, bambalinas, respiraderos y orfebrería.",
     "Las bambalinas serán una de las primeras piezas en renovarse."
    ],
    "body": [
-    "La Hermandad de Jesús Nazareno de Alcalá de Guadaíra convocó a sus hermanos el jueves 17 de diciembre de 2026 a un cabildo general extraordinario para presentarles la reforma integral del paso de palio de María Santísima del Socorro. El proyecto lo firma Javier Sánchez de los Reyes, según adelantó ese día El Panadero en el programa Alcalá Cofrade.",
-    "Las publicaciones del viernes en el perfil de Facebook de la hermandad no informaban del resultado del cabildo. El orden del día incluía el presupuesto de la primera fase y las piezas del paso a las que afectará.",
+    "La Hermandad de Jesús Nazareno de Alcalá de Guadaíra aprobó el jueves 17 de diciembre de 2026, en cabildo general extraordinario, el diseño de la remodelación del paso de palio de María Santísima del Socorro. El proyecto es obra de Javier Sánchez de los Reyes, según ha publicado la hermandad en su perfil de Facebook.",
+    "La reforma renovará las proporciones del paso, las bambalinas, los respiraderos y la orfebrería. La hermandad ha difundido varios dibujos del proyecto, entre ellos los de las bambalinas bordadas en oro, con un escudo rematado por una corona en el centro, y los de los respiraderos. No ha publicado el presupuesto ni las fechas. El orden del día del cabildo incluía el coste de la primera fase.",
     "## Bordados nuevos con el aspecto de siempre",
     "La reforma será profunda, pero la intención es que el palio se parezca lo más posible al actual. Así lo explicó el hermano mayor, Ángel Gutiérrez Oliveros, en una entrevista con El Panadero en octubre. Habrá bordados nuevos y algunas piezas se sustituirán por completo.",
     "Los trabajos empezarán por las caídas o bambalinas, las piezas de tela bordada que cuelgan del techo del palio y que son de las que más necesitan la renovación. La hermandad prevé recoger todos los detalles en su próximo anuario, en el que ya trabaja.",
     "## Un palio en la calle desde 1963",
     "La Virgen del Socorro salió por primera vez bajo palio en 1963, según la historia que publica la propia hermandad. La imagen es obra de Sebastián Santos y cierra el cortejo de la madrugada del Viernes Santo, detrás de los pasos de Nuestro Padre Jesús Nazareno y de San Juan Evangelista. La corporación tiene su sede en la parroquia de Santiago el Mayor.",
-    "El cabildo tenía un segundo punto: aprobar la integración definitiva en una agrupación de hermandades nazarenas de la que la corporación alcalareña es fundadora.",
+    "El cabildo tenía un segundo punto: aprobar la integración definitiva en una agrupación de hermandades nazarenas de la que la corporación alcalareña es fundadora. La publicación de la hermandad no dice qué se decidió sobre ese asunto.",
     "La Semana Santa de 2027 será temprana, con el Domingo de Ramos el 21 de marzo. Otras corporaciones ya han puesto fecha a <a href='#costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero'>las igualás de sus costaleros</a>. Antes, la Coral de Jesús Nazareno canta este domingo 20 en Santiago <a href='#coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre'>a beneficio de AFAR</a>."
    ],
    "seo": [
     "reforma-palio-virgen-del-socorro-hermandad-jesus-alcala",
-    "Palio de la Virgen del Socorro de Alcalá: la reforma",
-    "La Hermandad de Jesús de Alcalá de Guadaíra presenta la reforma integral del palio de la Virgen del Socorro, obra de Javier Sánchez de los Reyes.",
+    "Nuevo palio de la Virgen del Socorro de Alcalá: diseño",
+    "La Hermandad de Jesús de Alcalá de Guadaíra aprueba el diseño del nuevo palio de la Virgen del Socorro, obra de Javier Sánchez de los Reyes.",
     [
      "Hermandad de Jesús Nazareno",
      "Virgen del Socorro",
@@ -1048,7 +1102,8 @@ window.EP = {
      "Semana Santa 2027",
      "Ángel Gutiérrez Oliveros"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-20T07:04"
   },
   {
    "id": "soberano-poder-xxx-recogida-alimentos-pablo-vi-caritas-cartero-real",
