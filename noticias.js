@@ -378,6 +378,13 @@ window.EP = {
    "hasta": "2026-12-23"
   },
   {
+   "cuando": "Dom 27 dic, 10.00 (carrera) y 11.00 (marcha)",
+   "que": "I San Silvestre Solidaria (5 km, 5 euros)",
+   "donde": "Club de Tenis Oromana",
+   "noticia": "i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda",
+   "hasta": "2026-12-27"
+  },
+  {
    "cuando": "Hasta el dom 10 ene",
    "que": "Consulta de San Mateo sobre la Romería de 2027",
    "donde": "Hermandad de San Mateo",
@@ -400,6 +407,97 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "iso": "2026-12-20",
+   "hora": "22:02",
+   "id": "i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda",
+   "sec": "deportes",
+   "kicker": "Carreras populares",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10096/alcala-tiene-el-27-de-diciembre-una-cita-con-el-deporte-a-traves-de-la-i-san-silvestre-solidaria",
+   "title": "La I San Silvestre Solidaria de Alcalá saldrá del Club de Tenis Oromana el domingo 27 de diciembre",
+   "sub": "La carrera de cinco kilómetros cuesta cinco euros y lo que se recaude irá a una escuela de alfabetización en Angola",
+   "caption": "Presentación de la I San Silvestre Solidaria de Alcalá de Guadaíra en el Club de Tenis Oromana.",
+   "foto": "san-silvestre-solidaria-oromana-presentacion-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La I San Silvestre Solidaria de Alcalá de Guadaíra se corre el domingo 27 de diciembre de 2026, con salida y meta en el Club de Tenis Oromana.",
+    "Los corredores salen a las 10.00 y la marcha, a las 11.00, por un recorrido de cinco kilómetros por el entorno de Oromana.",
+    "La inscripción cuesta cinco euros, con modalidades para adultos, infantil y un dorsal solidario sin camiseta ni bolsa.",
+    "La recaudación se destina a la Escuelita de Alfabetización Soñando Alto, un proyecto de la ONG Mundo Orenda en Angola."
+   ],
+   "body": [
+    "El Club de Tenis Oromana y la ONG Mundo Orenda organizan el domingo 27 de diciembre de 2026 la I San Silvestre Solidaria de Alcalá de Guadaíra, una prueba de cinco kilómetros con salida y meta en las instalaciones del club. Los corredores saldrán a las 10.00 y la marcha, a las 11.00, según ha informado el Ayuntamiento, que colabora junto a entidades locales.",
+    "El recorrido discurre por el entorno de Oromana. Pasa por Hacienda La Perdida, la zona de Toboganes y el camino junto al río, sigue por la Casa del Guarda y la subida a San Roque y vuelve al club por los alrededores del Hotel Oromana. La organización habilitará después una zona de convivencia en el club.",
+    "## Una escuela en Angola",
+    "Lo que se recaude irá a la Escuelita de Alfabetización Soñando Alto, que Mundo Orenda impulsa en Angola. Cuando anunciaron la prueba, a principios de noviembre, los organizadores explicaron que el dinero servirá para apoyar la construcción de la escuela.",
+    "Según la ONG, el proyecto empezó en 2021 a la sombra de un mango y hoy cuenta con cinco profesores y 184 alumnos inscritos. Su objetivo es dar a esos niños un espacio estable para aprender.",
+    "La inscripción cuesta cinco euros. Hay modalidad para adultos, otra infantil y un dorsal solidario, que no incluye camiseta ni bolsa del corredor. Las inscripciones se tramitan en la web del Club de Tenis Oromana. El Ayuntamiento no ha detallado hasta qué día está abierto el plazo ni si hay límite de participantes.",
+    "## Más citas deportivas en Navidad",
+    "La San Silvestre se suma a otras pruebas solidarias de estas fiestas. Este domingo 20 se celebró la <a href='#i-marcha-papa-noel-el-naranjo-20-diciembre-nocla'>I Marcha Papá Noel</a>, que salió del Parque de la Nocla con recogida de alimentos y pañales para niños. El mismo domingo 27, por la mañana, la Harinera del Guadaíra acoge <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>«La ciudad de los cuentos de Navidad»</a>, aplazada por la lluvia.",
+    "<span class='howto'>I San Silvestre Solidaria. Cuándo: domingo 27 de diciembre de 2026; carrera a las 10.00 y marcha a las 11.00. Salida y meta: Club de Tenis Oromana. Distancia: cinco kilómetros. Precio: cinco euros (adultos, infantil y dorsal solidario sin camiseta ni bolsa). Inscripción: web del Club de Tenis Oromana (tenisoromana.com). Recaudación: Escuelita de Alfabetización Soñando Alto, de Mundo Orenda, en Angola.</span>"
+   ],
+   "seo": [
+    "san-silvestre-solidaria-alcala-tenis-oromana-27-diciembre",
+    "San Silvestre Solidaria de Alcalá: 27 de diciembre, Oromana",
+    "La I San Silvestre Solidaria de Alcalá de Guadaíra sale el 27 de diciembre del Club de Tenis Oromana: 5 km, 5 euros y fines solidarios en Angola.",
+    [
+     "San Silvestre Solidaria",
+     "Club de Tenis Oromana",
+     "Mundo Orenda",
+     "Oromana",
+     "carreras populares",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "iso": "2026-12-20",
+   "hora": "22:02",
+   "id": "banda-alcala-concierto-navidad-2026-cronica-160-anos-escuela-musica",
+   "sec": "cultura",
+   "kicker": "Música",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10095/la-banda-de-alcala-dio-la-bienvenida-a-la-navidad-con-su-tradicional-concierto-ante-un-auditorio-riberas-del-guadaira-lleno",
+   "title": "La Banda de Alcalá ofrece su Concierto de Navidad en dos sesiones con coros, escolares y ballet",
+   "sub": "El delegado de Cultura, Christopher Rivas, recordó los más de 160 años de la formación y pidió seguir apostando por su Escuela de Música",
+   "caption": "Asistentes al Concierto de Navidad de la Banda de Alcalá, en el Auditorio Riberas del Guadaíra.",
+   "foto": "banda-alcala-concierto-navidad-2026-cronica-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Banda de Música de Alcalá de Guadaíra celebró el sábado 19 de diciembre de 2026 su Concierto de Navidad en el Auditorio Riberas del Guadaíra, en dos sesiones.",
+    "Actuó con la Coral Polifónica, el Coro de la Hermandad del Rocío, el Ballet Grand Allegro y alumnos de Salesianos, del CEIP Hermelinda Núñez y de la Escuela de Música.",
+    "La banda tiene su origen en 1864 y hoy forma parte de la Asociación Musical Nuestra Señora del Águila."
+   ],
+   "body": [
+    "La Banda de Música de Alcalá de Guadaíra celebró el sábado 19 de diciembre de 2026 su tradicional Concierto de Navidad en el Auditorio Riberas del Guadaíra, en dos sesiones. La formación, que dirige Guillermo Martínez Arana, actuó con la Coral Polifónica, el Coro de la Hermandad del Rocío, el Ballet Grand Allegro y alumnos del colegio Salesianos, del CEIP Hermelinda Núñez y de la Escuela de Música.",
+    "Según el Ayuntamiento, el auditorio se llenó. La nota municipal no da cifras de asistencia ni detalla el repertorio. La Delegación de Cultura, Patrimonio y Museos colaboró en el concierto, que <a href='#banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio'>se anunció la semana pasada</a> con entradas para las dos funciones.",
+    "## «Más de 160 años»",
+    "El delegado de Cultura, Christopher Rivas, asistió al concierto e intervino ante el público. «Son más de 160 años acompañando la vida de nuestra ciudad», dijo de la banda, a la que unió a la Semana Santa, las fiestas y las calles de Alcalá. Rivas agradeció a los músicos su tiempo y aseguró que la formación mantiene «unas ganas tremendas de hacer cosas nuevas».",
+    "El delegado defendió también la Escuela de Música Manuel Navarrete León. «Merece tanto la pena seguir apostando por la educación musical y por vuestra Escuela de Música», afirmó. El Ayuntamiento apoya esa escuela con un convenio anual entre la Delegación de Cultura y la Asociación Musical Nuestra Señora del Águila.",
+    "Rivas citó además el ciclo EnClave de Música, que ha reunido en un mismo escenario y programa a las dos bandas de la ciudad, y tuvo una mención para los niños que participaron en el concierto.",
+    "## De 1864 a hoy",
+    "La Asociación Musical Nuestra Señora del Águila figura en el Registro Municipal de Asociaciones desde el 3 de abril de 1996, pero su origen es la Banda de Música de Alcalá, que data de 1864. Hoy agrupa la banda, la Banda Académica Nuestra Señora del Águila, la Orquesta de Cámara Ciudad de Alcalá, la Escuela de Música y varios coros y conjuntos. Esas formaciones compartieron escenario el 29 de noviembre en el <a href='#concierto-santa-cecilia-auditorio-riberas-29-noviembre'>concierto de Santa Cecilia</a>.",
+    "La víspera, el mismo auditorio <a href='#cantores-hispalis-llenan-auditorio-riberas-guadaira-concierto-navidad-2026'>recibió a Cantores de Híspalis</a>. La programación navideña sigue el domingo 27 con <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>«La ciudad de los cuentos de Navidad»</a> en la Harinera del Guadaíra y, a las 12.30, con el musical «El libro de la Selva» en el Riberas del Guadaíra, con entradas a la venta en Giglon."
+   ],
+   "seo": [
+    "banda-musica-alcala-concierto-navidad-2026-riberas-guadaira",
+    "Concierto de Navidad de la Banda de Alcalá 2026",
+    "La Banda de Alcalá de Guadaíra celebró su Concierto de Navidad en dos sesiones en el Riberas del Guadaíra, con coros, escolares y el Ballet Grand Allegro.",
+    [
+     "Banda de Música de Alcalá",
+     "Asociación Musical Nuestra Señora del Águila",
+     "Auditorio Riberas del Guadaíra",
+     "Christopher Rivas",
+     "Guillermo Martínez Arana",
+     "Navidad 2026"
+    ]
+   ]
+  },
   {
    "id": "listas-definitivas-107-viviendas-mar-mediterraneo-vive-sorteo",
    "sec": "alcala",
@@ -879,32 +977,31 @@ window.EP = {
    "src": "El Panadero",
    "fuente_url": "https://www.youtube.com/watch?v=o6zmwYwY0Wg&t=719s",
    "title": "El barrio de San Miguel lleva al Castillo de Alcalá un belén viviente flamenco dedicado a La Roezna",
-   "sub": "La asociación de vecinos organiza el domingo 20, a las 12.30 y con entrada gratuita, la tercera edición, en el 155 aniversario de la cantaora",
-   "caption": "Torres y murallas del Castillo de Alcalá de Guadaíra, escenario del belén viviente flamenco.",
-   "foto": "belen-viviente-flamenco-roezna-castillo-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
+   "sub": "La Asociación de Vecinos de San Miguel-Los Castilleros representó el domingo 20 la tercera edición, en el 155 aniversario de la cantaora",
+   "caption": "Público en el patio del Castillo de Alcalá de Guadaíra durante el III Belén Viviente Flamenco La Roezna.",
+   "foto": "belen-viviente-flamenco-roezna-castillo-publico-fb.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
    "claves": [
-    "El III Belén Viviente Flamenco La Roezna se representa el domingo 20 de diciembre de 2026 a las 12.30 en el Castillo de Alcalá de Guadaíra.",
-    "El acceso es gratuito y habrá una única sesión.",
-    "Lo organiza la Asociación de Vecinos de San Miguel-Los Castilleros, que conmemora los 155 años del nacimiento de La Roezna.",
-    "La AEMET no prevé lluvia en Alcalá para el domingo."
+    "El III Belén Viviente Flamenco La Roezna se representó el domingo 20 de diciembre de 2026 a las 12.30 en el Castillo de Alcalá de Guadaíra, con entrada gratuita.",
+    "Lo organizó la Asociación de Vecinos de San Miguel-Los Castilleros, que conmemora los 155 años del nacimiento de La Roezna.",
+    "Asistieron el delegado de Cultura, Christopher Rivas, y las delegadas Teresa García, Rocío Bastida y Luisa Campos, según el Ayuntamiento."
    ],
    "body": [
-    "El Castillo de Alcalá de Guadaíra acoge el domingo 20 de diciembre de 2026, a las 12.30, el III Belén Viviente Flamenco La Roezna, una representación que mezcla escenas de la Navidad, cante y teatro. La organiza la Asociación de Vecinos de San Miguel-Los Castilleros y el acceso es gratuito.",
+    "El Castillo de Alcalá de Guadaíra acogió el domingo 20 de diciembre de 2026, a las 12.30, el III Belén Viviente Flamenco La Roezna, una representación que mezcla escenas de la Navidad, cante y teatro. La organizó la Asociación de Vecinos de San Miguel-Los Castilleros y el acceso fue gratuito.",
+    "Al belén asistieron el delegado de Cultura, Christopher Rivas, y las delegadas de Participación Ciudadana, Teresa García; de Fiestas Mayores, Rocío Bastida, y de Monumento Natural, Medio Ambiente y Sostenibilidad, Luisa Campos, según ha informado el Ayuntamiento en su perfil de Facebook. Las imágenes municipales muestran el patio del Castillo rodeado de público.",
     "La edición de este año conmemora los 155 años del nacimiento de La Roezna, a la que la asociación presenta como precursora de la soleá de Alcalá junto a Joaquín el de la Paula. «Son familias mías, el mismo tronco», cuenta la presidenta de la entidad, Soraya Rodríguez, en declaraciones a El Panadero.",
     "## Un recorrido por dos patios",
-    "Habrá una sola sesión. El público entrará por la puerta principal del Castillo y pasará primero al patio de los Silos, donde se explicará el lugar a quienes lo visiten por primera vez. Allí se escenificará el regreso de La Roezna a su barrio, con lo que ha cambiado desde que ella no está.",
-    "Después, en el patio de la Sima, llegará la parte musical, con villancicos y zambomba, y se representarán las escenas bíblicas. «Queremos visibilizar lo que es la igualdad y lo que es el flamenco», explica Rodríguez sobre la mezcla de los tres elementos.",
+    "La asociación había previsto una sola sesión. El público entraba por la puerta principal del Castillo y pasaba primero al patio de los Silos, donde se explicaba el lugar a quienes lo visitaban por primera vez. Allí estaba prevista la escena del regreso de La Roezna a su barrio, con lo que ha cambiado desde que ella no está.",
+    "Después, en el patio de la Sima, llegaba la parte musical, con villancicos y zambomba, y las escenas bíblicas. «Queremos visibilizar lo que es la igualdad y lo que es el flamenco», explicó Rodríguez sobre la mezcla de los tres elementos antes de la representación.",
     "## Dar vida al barrio",
-    "La presidenta recuerda que ya hay otros belenes más clásicos y dice que quieren aportar su «granito de arena al barrio». El propósito es que San Miguel, junto a la fortaleza, gane movimiento. A su juicio, la zona recibe visitantes, pero «son muy puntuales».",
+    "La presidenta recordó que ya hay otros belenes más clásicos y dijo que querían aportar su «granito de arena al barrio». El propósito es que San Miguel, junto a la fortaleza, gane movimiento. A su juicio, la zona recibe visitantes, pero «son muy puntuales».",
     "La asociación aspira a que la cita se conozca fuera de Alcalá. El objetivo, según Rodríguez, es crear una propuesta llamativa de la que se hable también en otras ciudades.",
-    "La predicción de la Agencia Estatal de Meteorología, elaborada en la noche del sábado, da un 0 % de probabilidad de lluvia para el mediodía y la tarde del domingo, con una máxima de 18 grados. La lluvia prevista para el sábado sí obligó a mover <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>actos aplazados</a>. El mismo domingo por la mañana coinciden otras citas, recogidas en <a href='#fin-de-semana-19-20-diciembre-planes-lluvia'>la agenda del fin de semana</a>.",
-    "<span class='howto'><b>III Belén Viviente Flamenco La Roezna.</b> Domingo 20 de diciembre de 2026, 12.30. Castillo de Alcalá de Guadaíra, entrada por la puerta principal. Sesión única, gratuita. Organiza la Asociación de Vecinos de San Miguel-Los Castilleros.</span>"
+    "La lluvia del sábado obligó a mover otros <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>actos aplazados</a>, pero el domingo el belén se celebró con cielo despejado, como muestran las fotos del Ayuntamiento. El mismo día por la mañana hubo otras citas, recogidas en <a href='#fin-de-semana-19-20-diciembre-planes-lluvia'>la agenda del fin de semana</a>."
    ],
    "seo": [
     "belen-viviente-flamenco-la-roezna-castillo-alcala",
     "Belén viviente flamenco en el Castillo de Alcalá",
-    "El III Belén Viviente Flamenco La Roezna se representa gratis el domingo 20 de diciembre, a las 12.30, en el Castillo de Alcalá de Guadaíra.",
+    "El III Belén Viviente Flamenco La Roezna se representó el domingo 20 de diciembre en el Castillo de Alcalá de Guadaíra, con entrada gratuita y público.",
     [
      "La Roezna",
      "belén viviente",
@@ -915,6 +1012,7 @@ window.EP = {
      "Navidad 2026"
     ]
    ],
+   "actualizada": "2026-12-20T22:02",
    "destacado": true
   },
   {
