@@ -65,7 +65,7 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "Mar 22 dic",
+   "cuando": "Mar 22 dic, 8:00",
    "que": "Pleno municipal sobre el presupuesto de 2027",
    "donde": "Ayuntamiento",
    "noticia": "presupuesto-2027-gobierno-responde-oposicion-pleno-22-diciembre-pp-axsi",
@@ -393,6 +393,100 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "aira-cinco-recolectores-renting-1577336-euros-materia-organica",
+   "sec": "alcala",
+   "kicker": "Residuos",
+   "iso": "2026-12-21",
+   "hora": "22:00",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10089/alcala-destina-mas-de-15-millones-de-euros-a-la-incorporacion-de-cinco-nuevos-recolectores-de-residuos",
+   "title": "Aira suma cinco camiones de recogida de basura en Alcalá con un renting de 1,58 millones a cuatro años",
+   "sub": "Uno de los vehículos irá solo a la materia orgánica del contenedor marrón; otros dos camiones llegarán en 2027",
+   "caption": "La alcaldesa, Ana Isabel Jiménez, con trabajadores de Aira Gestión Ambiental ante los nuevos camiones recolectores.",
+   "foto": "aira-cinco-recolectores-nuevos-plantilla-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Aira Gestión Ambiental, la empresa municipal de residuos de Alcalá de Guadaíra, ha incorporado cinco camiones recolectores-compactadores.",
+    "El contrato es un renting de 48 meses por 1.577.336,64 euros, IVA incluido, con mantenimiento, reparaciones, neumáticos y seguro a todo riesgo.",
+    "Los cinco camiones suman 88 metros cúbicos de capacidad; uno de ellos se dedicará solo a la materia orgánica.",
+    "Se añaden a dos vehículos eléctricos comprados en 2026 con una subvención y a otros dos previstos para 2027."
+   ],
+   "body": [
+    "Aira Gestión Ambiental, la empresa pública de residuos del Ayuntamiento de Alcalá de Guadaíra, ha incorporado cinco nuevos camiones recolectores-compactadores. Los ha presentado este lunes 21 de diciembre de 2026 la alcaldesa, Ana Isabel Jiménez (PSOE). La flota llega en renting durante cuatro años por 1.577.336,64 euros, IVA incluido, según el Ayuntamiento.",
+    "El contrato de arrendamiento dura 48 meses e incluye el mantenimiento integral, las reparaciones, el cambio de neumáticos, un seguro a todo riesgo y la asistencia en carretera. El Ayuntamiento sostiene que esta fórmula le permite planificar el gasto y reducir las averías de unos vehículos que trabajan los 365 días del año. La nota municipal no detalla qué empresa ha ganado el contrato.",
+    "## Tres de carga trasera y dos de carga lateral",
+    "Los cinco camiones suman 88 metros cúbicos de capacidad. Tres son de carga trasera: dos de 12 metros cúbicos y uno de 16. Los pequeños están pensados para las calles estrechas del centro. Los otros dos son de carga lateral, de 24 metros cúbicos cada uno, para las rutas con más volumen de basura.",
+    "Uno de los camiones de 12 metros cúbicos se dedicará solo a recoger materia orgánica. Es la fracción que va al contenedor marrón, que ya está instalado en toda la ciudad, según el Ayuntamiento.",
+    "«Los datos de recogida de materia orgánica nos demuestran que Alcalá está avanzando en la dirección correcta», afirmó la alcaldesa en la presentación. La nota no incluye esos datos.",
+    "## Recogida puerta a puerta en 200 comercios",
+    "Más de 200 establecimientos participan en la recogida puerta a puerta de Aira. En comercios como las pescaderías la retirada de restos orgánicos es diaria, para evitar que se acumulen y reducir los olores, según la empresa municipal.",
+    "Con esta compra Aira renueva parte de su flota. En 2026 ya incorporó dos vehículos eléctricos gracias a una subvención y espera otros dos en 2027. Serán nueve vehículos nuevos entre los dos años. El Ayuntamiento no ha dicho cuántos camiones antiguos se retiran ni cuántos tiene la flota en total.",
+    "<span class='howto'><b>Recogida de residuos.</b> Aira Gestión Ambiental atiende consultas en el teléfono 954 028 121, que figura en los propios camiones.</span>"
+   ],
+   "seo": [
+    "aira-camiones-recolectores-renting-alcala",
+    "Aira: cinco camiones de basura nuevos en Alcalá",
+    "Aira incorpora en Alcalá de Guadaíra cinco camiones recolectores en renting por 1,58 millones a cuatro años; uno irá solo a la materia orgánica.",
+    [
+     "Aira Gestión Ambiental",
+     "recogida de residuos",
+     "contenedor marrón",
+     "Ana Isabel Jiménez",
+     "renting",
+     "materia orgánica"
+    ]
+   ]
+  },
+  {
+   "id": "precio-vivienda-la-paz-montecarmelo-sube-17-8-idealista-noviembre",
+   "sec": "economia",
+   "kicker": "Vivienda",
+   "iso": "2026-12-21",
+   "hora": "22:00",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=cY8PVWx6Fho&t=385s",
+   "title": "El precio de la vivienda en La Paz-Montecarmelo sube un 17,8 % en un año y marca su máximo en Alcalá",
+   "sub": "El metro cuadrado en venta llega a 1.694 euros en noviembre, según Idealista; la media de Alcalá crece un 12 %",
+   "caption": "Bloques de viviendas en una barriada de Alcalá de Guadaíra, en imágenes de archivo.",
+   "foto": "vivienda-precio-alcala-bloques-barriada-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El precio de la vivienda en venta en La Paz-Montecarmelo, en Alcalá de Guadaíra, subió un 17,8 % entre noviembre de 2025 y noviembre de 2026, según Idealista.",
+    "El metro cuadrado en esa zona está en 1.694 euros, su máximo desde que hay datos en el portal.",
+    "La media de Alcalá es de 1.729 euros el metro cuadrado, un 12 % más que hace un año.",
+    "Oromana (1.832 euros) y el Centro (1.829 euros) siguen siendo las zonas más caras."
+   ],
+   "body": [
+    "El precio de la vivienda en venta en La Paz-Montecarmelo, en Alcalá de Guadaíra, ha subido un 17,8 % en un año, según el informe de noviembre de 2026 del portal inmobiliario Idealista. El metro cuadrado se pide allí a 1.694 euros, su máximo histórico. Es la subida más alta de las cinco zonas de Alcalá con datos.",
+    "Los datos son <a href='https://www.idealista.com/sala-de-prensa/informes-precio-vivienda/venta/andalucia/sevilla-provincia/alcala-de-guadaira/' target='_blank' rel='noopener'>precios de oferta publicados en Idealista</a>, no de compraventas cerradas. En el conjunto del municipio, el metro cuadrado está en 1.729 euros, un 12 % más que en noviembre de 2025 y sin cambios respecto a octubre. El máximo de Alcalá sigue siendo el de septiembre de 2008, con 1.915 euros.",
+    "## Cinco zonas, cinco subidas",
+    "La Paz-Montecarmelo supera en 5,8 puntos la subida media de la ciudad. Le siguen Nueva Alcalá, con un 15,6 % más (1.700 euros el metro cuadrado), y el Centro, con un 14 % (1.829 euros). Oromana sube un 11,2 % y es la zona más cara, con 1.832 euros. Los Molinos es la que menos crece: un 1,4 %, hasta 1.642 euros.",
+    "Con esos precios medios, un piso de 90 metros cuadrados costaría unos 164.880 euros en Oromana y unos 152.460 euros en La Paz-Montecarmelo. La diferencia entre las dos zonas es de 12.420 euros.",
+    "La subida coincide con la llegada del tranvía metropolitano, cuya línea pasa por ese eje y cuya <a href='#tranvia-alcala-2027-plan-transporte-metropolitano-sevilla-munoz-atanet'>puesta en servicio está prevista para 2027</a>. En noviembre, otro informe, el barómetro de la consultora Global Analytics, situó a Alcalá como <a href='#precio-vivienda-alcala-sube-18-5-por-ciento-tercer-trimestre'>el municipio del área metropolitana donde más subió el valor de la vivienda</a>, un 18,5 % en un año.",
+    "## Reacción del PP y planes municipales",
+    "El PP de Alcalá ha atribuido la subida a la política de vivienda del gobierno local. «En solo un año, el precio de una casa en La Paz-Montecarmelo ha aumentado un 17,8 %. Es lo que tiene llevar 10 años en el poder sin poner un solo ladrillo», ha publicado el partido en su perfil de Facebook.",
+    "El Ayuntamiento estudia ampliar la oferta a través de su empresa de vivienda, Vive Alcalá, con planteamientos iniciales de 100 viviendas en Montecarmelo y 600 en Los Cercadillos. Vive Alcalá ya ha publicado <a href='#listas-definitivas-107-viviendas-mar-mediterraneo-vive-sorteo'>las listas definitivas del sorteo de 107 viviendas protegidas en Mar Mediterráneo</a>, cuya fecha está por anunciar.",
+    "<span class='howto'><b>Vivienda asequible.</b> Hasta el 31 de diciembre sigue abierto el plazo para optar a las 84 viviendas en alquiler asequible de la Cornisa del Zacatín, según Vive Alcalá.</span>"
+   ],
+   "seo": [
+    "precio-vivienda-la-paz-montecarmelo-alcala-idealista",
+    "Precio de la vivienda en La Paz-Montecarmelo: +17,8 %",
+    "El metro cuadrado en venta en La Paz-Montecarmelo, en Alcalá de Guadaíra, sube un 17,8 % en un año y llega a 1.694 euros, según Idealista en noviembre.",
+    [
+     "precio de la vivienda",
+     "La Paz-Montecarmelo",
+     "Idealista",
+     "Vive Alcalá",
+     "Oromana",
+     "PP de Alcalá"
+    ]
+   ]
+  },
   {
    "id": "semana-navidad-alcala-21-27-diciembre-agenda-pleno-pregon-harinera",
    "sec": "cultura",
@@ -1220,6 +1314,9 @@ window.EP = {
     "## El PP se dirige a Andalucía Por Sí",
     "La presidenta local y candidata del PP a la Alcaldía, Sandra González, centró el viernes sus críticas en los andalucistas. «Los principios e ideales no pueden depender del sillón que se ocupa», dijo al portavoz adjunto del gobierno, Christopher Rivas (Andalucía Por Sí), según el perfil de Facebook del partido.",
     "El PP recuerda que la entonces líder andalucista, Lola Aquino, comunicó en octubre de 2015 que su grupo no iría a las comisiones que no se convocaran con al menos 48 horas y con la documentación. También cita el Pleno de enero de 2022, que Andalucía Por Sí abandonó junto al PP y Adelante Alcalá. González pide que las comisiones se convoquen otra vez.",
+    "## Andalucía Por Sí responde",
+    "Andalucía Por Sí replicó el lunes 21 en su perfil de Facebook que no se puede criticar el presupuesto y «al mismo tiempo, faltar a la comisión donde se pueden estudiar las cuentas». El partido recordó que Sandra González «lleva más de una década en el Ayuntamiento». El PP contestó en sus redes con la frase de 2015 sobre las 48 horas de antelación y acusó a los andalucistas de ser «cómplices» del PSOE.",
+    "La sesión está convocada a las 8:00 del martes 22. Según el Ayuntamiento, el proyecto mantiene congelados los impuestos, incluye la subida salarial de los empleados públicos aprobada por el Gobierno central para aplicarla desde la nómina de enero y prevé unos 59,5 millones de euros de inversiones. PSOE y Andalucía Por Sí suman mayoría para aprobarlo.",
     "<span class='howto'><b>Qué viene ahora.</b> Si el Pleno aprueba <a href='#presupuesto-municipal-2027-161-millones-junta-gobierno'>el presupuesto de 2027</a> el 22 de diciembre, se publicará en el Boletín Oficial de la Provincia y habrá 15 días hábiles para presentar reclamaciones.</span>"
    ],
    "seo": [
@@ -1234,7 +1331,8 @@ window.EP = {
      "Andalucía Por Sí",
      "Christopher Rivas"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-21T22:00"
   },
   {
    "id": "belen-viviente-flamenco-la-roezna-castillo-20-diciembre-san-miguel",
@@ -1396,16 +1494,17 @@ window.EP = {
    "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
    "claves": [
     "La Junta de Gobierno Local de Alcalá de Guadaíra aprobó el viernes 18 de diciembre de 2026 subvenciones a 31 entidades deportivas locales federadas.",
-    "También aprobó la lista definitiva de beneficiarios, en primera convocatoria, de las ayudas para sacarse el carné de conducir.",
+    "La lista definitiva de las ayudas para el carné de conducir tiene 108 beneficiarios, con 80.000 euros; habrá una segunda línea en 2027.",
     "Comprará e instalará el mobiliario de la nueva Jefatura de la Policía Local, en la avenida de Santa Lucía.",
     "Se reparará la estructura del sótano y el suelo de las plazas de la Cabalgata y de los Reyes Magos."
    ],
    "body": [
     "La Junta de Gobierno Local de Alcalá de Guadaíra aprobó el viernes 18 de diciembre de 2026 subvenciones para 31 entidades deportivas locales federadas y la lista definitiva de beneficiarios de las ayudas para obtener el carné de conducir. Lo ha anunciado la alcaldesa, Ana Isabel Jiménez (PSOE), en su perfil de Facebook.",
-    "La publicación no detalla el importe de los acuerdos, los nombres de las entidades ni el número de personas que recibirán la ayuda para el carné.",
+    "La publicación no detalla el importe de los acuerdos ni los nombres de las entidades deportivas.",
     "## Ayudas para el carné de conducir",
+    "La lista definitiva tiene 108 beneficiarios, que se reparten los 80.000 euros de la convocatoria de 2026, según anunció el lunes 21 de diciembre la delegada Paula Fuster (PSOE) en declaraciones a El Panadero. Fuster avanzó una segunda línea de ayudas a principios de 2027, cuando se apruebe el presupuesto, para las personas que se han quedado en lista de espera con la puntuación suficiente.",
     "El Ayuntamiento abrió en septiembre, por tercer año, esta línea de ayudas. Está dirigida a personas desempleadas o con una jornada parcial de hasta el 50 %, con al menos un año de empadronamiento en Alcalá. Los solicitantes de hasta 30 años tienen más puntuación.",
-    "La dotación anunciada era de 80.000 euros, con un máximo de 700 euros para el permiso B y de 1.400 para el C con el certificado de aptitud profesional. En la edición de 2025 hubo <a href='https://www.alcaladeguadaira.es/noticias/9218/cerca-de-medio-millar-de-alcalarenos-se-benefician-de-las-ayudas-para-el-carnet-de-conducir' target='_blank' rel='noopener'>486 beneficiarios y un presupuesto de 299.910 euros</a>, según el Ayuntamiento.",
+    "La ayuda cubre hasta el 100 % del coste de la autoescuela, con un máximo de 700 euros para el permiso B y de 1.400 para el C con el certificado de aptitud profesional (CAP). La teoría y las prácticas deben hacerse en una autoescuela de Alcalá. En la edición de 2025 hubo <a href='https://www.alcaladeguadaira.es/noticias/9218/cerca-de-medio-millar-de-alcalarenos-se-benefician-de-las-ayudas-para-el-carnet-de-conducir' target='_blank' rel='noopener'>486 beneficiarios y un presupuesto de 299.910 euros</a>, según el Ayuntamiento.",
     "## Los muebles de la nueva Jefatura",
     "Otro de los acuerdos es la compra e instalación del mobiliario de la Jefatura de la Policía Local, en la avenida de Santa Lucía. Era uno de los trabajos pendientes cuando la alcaldesa <a href='https://www.alcaladeguadaira.es/es/noticias/9799/a-punto-de-culminar-la-ampliacion-de-la-jefatura-de-policia-local-de-alcala' target='_blank' rel='noopener'>visitó las obras en septiembre</a>. La reforma, de 1,3 millones de euros, amplía el edificio en 71 metros cuadrados en la planta baja y 134 en la primera. La alcaldesa no da fecha para su puesta en servicio.",
     "## Dos plazas y cursos de formación",
@@ -1425,7 +1524,8 @@ window.EP = {
      "Relanza-T",
      "plaza de la Cabalgata"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-21T22:00"
   },
   {
    "id": "hermandad-jesus-palio-virgen-socorro-reforma-integral-sanchez-de-los-reyes",
