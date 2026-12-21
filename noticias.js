@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-20",
+  "actualizado": "2026-12-21",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "encendido-alumbrado-navidad-2026-almazara-prolaya",
-    "fecha": "2026-12-05"
-   },
    {
     "id": "comparsa-el-patriota-reconocimiento-identidad-andaluza-ruta-blas-infante",
     "fecha": "2026-12-07"
@@ -60,24 +56,14 @@ window.EP = {
    {
     "id": "belen-viviente-flamenco-la-roezna-castillo-20-diciembre-san-miguel",
     "fecha": "2026-12-20"
+   },
+   {
+    "id": "dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion",
+    "fecha": "2026-12-21"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "Dom 20 dic, 10.00-11.00 y 19.00-20.30",
-   "que": "Besamanos de la Virgen de la Esperanza",
-   "donde": "Parroquia de San Sebastián",
-   "noticia": "besamanos-virgen-esperanza-cautivo-san-sebastian-19-20-diciembre",
-   "hasta": "2026-12-20"
-  },
-  {
-   "cuando": "Dom 20 dic, 12.30",
-   "que": "III Belén Viviente Flamenco La Roezna (gratis)",
-   "donde": "Castillo de Alcalá, puerta principal",
-   "noticia": "belen-viviente-flamenco-la-roezna-castillo-20-diciembre-san-miguel",
-   "hasta": "2026-12-20"
-  },
   {
    "cuando": "Mar 22 dic",
    "que": "Pleno municipal sobre el presupuesto de 2027",
@@ -142,13 +128,6 @@ window.EP = {
    "hasta": "2026-12-22"
   },
   {
-   "cuando": "Dom 20 dic, 12.30",
-   "que": "Concierto de Navidad de la Coral Nuestro Padre Jesús Nazareno, a beneficio de AFAR",
-   "donde": "Parroquia de Santiago",
-   "noticia": "coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre",
-   "hasta": "2026-12-20"
-  },
-  {
    "cuando": "Mié 13 ene, 20.30",
    "que": "Igualás de la Virgen de la Esperanza (Cautivo) y del Soberano Poder",
    "donde": "Calle San Sebastián, 25, y parroquia de San Mateo",
@@ -191,13 +170,6 @@ window.EP = {
    "hasta": "2027-01-16"
   },
   {
-   "cuando": "20 dic",
-   "que": "Primera zambomba del Dulce Nombre, con Antonio Canales (entradas agotadas)",
-   "donde": "Lugar por confirmar",
-   "noticia": "dulce-nombre-zambomba-antonio-canales-20-diciembre-belen",
-   "hasta": "2026-12-20"
-  },
-  {
    "cuando": "Hasta 24 dic",
    "que": "Plazo de la plaza de oficial de primera de mantenimiento",
    "donde": "Web municipal",
@@ -214,7 +186,7 @@ window.EP = {
    "cuando": "30 dic",
    "que": "Comienza el LXXV aniversario del Dulce Nombre con la presentación del cartel",
    "donde": "Parroquia de San Sebastián",
-   "noticia": "dulce-nombre-75-aniversario-programa-2027",
+   "noticia": "dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion",
    "hasta": "2026-12-30"
   },
   {
@@ -329,13 +301,6 @@ window.EP = {
    "hasta": "2027-01-17"
   },
   {
-   "cuando": "Dom 20 dic, 10.30",
-   "que": "I Marcha Papá Noel (4 km, solidaria)",
-   "donde": "Parque de la Nocla",
-   "noticia": "i-marcha-papa-noel-el-naranjo-20-diciembre-nocla",
-   "hasta": "2026-12-20"
-  },
-  {
    "cuando": "Mié 6 ene, 17.00",
    "que": "Cabalgata ReyeSilos",
    "donde": "Salida: avenida Mar Mediterráneo",
@@ -355,20 +320,6 @@ window.EP = {
    "donde": "Secretaría del Ayuntamiento, plaza del Duque, 1",
    "noticia": "taxi-alcala-tarifas-2027-informacion-publica-reclamaciones",
    "hasta": "2027-01-19"
-  },
-  {
-   "cuando": "Dom 20 dic, 12.00",
-   "que": "CD Alcalá – Camas CF (jornada 16 de Primera Andaluza)",
-   "donde": "Estadio Ciudad de Alcalá",
-   "noticia": "cd-alcala-camas-jornada-16-primera-andaluza",
-   "hasta": "2026-12-20"
-  },
-  {
-   "cuando": "Dom 20 dic, 19.00",
-   "que": "«Corta el cable rojo», comedia de improvisación (entradas en giglon.com)",
-   "donde": "Auditorio Riberas del Guadaíra",
-   "noticia": "fin-de-semana-19-20-diciembre-planes-lluvia",
-   "hasta": "2026-12-20"
   },
   {
    "cuando": "21, 22 y 23 dic, 17.00-20.00",
@@ -404,9 +355,328 @@ window.EP = {
    "donde": "Plataforma de Contratación del Sector Público",
    "noticia": "molinos-san-juan-realaje-licitacion-235452-euros-8-enero",
    "hasta": "2027-01-08"
+  },
+  {
+   "cuando": "Hasta el mar 29 dic",
+   "que": "Peticiones para la visita del Dulce Nombre de Jesús a enfermos (2 y 3 ene)",
+   "donde": "Formulario en el Facebook de la hermandad",
+   "noticia": "dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion",
+   "hasta": "2026-12-29"
+  },
+  {
+   "cuando": "Dom 27 dic, 12.30",
+   "que": "«El libro de la selva», musical (entradas en giglon.com)",
+   "donde": "Auditorio Riberas del Guadaíra",
+   "noticia": "semana-navidad-alcala-21-27-diciembre-agenda-pleno-pregon-harinera",
+   "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "Hasta el 5 ene, 17.00-20.00",
+   "que": "Belén de la comunidad cristiana Emanuel (gratis; cerrado 25 dic y 1 ene)",
+   "donde": "Avenida Antonio Mairena, 60",
+   "noticia": "semana-navidad-alcala-21-27-diciembre-agenda-pleno-pregon-harinera",
+   "hasta": "2027-01-05"
+  },
+  {
+   "cuando": "Jue 21 ene, 20.30",
+   "que": "Igualá del Santísimo Cristo del Amor (Hermandad de la Amargura)",
+   "donde": "Lugar por confirmar",
+   "noticia": "amargura-igualas-costaleros-2027-21-22-enero-ensayos-mudas",
+   "hasta": "2027-01-21"
+  },
+  {
+   "cuando": "Vie 22 ene, 20.30",
+   "que": "Igualá de Nuestra Madre y Señora de la Amargura",
+   "donde": "Lugar por confirmar",
+   "noticia": "amargura-igualas-costaleros-2027-21-22-enero-ensayos-mudas",
+   "hasta": "2027-01-22"
   }
  ],
  "noticias": [
+  {
+   "id": "semana-navidad-alcala-21-27-diciembre-agenda-pleno-pregon-harinera",
+   "sec": "cultura",
+   "kicker": "Agenda",
+   "iso": "2026-12-21",
+   "hora": "07:11",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Pregón, rosco solidario y una nevada en la Harinera: la semana de Navidad en Alcalá, día a día",
+   "sub": "La mayoría de los actos se concentran en el fin de semana del 26 y 27; la AEMET no prevé lluvia y sube la máxima a 22 grados el sábado",
+   "caption": "Alumbrado navideño en el centro de Alcalá de Guadaíra, con vecinos en la calle, el 4 de diciembre de 2026.",
+   "foto": "alumbrado-navidad-2026-centro-alcala-vecinos-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El XIX Pregón Salesiano de Navidad es el martes 22 de diciembre de 2026, a las 20.00, en la capilla de Nuestra Señora del Carmen de Alcalá de Guadaíra.",
+    "El Rosco de Reyes Solidario de la Tercera Palabra, aplazado por la lluvia, es el sábado 26 en La Plazuela.",
+    "El domingo 27 coinciden la I San Silvestre Solidaria, el musical «El libro de la selva» y «La ciudad de los cuentos de Navidad».",
+    "La AEMET da un 0 % de probabilidad de lluvia en Alcalá hasta el sábado 26."
+   ],
+   "body": [
+    "La semana de Navidad de 2026 en Alcalá de Guadaíra empieza con dos plazos que se cierran entre el martes 22 y el miércoles 23 de diciembre y termina con un domingo 27 cargado de actos. Entre medias hay un pregón, un rosco solidario, varios belenes abiertos y una carrera popular.",
+    "El tiempo acompañará. La predicción de la Agencia Estatal de Meteorología (AEMET) elaborada en la noche del domingo no da lluvia hasta el sábado 26. Las mínimas serán de seis grados el miércoles, el jueves y el viernes, y la máxima subirá a 22 el sábado.",
+    "## Lunes 21 a miércoles 23: pregón y plazos",
+    "El martes 22, el Pleno vota <a href='#presupuesto-2027-gobierno-responde-oposicion-pleno-22-diciembre-pp-axsi'>el presupuesto municipal de 2027</a>. Ese día, a las 20.00, Alberto Mallado Expósito pronuncia <a href='#pregon-salesiano-navidad-alberto-mallado-22-diciembre-capilla-carmen'>el XIX Pregón Salesiano de Navidad</a> en la capilla de Nuestra Señora del Carmen.",
+    "También el martes, a las 12.00, se cierra la inscripción en el <a href='#aula-concilia-navidad-cuidado-gratuito-menores-centro-igualdad'>Aula Concilia</a>, el servicio gratuito de cuidado de niños de 3 a 12 años en días no lectivos. El miércoles 23 acaba el plazo del <a href='#belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata'>certamen de nacimientos de la Cabalgata</a>. Hasta ese día, de 17.00 a 20.00, los participantes en el cortejo pueden pagar y recoger los caramelos en la sede de la calle Escultor Duque Cornejo.",
+    "## Jueves 24: la fecha fijada para La Mina",
+    "El Ayuntamiento fijó para el jueves 24 de diciembre la retirada de las vallas de obra en <a href='#cabildo-la-mina-uso-peatonal-navidad-23-diciembre'>la calle La Mina</a>. Faltarán el alumbrado definitivo, la fuente y el mobiliario, que se instalarán después de Reyes.",
+    "## Sábado 26 y domingo 27",
+    "La Hermandad de la Tercera Palabra celebra el sábado en La Plazuela <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>su Rosco de Reyes Solidario</a>, que estaba previsto para el día 19. La recaudación es para la Cáritas parroquial.",
+    "El domingo abre con <a href='#i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda'>la I San Silvestre Solidaria</a>: la carrera sale a las 10.00 del Club de Tenis Oromana y la marcha, a las 11.00. De 12.00 a 20.00, el exterior de la Harinera del Guadaíra acoge <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>«La ciudad de los cuentos de Navidad»</a>, con talleres, un concurso de postales, un espectáculo de luces y una nevada. A las 12.30, el Auditorio Riberas del Guadaíra programa el musical «El libro de la selva», con entradas en giglon.com.",
+    "## Belenes para visitar",
+    "El del Ayuntamiento abre de lunes a viernes, salvo festivos, de 10.00 a 14.00. La comunidad cristiana Emanuel enseña el suyo, de más de nueve metros, en la avenida Antonio Mairena, 60, de 17.00 a 20.00, excepto el 25 de diciembre y el 1 de enero. Los dos son gratuitos y estarán abiertos hasta el 5 de enero.",
+    "<span class='howto'><b>Lo que hay que apuntar.</b> Martes 22: fin de la inscripción en el Aula Concilia (12.00) y Pregón Salesiano (20.00, capilla del Carmen). Miércoles 23: fin del plazo del certamen de nacimientos. Sábado 26: Rosco de Reyes Solidario, en La Plazuela. Domingo 27: San Silvestre (10.00 y 11.00, Club de Tenis Oromana), cuentos de Navidad (12.00-20.00, Harinera) y «El libro de la selva» (12.30, Auditorio, con entrada).</span>"
+   ],
+   "seo": [
+    "agenda-navidad-alcala-guadaira-21-27-diciembre",
+    "Navidad en Alcalá: qué hacer del 21 al 27 de diciembre",
+    "Agenda de la semana de Navidad en Alcalá de Guadaíra: Pregón Salesiano, Rosco de Reyes Solidario, San Silvestre, belenes y la Harinera, con horarios.",
+    [
+     "Navidad 2026",
+     "agenda de Alcalá",
+     "Harinera del Guadaíra",
+     "Pregón Salesiano",
+     "San Silvestre Solidaria",
+     "belenes"
+    ]
+   ]
+  },
+  {
+   "id": "dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion",
+   "sec": "hermandades",
+   "kicker": "Hermandad del Dulce Nombre",
+   "iso": "2026-12-21",
+   "hora": "07:11",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad del Dulce Nombre (Facebook)",
+   "fuente_url": "https://www.facebook.com/dulcenombrealcala/posts/pfbid0iobFDPhG71SNfj5f1Ubu4Xr4YkrHMMtRxr251o6iSm5evxqgGLCQdkquYuhonwNcl",
+   "title": "El Dulce Nombre llevará su Niño Jesús a casa de los enfermos de Alcalá el 2 y el 3 de enero",
+   "sub": "Las visitas son limitadas y se piden con un formulario hasta el martes 29; el coro de la hermandad cantó el sábado su 39.º recital de villancicos",
+   "caption": "El coro de la Hermandad del Dulce Nombre, durante su recital de villancicos en la parroquia de San Sebastián.",
+   "foto": "coro-dulce-nombre-recital-san-sebastian-2026-fb.jpg",
+   "fotocredito": "Facebook de Andalucía Por Sí de Alcalá",
+   "claves": [
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra visitará con la imagen del Dulce Nombre de Jesús a enfermos e impedidos los días 2 y 3 de enero de 2027.",
+    "Las peticiones se hacen con un formulario en línea hasta el martes 29 de diciembre de 2026.",
+    "El número de visitas es limitado y rellenar el formulario no garantiza recibir una.",
+    "El coro de la hermandad celebró el sábado 19 de diciembre la 39.ª edición de «Pavo, turrón y a cantar» en San Sebastián."
+   ],
+   "body": [
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra llevará la imagen del Dulce Nombre de Jesús a los domicilios de personas enfermas o impedidas los días 2 y 3 de enero de 2027. Las peticiones se pueden hacer hasta el martes 29 de diciembre, según ha publicado la hermandad en su perfil de Facebook.",
+    "La iniciativa se repite un año más y la organizan la hermandad y la Pastoral de la Salud de la parroquia. Está pensada para vecinos de la localidad que no pueden acudir al templo por enfermedad o por otra circunstancia sobrevenida.",
+    "## Quién tiene prioridad",
+    "Las visitas son limitadas. Primero se atenderán las que proponga la parroquia y después las que lleguen a través de la hermandad, por este orden: hermanos y familiares de hermanos. Rellenar el formulario no asegura la visita. La diputación de Caridad llamará a las personas que se puedan atender para acordar los detalles.",
+    "El formulario pide el nombre, la dirección, un teléfono y si el solicitante es hermano o es familiar o allegado de uno. El enlace está en la publicación de la hermandad.",
+    "## 39 años de «Pavo, turrón y a cantar»",
+    "El anuncio llega tras un fin de semana con dos citas musicales. El coro de la hermandad cantó el sábado 19 de diciembre en la parroquia de San Sebastián <a href='#dulce-nombre-coro-recital-villancicos-pavo-turron-19-diciembre'>la 39.ª edición de su recital de villancicos</a>, «Pavo, turrón y a cantar». La entrada era libre y durante el acto se hizo una colecta para la bolsa de caridad.",
+    "Al recital asistió la delegada municipal de Monumento Natural, Medio Ambiente y Sostenibilidad, Luisa Campos, según contó en sus redes sociales. Las fotos que difundió muestran la iglesia llena.",
+    "El domingo 20, la hermandad celebró en el Cortijo Pallarés <a href='#dulce-nombre-zambomba-antonio-canales-20-diciembre-belen'>su primera zambomba</a>, con un cartel encabezado por Antonio Canales. Las entradas, a un donativo de cinco euros, se habían agotado antes del fin de semana.",
+    "## Lo siguiente: el 75 aniversario",
+    "La hermandad abre el 30 de diciembre los actos de su 75.º aniversario, con la presentación del cartel en la parroquia de San Sebastián.",
+    "<span class='howto'><b>Visita del Dulce Nombre de Jesús a los enfermos.</b> Cuándo: 2 y 3 de enero de 2027. Para quién: personas con domicilio en Alcalá que no puedan ir a la parroquia. Cómo se pide: con el formulario enlazado en el Facebook de la hermandad. Plazo: hasta el martes 29 de diciembre de 2026. Plazas limitadas.</span>"
+   ],
+   "seo": [
+    "dulce-nombre-visita-enfermos-alcala-enero-2027",
+    "Dulce Nombre de Alcalá: visita a los enfermos en enero",
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra visitará a enfermos con su Niño Jesús el 2 y el 3 de enero; se pide hasta el 29 de diciembre.",
+    [
+     "Hermandad del Dulce Nombre",
+     "Pastoral de la Salud",
+     "parroquia de San Sebastián",
+     "Pavo, turrón y a cantar",
+     "villancicos",
+     "Navidad 2026"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "cd-alcala-3-0-camas-cronica-jornada-16-primera-andaluza",
+   "sec": "deportes",
+   "kicker": "Primera Andaluza",
+   "iso": "2026-12-21",
+   "hora": "07:11",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Real Federación Andaluza de Fútbol",
+   "fuente_url": "https://www.rfaf.es/pnfg/NPcd/NFG_CmpPartido?cod_primaria=1000120&CodActa=2647005&cod_acta=2647005",
+   "title": "El CD Alcalá gana 3-0 al Camas y sube al octavo puesto antes del parón de Navidad",
+   "sub": "Diego Martínez, Ismael Rico y Hugo Márquez marcaron los goles del último partido de 2026 en el Ciudad de Alcalá",
+   "caption": "Un once del CD Alcalá en el estadio Ciudad de Alcalá, en una imagen de octubre de 2026.",
+   "foto": "cd-alcala-3-0-camas-equipo-estadio-of.jpg",
+   "fotocredito": "Facebook del Club Deportivo Alcalá",
+   "claves": [
+    "El CD Alcalá ganó 3-0 al Camas CF el domingo 20 de diciembre de 2026 en el estadio Ciudad de Alcalá, en la jornada 16 de la Primera Andaluza de Sevilla.",
+    "Marcaron Diego Martínez (36'), Ismael Rico (61') y Hugo Márquez (66').",
+    "El Alcalá es octavo con 24 puntos y el Camas sigue último con 10.",
+    "El próximo partido es la visita al CD Mairena, prevista para el 3 de enero de 2027."
+   ],
+   "body": [
+    "El Club Deportivo Alcalá ganó 3-0 al Camas CF el domingo 20 de diciembre de 2026 en el estadio Ciudad de Alcalá, en la jornada 16 de la Primera Andaluza sénior de Sevilla. Con la victoria, el equipo de Jaime Rodríguez suma 24 puntos y cierra el año octavo en la clasificación.",
+    "Diego Martínez abrió el marcador en el minuto 36. El Alcalá sentenció en la segunda parte, con dos goles en cinco minutos: Ismael Rico hizo el 2-0 en el 61 y Hugo Márquez, que había empezado en el banquillo, firmó el tercero en el 66, según el acta de la Real Federación Andaluza de Fútbol.",
+    "El árbitro, Pablo Sánchez, amonestó a cinco jugadores locales y a tres visitantes. No hubo expulsiones.",
+    "## Una semana después de Palomares",
+    "El Alcalá venía de <a href='#cd-alcala-camas-jornada-16-primera-andaluza'>perder por el mismo resultado en el campo del Palomares</a>, que lo había adelantado en la tabla. El domingo lo recuperó: el Palomares cayó 3-2 ante el Torreblanca y se queda noveno, con 22 puntos.",
+    "El equipo alcalareño construye su clasificación en casa. En el Ciudad de Alcalá ha sumado 17 de sus 24 puntos: ha ganado cinco de los ocho partidos, ha empatado dos y solo ha perdido uno, el 1-2 contra el Torreblanca en octubre. Ha marcado 17 goles como local y ha recibido cinco.",
+    "## La clasificación al cierre de 2026",
+    "La Barrera, de Mairena del Alcor, es líder con 39 puntos tras ganar 3-0 al Lora. Le siguen el Pilas, con 33, y el Torreblanca, con 31. El Alcalá tiene los mismos puntos que el Pedrera, séptimo, y está a cinco del CD Mairena, que es sexto.",
+    "El Camas encadena cinco derrotas y es último con 10 puntos. El Montequinto es penúltimo con 12, y el Bellavista y el Arahal suman 13.",
+    "## El próximo rival, el Mairena",
+    "La liga vuelve en enero con dos salidas seguidas del Alcalá: el día 3 en el campo del CD Mairena y el 10 en el del San Marcos. El primer partido de 2027 en el Ciudad de Alcalá será el 17 de enero, contra el San José, según el calendario que ha publicado el club en su perfil de Facebook.",
+    "<span class='howto'><b>CD Alcalá, 3 – Camas CF, 0.</b> Goles: 1-0, Diego Martínez (36'); 2-0, Ismael Rico (61'); 3-0, Hugo Márquez (66'). Once del Alcalá: Hugo Nievas, Jaime Murga, Jorge Domínguez, José Alberto Tomás, Álvaro Duque, Joaquín Salgado, Alejandro Guerrero, Alejandro Mena, Ismael Rico, Diego Martínez y Alejandro Escudero. Próximo partido: CD Mairena – CD Alcalá, 3 de enero de 2027 (hora por confirmar).</span>"
+   ],
+   "seo": [
+    "cd-alcala-3-0-camas-primera-andaluza",
+    "CD Alcalá 3-0 Camas: goles, crónica y clasificación",
+    "El CD Alcalá ganó 3-0 al Camas en el Ciudad de Alcalá con goles de Diego Martínez, Ismael Rico y Hugo Márquez, y cierra 2026 octavo con 24 puntos.",
+    [
+     "CD Alcalá",
+     "Camas CF",
+     "Primera Andaluza",
+     "estadio Ciudad de Alcalá",
+     "Jaime Rodríguez",
+     "CD Mairena"
+    ]
+   ]
+  },
+  {
+   "id": "turismo-vuelca-alcala-herido-bomberos-consorcio-19-20-diciembre",
+   "sec": "sucesos",
+   "kicker": "Tráfico",
+   "iso": "2026-12-21",
+   "hora": "07:11",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Una persona necesita asistencia sanitaria tras volcar un turismo en Alcalá durante el fin de semana",
+   "sub": "Los bomberos intervinieron en el accidente, uno de los 26 avisos que el Consorcio provincial atendió entre el sábado y la madrugada del domingo",
+   "caption": "Vehículo de los bomberos de la provincia de Sevilla, en una imagen de archivo.",
+   "foto": "turismo-vuelca-alcala-bomberos-consorcio-of.jpg",
+   "fotocredito": "Diputación de Sevilla",
+   "claves": [
+    "Un turismo volcó en Alcalá de Guadaíra entre el sábado 19 de diciembre y la madrugada del domingo 20 de diciembre de 2026.",
+    "Una persona necesitó asistencia sanitaria, según el Consorcio de Bomberos de la provincia de Sevilla.",
+    "El Consorcio gestionó en ese periodo 26 avisos en 18 municipios y activó 13 parques."
+   ],
+   "body": [
+    "Una persona necesitó asistencia sanitaria después de que un turismo volcara en Alcalá de Guadaíra entre el sábado 19 de diciembre y la madrugada del domingo 20 de diciembre de 2026. Los bomberos intervinieron en el accidente, según ha informado el Consorcio de Prevención, Extinción de Incendios y Salvamento de la provincia de Sevilla.",
+    "El Consorcio no ha detallado la hora, la vía en la que se produjo el vuelco, sus causas ni el estado de la persona atendida.",
+    "## 26 avisos en 18 municipios",
+    "El accidente forma parte del balance de la jornada. El centro de coordinación gestionó 26 avisos en 18 municipios y activó 13 parques de bomberos, que trabajaron con el 112, la Guardia Civil, las policías locales y los servicios sanitarios del 061.",
+    "La intervención con más afectados fue en Écija, donde ocho personas sufrieron una posible intoxicación en un establecimiento tras usar lejía para limpiar un derrame de vino. En La Rinconada ardió por completo un vehículo en un camino próximo a la vía del tren. En Mairena del Alcor, Utrera y Bormujos hubo contenedores quemados.",
+    "## Otro accidente, el jueves",
+    "Los bomberos ya habían acudido esa semana a otro accidente en el término municipal. En la madrugada del jueves 17, <a href='#camion-accidente-a92-alcala-lluvia-17-diciembre-bomberos'>un camión articulado se accidentó en la A-92</a> y quedó en el carril derecho en sentido Málaga. El conductor no necesitó asistencia.",
+    "Alcalá registró 204 accidentes con víctimas en 2025, <a href='#accidentes-trafico-alcala-2025-dgt'>la cifra más alta desde 2016</a>, según los microdatos de la Dirección General de Tráfico. De ellos, 118 ocurrieron en vías urbanas y 86 en carretera. Causaron 296 víctimas: dos fallecidos, 22 heridos hospitalizados y 272 heridos leves.",
+    "<span class='howto'>En caso de accidente, el teléfono de emergencias es el 112. Conviene señalizar la zona, indicar la vía, el sentido y el punto kilométrico, y no mover a los heridos salvo peligro inmediato. El estado de las carreteras se puede consultar en la web de la DGT y en el 011.</span>"
+   ],
+   "seo": [
+    "turismo-vuelca-alcala-guadaira-bomberos-herido",
+    "Vuelca un turismo en Alcalá y una persona es atendida",
+    "Un turismo volcó en Alcalá de Guadaíra entre el sábado 19 y la madrugada del domingo 20 de diciembre; una persona necesitó asistencia sanitaria.",
+    [
+     "accidente de tráfico",
+     "Consorcio de Bomberos de Sevilla",
+     "vuelco",
+     "emergencias 112",
+     "seguridad vial"
+    ]
+   ]
+  },
+  {
+   "id": "i-marcha-papa-noel-cronica-nocla-el-naranjo-alimentos-panales",
+   "sec": "deportes",
+   "kicker": "Navidad deportiva",
+   "iso": "2026-12-21",
+   "hora": "07:11",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8471/alcala-celebra-la-navidad-con-deporte-y-solidaridad-en-la-i-marcha-papa-noel",
+   "title": "La I Marcha Papá Noel recorre cuatro kilómetros desde la Nocla y recoge alimentos y pañales para niños",
+   "sub": "El Grupo Cultural Deportivo El Naranjo estrenó el domingo la caminata navideña, con un buzón para las cartas en el parque",
+   "caption": "Papá Noel, junto al buzón de las cartas, con participantes en la I Marcha Papá Noel, en el Parque de la Nocla.",
+   "foto": "i-marcha-papa-noel-nocla-participantes-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "La I Marcha Papá Noel de Alcalá de Guadaíra se celebró el domingo 20 de diciembre de 2026, con salida del Parque de la Nocla y cuatro kilómetros de recorrido.",
+    "La organizó el Grupo Cultural Deportivo El Naranjo con la colaboración del Ayuntamiento.",
+    "Se recogieron alimentos, pañales y productos de primera necesidad para la población infantil."
+   ],
+   "body": [
+    "La I Marcha Papá Noel de Alcalá de Guadaíra se celebró el domingo 20 de diciembre de 2026 con salida desde el Parque de la Nocla y un recorrido de cuatro kilómetros. La organizó el Grupo Cultural Deportivo El Naranjo, con la colaboración del Ayuntamiento, según ha informado el portal municipal Alcalá+Deporte.",
+    "La caminata sirvió para recoger alimentos, pañales y productos de primera necesidad destinados a la población infantil. No se han publicado el número de participantes, la cantidad reunida ni la entidad que la repartirá.",
+    "## Gorros naranjas y un buzón en el parque",
+    "Las fotografías difundidas por el portal muestran a decenas de personas con gorros navideños de color naranja y chalecos reflectantes entre los árboles de la Nocla. En una tarima, Papá Noel atendía junto a un buzón rojo para las cartas, y la organización atendía una mesa bajo una carpa.",
+    "La inscripción costaba cinco euros y era gratuita para los menores de seis años, <a href='#i-marcha-papa-noel-el-naranjo-20-diciembre-nocla'>como anunció la organización</a> la semana pasada. La marcha pudo celebrarse en la fecha prevista después de que la lluvia del sábado obligara a aplazar otros actos al aire libre, como <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>el Rosco de Reyes Solidario</a>.",
+    "## Otra cita solidaria el domingo 27",
+    "El calendario deportivo navideño sigue el domingo 27 de diciembre con <a href='#i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda'>la I San Silvestre Solidaria</a>, que sale del Club de Tenis Oromana. La carrera de cinco kilómetros empieza a las 10.00 y la marcha, a las 11.00.",
+    "Ya en enero, el Puente del Dragón acoge el sábado 16 <a href='#circuito-provincial-campo-a-traves-final-16-enero-2027-puente-dragon'>la final del Circuito Provincial de Campo a Través</a>, con inscripción gratuita hasta el día 12.",
+    "<span class='howto'><b>Próximas pruebas populares en Alcalá.</b> I San Silvestre Solidaria: domingo 27 de diciembre, 10.00 (carrera) y 11.00 (marcha), Club de Tenis Oromana, cinco euros. Campo a través: sábado 16 de enero de 2027, 10.00, Puente del Dragón, gratis con inscripción hasta el 12 de enero.</span>"
+   ],
+   "seo": [
+    "marcha-papa-noel-alcala-nocla-alimentos-panales",
+    "I Marcha Papá Noel de Alcalá: 4 km solidarios en la Nocla",
+    "La I Marcha Papá Noel de Alcalá de Guadaíra recorrió cuatro kilómetros desde el Parque de la Nocla y recogió alimentos y pañales para niños.",
+    [
+     "Marcha Papá Noel",
+     "El Naranjo",
+     "Parque de la Nocla",
+     "marcha solidaria",
+     "Navidad 2026",
+     "Alcalá+Deporte"
+    ]
+   ]
+  },
+  {
+   "id": "amargura-igualas-costaleros-2027-21-22-enero-ensayos-mudas",
+   "sec": "hermandades",
+   "kicker": "Costaleros",
+   "iso": "2026-12-21",
+   "hora": "07:11",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Amargura (Facebook)",
+   "fuente_url": "https://www.facebook.com/HermandadAmargura/posts/pfbid0Zsptmn8rYRKSQdMUivnAsoVWEdroW3FLAZJBfYmGi7YPqGBJF4aRt3Tjozj1rEDyl",
+   "title": "La Amargura convoca a sus costaleros: igualás el 21 y el 22 de enero para el Jueves Santo de 2027",
+   "sub": "El paso del Cristo del Amor tendrá un ensayo, el 6 de marzo, y el de la Virgen, dos en febrero",
+   "caption": "Cartel con el calendario de igualás, ensayos y mudás de las dos cuadrillas de la Hermandad de la Amargura.",
+   "foto": "amargura-iguala-costaleros-2027-cartel-fb.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Amargura",
+   "encuadre": "contain",
+   "claves": [
+    "La cuadrilla del Santísimo Cristo del Amor de Alcalá de Guadaíra se iguala el jueves 21 de enero de 2027, a las 20.30.",
+    "La de Nuestra Madre y Señora de la Amargura, el viernes 22 de enero, también a las 20.30.",
+    "El Cristo ensaya el sábado 6 de marzo y la Virgen, los días 18 y 24 de febrero.",
+    "La hermandad hace estación de penitencia el Jueves Santo, que en 2027 cae el 25 de marzo."
+   ],
+   "body": [
+    "La Hermandad de la Amargura de Alcalá de Guadaíra celebrará las igualás de sus dos cuadrillas de costaleros el jueves 21 y el viernes 22 de enero de 2027, las dos a las 20.30. La corporación publicó el domingo 20 de diciembre en su perfil de Facebook el calendario completo de cara al Jueves Santo.",
+    "Primero se iguala el paso del Santísimo Cristo del Amor, el jueves 21, y al día siguiente el de Nuestra Madre y Señora de la Amargura. En la igualá, los capataces miden a los costaleros y los reparten por altura bajo las trabajaderas. La publicación no indica el lugar ni los requisitos para los aspirantes.",
+    "## Un ensayo para el Cristo y dos para la Virgen",
+    "La cuadrilla del Cristo del Amor tiene fijado un ensayo, el sábado 6 de marzo a las 16.30. La de la Virgen ensayará el jueves 18 y el miércoles 24 de febrero, a las 20.45.",
+    "Las mudás, los traslados de los pasos antes y después de la estación de penitencia, también tienen fecha. La ida del paso de la Virgen es el jueves 11 de marzo y la del Cristo, el jueves 18. La vuelta de los dos será el martes 30 de marzo. Todas empiezan a las 21.00.",
+    "La Semana Santa de 2027 cae en marzo. El Jueves Santo es el día 25 y el Domingo de Resurrección, el 28.",
+    "## Las otras hermandades con fecha",
+    "La Amargura se suma a las corporaciones que ya han publicado sus convocatorias. <a href='#costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero'>El Cautivo y el Soberano Poder</a> igualan entre el 13 y el 17 de enero, y el Perdón, los domingos 17 y 24. El Santo Entierro convocó la de Nuestra Señora de la Soledad para el 13 de diciembre.",
+    "Antes, la hermandad tiene en la calle otra cita: <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>la procesión del Niño Dios</a>, el sábado 2 de enero por las calles de la feligresía.",
+    "<span class='howto'><b>Costaleros de la Amargura 2027.</b> Cristo del Amor: igualá, jueves 21 de enero, 20.30; ensayo, sábado 6 de marzo, 16.30; mudás, jueves 18 y martes 30 de marzo, 21.00. Virgen de la Amargura: igualá, viernes 22 de enero, 20.30; ensayos, jueves 18 y miércoles 24 de febrero, 20.45; mudás, jueves 11 y martes 30 de marzo, 21.00.</span>"
+   ],
+   "seo": [
+    "amargura-alcala-iguala-costaleros-2027",
+    "Amargura de Alcalá: igualás y ensayos de costaleros 2027",
+    "La Hermandad de la Amargura de Alcalá de Guadaíra iguala el 21 y el 22 de enero de 2027. Consulta las fechas de ensayos y mudás de sus dos pasos.",
+    [
+     "Hermandad de la Amargura",
+     "costaleros",
+     "igualá",
+     "Semana Santa 2027",
+     "Cristo del Amor",
+     "Jueves Santo"
+    ]
+   ]
+  },
   {
    "iso": "2026-12-20",
    "hora": "22:02",
@@ -989,6 +1259,7 @@ window.EP = {
    "body": [
     "El Castillo de Alcalá de Guadaíra acogió el domingo 20 de diciembre de 2026, a las 12.30, el III Belén Viviente Flamenco La Roezna, una representación que mezcla escenas de la Navidad, cante y teatro. La organizó la Asociación de Vecinos de San Miguel-Los Castilleros y el acceso fue gratuito.",
     "Al belén asistieron el delegado de Cultura, Christopher Rivas, y las delegadas de Participación Ciudadana, Teresa García; de Fiestas Mayores, Rocío Bastida, y de Monumento Natural, Medio Ambiente y Sostenibilidad, Luisa Campos, según ha informado el Ayuntamiento en su perfil de Facebook. Las imágenes municipales muestran el patio del Castillo rodeado de público.",
+    "En la representación participó el alumnado, infantil y adulto, del estudio de danza y flamenco de las Hermanas Villaú, y pusieron voz a los villancicos artistas de la localidad como Jesús Navarro, según ha contado en Facebook la presidenta del PP de Alcalá, Sandra González, que también asistió. El delegado de Cultura agradeció en la misma red social el trabajo de la asociación y de la escuela.",
     "La edición de este año conmemora los 155 años del nacimiento de La Roezna, a la que la asociación presenta como precursora de la soleá de Alcalá junto a Joaquín el de la Paula. «Son familias mías, el mismo tronco», cuenta la presidenta de la entidad, Soraya Rodríguez, en declaraciones a El Panadero.",
     "## Un recorrido por dos patios",
     "La asociación había previsto una sola sesión. El público entraba por la puerta principal del Castillo y pasaba primero al patio de los Silos, donde se explicaba el lugar a quienes lo visitaban por primera vez. Allí estaba prevista la escena del regreso de La Roezna a su barrio, con lo que ha cambiado desde que ella no está.",
@@ -1012,8 +1283,7 @@ window.EP = {
      "Navidad 2026"
     ]
    ],
-   "actualizada": "2026-12-20T22:02",
-   "destacado": true
+   "actualizada": "2026-12-21T07:11"
   },
   {
    "id": "tercera-palabra-casa-hermandad-campoalegre-techo-mandato-paso-palio",
@@ -11897,424 +12167,6 @@ window.EP = {
      "Belén",
      "Navidad en Alcalá",
      "75 aniversario"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-20",
-   "hora": "22:06",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "jornada-infancia-220-escolares-red-apoyos",
-   "sec": "alcala",
-   "kicker": "Infancia",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=P4Pent5fpSc&t=0s",
-   "title": "Más de 220 escolares de cinco colegios de Alcalá participan en la XII Jornada por la Infancia",
-   "sub": "Alumnos de quinto de Primaria rotaron por diez talleres sobre familia, entidades y administraciones bajo el lema «Ninguna historia crece sola»",
-   "caption": "Escolares en la XII Jornada por la Infancia de Paz y Bien.",
-   "foto": "jornada-infancia-paz-y-bien-escolares-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Más de 220 escolares de Alcalá de Guadaíra participaron el viernes 20 de noviembre en la XII Jornada por la Infancia.",
-    "Tomaron parte diez clases de quinto de Primaria de cinco colegios del municipio, que rotaron por diez talleres.",
-    "La organizan la Asociación Paz y Bien y el Ayuntamiento, con la Fundación Azvi, bajo el lema «Ninguna historia crece sola, necesita una red de apoyos».",
-    "La jornada terminó con una red simbólica hecha con cuerdas y la lectura de un manifiesto."
-   ],
-   "body": [
-    "Más de 220 escolares de Alcalá de Guadaíra participaron el viernes 20 de noviembre en la XII Jornada por la Infancia, organizada por la Asociación Paz y Bien y el Ayuntamiento con la Fundación Azvi. La cita, que coincide con el Día Mundial de los Derechos de la Infancia, giró este año en torno a las redes de apoyo que necesitan niños y niñas para crecer.",
-    "Participaron diez clases de quinto de Primaria de cinco centros educativos del municipio: los colegios Antonio Rodríguez Almodóvar, José Ramón, San Mateo, Manuel Alonso y Silos. Durante la mañana, los alumnos fueron rotando por diez talleres en los que trabajaron los distintos tipos de familia y de entorno doméstico y el papel que tienen las entidades sociales y las administraciones en la protección de la infancia.",
-    "La cifra final queda por debajo de las previsiones que se dieron en la presentación de la jornada, cuando el Ayuntamiento habló de más de 350 menores y la organización, de más de 250, como recogió El Panadero al <a href='#jornada-infancia-xii-paz-y-bien-20-noviembre'>anunciar la cita</a>. El Ayuntamiento cifra ahora la participación en «más de 220 menores», según ha informado en sus redes sociales.",
-    "## Una red con cuerdas",
-    "El lema de esta edición fue «Ninguna historia crece sola, necesita una red de apoyos». Los organizadores explicaron a El Panadero que el objetivo es visibilizar los derechos de la infancia y subrayar que el crecimiento de los menores no depende de una sola persona, sino de la familia, la escuela, las entidades y las administraciones.",
-    "La jornada terminó con la creación de una red simbólica que unió a todos los participantes mediante cuerdas elaboradas en los talleres, y con la lectura de un manifiesto. El texto recordó que todas las personas forman parte de la historia de los demás y que nadie crece solo.",
-    "Los organizadores señalaron que el interés de los centros educativos crece cada año y expresaron su deseo de contar en próximas ediciones con espacios más amplios para poder sumar más colegios.",
-    "## Quién colabora",
-    "Además de Paz y Bien, el Ayuntamiento y la Fundación Azvi, la jornada contó con la colaboración de la Peña Sevillista La Previa y de la empresa Eutronics, y con la participación de la Unidad de Atención a la Familia y a la Mujer (UFAM) de la Policía Nacional, según el Ayuntamiento.",
-    "Paz y Bien trabaja desde 1998 con menores en situación de protección a través de una red de recursos en las provincias de Sevilla y Huelva. La asociación forma parte también de <a href='#mesa-capacidades-diez-anos-gala'>la Mesa de las Capacidades</a> de Alcalá."
-   ],
-   "seo": [
-    "jornada-infancia-paz-y-bien-220-escolares-alcala",
-    "Jornada por la Infancia: 220 escolares en Alcalá",
-    "Más de 220 escolares de cinco colegios de Alcalá de Guadaíra participan el viernes en la XII Jornada por la Infancia de Paz y Bien y el Ayuntamiento.",
-    [
-     "Asociación Paz y Bien",
-     "Jornada por la Infancia",
-     "derechos de la infancia",
-     "Fundación Azvi",
-     "colegios de Alcalá",
-     "quinto de Primaria"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-20",
-   "hora": "22:06",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "dulce-nombre-75-aniversario-programa-2027",
-   "sec": "hermandades",
-   "kicker": "LXXV aniversario",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=8k0HRVsvKgg&t=0s",
-   "title": "El Dulce Nombre celebrará su 75 aniversario con cuatro salidas de la Virgen y una Semana de la Caridad",
-   "sub": "La efeméride arranca el 30 de diciembre con la presentación del cartel e incluye una salida extraordinaria el 11 de abril y la procesión de tercia de septiembre",
-   "caption": "Representantes del Dulce Nombre, junto al logotipo del 75 aniversario fundacional.",
-   "foto": "dulce-nombre-75-aniversario-logo-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra celebrará su 75 aniversario fundacional entre el 30 de diciembre de 2026 y el 30 de diciembre de 2027.",
-    "La Virgen saldrá cuatro veces; la única salida extraordinaria será la del domingo 11 de abril de 2027, y en septiembre hará la procesión de tercia que prevén sus reglas.",
-    "Del 5 al 11 de abril la hermandad organizará una Semana de la Caridad en cinco parroquias de la ciudad.",
-    "Ángel Gutiérrez Oliveros pronunciará el pregón del aniversario el domingo 5 de septiembre en el Teatro Gutiérrez de Alba."
-   ],
-   "body": [
-    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra celebrará su 75 aniversario fundacional con un año de actos que empezará el 30 de diciembre de 2026 y terminará el 30 de diciembre de 2027. El programa incluye cuatro salidas de la Virgen, una Semana de la Caridad y una procesión extraordinaria en abril, según explicaron a El Panadero miembros de su Junta de Gobierno.",
-    "La hermandad nació en 1952. El aniversario arrancará el 30 de diciembre con la misa que su regla dedica a Manuel Pineda Calderón, figura clave en su historia, y con la presentación del cartel, obra de José Cabrera Lasso de la Vega, <a href='#dulce-nombre-cartel-75-aniversario-jose-cabrera'>designado esta semana</a>.",
-    "## De enero a mayo",
-    "El domingo 3 de enero, antes de la función del Dulce Nombre de Jesús, de las 20.00, habrá a las 18.30 una procesión infantil con el Niño Jesús, que portarán los grupos de catequesis en un pequeño paso. El domingo 7 de febrero, festividad de la Candelaria, la Virgen irá por un recorrido extraordinario hasta la plaza de la Almazara, donde se celebrará una misa a las 12.00.",
-    "Del lunes 5 al domingo 11 de abril tendrá lugar la Semana de la Caridad, que la hermandad presenta como la obra social del aniversario. Cada día estará dedicado a un tema, con un ponente, en una parroquia distinta. El sábado 10 habrá un festival de la juventud en la caseta municipal y el domingo 11, una misa con la Virgen en la Plazuela, a la que llegará en andas y de la que volverá en procesión con banda.",
-    "En mayo, el quinario contará cada día con un predicador distinto y la función principal la presidirá el obispo auxiliar, Teodoro León. La procesión ordinaria será el sábado 15 de mayo.",
-    "## Pregón y procesión extraordinaria",
-    "La Junta de Gobierno ha designado a Ángel Gutiérrez Oliveros pregonero del aniversario, según ha publicado la hermandad en su perfil de Facebook. El pregón será el domingo 5 de septiembre a las 12.30 en el Teatro Gutiérrez de Alba, con una banda que estrenará al menos una marcha nueva.",
-    "El triduo de septiembre lo predicarán los últimos párrocos de San Sebastián. Como el 12 de septiembre de 2027, festividad del Dulce Nombre de María, cae en domingo, la regla 16 de la hermandad prevé ese año una procesión de tercia, que no es técnicamente una salida extraordinaria, precisaron miembros de la junta. La hermandad ha pedido dispensa para adelantarla: la Virgen saldrá el sábado 11, con un recorrido distinto del habitual que llegará al Ayuntamiento, y se recogerá ya el domingo 12, cuya función presidirá el arzobispo de Sevilla, José Ángel Saiz Meneses. La única salida extraordinaria será la del domingo 11 de abril.",
-    "Octubre y noviembre se dedicarán a exposiciones, con una muestra en el Museo de las Hermandades, conferencias y conciertos. Según la hermandad, todos los actos extraordinarios se han acordado con el párroco y director espiritual, Álvaro Montilla.",
-    "La hermandad celebrará antes, el domingo 20 de diciembre, <a href='#dulce-nombre-zambomba-antonio-canales-20-diciembre-belen'>su primera zambomba, con Antonio Canales</a>.",
-    "<span class='howto'><b>LXXV aniversario del Dulce Nombre.</b> 30 de diciembre: inicio y cartel. 3 de enero, 18.30: procesión infantil. 7 de febrero, 12.00: misa en la plaza de la Almazara. 5-11 de abril: Semana de la Caridad. 15 de mayo: procesión. 5 de septiembre, 12.30: pregón en el Teatro Gutiérrez de Alba. 11 de septiembre: procesión de tercia.</span>"
-   ],
-   "seo": [
-    "dulce-nombre-75-aniversario-programa-alcala",
-    "Dulce Nombre: programa del 75 aniversario en Alcalá",
-    "La Hermandad del Dulce Nombre de Alcalá celebrará su 75 aniversario con cuatro salidas de la Virgen, una Semana de la Caridad y pregón en septiembre.",
-    [
-     "Hermandad del Dulce Nombre",
-     "75 aniversario",
-     "Ángel Gutiérrez Oliveros",
-     "San Sebastián",
-     "procesión extraordinaria",
-     "Semana de la Caridad"
-    ]
-   ],
-   "actualizada": "2026-11-21T07:24"
-  },
-  {
-   "iso": "2026-11-20",
-   "hora": "22:06",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "jesus-paso-san-juan-cartel-semana-santa-foro-formacion",
-   "sec": "hermandades",
-   "kicker": "Consejo de Hermandades",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=vaD8S9WO0R8&t=0s",
-   "title": "Jesús Nazareno abre el sábado su casa para mostrar el paso de San Juan restaurado",
-   "sub": "La intervención, financiada en parte por el Ayuntamiento, la hicieron tres conservadores entre enero y julio; el cartel de la Semana Santa de Rafael Muñoz estará dedicado a la cofradía",
-   "caption": "La imagen de San Juan en su paso, en una imagen de archivo.",
-   "foto": "jesus-paso-san-juan-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Hermandad de Jesús Nazareno de Alcalá de Guadaíra muestra el sábado 21 de noviembre el paso de San Juan restaurado, de 10.30 a 13.30 y de 19.00 a 20.30.",
-    "La restauración, hecha entre enero y julio de 2026 por Jesús Manuel Lozano Muñoz, María de la Cruz Gabarro Bando y Pablo Tejero Cárdenas, la ha financiado en parte el Ayuntamiento.",
-    "El cartel de la Semana Santa que pinta Rafael Muñoz estará dedicado a la Hermandad de Jesús Nazareno.",
-    "El Foro de Formación del Consejo tendrá su primera charla el martes 1 de diciembre, a cargo del arcipreste José Antonio Martínez."
-   ],
-   "body": [
-    "La Hermandad de Jesús Nazareno de Alcalá de Guadaíra abrirá el sábado 21 de noviembre su casa de hermandad para mostrar el paso de San Juan tras su restauración. Las visitas serán de 10.30 a 13.30 y de 19.00 a 20.30, según ha publicado el Consejo General de Hermandades y Cofradías en su perfil de Facebook.",
-    "La intervención integral de las andas de San Juan Evangelista se hizo entre enero y julio de 2026 y la ejecutaron los conservadores-restauradores Jesús Manuel Lozano Muñoz, María de la Cruz Gabarro Bando y Pablo Tejero Cárdenas, según ha detallado la propia hermandad en su perfil de Facebook. El Ayuntamiento de Alcalá de Guadaíra ha financiado parte del coste; la hermandad no ha precisado la cuantía. El paso se expone en el patio delantero de la casa de hermandad, en la calle Alcalá y Orti, 41.",
-    "La canastilla nació en las primeras décadas del siglo XX como paso de la Virgen, está vinculada a San Juan desde 1943 y en 1980 recibió la reforma neobarroca de Manuel Guzmán Bejarano, con su talla, cresterías, respiraderos y los cuatro ángeles de las esquinas. Según la hermandad, presentaba ataques de insectos xilófagos, grietas, pérdidas de dorado, cera, barnices oxidados y repintes. Los restauradores consolidaron la estructura, revisaron los anclajes, limpiaron, fijaron el dorado y reintegraron el color con oro, y recuperaron la policromía de los ángeles.",
-    "Habrá además visitas guiadas por el equipo de restauradores a las 12.30 y a las 19.30. La presentación forma parte del II Ciclo de Conservación Preventiva que organizan la Delegación de Patrimonio y el Consejo, y al que la hermandad se acogió para intervenir en este paso, como avanzó en octubre.",
-    "El mismo ciclo presentó el miércoles 18 en el Museo de la Ciudad la restauración de las pinturas del Santo Cristo de Burgos y del <a href='#amargura-exposicion-cristo-desamparados-18-noviembre'>Cristo de los Desamparados</a>, ambas de la parroquia de San Sebastián. Durante la limpieza del Cristo de Burgos apareció una firma, hoy ilegible, y una fecha de comienzos del siglo XVIII, 1706 o 1709, según explicó a El Panadero el conservador Alejandro Redondo, vicepresidente del Consejo.",
-    "## El cartel, dedicado a Jesús",
-    "El Consejo ha conocido el avance de los trabajos del cartel de la próxima Semana Santa, que pinta Rafael Muñoz y que en esta edición estará dedicado a la Hermandad de Jesús Nazareno. El Consejo no ha dado todavía la fecha de presentación.",
-    "La hermandad celebró además el jueves 19 en su Salón de Cabildos una mesa redonda sobre la donación y el trasplante de órganos con el médico José Pérez Bernal, y ya tiene a la venta sus almanaques de pared y de sobremesa.",
-    "## Foro de Formación",
-    "El Consejo ha presentado también su Foro de Formación 2026-2027, con dos líneas: una de formación cristiana y otra cultural y cofrade. La primera charla será el martes 1 de diciembre, a cargo del arcipreste de la ciudad, José Antonio Martínez, sobre «el desafío de evangelizar hoy desde nuestras hermandades» a la luz de la visita del Papa a España. La segunda, el 26 de abril, la impartirá Álvaro Román Villalón. La línea cultural incluirá un ciclo de encuentros cofrades en enero, aún sin fechas.",
-    "<span class='howto'><b>Paso de San Juan restaurado.</b> Sábado 21 de noviembre. Casa de hermandad de Jesús Nazareno. Visitas de 10.30 a 13.30 y de 19.00 a 20.30. Visitas guiadas a las 12.30 y a las 19.30. Inscripción en el Foro de Formación: código QR en la web del Consejo de Hermandades.</span>"
-   ],
-   "seo": [
-    "jesus-nazareno-paso-san-juan-restaurado-alcala",
-    "Jesús Nazareno muestra el paso de San Juan restaurado",
-    "La Hermandad de Jesús Nazareno de Alcalá abre el sábado 21 su casa para ver el paso de San Juan restaurado; el cartel de Semana Santa le estará dedicado.",
-    [
-     "Hermandad de Jesús Nazareno",
-     "paso de San Juan",
-     "Consejo de Hermandades",
-     "Rafael Muñoz",
-     "cartel Semana Santa",
-     "conservación preventiva"
-    ]
-   ],
-   "actualizada": "2026-11-21T21:52"
-  },
-  {
-   "iso": "2026-11-20",
-   "hora": "22:06",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "centenaria-libro-historias-contadas-50-anos",
-   "sec": "cultura",
-   "kicker": "Patrimonio",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=P4Pent5fpSc&t=0s",
-   "title": "La Centenaria, confitería de Alcalá fundada en 1860, ya tiene su libro en la colección Historias contadas",
-   "sub": "Antonio García Calderón presentó la obra en el Museo el mismo año en que la familia que la regenta cumple 50 años al frente",
-   "caption": "Entrevista sobre el libro de La Centenaria en la colección Historias contadas.",
-   "foto": "centenaria-historias-contadas-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Antonio García Calderón presentó el jueves 19 de noviembre en el Museo de Alcalá de Guadaíra un libro sobre la confitería La Centenaria.",
-    "La confitería se fundó en 1860 y el libro es el tercer volumen de la colección municipal Historias contadas.",
-    "En 2026 se cumplen 50 años desde que la familia que la regenta tomó las riendas del establecimiento, en 1976."
-   ],
-   "body": [
-    "La confitería La Centenaria, fundada en Alcalá de Guadaíra en 1860, ya tiene su propio libro. Antonio García Calderón presentó el jueves 19 de noviembre en el Museo de la ciudad esta publicación, que repasa la historia del establecimiento y es el tercer volumen de la colección municipal Historias contadas.",
-    "La colección, impulsada desde el Museo, busca recuperar episodios, personajes, negocios y tradiciones que ayudan a entender la historia de Alcalá, según ha informado el Ayuntamiento en sus redes sociales, que la define como una serie centrada en el patrimonio local inmaterial. A la misma colección se acaba de incorporar <a href='#amalia-borrero-libro-aceituneras-historias-contadas'>el libro de Amalia Borrero sobre las mujeres de los almacenes de aceitunas</a>.",
-    "## Medio siglo de la misma familia",
-    "La presentación coincide con un aniversario para la familia que regenta La Centenaria: en 2026 se cumplen 50 años desde que el padre tomó las riendas del negocio, en 1976. Bajo el lema «50 años custodiando un legado», la familia ha preparado un proyecto audiovisual que reúne fotografías y testimonios de familiares, trabajadores y clientes.",
-    "Uno de los hijos contó a El Panadero que llegó a la confitería siendo estudiante de instituto para echar un verano, tras un mal curso, y que medio siglo después sigue en el obrador. Otra integrante de la familia se incorporó más tarde, cuando la familia abrió un segundo punto de venta en Nueva Alcalá, hace unos 15 años.",
-    "La confitería tiene su sede en la calle Nuestra Señora del Águila. Entre sus productos más conocidos están las tortas de Alcalá y el tocino de cielo. Sus responsables explican que han incorporado rellenos y cremas al gusto actual, pero mantienen la base tradicional, como el bizcocho y el petisú, y lamentan que algunos pasteles antiguos ya no se elaboren porque no atraen al público joven.",
-    "Preguntados por el futuro, aseguran que La Centenaria seguirá abierta con el personal que trabaja hoy en el obrador.",
-    "El libro llega en pleno otoño de actividades sobre la tradición repostera y panadera de la ciudad, después de que <a href='#mes-del-pan-2026-record-3000-participantes'>el Mes del Pan superara por primera vez los 3.000 participantes</a>."
-   ],
-   "seo": [
-    "centenaria-confiteria-libro-historias-contadas",
-    "La Centenaria de Alcalá, en la colección Historias contadas",
-    "Antonio García Calderón presenta en el Museo de Alcalá el libro de La Centenaria, confitería de 1860, en el 50 aniversario de la familia que la regenta.",
-    [
-     "La Centenaria",
-     "confitería",
-     "Historias contadas",
-     "Museo de Alcalá",
-     "Antonio García Calderón",
-     "tortas de Alcalá"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-20",
-   "hora": "22:06",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "relanza-t-segunda-jornada-marca-personal",
-   "sec": "economia",
-   "kicker": "Empleo",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=P4Pent5fpSc&t=0s",
-   "title": "RELANZA-T reúne a más de un centenar de desempleados en su segunda jornada sobre marca personal",
-   "sub": "La empresa municipal de limpieza examina el sábado en el IES Cristóbal de Monroy a los aspirantes a 14 plazas fijas discontinuas",
-   "caption": "La alcaldesa, Ana Isabel Jiménez, en la jornada del programa RELANZA-T.",
-   "foto": "relanza-t-jornada-talento-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "encuadre": "center 30%",
-   "claves": [
-    "El Auditorio Riberas del Guadaíra acogió el viernes 20 de noviembre la segunda Jornada de Activación para el Empleo de RELANZA-T, con más de un centenar de participantes.",
-    "El proyecto beneficia a 800 personas con más de 60 itinerarios y una financiación aproximada de 5,7 millones de euros, según el Ayuntamiento.",
-    "Las próximas jornadas serán el 10 de febrero y el 12 de marzo.",
-    "El sábado 21 se examinan en el IES Cristóbal de Monroy los aspirantes a ocho plazas de oficial conductor y seis de operario especialista de la empresa municipal de limpieza."
-   ],
-   "body": [
-    "Más de un centenar de personas desempleadas participaron el viernes 20 de noviembre en el Auditorio Riberas del Guadaíra en la segunda Jornada de Activación para el Empleo del proyecto RELANZA-T, que impulsa el Ayuntamiento de Alcalá de Guadaíra. Bajo el título «Marca personal, talento y oportunidades», la sesión trabajó las habilidades personales que pueden ayudar a encontrar trabajo.",
-    "A través de conferencias y talleres prácticos, los participantes abordaron el autoconocimiento, la identificación de las propias capacidades, la confianza y la forma de presentar el perfil profesional ante las empresas. El objetivo, según la organización, es que cuenten con más recursos para afrontar entrevistas y procesos de selección.",
-    "La alcaldesa, Ana Isabel Jiménez, se dirigió a los asistentes para reconocer su esfuerzo. «Quiero reconocerlo como alcaldesa porque no solo es positivo para vosotros, sino que es positivo para vuestra ciudad», dijo. En sus redes sociales, Jiménez sostiene que los datos de empleo en Alcalá han mejorado.",
-    "## 800 participantes",
-    "RELANZA-T beneficia a 800 personas con más de 60 itinerarios en profesiones de alta demanda laboral en sus distintas convocatorias y cuenta con una financiación aproximada de 5,7 millones de euros, según ha informado el Ayuntamiento en sus redes sociales. La primera de las cuatro jornadas <a href='#relanza-t-primera-jornada-activacion-empleo'>reunió a más de 120 personas a primeros de mes</a>.",
-    "El ciclo continuará el 10 de febrero con una jornada sobre gestión emocional, resiliencia y autocuidado, y terminará el 12 de marzo con otra centrada en el empleo, el networking y el contacto directo con las empresas.",
-    "## Examen para 14 plazas",
-    "En paralelo, la empresa municipal encargada de la limpieza de las calles y la recogida de residuos examina el sábado 21 de noviembre, en el IES Cristóbal de Monroy, a los aspirantes a 14 puestos de trabajo: ocho plazas de oficial conductor y seis de operario especialista. Todas tienen carácter fijo discontinuo y se cubren por oposición libre, con un examen teórico y, después, una prueba práctica.",
-    "<span class='howto'><b>Próximas jornadas de RELANZA-T.</b> 10 de febrero: gestión emocional, resiliencia y autocuidado. 12 de marzo: empleo, networking y contacto con empresas. <b>Examen de la empresa municipal de limpieza:</b> sábado 21 de noviembre, IES Cristóbal de Monroy.</span>"
-   ],
-   "seo": [
-    "relanza-t-jornada-activacion-empleo-marca-personal",
-    "RELANZA-T: segunda jornada de empleo en Alcalá",
-    "Más de un centenar de desempleados participan en Alcalá en la segunda jornada de RELANZA-T, un proyecto de 800 plazas y unos 5,7 millones de euros.",
-    [
-     "RELANZA-T",
-     "empleo",
-     "Auditorio Riberas del Guadaíra",
-     "Ana Isabel Jiménez",
-     "oposiciones",
-     "IES Cristóbal de Monroy"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-20",
-   "hora": "22:06",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "campana-29n-adelante-tranvia-pp-moreno-vox-plazuela",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=P4Pent5fpSc&t=0s",
-   "title": "Adelante Andalucía critica en Alcalá los retrasos del tranvía y el PP trae a Juanma Moreno el domingo",
-   "sub": "Vox acusó el viernes en La Plazuela al PSOE de no hacer viviendas protegidas en nueve años y el PP recorrió el sábado empresas y barrios antes del acto del domingo",
-   "caption": "Carpa de Adelante Andalucía en Alcalá de Guadaíra durante la campaña del 29N.",
-   "foto": "campana-29n-adelante-andalucia-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Adelante Andalucía instaló el viernes 20 de noviembre una mesa informativa en Alcalá de Guadaíra y criticó los retrasos del tranvía.",
-    "La formación llevará al Parlamento andaluz el jueves 26 una propuesta para que Andalucía asuma competencias sobre los trenes de cercanías.",
-    "El PP celebra el domingo 22 a las 12.00 un acto con Juanma Moreno en Celebraciones Zambra.",
-    "Vox reunió el viernes 20 en La Plazuela a Reyes Romero, que acusó a los gobiernos socialistas de «nueve años y cero viviendas protegidas»."
-   ],
-   "body": [
-    "Adelante Andalucía instaló el viernes 20 de noviembre una mesa informativa en Alcalá de Guadaíra para presentar sus propuestas para las elecciones generales del domingo 29 de noviembre. Su candidato al Congreso, José Ignacio García, centró sus declaraciones en los retrasos del tranvía y en las competencias ferroviarias.",
-    "Desde la asamblea local de Adelante Andalucía se quejaron de que, casi 20 años después de que comenzara el proyecto, la ciudad sigue sin poder usar el tranvía, y cuestionaron que se hable de inauguraciones cuando todavía no funciona para los usuarios. La formación sostiene que el presidente de la Junta de Andalucía, Juanma Moreno, lo ha inaugurado «muchísimas veces» y que «nos están tomando el pelo».",
-    "La formación amplió la crítica al conjunto del transporte público. Considera insuficientes las conexiones de una ciudad del tamaño de Alcalá, dentro del municipio y con Sevilla y su área metropolitana, y citó también la falta de estación de autobuses y la carencia de vivienda. El partido ya <a href='#adelante-andalucia-tranvia-retraso-explicaciones'>pidió a la Junta una fecha definitiva para el tranvía</a> a principios de mes.",
-    "## Una propuesta en el Parlamento",
-    "Adelante Andalucía anunció que el jueves 26 de noviembre llevará al Parlamento de Andalucía una propuesta para que la comunidad asuma competencias sobre los trenes de cercanías y tenga más capacidad de decisión en su planificación y gestión. La formación recordó que el PP apoyó esa idea hace tres años y dijo que quiere ver si mantiene ese apoyo.",
-    "## Agenda del PP y de Vox",
-    "El PP celebrará el domingo 22 de noviembre a las 12.00 un acto de campaña con Juanma Moreno en Celebraciones Zambra, bajo el lema «El cambio necesario», según ha anunciado el PP de Alcalá en su perfil de Facebook.",
-    "El sábado 21, la candidata del PP a la Alcaldía, Sandra González García, visitó a las monjas clarisas y la empresa Aluminios Galisur con las números dos y seis de la lista popular al Congreso por Sevilla, Sol Cruz-Guzmán y Alicia Martínez, según ha publicado el PP de Alcalá en su perfil de Facebook. El partido hizo campaña también en la zona de Silos con Lourdes Fuster, número cuatro de la candidatura.",
-    "Vox reunió el viernes 20 en La Plazuela a sus candidatos Reyes Romero, cabeza de lista al Congreso por Sevilla, y Fernando Rodríguez Galisteo, número dos. Romero acusó a los gobiernos socialistas de mantener Alcalá en una «parálisis urbanística y residencial», resumió su balance en «nueve años y cero viviendas protegidas» y sostuvo que el acceso a la vivienda depende de la voluntad política del gobierno municipal. «En materia de vivienda, Alcalá tiene mucho que aprender de la gestión de Vox en Bormujos», afirmó.",
-    "El Ayuntamiento tiene abierto el proceso para adjudicar 84 viviendas protegidas de alquiler que la empresa pública VIVE Alcalá construye en la Cornisa del Zacatín, y el Pleno aprobó el 17 de noviembre <a href='#pleno-noviembre-led-vive-piscina-cabeza-hermosa'>un préstamo de 11 millones de euros</a> para que la sociedad levante otras 107.",
-    "El PSOE celebró esta semana su propio acto con candidatos y con la alcaldesa, Ana Isabel Jiménez, como recogió El Panadero en la información sobre <a href='#junta-electoral-pp-carteles-calle-arahal-campana-29n'>los carteles retirados por orden de la Junta Electoral</a>."
-   ],
-   "seo": [
-    "campana-29n-alcala-tranvia-adelante-pp-vox",
-    "Campaña del 29N en Alcalá: tranvía, PP y Vox",
-    "Adelante Andalucía critica en Alcalá de Guadaíra los retrasos del tranvía; el PP trae a Juanma Moreno el domingo 22 y Vox reúne a sus candidatos.",
-    [
-     "elecciones generales 29N",
-     "Adelante Andalucía",
-     "tranvía de Alcalá",
-     "PP de Alcalá",
-     "Vox Alcalá",
-     "Juanma Moreno",
-     "vivienda protegida"
-    ]
-   ],
-   "actualizada": "2026-11-22T06:52"
-  },
-  {
-   "iso": "2026-11-20",
-   "hora": "22:06",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "junta-gobierno-plan-estrategico-turismo-cipaem",
-   "sec": "politica",
-   "kicker": "Junta de Gobierno",
-   "src": "Ana Isabel Jiménez (Facebook)",
-   "fuente_url": "https://www.facebook.com/1595493005932940/posts/1599800155502225",
-   "title": "La Junta de Gobierno de Alcalá aprueba el Plan Estratégico de Turismo y el convenio del CIPAEM",
-   "sub": "También avanza la contratación del mantenimiento, la reparación y la limpieza de los vehículos municipales",
-   "caption": "Resumen de los acuerdos de la Junta de Gobierno Local difundido por la alcaldesa.",
-   "foto": "junta-gobierno-plan-turismo-of.jpg",
-   "fotocredito": "Facebook de Ana Isabel Jiménez",
-   "encuadre": "contain",
-   "claves": [
-    "La Junta de Gobierno Local de Alcalá de Guadaíra aprobó el viernes 20 de noviembre el Plan Estratégico de Turismo de la ciudad.",
-    "Aprobó también el convenio con la Diputación de Sevilla para las actuaciones del CIPAEM en el Teatro Gutiérrez de Alba y el Auditorio Riberas del Guadaíra.",
-    "La Junta avanzó además en la contratación del mantenimiento, la reparación y la limpieza de los vehículos municipales."
-   ],
-   "body": [
-    "La Junta de Gobierno Local de Alcalá de Guadaíra aprobó el viernes 20 de noviembre el Plan Estratégico de Turismo de la ciudad y el convenio con la Diputación de Sevilla para las actuaciones artísticas del CIPAEM, según ha publicado la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook.",
-    "Según la alcaldesa, el plan de turismo es una herramienta para impulsar una oferta turística integrada, dar más visibilidad a la ciudad y generar nuevas oportunidades de actividad económica. La publicación no detalla el contenido del plan, su presupuesto ni el periodo que abarca.",
-    "El documento llega en un otoño con varias citas ligadas a la promoción de la ciudad. La empresa alcalareña Decoalbero <a href='#decoalbero-premio-turismo-industrial-industria-viva-2026'>ganó esta semana el Premio Turismo Industrial de la Diputación</a> en la categoría «Industria Viva», y <a href='#mes-del-pan-2026-record-3000-participantes'>el Mes del Pan superó por primera vez los 3.000 participantes</a>.",
-    "## Artes escénicas y vehículos",
-    "El convenio con la Diputación permitirá programar en el Teatro Gutiérrez de Alba y en el Auditorio Riberas del Guadaíra actuaciones del CIPAEM, el circuito con el que la institución provincial lleva espectáculos de artes escénicas y música a los municipios de la provincia.",
-    "La Junta de Gobierno avanzó además en la contratación del servicio de mantenimiento, reparación, mecánica y limpieza de los vehículos municipales, que la alcaldesa considera fundamental para el funcionamiento de los servicios públicos. Jiménez no ha precisado el importe ni el plazo de ese contrato.",
-    "La Junta de Gobierno Local es el órgano que reúne cada semana a la alcaldesa y a los concejales del equipo de gobierno para aprobar expedientes de gestión ordinaria, como contratos, convenios y planes, que no tienen que pasar por el Pleno."
-   ],
-   "seo": [
-    "junta-gobierno-plan-estrategico-turismo-alcala",
-    "Alcalá aprueba su Plan Estratégico de Turismo",
-    "La Junta de Gobierno de Alcalá de Guadaíra aprueba el Plan Estratégico de Turismo, el convenio del CIPAEM y avanza el contrato de vehículos municipales.",
-    [
-     "Junta de Gobierno Local",
-     "Plan Estratégico de Turismo",
-     "CIPAEM",
-     "Diputación de Sevilla",
-     "Teatro Gutiérrez de Alba",
-     "Ana Isabel Jiménez"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-20",
-   "hora": "07:25",
-   "id": "salario-minimo-2027-1286-euros-boe",
-   "sec": "economia",
-   "kicker": "Empleo",
-   "src": "BOE",
-   "fuente_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El salario mínimo subirá un 5,3 % en 2027 y quedará en 1.286 euros al mes",
-   "sub": "El BOE fija también un mínimo anual de 18.004 euros y 10,06 euros la hora para el empleo de hogar por horas",
-   "caption": "Gráfico con las nuevas cuantías del salario mínimo interprofesional para 2027.",
-   "foto": "salario-minimo-2027-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "El salario mínimo interprofesional será de 1.286 euros al mes o 42,87 euros al día desde el 1 de enero de 2027, un 5,3 % más que en 2026.",
-    "Ningún trabajador a jornada completa podrá cobrar menos de 18.004 euros al año, el equivalente a 14 pagas de 1.286 euros.",
-    "Los eventuales de hasta 120 días cobrarán al menos 60,88 euros por jornada y el empleo de hogar por horas, 10,06 euros la hora.",
-    "Las ayudas autonómicas y municipales que usan el salario mínimo como referencia mantienen en 2027 la cuantía anterior, salvo que se decida lo contrario."
-   ],
-   "body": [
-    "El salario mínimo interprofesional (SMI) será de 1.286 euros al mes en 2027, un 5,3 % más que en 2026, según el Real Decreto 1013/2026, publicado el jueves 19 de noviembre en el Boletín Oficial del Estado (BOE). Desde el 1 de enero, la subida afecta a los trabajadores de Alcalá de Guadaíra que cobran el mínimo legal.",
-    "El Consejo de Ministros aprobó la norma el martes 17 de noviembre, a propuesta del Ministerio de Trabajo y Economía Social. Para los sueldos que se pagan por días, el mínimo queda en 42,87 euros por jornada. En cómputo anual, ningún trabajador a jornada completa podrá cobrar menos de 18.004 euros, el equivalente a 14 pagas de 1.286 euros.",
-    "## Eventuales y empleo de hogar",
-    "Los trabajadores con contratos temporales que no pasen de 120 días en la misma empresa cobrarán al menos 60,88 euros por jornada, una cantidad que ya incluye la parte proporcional de domingos, festivos y las dos pagas extraordinarias. Las empleadas y empleados de hogar que trabajan por horas en régimen externo tendrán un mínimo de 10,06 euros por hora efectivamente trabajada.",
-    "El salario mínimo se cuenta solo en dinero: el pago en especie no puede rebajarlo. Los sueldos que en su conjunto y en cómputo anual ya superan esa cantidad no cambian, porque el decreto permite compensar la subida con los complementos que el trabajador ya cobra.",
-    "## Ayudas que usan el SMI como referencia",
-    "El decreto no actualiza las normas autonómicas y municipales que usan el salario mínimo para fijar el nivel de renta de una ayuda o el acceso a un servicio público. En ellas seguirá valiendo durante 2027 la cuantía anterior, salvo que la Junta de Andalucía o el propio Ayuntamiento decidan aplicar la nueva. Lo mismo ocurre con los contratos privados que toman el SMI como referencia, salvo que las partes acuerden otra cosa.",
-    "Según el preámbulo de la norma, la subida tiene en cuenta el informe que presentó el 3 de noviembre la Comisión Asesora para el Análisis del Salario Mínimo Interprofesional y busca que el SMI alcance el 60 % del salario medio. En Alcalá, el paro registrado bajó en octubre a 5.941 personas.",
-    "<span class='howto'><b>Salario mínimo 2027.</b> 1.286 euros al mes o 42,87 euros al día. Mínimo anual: 18.004 euros. Eventuales de hasta 120 días: 60,88 euros por jornada. Empleo de hogar por horas: 10,06 euros la hora. En vigor del 1 de enero al 31 de diciembre de 2027. Texto completo en el <a href='https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24189'>BOE</a>.</span>"
-   ],
-   "seo": [
-    "salario-minimo-2027-1286-euros",
-    "Salario mínimo 2027: 1.286 euros al mes, un 5,3 % más",
-    "El BOE fija el salario mínimo de 2027 en 1.286 euros al mes y 18.004 al año. Qué cambia para trabajadores y empleo de hogar en Alcalá de Guadaíra.",
-    [
-     "salario mínimo interprofesional",
-     "SMI 2027",
-     "BOE",
-     "empleo de hogar",
-     "Ministerio de Trabajo",
-     "empleo Alcalá de Guadaíra"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-20",
-   "hora": "07:25",
-   "id": "amalia-borrero-libro-aceituneras-historias-contadas",
-   "sec": "cultura",
-   "kicker": "Libros",
-   "src": "Ana Isabel Jiménez (Facebook)",
-   "fuente_url": "https://www.facebook.com/1595493005932940/posts/1598745202274387",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Un libro de Amalia Borrero recoge los recuerdos de las mujeres de los almacenes de aceitunas de Alcalá",
-   "sub": "«Al hilo de los recuerdos» se incorpora a la colección municipal Historias contadas, según ha informado la alcaldesa en sus redes",
-   "caption": "Amalia Borrero, con la alcaldesa, Ana Isabel Jiménez.",
-   "foto": "amalia-borrero-libro-aceituneras-of.jpg",
-   "fotocredito": "Facebook de Ana Isabel Jiménez",
-   "claves": [
-    "«Al hilo de los recuerdos», de Amalia Borrero, reúne historias de las mujeres que trabajaron en los almacenes de aceitunas de Alcalá de Guadaíra.",
-    "El libro se incorpora a la colección municipal Historias contadas, según ha publicado la alcaldesa, Ana Isabel Jiménez."
-   ],
-   "body": [
-    "«Al hilo de los recuerdos», un libro de Amalia Borrero, reúne las historias de las mujeres que trabajaron en los almacenes de aceitunas de Alcalá de Guadaíra. La obra se incorpora a la colección municipal Historias contadas, según ha publicado la alcaldesa, Ana Isabel Jiménez, en sus perfiles de Facebook e Instagram el jueves 19 de noviembre.",
-    "Según la alcaldesa, el libro recoge historias personales de mujeres que trabajaron en esos almacenes para sacar adelante a sus familias y que forman parte de la historia de la ciudad. Jiménez lo presenta como el retrato de una época que ayuda a entender la evolución de Alcalá y agradece a la autora su contribución a la memoria colectiva.",
-    "## Las aceituneras, en el centro",
-    "El trabajo de las aceituneras ha protagonizado otras actividades municipales este otoño. El ciclo «Paseando por Alcalá» abrió su edición el sábado 17 de octubre con una ruta dedicada a estas trabajadoras, en la que antiguas aceituneras contaron cómo lavaban, deshuesaban y rellenaban la aceituna en los almacenes.",
-    "La publicación de la alcaldesa no detalla dónde se puede conseguir el libro ni si habrá una presentación pública."
-   ],
-   "seo": [
-    "libro-amalia-borrero-aceituneras-alcala",
-    "Libro de Amalia Borrero sobre las aceituneras de Alcalá",
-    "«Al hilo de los recuerdos», de Amalia Borrero, recoge historias de las mujeres de los almacenes de aceitunas y entra en la colección Historias contadas.",
-    [
-     "Amalia Borrero",
-     "aceituneras",
-     "Historias contadas",
-     "memoria local",
-     "almacenes de aceitunas",
-     "libros"
     ]
    ]
   }
