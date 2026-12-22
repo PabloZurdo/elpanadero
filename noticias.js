@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "comparsa-el-patriota-reconocimiento-identidad-andaluza-ruta-blas-infante",
-    "fecha": "2026-12-07"
-   },
    {
     "id": "retablo-virgen-fatima-bendicion-iglesia-inmaculada-alcarazo",
     "fecha": "2026-12-08"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion",
     "fecha": "2026-12-21"
+   },
+   {
+    "id": "i-marcha-papa-noel-cronica-nocla-el-naranjo-alimentos-panales",
+    "fecha": "2026-12-22"
    }
   ]
  },
@@ -274,9 +274,9 @@ window.EP = {
   },
   {
    "cuando": "Dom 27 dic, 12.00-20.00",
-   "que": "«La ciudad de los cuentos de Navidad»: talleres, nevada y espectáculo de luces (aplazada del día 20 por la lluvia)",
+   "que": "«La ciudad de los cuentos de Navidad»: cuatro obras infantiles (12.30, 14.00, 16.00 y 17.30), talleres y concurso de postales",
    "donde": "Exterior de la Harinera del Guadaíra",
-   "noticia": "ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia",
+   "noticia": "ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil",
    "hasta": "2026-12-27"
   },
   {
@@ -393,6 +393,52 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-22",
+   "hora": "07:00",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10102/alcala-celebra-este-domingo-la-ciudad-de-los-cuentos-de-navidad-con-espectaculos-talleres-y-actividades-infantiles-en-la-harinera",
+   "title": "«La ciudad de los cuentos de Navidad» llena la Harinera el domingo 27 con cuatro obras infantiles y talleres",
+   "sub": "Las representaciones empiezan a las 12.30 y los talleres, el pasaporte de pruebas y el concurso de postales cierran a las 18.30",
+   "caption": "Cartel de «La ciudad de los cuentos de Navidad», en el exterior de la Harinera del Guadaíra el 27 de diciembre.",
+   "foto": "ciudad-cuentos-navidad-aplazada-27-diciembre-cartel-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "«La ciudad de los cuentos de Navidad» se celebra el domingo 27 de diciembre de 2026, de 12.00 a 20.00, en el exterior de la Harinera del Guadaíra, en Alcalá de Guadaíra.",
+    "Habrá cuatro representaciones infantiles: a las 12.30, a las 14.00, a las 16.00 y a las 17.30.",
+    "Los talleres, el pintacaras, la globoflexia y el concurso de postales funcionan de 12.00 a 18.30.",
+    "La organizan las delegaciones municipales de Cultura, Patrimonio y Museos y de Turismo."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha publicado el programa completo de «La ciudad de los cuentos de Navidad», que se celebra el domingo 27 de diciembre de 2026, de 12.00 a 20.00, en el exterior de la Harinera del Guadaíra. La jornada incluye cuatro representaciones inspiradas en cuentos y una franja de talleres continuos para niños.",
+    "La cita estaba prevista para el domingo 20, pero el Ayuntamiento <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>la aplazó una semana por la previsión de lluvia</a>. Para el domingo 27, la Agencia Estatal de Meteorología (AEMET) prevé en Alcalá cielo poco nuboso, una máxima de 19 grados y un 0 % de probabilidad de lluvia, según su predicción de la noche del lunes 21.",
+    "## Cuatro obras a lo largo del día",
+    "Las representaciones empiezan a las 12.30 con «La Navidad de Ernesto y Celestina». A las 14.00 llega «Una Navidad con Pippi»; a las 16.00, «Anoche», y a las 17.30, «Un copo de nieve en el bolsillo». El Ayuntamiento no ha detallado qué compañías las interpretan.",
+    "Entre las 12.00 y las 18.30 habrá actividades continuas: talleres creativos, pintacaras, globoflexia, creación de máscaras de fantasía y un taller para rellenar un miniroscón de Reyes. A ello se suman un castillo hinchable, el concurso de postales navideñas y un pasaporte de pruebas que se entrega a las 12.00 y sirve para recorrer las actividades.",
+    "El delegado de Cultura, Patrimonio y Museos, Christopher Rivas (Andalucía Por Sí), defiende en la nota municipal que «los cuentos tienen la capacidad de despertar la imaginación y reunir a distintas generaciones». La jornada la organizan su delegación y la de Turismo. En el primer anuncio, el Ayuntamiento citó también un espectáculo de luces y una nevada al final de la tarde.",
+    "Ese mismo domingo coinciden en Alcalá <a href='#i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda'>la I San Silvestre Solidaria</a>, por la mañana desde el Club de Tenis Oromana, y otras citas que recoge <a href='#semana-navidad-alcala-21-27-diciembre-agenda-pleno-pregon-harinera'>la agenda de la semana de Navidad</a>.",
+    "<span class='howto'><b>Lo práctico.</b> Domingo 27 de diciembre, de 12.00 a 20.00, exterior de la Harinera del Guadaíra. Entrega de pasaportes, 12.00. Obras: 12.30, 14.00, 16.00 y 17.30. Talleres y concurso de postales, hasta las 18.30. La nota municipal no indica que haga falta inscripción.</span>"
+   ],
+   "seo": [
+    "ciudad-cuentos-navidad-alcala-programa-harinera",
+    "Ciudad de los cuentos de Navidad en Alcalá: programa",
+    "Programa de «La ciudad de los cuentos de Navidad» en la Harinera de Alcalá de Guadaíra el 27 de diciembre: cuatro obras infantiles y talleres.",
+    [
+     "La ciudad de los cuentos de Navidad",
+     "Harinera del Guadaíra",
+     "Navidad 2026",
+     "teatro infantil",
+     "Christopher Rivas",
+     "agenda de Alcalá"
+    ]
+   ]
+  },
   {
    "id": "aira-cinco-recolectores-renting-1577336-euros-materia-organica",
    "sec": "alcala",
@@ -583,8 +629,7 @@ window.EP = {
      "villancicos",
      "Navidad 2026"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "cd-alcala-3-0-camas-cronica-jornada-16-primera-andaluza",
@@ -721,7 +766,8 @@ window.EP = {
      "Navidad 2026",
      "Alcalá+Deporte"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "amargura-igualas-costaleros-2027-21-22-enero-ensayos-mudas",
@@ -12044,231 +12090,6 @@ window.EP = {
     ]
    ],
    "actualizada": "2026-11-23T06:55"
-  },
-  {
-   "iso": "2026-11-21",
-   "hora": "21:52",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "concierto-bondad-candlelight-san-agustin-medio-millar",
-   "sec": "cultura",
-   "kicker": "Alcalá EnClave de Música",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10024/mas-de-medio-millar-de-espectadores-se-emocionan-con-la-musica-de-la-bondad-en-el-concierto-de-san-agustin",
-   "title": "Más de 500 personas llenan San Agustín en el concierto a la luz de las velas de la Bondad",
-   "sub": "El ciclo municipal Alcalá EnClave de Música sigue el 12 de diciembre en el Parque Centro y termina el 6 de marzo con un concierto conjunto de las dos bandas",
-   "caption": "Un momento del concierto «Bondad: Candlelight» en la parroquia de San Agustín, con miembros de la Agrupación Musical Cristo de la Bondad.",
-   "foto": "concierto-bondad-candlelight-san-agustin-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "Más de 500 espectadores asistieron en la parroquia de San Agustín de Alcalá de Guadaíra al concierto «Bondad: Candlelight» de la Agrupación Musical Santísimo Cristo de la Bondad, según el Ayuntamiento.",
-    "El concierto forma parte del ciclo municipal Alcalá EnClave de Música, que lleva a las dos formaciones musicales de la ciudad a distintos espacios.",
-    "Las próximas citas son el 12 de diciembre en el Parque Centro, con la Guadaíra Big Band; el 20 de febrero en el Centro San Miguel, y el 6 de marzo de 2027 en el Auditorio Riberas del Guadaíra."
-   ],
-   "body": [
-    "Más de medio millar de personas asistieron en la parroquia de San Agustín de Alcalá de Guadaíra al concierto «Bondad: Candlelight», que la Agrupación Musical Santísimo Cristo de la Bondad ofreció a la luz de las velas en la noche del viernes 20 de noviembre, según ha informado el Ayuntamiento. La cita forma parte del ciclo municipal Alcalá EnClave de Música.",
-    "El delegado de Turismo, Cultura, Patrimonio y Museos, Christopher Rivas, describió el concierto como un espectáculo «multisensorial» que unió la música, la acústica del templo y la iluminación de las velas. Rivas atribuyó la asistencia a la calidad del programa y agradeció la colaboración de la parroquia y de la Hermandad de la Borriquita, a la que pertenece la agrupación y que celebra estos días <a href='#borriquita-besamano-cristo-bondad-mantolin-cristo-rey'>el besamano del Cristo de la Bondad</a>.",
-    "## Un ciclo con las dos bandas de la ciudad",
-    "Alcalá EnClave de Música es una propuesta de la Delegación de Cultura para llevar la música a distintos lugares de la ciudad con las dos formaciones musicales alcalareñas: la Agrupación Musical Cristo de la Bondad y la Banda de Música de Alcalá, de la Asociación Musical Nuestra Señora del Águila. Según el Ayuntamiento, el ciclo ha permitido por primera vez conciertos conjuntos de las dos.",
-    "El programa ya había llevado al Castillo dos conciertos, uno de música andaluza y otro de bandas sonoras, y al Parque de Oromana un concierto nocturno de cámara con un cuarteto de saxofones de la Banda de Música.",
-    "## Próximas citas",
-    "El ciclo continuará el sábado 12 de diciembre en el Parque Centro con la actuación de la Guadaíra Big Band, de la Asociación Musical Nuestra Señora del Águila. El 20 de febrero se trasladará al Centro San Miguel, que acogerá el concierto «Bondad al piano» de la agrupación del Cristo de la Bondad.",
-    "La última cita será conjunta: el 6 de marzo de 2027, a las puertas de la Cuaresma, las dos formaciones ofrecerán un concierto de música procesional en el Auditorio Riberas del Guadaíra. El Ayuntamiento no ha detallado todavía los horarios ni si las próximas citas necesitarán entrada.",
-    "<span class='howto'><b>Alcalá EnClave de Música.</b> 12 de diciembre: Guadaíra Big Band en el Parque Centro. 20 de febrero: «Bondad al piano» en el Centro San Miguel. 6 de marzo de 2027: concierto conjunto de música procesional en el Auditorio Riberas del Guadaíra. Información en alcaladeguadaira.es.</span>"
-   ],
-   "seo": [
-    "concierto-bondad-candlelight-san-agustin-alcala",
-    "Concierto de la Bondad a la luz de las velas en Alcalá",
-    "Más de 500 personas asistieron en San Agustín al concierto a la luz de las velas de la Bondad, dentro del ciclo Alcalá EnClave de Música de Alcalá.",
-    [
-     "Agrupación Musical Cristo de la Bondad",
-     "Alcalá EnClave de Música",
-     "parroquia de San Agustín",
-     "Christopher Rivas",
-     "Banda de Música de Alcalá",
-     "Guadaíra Big Band"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-21",
-   "hora": "21:52",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "retirada-costillar-chicharron-carne-mechada-horneados-lora",
-   "sec": "alcala",
-   "kicker": "Seguridad alimentaria",
-   "src": "El Panadero",
-   "title": "Sanidad retira costillar, chicharrón y carne mechada de Horneados Lora vendidos en Alcalá",
-   "sub": "Los tres productos, envasados al vacío, se elaboraban en un obrador de Sevilla sin autorización sanitaria y llegaron también a comercios de la capital y de Dos Hermanas",
-   "caption": "Una pieza de carne envasada al vacío. Imagen de recurso.",
-   "foto": "retirada-productos-carnicos-horneados-lora-stock.jpg",
-   "fotocredito": "Unsplash",
-   "claves": [
-    "La Consejería de Presidencia, Sanidad y Emergencias de la Junta de Andalucía y el Ayuntamiento de Sevilla han retirado del mercado el costillar de cerdo, el chicharrón de Cádiz y la carne mechada de la marca Horneados Lora.",
-    "Los productos, listos para el consumo y envasados al vacío, se distribuyeron en establecimientos de Alcalá de Guadaíra, Dos Hermanas y Sevilla capital.",
-    "Sanidad recomienda no consumirlos y devolverlos al establecimiento donde se compraron."
-   ],
-   "body": [
-    "La Consejería de Presidencia, Sanidad y Emergencias de la Junta de Andalucía y el Ayuntamiento de Sevilla han retirado del mercado tres productos cárnicos de la marca Horneados Lora que se han vendido en comercios de Alcalá de Guadaíra: costillar de cerdo, chicharrón de Cádiz y carne mechada. Los tres se comercializaban envasados al vacío y listos para el consumo.",
-    "Según la información disponible, los productos se distribuyeron en establecimientos de Sevilla capital y de los municipios de Alcalá de Guadaíra y Dos Hermanas. Las autoridades sanitarias no han hecho pública la lista de comercios que los recibieron ni los lotes afectados.",
-    "## Un obrador sin autorización",
-    "La retirada se ha decidido después de comprobar que un comercio minorista de Sevilla capital elaboraba estos productos en un obrador que no tenía la autorización sanitaria obligatoria. De acuerdo con el informe de la inspección municipal de Sevilla, el local tampoco cumplía los requisitos exigidos para sus equipos e instalaciones y no tenía un sistema de autocontrol adecuado, el procedimiento con el que una empresa alimentaria vigila por sí misma los riesgos de lo que produce.",
-    "La actividad del obrador ha quedado suspendida. Las actuaciones sobre el establecimiento siguen abiertas a la espera de los resultados de los análisis de laboratorio.",
-    "Inspectores del Ayuntamiento de Sevilla y de la Consejería están comprobando que los establecimientos que recibieron los productos los han retirado de la venta.",
-    "## Qué hacer si se ha comprado",
-    "Sanidad recomienda a quienes tengan en casa alguno de estos tres productos de Horneados Lora que no los consuman y que los devuelvan en el establecimiento donde los compraron.",
-    "<span class='howto'><b>Productos retirados.</b> Marca Horneados Lora: costillar de cerdo, chicharrón de Cádiz y carne mechada, envasados al vacío y listos para el consumo. Qué hacer: no consumirlos y devolverlos en el comercio donde se compraron. Zonas de distribución: Alcalá de Guadaíra, Dos Hermanas y Sevilla capital.</span>"
-   ],
-   "seo": [
-    "retirada-costillar-chicharron-carne-mechada-horneados-lora-alcala",
-    "Retiran costillar, chicharrón y carne mechada en Alcalá",
-    "Sanidad retira costillar de cerdo, chicharrón de Cádiz y carne mechada de Horneados Lora, vendidos en Alcalá y elaborados en un obrador sin autorización.",
-    [
-     "Horneados Lora",
-     "alerta sanitaria",
-     "seguridad alimentaria",
-     "Junta de Andalucía",
-     "carne mechada",
-     "chicharrón de Cádiz",
-     "Dos Hermanas"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-21",
-   "hora": "21:52",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "pena-ajedrecistica-oromana-division-honor-marbella-2026",
-   "sec": "deportes",
-   "kicker": "Ajedrez",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8444/la-pena-ajedrecistica-oromana-compite-en-el-campeonato-de-espana-de-division-de-honor",
-   "title": "La Peña Ajedrecística Oromana juega en Marbella el Campeonato de España de División de Honor",
-   "sub": "El club alcalareño compite hasta el 26 de noviembre como Oromana CEN Solutions, con cinco grandes maestros en su plantilla",
-   "caption": "Cartel de la Peña Ajedrecística Oromana con la plantilla del equipo Oromana CEN Solutions para el Campeonato de España de División de Honor.",
-   "foto": "pena-ajedrecistica-oromana-division-honor-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "encuadre": "contain",
-   "claves": [
-    "La Peña Ajedrecística Oromana, de Alcalá de Guadaíra, disputa del 20 al 26 de noviembre en Marbella el Campeonato de España por Equipos de Clubes de División de Honor.",
-    "El equipo compite con el nombre de Oromana CEN Solutions y cuenta con cinco grandes maestros: Nodirbek Yakubboev, Parham Maghsoodloo, David Antón Guijarro, Benjamin Gledura y Alan Pichot.",
-    "El presidente del club, José Manuel Gómez Solís, es el delegado del equipo durante el campeonato."
-   ],
-   "body": [
-    "La Peña Ajedrecística Oromana, de Alcalá de Guadaíra, disputa desde el viernes 20 y hasta el jueves 26 de noviembre en Marbella (Málaga) el Campeonato de España por Equipos de Clubes de División de Honor, la máxima categoría del ajedrez español, según ha informado Alcalá+Deporte, el portal deportivo municipal.",
-    "El club compite con el nombre de Oromana CEN Solutions, por su patrocinador, y se enfrenta en esta fase a los mejores clubes del país. Para esta edición ha reforzado su plantilla con jugadores de nivel nacional e internacional.",
-    "## Cinco grandes maestros",
-    "El equipo alcalareño lo forman los grandes maestros Nodirbek Yakubboev, Parham Maghsoodloo, David Antón Guijarro, Benjamin Gledura y Alan Pichot; los maestros internacionales Sara Khadem e Ismael Alshameary Puente; el maestro FIDE Carlos J. Bernabéu López, y Juan Chacón Pérez.",
-    "El presidente de la Peña, José Manuel Gómez Solís, ejerce de delegado del equipo durante el campeonato. El club ha agradecido el apoyo de sus patrocinadores, en especial de CEN Solutions, al que atribuye que pueda competir con una plantilla de este nivel.",
-    "La de este año es una nueva participación de la Peña en la División de Honor, en la que, según Alcalá+Deporte, el club sigue consolidando su trayectoria deportiva.",
-    "El torneo coincide con otra cita de un deportista de la ciudad: el alcalareño Diogo Miguel Silva <a href='#diogo-miguel-silva-titulo-mundial-k1-puerto-santa-maria'>disputa el domingo 22 de noviembre el título mundial de K1</a> en El Puerto de Santa María.",
-    "<span class='howto'><b>Campeonato de España por Equipos de Clubes de División de Honor.</b> Del 20 al 26 de noviembre de 2026, en Marbella (Málaga). Equipo: Oromana CEN Solutions (Peña Ajedrecística Oromana, Alcalá de Guadaíra).</span>"
-   ],
-   "seo": [
-    "pena-ajedrecistica-oromana-division-honor-marbella",
-    "Peña Ajedrecística Oromana, en la División de Honor",
-    "La Peña Ajedrecística Oromana de Alcalá juega en Marbella hasta el 26 de noviembre el Campeonato de España de División de Honor con cinco grandes maestros.",
-    [
-     "Peña Ajedrecística Oromana",
-     "ajedrez",
-     "División de Honor",
-     "Campeonato de España por Equipos",
-     "Marbella",
-     "CEN Solutions"
-    ]
-   ]
-  },
-  {
-   "id": "cartel-cabalgata-reyes-2027-mariano-fernandez-goncer",
-   "sec": "cultura",
-   "kicker": "Cabalgata de Reyes",
-   "iso": "2026-11-21",
-   "hora": "07:24",
-   "src": "Cabalgata de Reyes Magos de Alcalá (Facebook)",
-   "fuente_url": "https://www.facebook.com/1852796172875241/posts/1858451555643036",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Mariano Fernández Goncer firma el cartel de la Cabalgata de Reyes de Alcalá de 2027",
-   "sub": "La obra muestra a niños recogiendo caramelos al paso de los Reyes Magos, con sus siluetas al fondo y una estrella sobre el camino",
-   "caption": "Cartel de la Cabalgata de Reyes Magos de Alcalá de Guadaíra 2027.",
-   "foto": "cartel-cabalgata-reyes-2027-cartel-of.jpg",
-   "fotocredito": "Facebook de la Cabalgata de Reyes Magos de Alcalá",
-   "encuadre": "contain",
-   "claves": [
-    "El cartel de la Cabalgata de Reyes Magos de Alcalá de Guadaíra de 2027 es obra de Mariano Fernández Goncer.",
-    "La asociación lo dio a conocer el viernes 20 de noviembre en su perfil de Facebook.",
-    "La imagen muestra a niños recogiendo caramelos, con las siluetas de los tres Reyes, una estrella y una farola al fondo.",
-    "La cabalgata recorrerá Alcalá la tarde del martes 5 de enero de 2027."
-   ],
-   "body": [
-    "La Asociación de la Cabalgata de Reyes Magos de Alcalá de Guadaíra ha dado a conocer el cartel de su desfile de 2027, obra de Mariano Fernández Goncer. La entidad lo publicó en la noche del viernes 20 de noviembre en su perfil de Facebook, a mes y medio de la cabalgata, que recorrerá la ciudad la tarde del martes 5 de enero.",
-    "Según la descripción de la propia asociación, la imagen recoge una escena que reconoce cualquier vecino: niños pequeños recogiendo los caramelos que han dejado a su paso los Reyes Magos. Al fondo aparecen las siluetas de Melchor, Gaspar y Baltasar, una estrella que ilumina el camino y la luz cálida de una farola. La asociación la define como «una estampa llena de nostalgia y ternura» que transmite la Navidad «sin necesidad de mostrar demasiado».",
-    "En su publicación, la entidad agradece también a Bodega Góngora su colaboración con la cabalgata, que mantiene un año más. La Hermandad de San Mateo, de la que el autor es hermano, lo ha felicitado en sus redes junto a la asociación por una obra que, a juicio de la hermandad, «representa la ilusión de los niños».",
-    "## Las próximas citas de la cabalgata",
-    "El cartel llega después de que la asociación comunicara a principios de noviembre, con visitas por sorpresa a sus casas, quiénes serán Melchor, Gaspar y Baltasar. Su siguiente cita es el domingo 22 de noviembre, cuando representa en el Auditorio Riberas del Guadaíra un musical solidario de «La Cenicienta» para recaudar fondos para su obra social. Las entradas cuestan 15 euros y se venden en la plataforma Giglon y en la taquilla del auditorio el mismo día.",
-    "Las cabalgatas de barrio también avanzan en sus preparativos. La de Silos, ReyeSilos, celebra este sábado 21 de noviembre su almuerzo de coronación en la Hacienda La Caridad, y la del Campo de las Beatas <a href='#cabalgatas-beduinos-campo-beatas-almuerzo-coronacion-reyesilos'>repartió esta semana las papeletas de sitio para sus beduinos</a>. La asociación no ha detallado si el original del cartel se expondrá al público.",
-    "<span class='howto'><b>Cabalgata de Reyes Magos de Alcalá de Guadaíra 2027.</b> Desfile: tarde del martes 5 de enero de 2027. Cartel: obra de Mariano Fernández Goncer. Próxima cita: musical solidario «La Cenicienta», domingo 22 de noviembre, Auditorio Riberas del Guadaíra; entradas a 15 euros en Giglon y en taquilla.</span>"
-   ],
-   "seo": [
-    "cartel-cabalgata-reyes-alcala-2027-mariano-fernandez-goncer",
-    "Cartel de la Cabalgata de Reyes de Alcalá 2027",
-    "Mariano Fernández Goncer firma el cartel de la Cabalgata de Reyes Magos de Alcalá de Guadaíra de 2027: niños, caramelos y las siluetas de los Reyes.",
-    [
-     "Cabalgata de Reyes de Alcalá",
-     "Mariano Fernández Goncer",
-     "Reyes Magos 2027",
-     "Hermandad de San Mateo",
-     "Navidad en Alcalá",
-     "cartel"
-    ]
-   ]
-  },
-  {
-   "id": "dulce-nombre-zambomba-antonio-canales-20-diciembre-belen",
-   "sec": "hermandades",
-   "kicker": "Dulce Nombre",
-   "iso": "2026-11-21",
-   "hora": "07:24",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=bD3RUmxfiaE&t=0s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El Dulce Nombre celebrará el 20 de diciembre su primera zambomba con el artista flamenco Antonio Canales",
-   "sub": "La hermandad pide un donativo de 5 euros por entrada para un aforo de 600 personas e inaugurará su Belén el 8 de diciembre",
-   "caption": "Representantes de la Hermandad del Dulce Nombre, durante la entrevista.",
-   "foto": "dulce-nombre-zambomba-entrevista-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Hermandad del Dulce Nombre celebrará su primera zambomba el domingo 20 de diciembre con Antonio Canales y su cuadro flamenco.",
-    "La entrada será un donativo de 5 euros y el aforo, de 600 personas.",
-    "El Belén de la hermandad se inaugurará el martes 8 de diciembre a las 17.30, con una exaltación de la Navidad de Santiago Cano González.",
-    "Los ingresos del merchandising, incluido el catálogo «Esencias de caridad», van a la bolsa de caridad."
-   ],
-   "body": [
-    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra celebrará el domingo 20 de diciembre su primera zambomba, con la actuación del artista flamenco Antonio Canales y su cuadro flamenco. La entrada será un donativo de 5 euros y el aforo, de 600 personas, según explicaron a El Panadero miembros de su Junta de Gobierno en el programa Alcalá Cofrade.",
-    "La fecha, posterior a la de otras zambombas de la ciudad, la marcó la agenda del artista. Según el hermano mayor, Canales lleva años queriendo colaborar con la hermandad y el 20 de diciembre, el domingo anterior al sorteo de la Lotería de Navidad, era el único día que tenía libre. La hermandad asegura que la cita se celebrará aunque llueva, porque el espacio cuenta con dependencias cubiertas, aunque no detalló el lugar.",
-    "La zambomba servirá también para estrenar la nueva línea de ropa de la hermandad, con un logotipo diseñado por Antonio Jaén que acompañará todo 2027, año de su 75 aniversario fundacional. Los miembros de la junta acudirán uniformados con esa línea. La hermandad publicará en breve el cartel del evento con las empresas que colaboran.",
-    "## Un catálogo para la bolsa de caridad",
-    "Los ingresos del merchandising se destinan a la bolsa de caridad de la hermandad. El diputado de comunicación explicó que se ha añadido un catálogo solidario, «Esencias de caridad», con velas de Adviento, aromas para armarios y cajoneras y adornos para el árbol y la casa. Según la hermandad, las velas de Adviento fueron lo más vendido el año pasado y este año se ha triplicado el pedido. El catálogo está en sus redes sociales.",
-    "La hermandad inaugurará además su Belén el martes 8 de diciembre a las 17.30, con una exaltación de la Navidad a cargo del hermano Santiago Cano González y la actuación de su coro. Según el hermano mayor, el Belén tendrá este año «una peculiaridad muy especial» que no quiso adelantar.",
-    "Estas citas preceden al <a href='#dulce-nombre-75-aniversario-programa-2027'>programa del 75 aniversario</a>, que arrancará el 30 de diciembre con la presentación del cartel de José Cabrera Lasso de la Vega. Los miembros de la junta precisaron que la única salida extraordinaria de la Virgen será la del domingo 11 de abril: la de septiembre es la procesión de tercia que su regla 16 prevé cuando el 12 de septiembre, festividad del Dulce Nombre de María, cae en domingo, como ocurrirá en 2027.",
-    "<span class='howto'><b>Dulce Nombre, próximas citas.</b> Martes 8 de diciembre, 17.30: inauguración del Belén, con exaltación de la Navidad de Santiago Cano González. Domingo 20 de diciembre: primera zambomba, con Antonio Canales y su cuadro flamenco; donativo de 5 euros y aforo de 600 personas. Catálogo «Esencias de caridad»: en las redes sociales de la hermandad.</span>"
-   ],
-   "seo": [
-    "dulce-nombre-zambomba-antonio-canales-belen-alcala",
-    "Zambomba del Dulce Nombre con Antonio Canales en Alcalá",
-    "El Dulce Nombre de Alcalá de Guadaíra celebrará el 20 de diciembre su primera zambomba con Antonio Canales, con donativo de 5 euros y aforo de 600.",
-    [
-     "Hermandad del Dulce Nombre",
-     "Antonio Canales",
-     "zambomba",
-     "Belén",
-     "Navidad en Alcalá",
-     "75 aniversario"
-    ]
-   ]
   }
  ]
 };
