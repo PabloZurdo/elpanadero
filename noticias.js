@@ -390,9 +390,111 @@ window.EP = {
    "donde": "Lugar por confirmar",
    "noticia": "amargura-igualas-costaleros-2027-21-22-enero-ensayos-mudas",
    "hasta": "2027-01-22"
+  },
+  {
+   "cuando": "Mar 29 dic, 17:00",
+   "que": "Sorteo de las 107 viviendas protegidas de Mar Mediterráneo",
+   "donde": "Auditorio Riberas del Guadaíra",
+   "noticia": "sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario",
+   "hasta": "2026-12-29"
   }
  ],
  "noticias": [
+  {
+   "id": "presupuesto-2027-aprobado-pleno-oposicion-abandona-salon",
+   "sec": "politica",
+   "kicker": "Presupuesto 2027",
+   "iso": "2026-12-22",
+   "hora": "21:59",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=Mv94x624IO0&t=1s",
+   "title": "Alcalá aprueba su presupuesto de 2027, de 161 millones, después de que la oposición abandone el Pleno",
+   "sub": "PP, Vox, Alcalá Nos Importa y el concejal no adscrito salieron antes de la votación; las cuentas no estarán en vigor el 1 de enero",
+   "caption": "Miembros del gobierno municipal de Alcalá de Guadaíra, en la imagen que difundió el Ayuntamiento con la aprobación del presupuesto de 2027.",
+   "foto": "presupuesto-2027-aprobado-gobierno-municipal-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Pleno de Alcalá de Guadaíra aprobó el 22 de diciembre de 2026 el presupuesto municipal de 2027, de 161 millones de euros, y 183 millones en el consolidado con Aira y VIVE Alcalá.",
+    "Los concejales de PP, Vox, Alcalá Nos Importa y el no adscrito abandonaron el salón tras la intervención del portavoz del PP, Esaú Pérez, y no votaron.",
+    "Las cuentas salieron adelante solo con los votos de PSOE y Andalucía Por Sí.",
+    "La aprobación definitiva será en enero, así que 2027 empezará con el presupuesto de 2026 prorrogado."
+   ],
+   "body": [
+    "El Pleno del Ayuntamiento de Alcalá de Guadaíra aprobó el martes 22 de diciembre de 2026 el presupuesto municipal de 2027, de 161 millones de euros, con los votos de PSOE y Andalucía Por Sí. Los grupos de la oposición abandonaron el salón de plenos antes de la votación en protesta por la forma en que se han tramitado las cuentas.",
+    "La sesión extraordinaria empezó a las 8:00. La salida se produjo al acabar la intervención del portavoz del PP, Esaú Pérez, último en hablar de la oposición. «No vamos a legitimar con nuestro voto ni con nuestra presencia una votación a todas luces injusta», dijo antes de anunciar que los grupos se marchaban. Con él salieron los concejales de Vox, Alcalá Nos Importa y el no adscrito, Manuel Araujo.",
+    "Pérez sostuvo que la oposición no ha podido participar en la elaboración del presupuesto y que el gobierno ha «vaciado de contenido» el Pleno. El portavoz de Vox, Pedro Navarro, se negó a debatir las partidas y centró su intervención en lo que considera falta de respeto a la institución. Los dos grupos han criticado en los últimos días <a href='#presupuesto-2027-alcala-nos-importa-rectificacion-pp-repetir-comisiones'>los plazos de las comisiones informativas</a>.",
+    "## Qué defiende el gobierno",
+    "Según el Ayuntamiento, es el presupuesto más alto de la historia de la ciudad. Con las empresas municipales Aira y VIVE Alcalá, las cuentas consolidadas superan los 183 millones. La delegada de Hacienda y portavoz municipal, Ángeles Ballesteros (PSOE), afirmó tras el Pleno que el presupuesto ha crecido un 45 % desde 2023 y que cumple los compromisos del mandato.",
+    "La nota municipal destaca 26 millones de inversión de VIVE Alcalá para construir viviendas: las 107 en venta de Mar Mediterráneo, las 84 de alquiler del Zacatín, 100 en Montecarmelo y el estudio previo de 600 en Los Cercadillos. El gasto en mantenimiento y servicios sube 3,3 millones y los impuestos no suben.",
+    "En declaraciones a El Panadero, Ballesteros lamentó que la oposición se fuera «sin poner nada positivo encima de la mesa». El portavoz de Andalucía Por Sí y delegado de Cultura, Christopher Rivas, admitió que «sería deseable tener un mayor plazo», pero criticó que un proyecto que aspire a gobernar «se levante de la silla» sin debatir las cuentas.",
+    "## Las críticas de la oposición",
+    "El portavoz de Alcalá Nos Importa, José Luis Roldán, recordó en el Pleno que su grupo registró el 1 de diciembre <a href='#alcala-nos-importa-presupuesto-alternativo-2027-145-millones'>un presupuesto alternativo</a> y puso en duda las previsiones de ingresos, la deuda y el recorte de inversiones reales. También calificó las cuentas de «presupuesto envenenado» para el gobierno que salga de las elecciones municipales de mayo de 2027. Araujo habló de «recortes» y de un «regalito» para ese gobierno. En declaraciones a El Panadero, ambos criticaron que el Pleno se celebrara a primera hora y el día del sorteo de la Lotería de Navidad.",
+    "La presidenta local del PP, Sandra González, acusa al gobierno en el perfil de Facebook del partido de «inflar» el presupuesto para que cuadren las cuentas, de disparar la deuda y de prever más privatizaciones. «Hipotecarán el futuro de Alcalá toda una década», afirma. PP y Vox convocaron por la tarde una rueda de prensa conjunta con Alcalá Nos Importa y Araujo.",
+    "Roldán subrayó que, pese a las prisas, 2027 empezará con el presupuesto de 2026 prorrogado. La ley exige que la aprobación definitiva sea antes del 31 de diciembre para que las cuentas entren en vigor el 1 de enero, y entre medias deben pasar 15 días hábiles de exposición pública.",
+    "<span class='howto'><b>Qué viene ahora.</b> El presupuesto aprobado de forma inicial se anunciará en el Boletín Oficial de la Provincia de Sevilla. Desde entonces habrá 15 días hábiles para presentar reclamaciones. El gobierno municipal prevé la aprobación definitiva en enero de 2027.</span>"
+   ],
+   "seo": [
+    "presupuesto-2027-alcala-aprobado-oposicion-abandona-pleno",
+    "Presupuesto 2027 de Alcalá: aprobado sin la oposición",
+    "El Pleno de Alcalá de Guadaíra aprueba el presupuesto de 2027, de 161 millones, con los votos de PSOE y AxSí, tras salir PP, Vox, ANI y el no adscrito.",
+    [
+     "presupuesto municipal 2027",
+     "Pleno de Alcalá de Guadaíra",
+     "Esaú Pérez",
+     "Ángeles Ballesteros",
+     "Alcalá Nos Importa",
+     "Vox Alcalá",
+     "Andalucía Por Sí"
+    ]
+   ],
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia"
+  },
+  {
+   "id": "sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario",
+   "sec": "alcala",
+   "kicker": "Vivienda",
+   "iso": "2026-12-22",
+   "hora": "21:59",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10105/alcala-celebrara-el-29-de-diciembre-el-sorteo-de-las-107-viviendas-protegidas-de-avenida-mar-mediterraneo",
+   "title": "El sorteo de las 107 viviendas protegidas de Mar Mediterráneo será el 29 de diciembre en el Auditorio",
+   "sub": "VIVE Alcalá hará dos sorteos ante notario, uno para 103 pisos y otro para cuatro adaptados, y pide revisar el número asignado porque las listas se han renumerado",
+   "caption": "Reunión del Consejo de Administración de VIVE Alcalá, la empresa pública de vivienda del Ayuntamiento de Alcalá de Guadaíra.",
+   "foto": "vive-alcala-consejo-sorteo-mar-mediterraneo-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "VIVE Alcalá sorteará las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo el martes 29 de diciembre de 2026 a las 17:00, en el Auditorio Riberas del Guadaíra.",
+    "Habrá dos sorteos ante notario: 103 viviendas para el cupo general y cuatro para personas con movilidad reducida, con listas de suplentes.",
+    "Las listas definitivas se han renumerado tras las últimas correcciones, por lo que el número de cada solicitante puede haber cambiado."
+   ],
+   "body": [
+    "La empresa municipal de vivienda de Alcalá de Guadaíra, VIVE Alcalá, sorteará el martes 29 de diciembre de 2026 las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo. El acto será público y ante notario, a las 17:00 en el Auditorio Riberas del Guadaíra, según ha informado el Ayuntamiento este martes 22.",
+    "La fecha la ha aprobado el Consejo de Administración de VIVE Alcalá. Cuando la empresa publicó <a href='#listas-definitivas-107-viviendas-mar-mediterraneo-vive-sorteo'>las listas definitivas de admitidos</a>, el pasado viernes 18, el día del sorteo aún no estaba fijado. Las listas suman 2.181 inscripciones, según el recuento que hizo entonces El Panadero.",
+    "## Dos sorteos y listas de suplentes",
+    "El procedimiento se divide en dos sorteos. En el primero se reparten 103 viviendas del cupo general. En el segundo, las cuatro reservadas a personas con movilidad reducida. De cada uno saldrá también una lista ordenada de suplentes, que entrarán si algún adjudicatario no cumple los requisitos o renuncia.",
+    "VIVE Alcalá pide a los participantes que vuelvan a consultar las listas definitivas. Tras las últimas correcciones hechas de oficio, los listados se han renumerado y el número asignado a cada solicitante puede haber cambiado.",
+    "El resultado del sorteo será provisional. Los adjudicatarios serán citados uno a uno para conocer las características de su vivienda y las condiciones económicas, y la empresa comprobará antes de la adjudicación definitiva que cumplen los requisitos.",
+    "Las viviendas tienen dos dormitorios y cuestan 115.000 euros, más 15.000 por la plaza de garaje y el trastero. La Diputación de Sevilla ha concedido al Ayuntamiento <a href='#diputacion-anticipo-cinco-millones-107-vpo-mar-mediterraneo-fear-vivienda'>un anticipo de cinco millones de euros</a> para esta promoción.",
+    "La alcaldesa, Ana Isabel Jiménez, vincula el sorteo a la política de suelo del gobierno municipal. El Ayuntamiento suma estas 107 viviendas a las 84 de alquiler asequible proyectadas en la Cornisa del Zacatín, 191 en total, y prevé nuevas promociones en Los Cercadillos y Montecarmelo a partir de 2027. El presupuesto municipal de 2027, <a href='#presupuesto-2027-aprobado-pleno-oposicion-abandona-salon'>aprobado este martes en el Pleno</a>, reserva 26 millones de euros de inversión de VIVE Alcalá para vivienda.",
+    "<span class='howto'><b>Cuándo y dónde.</b> Martes 29 de diciembre de 2026, a las 17:00, en el Auditorio Riberas del Guadaíra. <b>Listas.</b> En la sede electrónica de VIVE Alcalá (vivealcaladeguadaira.sedelectronica.es). <b>Dudas.</b> Teléfono 854 52 62 32 y correo contacto@vivealcaladeguadaira.es.</span>"
+   ],
+   "seo": [
+    "sorteo-viviendas-protegidas-mar-mediterraneo-alcala",
+    "Sorteo de las 107 VPO de Mar Mediterráneo: 29 de diciembre",
+    "VIVE Alcalá sorteará ante notario las 107 viviendas protegidas de Mar Mediterráneo el 29 de diciembre a las 17:00 en el Auditorio Riberas del Guadaíra.",
+    [
+     "VIVE Alcalá",
+     "viviendas protegidas",
+     "Mar Mediterráneo",
+     "sorteo de vivienda",
+     "Auditorio Riberas del Guadaíra",
+     "vivienda asequible"
+    ]
+   ],
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia"
+  },
   {
    "id": "ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil",
    "sec": "cultura",
