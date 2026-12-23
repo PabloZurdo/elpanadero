@@ -394,6 +394,244 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "hotel-oromana-tribunal-inadmite-tercer-recurso-multa-1500-euros",
+   "sec": "economia",
+   "kicker": "Hotel Oromana",
+   "iso": "2026-12-23",
+   "hora": "23:46",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10107/la-licitacion-del-hotel-oromana-sigue-adelante-tras-la-inadmision-del-tercer-recurso-y-una-multa-de-1500-euros-a-la-empresa-recurrente",
+   "title": "El tribunal de contratos rechaza el tercer recurso contra el Hotel Oromana y multa con 1.500 euros a la empresa",
+   "sub": "La licitación sigue como estaba y el plazo para presentar solicitudes acaba el 18 de enero",
+   "caption": "Fachada principal del Hotel Oromana, en Alcalá de Guadaíra.",
+   "foto": "hotel-oromana-tercer-recurso-inadmitido-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Tribunal Administrativo de Recursos Contractuales de Andalucía ha inadmitido el tercer recurso contra la concesión del Hotel Oromana de Alcalá de Guadaíra.",
+    "La resolución, del 15 de diciembre de 2026, aprecia temeridad manifiesta e impone una multa de 1.500 euros a Iniciativas Sociales Productivas S.L.",
+    "El Ayuntamiento no tiene que cambiar los pliegos y las empresas pueden presentar su solicitud hasta el 18 de enero de 2027."
+   ],
+   "body": [
+    "El Tribunal Administrativo de Recursos Contractuales de Andalucía ha inadmitido el tercer recurso contra la licitación del Hotel Oromana, en Alcalá de Guadaíra, y ha multado con 1.500 euros a la empresa que lo presentó, Iniciativas Sociales Productivas S.L. Lo ha comunicado el Ayuntamiento, que mantiene abierto el plazo de solicitudes hasta el 18 de enero de 2027.",
+    "La decisión figura en la Resolución 830/2026, del 15 de diciembre, que el Ayuntamiento recibió el día 17. La empresa había registrado el recurso el 14 de diciembre, un día antes, contra el anuncio de licitación que se publicó tras la última revisión de los pliegos.",
+    "## Por qué hay multa",
+    "Según la nota municipal, el tribunal considera que el escrito no contenía argumentos para impugnar el anuncio y aprecia «temeridad manifiesta». Por eso no entra en el fondo del asunto y aplica la sanción prevista en la Ley de Contratos del Sector Público.",
+    "La consecuencia práctica es que el procedimiento no se detiene. El Ayuntamiento no tiene que modificar las condiciones ni volver a una fase anterior, como sí ocurrió con los dos primeros recursos.",
+    "## Los dos recursos anteriores",
+    "El mismo tribunal estimó en parte <a href='#hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion'>el segundo recurso el 18 de noviembre</a>. Anuló los apartados que puntuaban las inversiones adicionales de los aspirantes, porque no explicaban con claridad cómo se convertían en puntos, y ordenó suprimir las mejoras libres. El Ayuntamiento corrigió los pliegos y <a href='#hotel-oromana-tercera-licitacion-concesion-plazo-18-enero'>sacó la concesión por tercera vez</a> en diciembre.",
+    "Vox ha criticado estos retrasos y los atribuye a la falta de planificación del gobierno municipal. El delegado de Turismo, Christopher Rivas (Andalucía Por Sí), <a href='#vox-plan-turismo-oromana-museo-rivas-responde-cuestiones-tecnicas'>ha defendido que se debían a cuestiones técnicas</a>.",
+    "Tras la nueva resolución, Rivas afirma en la nota que «el objetivo municipal es avanzar en un procedimiento de contratación que permita renovar y ampliar el Hotel Oromana», con las condiciones de la concesión «claramente definidas».",
+    "## Qué pasa a partir de ahora",
+    "El contrato se adjudica por procedimiento restringido, que tiene dos fases. En la primera, que termina el 18 de enero, las empresas interesadas presentan su solicitud. El Ayuntamiento elegirá después hasta cinco candidatos, que tendrán que entregar su proyecto. No hay fecha anunciada para la adjudicación.",
+    "La concesión dura 40 años y tiene un valor estimado de casi 30 millones de euros. Obliga a rehabilitar y modernizar el edificio, permite ampliarlo y busca que el establecimiento sea un hotel de cuatro estrellas.",
+    "<span class='howto'><b>Datos de la licitación.</b> Contrato: concesión para rehabilitar y explotar el Hotel Oromana durante 40 años. Plazo de solicitudes: hasta el 18 de enero de 2027. Pliegos: Plataforma de Contratación del Sector Público (contrataciondelestado.es), perfil del Ayuntamiento de Alcalá de Guadaíra.</span>"
+   ],
+   "seo": [
+    "hotel-oromana-tercer-recurso-inadmitido-multa",
+    "Hotel Oromana: rechazado el tercer recurso, con multa",
+    "El tribunal de contratos de Andalucía inadmite el tercer recurso contra la concesión del Hotel Oromana de Alcalá y multa con 1.500 euros a la empresa.",
+    [
+     "Hotel Oromana",
+     "Tribunal Administrativo de Recursos Contractuales de Andalucía",
+     "Iniciativas Sociales Productivas",
+     "Christopher Rivas",
+     "contratación pública",
+     "turismo"
+    ]
+   ]
+  },
+  {
+   "id": "oposicion-comparecencia-conjunta-presupuesto-2027-abandono-pleno-axsi",
+   "sec": "politica",
+   "kicker": "Presupuestos",
+   "iso": "2026-12-23",
+   "hora": "23:46",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=GzeEfsNAWvU&t=96s",
+   "title": "La oposición de Alcalá explica unida por qué dejó el Pleno: dice que tuvo ocho días para ver el presupuesto",
+   "sub": "PP, Vox, Alcalá Nos Importa y el concejal no adscrito critican el uso de los canales municipales; Andalucía Por Sí les reprocha un «plantón sin alternativa»",
+   "caption": "Comparecencia conjunta de los representantes del PP, Vox, Alcalá Nos Importa y el concejal no adscrito, en Alcalá de Guadaíra.",
+   "foto": "oposicion-comparecencia-conjunta-presupuesto-2027-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "PP, Vox, Alcalá Nos Importa y el concejal no adscrito comparecieron juntos el martes 22 de diciembre de 2026 para explicar por qué abandonaron el Pleno del presupuesto.",
+    "Sostienen que no recibieron el proyecto hasta el 14 de diciembre y que solo tuvieron ocho días hábiles para estudiarlo.",
+    "El gobierno de PSOE y Andalucía Por Sí defiende que los grupos pudieron hacer aportaciones desde julio.",
+    "Andalucía Por Sí lamenta que la oposición dejara el debate, aunque admite que habría sido deseable más tiempo."
+   ],
+   "body": [
+    "Los cuatro representantes de la oposición de Alcalá de Guadaíra comparecieron juntos la tarde del martes 22 de diciembre de 2026 para explicar por qué <a href='#presupuesto-2027-aprobado-pleno-oposicion-abandona-salon'>abandonaron el Pleno del presupuesto</a> antes de la votación. PP, Vox, Alcalá Nos Importa y el concejal no adscrito, Manuel Araujo, sostienen que apenas tuvieron ocho días hábiles para estudiar las cuentas de 2027.",
+    "«Hoy hemos abandonado ese pleno por respeto a Alcalá», afirmó el portavoz del PP, Esaú Pérez, en la comparecencia. Pidió unos presupuestos «participativos», que se puedan debatir «con tiempo» y aprobar con consenso, en lugar de «una imposición a puerta cerrada».",
+    "## El calendario, principal queja",
+    "Los grupos aseguran que no tuvieron acceso al proyecto hasta el lunes 14 de diciembre. Según su versión, en los seis meses anteriores ni el PSOE ni Andalucía Por Sí convocaron una reunión de trabajo ni compartieron un borrador, lo que les impidió analizar las cuentas y presentar enmiendas.",
+    "También rechazan que no hayan hecho propuestas. Recuerdan que desde la oposición se registró <a href='#alcala-nos-importa-presupuesto-alternativo-2027-145-millones'>un presupuesto alternativo completo</a>, el de Alcalá Nos Importa, y que se formularon hasta 41 preguntas sobre las cuentas que, según denuncian, no han tenido respuesta.",
+    "El gobierno municipal <a href='#presupuesto-2027-gobierno-responde-oposicion-pleno-22-diciembre-pp-axsi'>mantiene lo contrario</a>. Defiende que los grupos pudieron hacer aportaciones desde julio, que se cumplieron los plazos legales y que los técnicos explicaron el proyecto en una comisión informativa. El PP no asistió a esa sesión; Vox y Alcalá Nos Importa, sí.",
+    "## La nota del 18 de diciembre",
+    "La comparecencia reabrió además la polémica por la nota que el Ayuntamiento publicó el 18 de diciembre en su web y sus redes sociales. La oposición considera que el gobierno usó esos canales para defenderse en un enfrentamiento político. Los canales institucionales, dijeron, están para informar de los servicios públicos y «no para servir de altavoz a las mentiras» de los partidos del gobierno.",
+    "Alcalá Nos Importa ya había pedido <a href='#presupuesto-2027-alcala-nos-importa-rectificacion-pp-repetir-comisiones'>que se rectificara esa nota</a>, en la que el Ayuntamiento afirmaba que la oposición no había trasladado ninguna propuesta.",
+    "## La respuesta de Andalucía Por Sí",
+    "Andalucía Por Sí, socio del PSOE en el gobierno local, lamenta en su perfil de Facebook que la oposición abandonara el debate en bloque. A su juicio, esa salida deja sin respuesta «qué alternativa de ciudad plantea cada grupo y cómo se financiaría», y la califica de «plantón sin alternativa». El partido reconoce que «habría sido deseable más tiempo para estudiar las cuentas» y que hay proyectos con retrasos.",
+    "Los andalucistas destacan que las cuentas de 2027 reservan más de 18 millones de euros para el área de Identidad, un 9,4 % más, según sus datos. Esa cantidad incluye el Parque Centro y la ampliación del Museo.",
+    "El presupuesto, de 161 millones de euros, salió adelante solo con los votos de PSOE y Andalucía Por Sí.",
+    "<span class='howto'><b>Qué viene ahora.</b> El Boletín Oficial de la Provincia publicó el 23 de diciembre la aprobación inicial. Desde el día siguiente hay 15 días hábiles para consultar el presupuesto y presentar reclamaciones. El gobierno municipal prevé la aprobación definitiva en enero de 2027 y, hasta entonces, se prorroga el de 2026.</span>"
+   ],
+   "seo": [
+    "oposicion-alcala-explica-abandono-pleno-presupuesto-2027",
+    "Alcalá: la oposición explica por qué dejó el Pleno",
+    "PP, Vox, Alcalá Nos Importa y el no adscrito explican por qué dejaron el Pleno de Alcalá: dicen que tuvieron ocho días para ver el presupuesto de 2027.",
+    [
+     "presupuesto municipal 2027",
+     "Esaú Pérez",
+     "PP de Alcalá",
+     "Vox Alcalá",
+     "Alcalá Nos Importa",
+     "Manuel Araujo",
+     "Andalucía Por Sí"
+    ]
+   ]
+  },
+  {
+   "id": "la-mina-abierta-navidad-alcaldesa-pp-garantias-seguridad",
+   "sec": "alcala",
+   "kicker": "Obras del centro",
+   "iso": "2026-12-23",
+   "hora": "23:46",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ana Isabel Jiménez (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/1741783690710891",
+   "title": "La calle La Mina ya está en uso para Navidad y el PP pide garantías de seguridad al gobierno de Alcalá",
+   "sub": "La alcaldesa admite que quedan «detalles y elementos por incorporar» y anuncia que las obras seguirán después de las fiestas",
+   "caption": "La alcaldesa, Ana Isabel Jiménez, durante un paseo por la calle La Mina con el alumbrado de Navidad.",
+   "foto": "la-mina-abierta-navidad-alcaldesa-of.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "claves": [
+    "La alcaldesa de Alcalá de Guadaíra, Ana Isabel Jiménez, ha anunciado en Facebook que la calle La Mina estará abierta durante la Navidad de 2026.",
+    "Las obras no han terminado: se retomarán después de las fiestas y el Ayuntamiento prevé acabarlas en febrero de 2027.",
+    "La presidenta del PP local, Sandra González, celebra la reapertura de La Mina y el Cabildo, pero exige garantías de seguridad."
+   ],
+   "body": [
+    "La calle La Mina, en el centro de Alcalá de Guadaíra, estará abierta a los peatones durante la Navidad de 2026, aunque sus obras no han terminado. Lo ha anunciado la alcaldesa, Ana Isabel Jiménez (PSOE), en su perfil de Facebook, con un vídeo en el que recorre la calle ya iluminada. El PP celebra la reapertura y pide garantías de seguridad.",
+    "Jiménez explica que se ha querido poner la calle «ya en uso» para que la disfruten vecinos y visitantes y para que el comercio se beneficie de estas fechas. Reconoce que «todavía quedan detalles y elementos por incorporar» y dice que los trabajos se retomarán cuando pasen las fiestas.",
+    "La apertura permite además que la Cabalgata de Reyes recupere su recorrido tradicional. El cortejo del 5 de enero <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>tiene previsto pasar por La Mina a las 19.45</a>.",
+    "## El PP pide garantías",
+    "La presidenta y candidata del PP a la Alcaldía, Sandra González, celebra que se reabran La Mina y la Plaza del Cabildo «tras meses de obras, pérdidas para comerciantes y molestias a vecinos», según ha publicado su partido en Facebook. Al mismo tiempo, exige al gobierno municipal «garantías de seguridad» en los dos espacios.",
+    "Vox también ha cuestionado la medida. Su portavoz, Pedro Navarro, <a href='#vox-critica-apertura-cabildo-la-mina-obras-sin-terminar'>criticó el 14 de diciembre que se abriera antes de terminar</a> y reclamó datos sobre los retrasos y el coste final de una obra que su grupo cifra en seis millones de euros. El PSOE respondió que <a href='#psoe-vox-apertura-la-mina-cabildo-navidad-comerciantes'>la apertura la habían pedido los comerciantes</a>.",
+    "## Qué falta por hacer",
+    "El calendario municipal, <a href='#cabildo-la-mina-uso-peatonal-navidad-23-diciembre'>presentado el 12 de diciembre</a>, preveía el uso peatonal a partir del 23 y el final de la pavimentación de La Mina, con la retirada de las vallas, el 24. En la Plaza del Cabildo debían estar listas antes de Nochebuena la rampa desde la calle Alcalá y Orti y la escalera desde Nuestra Señora del Águila.",
+    "Después de Reyes se instalarán el alumbrado definitivo, las cámaras de vídeo, los monolitos informativos, las jardineras, los bancos y papeleras, la fuente y las esculturas. También queda pendiente el elevador de la plaza.",
+    "<span class='howto'><b>Calendario previsto por el Ayuntamiento.</b> Uso peatonal de La Mina y el Cabildo: durante Navidad, Fin de Año y Reyes. Reanudación de las obras: después de las fiestas. Final de los trabajos: febrero de 2027.</span>"
+   ],
+   "seo": [
+    "calle-la-mina-abierta-navidad-alcala-pp-seguridad",
+    "Calle La Mina de Alcalá: abierta en Navidad sin acabar",
+    "La calle La Mina de Alcalá de Guadaíra abre a los peatones en Navidad con las obras sin acabar. El PP celebra la reapertura y pide garantías de seguridad.",
+    [
+     "calle La Mina",
+     "Plaza del Cabildo",
+     "Ana Isabel Jiménez",
+     "Sandra González",
+     "PP de Alcalá",
+     "obras del centro",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "ayudas-iam-2027-victimas-violencia-genero-solicitud-1-enero",
+   "sec": "alcala",
+   "kicker": "Ayudas",
+   "iso": "2026-12-23",
+   "hora": "23:46",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Junta de Andalucía",
+   "fuente_url": "https://www.juntadeandalucia.es/organismos/serviciossocialesfamiliaseigualdad/servicios/actualidad/noticias/detalle/702445.html",
+   "title": "Las víctimas de violencia de género podrán pedir desde el 1 de enero las ayudas de la Junta, con 2,25 millones",
+   "sub": "La convocatoria del Instituto Andaluz de la Mujer, abierta también a las vecinas de Alcalá, crece un 28,5 % y admite solicitudes todo el año",
+   "caption": "Señal contra la violencia machista en una calle de Ronda (Málaga), en una imagen difundida por la Junta de Andalucía.",
+   "foto": "ayudas-iam-2027-violencia-genero-of.jpg",
+   "fotocredito": "Junta de Andalucía",
+   "claves": [
+    "El Instituto Andaluz de la Mujer destina 2.250.000 euros en 2027 a ayudas para víctimas de violencia de género, un 28,5 % más que en 2026.",
+    "Las solicitudes se pueden presentar desde el 1 de enero de 2027 y durante todo el año.",
+    "La línea principal, con dos millones, es para mujeres domiciliadas en Andalucía con rentas de hasta el 75 % del salario mínimo y especiales dificultades para encontrar empleo."
+   ],
+   "body": [
+    "Las mujeres víctimas de violencia de género de Alcalá de Guadaíra y del resto de Andalucía podrán pedir desde el 1 de enero de 2027 las ayudas económicas del Instituto Andaluz de la Mujer (IAM). La convocatoria, publicada el 22 de diciembre en el Boletín Oficial de la Junta de Andalucía (BOJA), tiene 2.250.000 euros y está abierta todo el año.",
+    "El presupuesto sube un 28,5 % respecto a 2026, cuando fue de 1.750.000 euros, según la Junta. Hasta finales de octubre de este año el IAM había concedido 214 ayudas en toda la comunidad, por más de 1,6 millones.",
+    "## Quién puede pedirlas",
+    "Hay dos líneas. La primera, con 250.000 euros, es para mujeres que estén acogidas en el servicio integral de atención y acogida del IAM o que lo hayan estado en los seis meses anteriores a la solicitud. Deben tener ingresos inferiores al salario mínimo interprofesional y un informe positivo del equipo técnico.",
+    "La segunda concentra el aumento y tiene dos millones de euros. Se dirige a mujeres domiciliadas en Andalucía que acrediten la situación de violencia de género, no tengan rentas superiores al 75 % del salario mínimo y encuentren especiales dificultades para obtener un empleo.",
+    "El dinero sirve para cubrir las necesidades de las beneficiarias y de las personas que tengan a su cargo. Las ayudas son compatibles con las de la ley estatal de asistencia a víctimas de delitos violentos y contra la libertad sexual, y con otras autonómicas o locales por la misma situación.",
+    "Si el crédito se agota, la Junta puede ampliarlo y aprobar una resolución complementaria para quienes cumplan los requisitos y se hayan quedado sin ayuda.",
+    "## Dónde se solicitan",
+    "Los formularios están en el BOJA, en la web del IAM y en sus centros provinciales, uno de ellos en Sevilla. La documentación se puede presentar por el registro electrónico de la Junta. En Alcalá, el Ayuntamiento tiene un Centro de Información a la Mujer, para el que <a href='#empleo-publico-asesor-juridico-cmim-plazo-8-enero'>ha convocado una plaza fija de asesor jurídico</a>.",
+    "<span class='howto'><b>Datos prácticos.</b> Plazo: del 1 de enero al 31 de diciembre de 2027. Información: web del Instituto Andaluz de la Mujer (juntadeandalucia.es/organismos/iam.html) y teléfono gratuito 900 200 999. El 016 atiende a las víctimas de violencia de género las 24 horas. En una emergencia, 112.</span>"
+   ],
+   "seo": [
+    "ayudas-victimas-violencia-genero-andalucia-2027",
+    "Ayudas a víctimas de violencia de género 2027 en Andalucía",
+    "Las víctimas de violencia de género de Alcalá y de toda Andalucía pueden pedir desde el 1 de enero de 2027 las ayudas del IAM, con 2,25 millones de euros.",
+    [
+     "ayudas violencia de género",
+     "Instituto Andaluz de la Mujer",
+     "Junta de Andalucía",
+     "BOJA",
+     "Centro de Información a la Mujer"
+    ]
+   ]
+  },
+  {
+   "id": "alberto-mallado-xix-pregon-salesiano-navidad-cronica-capilla-carmen",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-23",
+   "hora": "23:46",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=GzeEfsNAWvU&t=1015s",
+   "title": "Alberto Mallado, en el Pregón Salesiano de Alcalá: «El que es salesiano lo es para toda la vida»",
+   "sub": "El periodista y antiguo alumno pronunció la XIX edición en la capilla del Carmen, con la Escolanía Santo Domingo Savio y alumnos de 4.º de ESO",
+   "caption": "Alberto Mallado, pregonero de la XIX edición del Pregón Salesiano de Navidad, en la capilla de Nuestra Señora del Carmen.",
+   "foto": "alberto-mallado-pregon-salesiano-navidad-2026-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El periodista Alberto Mallado Expósito pronunció el martes 22 de diciembre de 2026 el XIX Pregón Salesiano de Navidad de Alcalá de Guadaíra.",
+    "Mallado estudió ocho años en los Salesianos de Alcalá y cuatro en los de Utrera.",
+    "La Escolanía Santo Domingo Savio y alumnos de 4.º de ESO pusieron la música en la capilla de Nuestra Señora del Carmen."
+   ],
+   "body": [
+    "El periodista alcalareño Alberto Mallado Expósito pronunció el martes 22 de diciembre de 2026 el XIX Pregón Salesiano de Navidad de Alcalá de Guadaíra, en <a href='#pregon-salesiano-navidad-alberto-mallado-22-diciembre-capilla-carmen'>la capilla de Nuestra Señora del Carmen</a>. Unió en su texto la Navidad con la casa salesiana, en la que estudió ocho años. Lo presentó su primo Antonio Alba.",
+    "«El que es salesiano lo es para toda la vida», dijo Mallado en declaraciones a El Panadero, y recordó que la frase está en el pregón. Lo comparó con los toreros, que siguen siéndolo cuando se retiran. A su juicio, los antiguos alumnos conservan los valores que aprendieron en el colegio.",
+    "## Doce años de aulas salesianas",
+    "El pregonero pasó ocho años en el colegio de Alcalá y otros cuatro en los Salesianos de Utrera, donde cursó BUP y COU. Explicó que esa vinculación «aumenta la responsabilidad», porque quería estar a la altura de su experiencia en el centro.",
+    "En el pregón animó a vivir estos días sin prisa y a cantar, reír y caminar por quienes mantienen la esperanza. Terminó con una evocación de la infancia: el niño que cada uno fue y que todavía le tira de la mano.",
+    "## Una tradición de casi dos décadas",
+    "Mallado recordó que el primer pregón lo dio García Barbeito, que «puso el listón ya alto», y citó entre los que vinieron después a su amigo Juan Alcaide. Para él, es una de las actividades «más entrañables» de un colegio que va más allá del horario de clase.",
+    "La Escolanía Santo Domingo Savio y alumnos de 4.º de ESO se encargaron de la música. También intervinieron Virginia Vals y la presidenta de la asociación de madres y padres (AMPA), Reyes García López. El director de la casa, José Antonio Álvarez Paulino, cerró el acto.",
+    "El Salesiano es el segundo pregón navideño de este mes en la ciudad. El domingo 13, Luis Giráldez <a href='#luis-giraldez-xlii-pregon-navidad-ciudad-san-juan-de-dios'>pronunció el de la Ciudad San Juan de Dios</a>."
+   ],
+   "seo": [
+    "alberto-mallado-pregon-salesiano-navidad-alcala",
+    "Alberto Mallado pronuncia el Pregón Salesiano de Alcalá",
+    "El periodista Alberto Mallado pronunció el 22 de diciembre el XIX Pregón Salesiano de Navidad de Alcalá de Guadaíra, en la capilla del Carmen, con música.",
+    [
+     "Pregón Salesiano",
+     "Alberto Mallado",
+     "Salesianos Alcalá",
+     "Escolanía Santo Domingo Savio",
+     "capilla del Carmen",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
    "id": "vox-callejuela-carmen-casa-juventud-parches-asfalto-navarro",
    "sec": "politica",
    "kicker": "Obras",
