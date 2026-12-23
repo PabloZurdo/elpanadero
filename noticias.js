@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "retablo-virgen-fatima-bendicion-iglesia-inmaculada-alcarazo",
-    "fecha": "2026-12-08"
-   },
    {
     "id": "rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades",
     "fecha": "2026-12-09"
@@ -60,17 +56,14 @@ window.EP = {
    {
     "id": "i-marcha-papa-noel-cronica-nocla-el-naranjo-alimentos-panales",
     "fecha": "2026-12-22"
+   },
+   {
+    "id": "sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario",
+    "fecha": "2026-12-23"
    }
   ]
  },
  "agenda": [
-  {
-   "cuando": "Mar 22 dic, 8:00",
-   "que": "Pleno municipal sobre el presupuesto de 2027",
-   "donde": "Ayuntamiento",
-   "noticia": "presupuesto-2027-gobierno-responde-oposicion-pleno-22-diciembre-pp-axsi",
-   "hasta": "2026-12-22"
-  },
   {
    "cuando": "Sáb 2 ene",
    "que": "Cartero Real de la Hermandad del Soberano Poder",
@@ -84,13 +77,6 @@ window.EP = {
    "donde": "Salida: sede de Servicios Sociales; final: Ayuntamiento",
    "noticia": "ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala",
    "hasta": "2026-12-28"
-  },
-  {
-   "cuando": "Mar 22 dic, 20.00",
-   "que": "XIX Pregón Salesiano de Navidad, por Alberto Mallado Expósito",
-   "donde": "Capilla de Nuestra Señora del Carmen",
-   "noticia": "pregon-salesiano-navidad-alberto-mallado-22-diciembre-capilla-carmen",
-   "hasta": "2026-12-22"
   },
   {
    "cuando": "Lun 4 ene, 18.30",
@@ -119,13 +105,6 @@ window.EP = {
    "donde": "Plataforma de Contratación del Sector Público",
    "noticia": "hotel-oromana-tercera-licitacion-concesion-plazo-18-enero",
    "hasta": "2027-01-18"
-  },
-  {
-   "cuando": "Hasta el mar 22 dic, 12.00",
-   "que": "Inscripción en el Aula Concilia en Navidad (cuidado gratuito, de 3 a 12 años)",
-   "donde": "En línea; el servicio es en el Centro de la Igualdad",
-   "noticia": "aula-concilia-navidad-cuidado-gratuito-menores-centro-igualdad",
-   "hasta": "2026-12-22"
   },
   {
    "cuando": "Mié 13 ene, 20.30",
@@ -397,9 +376,118 @@ window.EP = {
    "donde": "Auditorio Riberas del Guadaíra",
    "noticia": "sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario",
    "hasta": "2026-12-29"
+  },
+  {
+   "cuando": "Dom 27 dic, 12:00",
+   "que": "Misa en honor de San Juan Evangelista de la Hermandad del Perdón",
+   "donde": "Parroquia de la Inmaculada Concepción",
+   "noticia": "navidad-cofrade-san-juan-evangelista-27-diciembre-nacimiento-consejo-alcala",
+   "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "Hasta el 6 ene, 11:30-13:30 y 18:00-20:00",
+   "que": "Nacimiento del Consejo de Hermandades (cerrado el 25 y el 1 de enero)",
+   "donde": "Calle Nuestra Señora del Águila, 30",
+   "noticia": "navidad-cofrade-san-juan-evangelista-27-diciembre-nacimiento-consejo-alcala",
+   "hasta": "2027-01-06"
   }
  ],
  "noticias": [
+  {
+   "id": "vox-callejuela-carmen-casa-juventud-parches-asfalto-navarro",
+   "sec": "politica",
+   "kicker": "Obras",
+   "iso": "2026-12-23",
+   "hora": "07:02",
+   "src": "Vox Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/VOXAlcalaGuadaira/posts/pfbid02mx5giXsoVq3i4iwaUy5gyTEU2JacSBb9zJM1Le9VNPe41NgBcdVyNFabRdiYY3C9l",
+   "title": "Vox denuncia parches y agujeros en la Callejuela del Carmen tras las obras de la Casa de la Juventud de Alcalá",
+   "sub": "El grupo de Pedro Navarro cifra en unos 3,3 millones el gasto de la obra y pide que se arregle la calle entera y se publiquen las cuentas",
+   "caption": "El portavoz de Vox en Alcalá de Guadaíra, Pedro Navarro, en el Pleno del 22 de diciembre de 2026.",
+   "foto": "vox-pedro-navarro-pleno-callejuela-carmen-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Vox Alcalá de Guadaíra denunció el 22 de diciembre de 2026 en Facebook el estado del asfalto de la Callejuela del Carmen, donde está la Casa de la Juventud.",
+    "Según el grupo, la calle tiene parcheos, cortes mal cerrados y agujeros en un asfalto recién echado tras más de tres años de obras.",
+    "Vox cifra en unos 3,3 millones de euros el coste de la Casa de la Juventud y pide que se arregle la calle entera y se publiquen los números reales.",
+    "La Casa de la Juventud ya está abierta: en 2026 acogió por primera vez los talleres de cortometrajes de la Delegación de Juventud."
+   ],
+   "body": [
+    "El grupo municipal de Vox en Alcalá de Guadaíra ha denunciado el estado en que ha quedado la Callejuela del Carmen después de las obras de la Casa de la Juventud. Según ha publicado en su perfil de Facebook el martes 22 de diciembre de 2026, la calle presenta parcheos, cortes mal cerrados y agujeros en el asfalto recién echado.",
+    "El portavoz del grupo, Pedro Navarro, atribuye el resultado a las prisas del gobierno municipal. «Corren para inauguraciones fake y luego a poner remiendos a base de chapuzas», afirma en el mensaje, en el que Vox habla de «despilfarro» y dirige la crítica a la alcaldesa, Ana Isabel Jiménez (PSOE).",
+    "## Lo que pide Vox",
+    "Vox sostiene que el Ayuntamiento ha gastado «unos 3,3 millones de euros» en la Casa de la Juventud «sin cuentas claras» y tras más de tres años de obras. El grupo exige que se arregle la calle entera, no solo los tramos afectados, y que el gobierno local muestre «los números reales» de la actuación. La publicación no detalla de dónde sale la cifra de 3,3 millones ni qué partidas incluye.",
+    "La crítica llega el mismo día en que el Pleno aprobó <a href='#presupuesto-2027-aprobado-pleno-oposicion-abandona-salon'>el presupuesto municipal de 2027</a>, del que Vox y el resto de la oposición se marcharon antes de la votación. Las cuentas que presentó el gobierno el 15 de diciembre incluyen <a href='#presupuesto-municipal-2027-161-millones-junta-gobierno'>más gasto en mantenimiento de edificios y espacios nuevos</a>, entre los que el Ayuntamiento cita la Casa de la Juventud.",
+    "## Un edificio ya en uso",
+    "La Casa de la Juventud está en la Callejuela del Carmen, en el centro de Alcalá, y cuenta con un aparcamiento municipal que forma parte del <a href='#aparcamiento-arca-trabajadores-ayuntamiento-frena-ausa-alegaciones'>contrato de gestión adjudicado a Aussa</a> junto con los de Arca y la plaza de los Pintores Paisajistas. El edificio ya funciona: los <a href='#cortos-jovenes-alcala-gala-talleres-cine-gutierrez-alba-17-diciembre'>talleres de cortometrajes de la Delegación de Juventud</a> usaron este año por primera vez sus salas.",
+    "No es la primera vez que Vox pone esta obra como ejemplo. A mediados de diciembre, Navarro la comparó con la calle Malasmañanas al <a href='#vox-critica-apertura-cabildo-la-mina-obras-sin-terminar'>criticar la apertura al tráfico de la calle La Mina y la plaza del Cabildo</a> con los trabajos sin terminar, y acusó al gobierno de actuar «en clave electoral» a pocos meses de las municipales de mayo de 2027.",
+    "El Ayuntamiento no ha detallado en sus notas recientes el coste final de la Casa de la Juventud ni si la empresa adjudicataria debe reponer el firme de la Callejuela del Carmen."
+   ],
+   "seo": [
+    "vox-callejuela-carmen-casa-juventud-alcala-obras",
+    "Callejuela del Carmen: Vox denuncia parches en Alcalá",
+    "Vox Alcalá denuncia parcheos y agujeros en la Callejuela del Carmen tras las obras de la Casa de la Juventud y pide que se publique su coste real.",
+    [
+     "Vox Alcalá",
+     "Pedro Navarro",
+     "Casa de la Juventud",
+     "Callejuela del Carmen",
+     "obras municipales",
+     "Ana Isabel Jiménez"
+    ]
+   ],
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia"
+  },
+  {
+   "id": "navidad-cofrade-san-juan-evangelista-27-diciembre-nacimiento-consejo-alcala",
+   "sec": "hermandades",
+   "kicker": "Navidad cofrade",
+   "iso": "2026-12-23",
+   "hora": "07:02",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=-g47mHNzD58&t=303s",
+   "title": "El Perdón celebra San Juan el domingo 27 y el Consejo abre su Nacimiento en la calle Nuestra Señora del Águila",
+   "sub": "Las hermandades de Alcalá preparan la Semana Santa temprana de 2027 con igualás, restauraciones y salidas extraordinarias",
+   "caption": "Cartel de la misa en honor de San Juan Evangelista de la Hermandad del Perdón, el 27 de diciembre de 2026.",
+   "foto": "perdon-san-juan-evangelista-misa-27-diciembre-cartel-fb.jpg",
+   "fotocredito": "Facebook de la Hermandad del Perdón",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Perdón de Alcalá de Guadaíra celebra el domingo 27 de diciembre de 2026, a las 12:00, una misa en honor de San Juan Evangelista en la parroquia de la Inmaculada Concepción.",
+    "El Consejo de Hermandades abre su Nacimiento en la calle Nuestra Señora del Águila, 30, de 11:30 a 13:30 y de 18:00 a 20:00, con cierres en los días festivos.",
+    "La restauración del Cristo del Amor de la Amargura, retirado del culto desde septiembre, se espera para los cultos de febrero.",
+    "El Santo Entierro repetirá su igualá en las próximas semanas para completar la cuadrilla del Viernes Santo."
+   ],
+   "body": [
+    "La Hermandad del Perdón de Alcalá de Guadaíra celebrará el domingo 27 de diciembre de 2026, a las 12:00, una misa en honor de San Juan Evangelista, uno de sus titulares y patrón de la juventud cofrade, en la parroquia de la Inmaculada Concepción. La hermandad recordará además el XVII aniversario de la bendición de su imagen de San Juan.",
+    "Según ha publicado el Perdón en su perfil de Facebook, la misa coincide con la fiesta de la Sagrada Familia, que la Iglesia celebra ese domingo. Por esa coincidencia litúrgica no habrá una misa propia de San Juan en las hermandades. El grupo joven de la Borriquita se sumará también a la misa de las 12:00 del día 27 y celebrará después una convivencia, según ha podido saber El Panadero.",
+    "## El Nacimiento del Consejo",
+    "El Consejo General de Hermandades y Cofradías ha instalado su Nacimiento en su sede de la calle Nuestra Señora del Águila, 30, según ha informado en Facebook. Se puede visitar por las mañanas, de 11:30 a 13:30, y por las tardes, de 18:00 a 20:00. Permanecerá cerrado las mañanas del 21 al 23 de diciembre, las tardes de los domingos, las del 24 y el 31, y todo el día 25 y el 1 de enero.",
+    "La apertura indica que ya se puede pasar con normalidad por la calle Nuestra Señora del Águila, aunque todavía no ha habido una puesta en servicio oficial tras las obras. El Consejo prepara nuevas exposiciones en su sede para los próximos meses, entre ellas una que no pudo celebrarse el año pasado por los trabajos.",
+    "## Restauraciones e igualás",
+    "La Amargura sigue pendiente de la última fase de la restauración del Santísimo Cristo del Amor, que lleva a cabo Laura Pérez. La imagen está retirada del culto desde principios de septiembre y la hermandad espera recuperarla para su quinario de febrero, que coincide con la semana del Miércoles de Ceniza. Antes, el sábado 2 de enero, saldrá <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>la procesión del Niño Dios con los más jóvenes</a>.",
+    "El Santo Entierro convocó una igualá el domingo 13 de diciembre que acabó en reunión informativa, porque por las fiestas no acudieron costaleros suficientes para medir los huecos. El capataz, Ismael Oliveros, repetirá la convocatoria en las próximas semanas, en una fecha por anunciar. El Dulce Nombre hizo el martes 15 su igualá general en el Consejo, con antelación porque la cuadrilla de Joaquín Varela tendrá cuatro salidas en 2027: el 7 de febrero, una extraordinaria en marzo, la habitual de mayo y otra extraordinaria en septiembre.",
+    "El grupo joven del Perdón mantiene abierta la inscripción para la visita de los Reyes Magos a las casas en la noche del 5 al 6 de enero, a cambio de un donativo solidario. El resto del calendario de costaleros ya está publicado, como <a href='#amargura-igualas-costaleros-2027-21-22-enero-ensayos-mudas'>las igualás de la Amargura del 21 y el 22 de enero</a>.",
+    "<span class='howto'><b>Agenda.</b> Misa de San Juan Evangelista del Perdón: domingo 27 de diciembre, 12:00, parroquia de la Inmaculada Concepción. Nacimiento del Consejo de Hermandades: calle Nuestra Señora del Águila, 30; de 11:30 a 13:30 y de 18:00 a 20:00, salvo los cierres indicados.</span>"
+   ],
+   "seo": [
+    "san-juan-evangelista-perdon-nacimiento-consejo-hermandades-alcala",
+    "San Juan del Perdón y Nacimiento del Consejo en Alcalá",
+    "El Perdón celebra San Juan Evangelista el 27 de diciembre en la Inmaculada y el Consejo de Hermandades de Alcalá abre su Nacimiento: horarios.",
+    [
+     "Hermandad del Perdón",
+     "San Juan Evangelista",
+     "Consejo de Hermandades de Alcalá",
+     "Hermandad de la Amargura",
+     "Santo Entierro",
+     "Dulce Nombre",
+     "Navidad cofrade"
+    ]
+   ],
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia"
+  },
   {
    "id": "presupuesto-2027-aprobado-pleno-oposicion-abandona-salon",
    "sec": "politica",
@@ -417,7 +505,7 @@ window.EP = {
     "El Pleno de Alcalá de Guadaíra aprobó el 22 de diciembre de 2026 el presupuesto municipal de 2027, de 161 millones de euros, y 183 millones en el consolidado con Aira y VIVE Alcalá.",
     "Los concejales de PP, Vox, Alcalá Nos Importa y el no adscrito abandonaron el salón tras la intervención del portavoz del PP, Esaú Pérez, y no votaron.",
     "Las cuentas salieron adelante solo con los votos de PSOE y Andalucía Por Sí.",
-    "La aprobación definitiva será en enero, así que 2027 empezará con el presupuesto de 2026 prorrogado."
+    "El BOP publicó el 23 de diciembre la aprobación inicial; tras 15 días hábiles de exposición pública, la aprobación definitiva será en enero y 2027 empezará con el presupuesto de 2026 prorrogado."
    ],
    "body": [
     "El Pleno del Ayuntamiento de Alcalá de Guadaíra aprobó el martes 22 de diciembre de 2026 el presupuesto municipal de 2027, de 161 millones de euros, con los votos de PSOE y Andalucía Por Sí. Los grupos de la oposición abandonaron el salón de plenos antes de la votación en protesta por la forma en que se han tramitado las cuentas.",
@@ -431,7 +519,7 @@ window.EP = {
     "El portavoz de Alcalá Nos Importa, José Luis Roldán, recordó en el Pleno que su grupo registró el 1 de diciembre <a href='#alcala-nos-importa-presupuesto-alternativo-2027-145-millones'>un presupuesto alternativo</a> y puso en duda las previsiones de ingresos, la deuda y el recorte de inversiones reales. También calificó las cuentas de «presupuesto envenenado» para el gobierno que salga de las elecciones municipales de mayo de 2027. Araujo habló de «recortes» y de un «regalito» para ese gobierno. En declaraciones a El Panadero, ambos criticaron que el Pleno se celebrara a primera hora y el día del sorteo de la Lotería de Navidad.",
     "La presidenta local del PP, Sandra González, acusa al gobierno en el perfil de Facebook del partido de «inflar» el presupuesto para que cuadren las cuentas, de disparar la deuda y de prever más privatizaciones. «Hipotecarán el futuro de Alcalá toda una década», afirma. PP y Vox convocaron por la tarde una rueda de prensa conjunta con Alcalá Nos Importa y Araujo.",
     "Roldán subrayó que, pese a las prisas, 2027 empezará con el presupuesto de 2026 prorrogado. La ley exige que la aprobación definitiva sea antes del 31 de diciembre para que las cuentas entren en vigor el 1 de enero, y entre medias deben pasar 15 días hábiles de exposición pública.",
-    "<span class='howto'><b>Qué viene ahora.</b> El presupuesto aprobado de forma inicial se anunciará en el Boletín Oficial de la Provincia de Sevilla. Desde entonces habrá 15 días hábiles para presentar reclamaciones. El gobierno municipal prevé la aprobación definitiva en enero de 2027.</span>"
+    "<span class='howto'><b>Qué viene ahora.</b> El <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-23_12_2026-7cc3a708-fe03-11f1-af27-0050569ff69d-1797984080449.pdf'>Boletín Oficial de la Provincia de Sevilla del 23 de diciembre</a> publica la aprobación inicial del presupuesto de 2027 y de la plantilla de personal (expediente 10239/2026). Desde el día siguiente hay 15 días hábiles para consultarlo en el portal de transparencia de la sede electrónica municipal (ciudadalcala.sedelectronica.es) y presentar reclamaciones ante el Pleno. El gobierno municipal prevé la aprobación definitiva en enero de 2027.</span>"
    ],
    "seo": [
     "presupuesto-2027-alcala-aprobado-oposicion-abandona-pleno",
@@ -448,7 +536,8 @@ window.EP = {
     ]
    ],
    "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
+   "elaboracion": "ia",
+   "actualizada": "2026-12-23T07:02"
   },
   {
    "id": "sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario",
@@ -493,7 +582,8 @@ window.EP = {
     ]
    ],
    "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
+   "elaboracion": "ia",
+   "destacado": true
   },
   {
    "id": "ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil",
@@ -868,8 +958,7 @@ window.EP = {
      "Navidad 2026",
      "Alcalá+Deporte"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "amargura-igualas-costaleros-2027-21-22-enero-ensayos-mudas",
@@ -12012,186 +12101,6 @@ window.EP = {
      "Hacienda La Caridad"
     ]
    ]
-  },
-  {
-   "id": "diogo-miguel-silva-campeon-mundo-k1-fabio-loisi",
-   "sec": "deportes",
-   "kicker": "Deportes de contacto",
-   "iso": "2026-11-22",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8445/diogo-miguel-silva-se-proclama-campeon-del-mundo-de-k1",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El alcalareño Diogo Miguel Silva se proclama campeón del mundo de K1 tras vencer a Fabio Loisi",
-   "sub": "El deportista del CD Qalat, de 25 años, ganó el título el domingo en la velada CFNT de El Puerto de Santa María",
-   "caption": "Diogo Miguel Silva, con el cinturón de campeón, sobre el ring de la velada CFNT en El Puerto de Santa María.",
-   "foto": "diogo-silva-campeon-mundo-k1-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "Diogo Miguel Silva, deportista de Alcalá de Guadaíra, se proclamó campeón del mundo de K1 el domingo 22 de noviembre de 2026.",
-    "Ganó al francés Fabio Loisi, que defendía el título, en la velada CFNT de El Puerto de Santa María (Cádiz).",
-    "Silva, de 25 años y del CD Qalat, preparó el combate durante tres meses en Tailandia con su entrenador, Rafa Martínez."
-   ],
-   "body": [
-    "El alcalareño Diogo Miguel Silva se ha proclamado campeón del mundo de K1 al vencer al francés Fabio Loisi en la velada CFNT celebrada el domingo 22 de noviembre de 2026 en El Puerto de Santa María (Cádiz), según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento de Alcalá de Guadaíra.",
-    "Loisi llegaba al combate como campeón vigente, y Silva aspiraba a quitarle el título en <a href='#diogo-miguel-silva-titulo-mundial-k1-puerto-santa-maria'>la pelea que el portal municipal anunció la semana pasada</a>. El K1 es una modalidad del kickboxing que permite golpear con los puños, las piernas y las rodillas.",
-    "## Tres meses en Tailandia",
-    "Silva, de 25 años, compite con el CD Qalat, de Alcalá, y lo entrena Rafa Martínez, a quien el portal municipal atribuye un papel fundamental en su carrera. Para este combate se preparó durante tres meses en Tailandia.",
-    "El título mundial se suma a un palmarés que ya incluía cuatro campeonatos de España y seis de Andalucía en categoría amateur. Como profesional, Silva había sido campeón de Europa de la WAKO, una de las principales federaciones internacionales de deportes de contacto, y había peleado en ONE Championship, una de las grandes ligas internacionales del sector. Antes del combate, el deportista había pedido el apoyo de empresas, entidades y patrocinadores para seguir con su preparación y su carrera internacional, según recogió el portal municipal.",
-    "El triunfo llega en un buen momento para el deporte alcalareño de competición. Esta misma semana, la Peña Ajedrecística Oromana disputa en Marbella <a href='#pena-ajedrecistica-oromana-division-honor-marbella-2026'>el Campeonato de España de División de Honor</a>, la máxima categoría del ajedrez nacional por equipos, que termina el jueves 26 de noviembre.",
-    "<span class='howto'><b>Diogo Miguel Silva.</b> 25 años. Club: CD Qalat (Alcalá de Guadaíra). Entrenador: Rafa Martínez. Título: campeón del mundo de K1, ganado el 22 de noviembre de 2026 ante Fabio Loisi en la velada CFNT de El Puerto de Santa María (Cádiz). Las empresas interesadas en patrocinar al deportista pueden escribir a Alcalá+Deporte (info@alcalamasdeporte.com).</span>"
-   ],
-   "seo": [
-    "diogo-miguel-silva-campeon-mundo-k1",
-    "Diogo Miguel Silva, campeón del mundo de K1",
-    "El alcalareño Diogo Miguel Silva gana el título mundial de K1 al vencer a Fabio Loisi en la velada CFNT de El Puerto de Santa María el 22 de noviembre.",
-    [
-     "Diogo Miguel Silva",
-     "K1",
-     "kickboxing",
-     "CD Qalat",
-     "Fabio Loisi",
-     "deportes de contacto"
-    ]
-   ],
-   "hora": "21:55"
-  },
-  {
-   "id": "homenaje-manuel-delgado-lianez-pena-betica-miguel-espina",
-   "sec": "alcala",
-   "kicker": "Asociaciones",
-   "iso": "2026-11-22",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1612466754258998",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La Peña Bética Miguel Espina homenajea a Manuel Delgado Liánez tras más de 20 años al frente de la entidad",
-   "sub": "El acto, en La Harinera del Guadaíra, reunió a la alcaldesa, entidades deportivas y culturales y vecinos del Distrito Este",
-   "caption": "Manuel Delgado Liánez, en el centro, junto a la alcaldesa, Ana Isabel Jiménez, y representantes de la Peña Bética Miguel Espina y de la Corporación.",
-   "foto": "homenaje-manuel-delgado-lianez-pena-betica-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "La Peña Bética Miguel Espina de Alcalá de Guadaíra homenajeó el domingo 22 de noviembre a Manuel Delgado Liánez, su presidente durante más de dos décadas.",
-    "El acto se celebró en La Harinera del Guadaíra con la alcaldesa, Ana Isabel Jiménez, y el delegado de Deportes, Pedro Gracia.",
-    "Varias entidades, entre ellas la Federación de Peñas Béticas, entregaron recuerdos al homenajeado."
-   ],
-   "body": [
-    "La Peña Bética Miguel Espina de Alcalá de Guadaíra rindió homenaje el domingo 22 de noviembre de 2026 a Manuel Delgado Liánez, que la presidió durante más de 20 años. El acto se celebró en La Harinera del Guadaíra y el Ayuntamiento se sumó a él, según ha informado en su perfil de Facebook.",
-    "Asistieron la alcaldesa, Ana Isabel Jiménez, el delegado de Deportes, Pedro Gracia, y otros miembros de la Corporación municipal. Jiménez destacó, según la nota municipal, «su dedicación por más de dos décadas a una entidad que ha engrandecido» y su labor de cohesión social con los vecinos.",
-    "## Recuerdos de varias entidades",
-    "Junto a la junta directiva de la peña, varias entidades deportivas y culturales de la ciudad entregaron recuerdos al homenajeado. Entre ellas estaban la Federación de Peñas Béticas, el Club de Fútbol Estrella San Agustín, del que Delgado es socio, y la Hermandad de la Divina Pastora. También participó Juan Espina, hijo de Miguel Espina, el nombre que lleva la peña, además de vecinos y comerciantes del Distrito Este, donde el homenajeado ha desarrollado su actividad social.",
-    "Según el Ayuntamiento, Delgado ha llevado su afición al deporte, y sobre todo al fútbol, más allá de la peña: ha narrado partidos del CD Alcalá en la radio local, ha presentado informativos deportivos y ha colaborado con diarios deportivos y programas de televisión.",
-    "La alcaldesa aprovechó el acto para reivindicar el papel de las asociaciones en Alcalá. Según la nota municipal, pidió reflexionar sobre cómo sería la ciudad sin el trabajo, muchas veces discreto, de sus entidades, y agradeció a la peña su labor. Jiménez también dedicó el homenaje en sus redes sociales al conjunto del movimiento asociativo de la ciudad.",
-    "El homenaje llega en un fin de semana con otros actos de entidades locales, como la <a href='#cabalgatas-beduinos-campo-beatas-almuerzo-coronacion-reyesilos'>coronación de los Reyes Magos de la Cabalgata ReyeSilos</a> el sábado 21 de noviembre."
-   ],
-   "seo": [
-    "homenaje-manuel-delgado-lianez-pena-betica-miguel-espina",
-    "Homenaje a Manuel Delgado Liánez en la Peña Bética",
-    "La Peña Bética Miguel Espina de Alcalá de Guadaíra homenajea en La Harinera a Manuel Delgado Liánez, su presidente durante más de dos décadas.",
-    [
-     "Peña Bética Miguel Espina",
-     "Manuel Delgado Liánez",
-     "La Harinera del Guadaíra",
-     "asociaciones",
-     "Distrito Este",
-     "Ana Isabel Jiménez"
-    ]
-   ],
-   "hora": "21:55"
-  },
-  {
-   "id": "paseando-por-alcala-xxv-edicion-alcazaba-torre-mocha",
-   "sec": "cultura",
-   "kicker": "Patrimonio",
-   "iso": "2026-11-22",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/9996/el-ciclo-paseando-por-alcala-culmina-su-xxv-edicion-con-un-recorrido-por-la-alcazaba-de-la-torre-mocha",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "«Paseando por Alcalá» cierra su 25.ª edición con una visita a las obras de la alcazaba de la Torre Mocha",
-   "sub": "El arqueólogo Enrique L. Domínguez explicó la restauración de la torre y sus murallas, incluida en el Plan Almena II",
-   "caption": "El arqueólogo Enrique L. Domínguez, a la izquierda, durante la visita del ciclo «Paseando por Alcalá» a la zona del Castillo.",
-   "foto": "paseando-por-alcala-torre-mocha-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El ciclo municipal «Paseando por Alcalá» cerró su 25.ª edición con una visita guiada a la alcazaba de la Torre Mocha, en la zona del Castillo.",
-    "La guio el arqueólogo Enrique L. Domínguez, que explicó las obras de conservación y restauración de la torre y su entorno.",
-    "Los trabajos forman parte del Plan Almena II (2019-2030) e incluyen la consolidación de la torre y la restauración de las murallas y el antemuro."
-   ],
-   "body": [
-    "El ciclo municipal de rutas guiadas «Paseando por Alcalá» ha cerrado su 25.ª edición con un recorrido por la alcazaba de la Torre Mocha, en la zona del Castillo de Alcalá de Guadaíra, según ha informado el Ayuntamiento. La visita, titulada «Recuperando la alcazaba de la Torre Mocha», la guio el arqueólogo Enrique L. Domínguez.",
-    "Los participantes conocieron el valor arqueológico de la alcazaba y las obras de conservación y restauración que se hacen en la torre y en su entorno dentro del Plan Almena II, que abarca de 2019 a 2030.",
-    "## Qué incluyen las obras",
-    "Según la explicación del arqueólogo que recoge la nota municipal, los trabajos consisten en la consolidación estructural de la Torre Mocha y su alcazaba, la restauración de los lienzos de muralla, la torre y el antemuro, y la adecuación de los espacios interiores del recinto. La actuación permitirá además recuperar la lectura histórica del entorno de la antigua Puerta de Santa María, uno de los principales accesos al recinto fortificado en la Edad Media.",
-    "El Ayuntamiento no ha detallado en la nota el presupuesto de estas obras ni la fecha prevista para terminarlas.",
-    "El delegado municipal de Cultura, Christopher Rivas, defendió que el patrimonio histórico es «una parte fundamental de nuestra identidad como ciudad» y que conocer los trabajos de recuperación ayuda a valorarlo. Rivas, cuya delegación organiza también el ciclo de conciertos <a href='#concierto-bondad-candlelight-san-agustin-medio-millar'>Alcalá EnClave de Música</a>, destacó la trayectoria de «Paseando por Alcalá».",
-    "El programa lleva más de dos décadas ofreciendo rutas guiadas por la historia, el patrimonio, la arquitectura, los personajes, los paisajes y las tradiciones de la ciudad, abiertas a vecinos y visitantes. Con esta visita termina la edición de este año.",
-    "<span class='howto'><b>Paseando por Alcalá.</b> Ciclo municipal de rutas guiadas de la Delegación de Cultura del Ayuntamiento de Alcalá de Guadaíra. La 25.ª edición terminó en noviembre de 2026 con la visita a la alcazaba de la Torre Mocha. Información en www.alcaladeguadaira.es.</span>"
-   ],
-   "seo": [
-    "paseando-por-alcala-alcazaba-torre-mocha",
-    "Paseando por Alcalá cierra en la Torre Mocha",
-    "El ciclo Paseando por Alcalá termina su 25.ª edición con una visita guiada a las obras de restauración de la alcazaba de la Torre Mocha, en el Castillo.",
-    [
-     "Paseando por Alcalá",
-     "Torre Mocha",
-     "Castillo de Alcalá",
-     "Plan Almena",
-     "patrimonio",
-     "Christopher Rivas"
-    ]
-   ],
-   "hora": "21:55"
-  },
-  {
-   "iso": "2026-11-22",
-   "hora": "06:52",
-   "id": "cristo-rey-2026-borriquita-procesion-eucaristica-san-agustin",
-   "sec": "hermandades",
-   "kicker": "Cristo Rey",
-   "src": "Hermandad de la Borriquita (Facebook)",
-   "fuente_url": "https://www.facebook.com/1767714672070448/posts/1775578311284084",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La Borriquita celebra su procesión eucarística por San Agustín tras su función de Cristo Rey",
-   "sub": "El grupo de metales de la Agrupación Musical del Cristo de la Bondad acompañó el cortejo; Jesús Nazareno luce la túnica de «los cristalitos», de 1856",
-   "caption": "Altar de cultos de la Hermandad de la Borriquita por la festividad de Cristo Rey.",
-   "foto": "cristo-rey-2026-borriquita-procesion-eucaristica-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Borriquita",
-   "encuadre": "contain",
-   "claves": [
-    "La Hermandad de la Borriquita celebró el domingo 22 de noviembre su función solemne por la festividad de Jesucristo, Rey del Universo, en San Agustín.",
-    "Al terminar salió una procesión eucarística por los alrededores de la parroquia, con el grupo de metales de la Agrupación Musical Santísimo Cristo de la Bondad.",
-    "La Hermandad de Jesús viste a Nuestro Padre Jesús Nazareno con la túnica conocida como «la de los cristalitos», bordada en 1856 por Josefa Cano y María Dolores Moreno.",
-    "El pintor Ricardo Gil trabaja ya en el cartel de las Glorias, dedicado a la Inmaculada Concepción, según el Consejo de Hermandades."
-   ],
-   "body": [
-    "La Hermandad de la Borriquita de Alcalá de Guadaíra celebró el domingo 22 de noviembre en la parroquia de San Agustín su función solemne por la festividad de Jesucristo, Rey del Universo, y al terminar la misa sacó una procesión eucarística por los alrededores del templo, según ha publicado la hermandad en su perfil de Facebook.",
-    "El cortejo lo acompañó el grupo de metales de la Agrupación Musical Santísimo Cristo de la Bondad, que lleva el nombre de uno de los titulares de la cofradía. La hermandad destaca que los cultos reunieron a una numerosa asistencia de hermanos y devotos. El domingo fue además el último día del <a href='#borriquita-besamano-cristo-bondad-mantolin-cristo-rey'>besamano del Cristo de la Bondad</a>, que la hermandad abrió el viernes 20 y en el que la imagen estrenó un mantolín bordado en oro.",
-    "## Las hermandades, de gala por Cristo Rey",
-    "La Hermandad de Jesús ha vestido para esta solemnidad a Nuestro Padre Jesús Nazareno con la túnica conocida como «la de los cristalitos», según ha informado en sus redes sociales. Es una pieza bordada en 1856 por Josefa Cano y María Dolores Moreno, que restauró en 2013 el taller de José Antonio Grande de León, el mismo que se ha encargado ahora de vestir la imagen. El Nazareno lleva también las antiguas potencias doradas de salida.",
-    "La misma hermandad mostró el sábado 21 en el patio de su casa de hermandad, en la calle Alcalá y Orti, <a href='#jesus-paso-san-juan-cartel-semana-santa-foro-formacion'>el paso de San Juan Evangelista ya restaurado</a>, con visitas guiadas de los restauradores.",
-    "La Hermandad Servita de Jesús Cautivo cierra también este domingo sus cultos a Cristo Rey en la parroquia de San Sebastián, donde terminó el sábado su triduo. La <a href='#cautivo-triduo-cristo-rey-19-22-noviembre'>función solemne estaba anunciada para las 11.00</a>.",
-    "## Cartel de las Glorias y lienzos restaurados",
-    "El Consejo General de Hermandades y Cofradías de Alcalá ha informado en su perfil de Facebook de que el pintor Ricardo Gil trabaja ya en el cartel de las Glorias, que estará dedicado a la Inmaculada Concepción, y de que el artista ha mostrado a la institución el avance de la obra.",
-    "Este domingo es también la última jornada para ver el lienzo restaurado del Cristo de los Desamparados, de la Hermandad de la Amargura. La hermandad asistió a la presentación de la intervención, dentro del II Ciclo de Conservación Preventiva del Patrimonio, en la que el conservador-restaurador Alejandro Redondo, vicepresidente del Consejo, explicó los trabajos, según ha publicado la Amargura en Facebook.",
-    "<span class='howto'><b>Cultos de Cristo Rey.</b> La Borriquita celebró su función y su procesión eucarística el domingo 22 de noviembre en la parroquia de San Agustín. Ese día terminaron también el besamano del Cristo de la Bondad y la exposición del lienzo restaurado del Cristo de los Desamparados.</span>"
-   ],
-   "seo": [
-    "borriquita-procesion-eucaristica-cristo-rey-san-agustin",
-    "Cristo Rey en Alcalá: procesión eucarística de la Borriquita",
-    "La Borriquita celebró el 22 de noviembre su función de Cristo Rey y una procesión eucarística por San Agustín, en Alcalá, con numerosos devotos.",
-    [
-     "Hermandad de la Borriquita",
-     "Cristo Rey",
-     "procesión eucarística",
-     "parroquia de San Agustín",
-     "Hermandad de Jesús",
-     "Consejo de Hermandades",
-     "cartel de las Glorias"
-    ]
-   ],
-   "actualizada": "2026-11-23T06:55"
   }
  ]
 };
