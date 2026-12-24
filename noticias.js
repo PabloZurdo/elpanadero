@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades",
-    "fecha": "2026-12-09"
-   },
    {
     "id": "perdon-angustias-40-aniversario-ajuar-amargura-exaltacion-navidad",
     "fecha": "2026-12-10"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario",
     "fecha": "2026-12-23"
+   },
+   {
+    "id": "palio-virgen-socorro-contrato-bambalinas-joaquin-salcedo-semana-santa-2029",
+    "fecha": "2026-12-24"
    }
   ]
  },
@@ -238,14 +238,7 @@ window.EP = {
    "hasta": "2027-01-05"
   },
   {
-   "cuando": "Hasta el 23 dic",
-   "que": "Inscripción en el XIII Certamen de Nacimientos de la Cabalgata",
-   "donde": "cabalgatalcala.es",
-   "noticia": "belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata",
-   "hasta": "2026-12-23"
-  },
-  {
-   "cuando": "Sáb 26 dic",
+   "cuando": "Sáb 26 dic, 16.30",
    "que": "Rosco de Reyes Solidario de la Hermandad de la Tercera Palabra (aplazado del día 19 por la lluvia)",
    "donde": "La Plazuela",
    "noticia": "rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra",
@@ -299,13 +292,6 @@ window.EP = {
    "donde": "Secretaría del Ayuntamiento, plaza del Duque, 1",
    "noticia": "taxi-alcala-tarifas-2027-informacion-publica-reclamaciones",
    "hasta": "2027-01-19"
-  },
-  {
-   "cuando": "21, 22 y 23 dic, 17.00-20.00",
-   "que": "Segundo plazo de pago y recogida de caramelos para participantes en la Cabalgata",
-   "donde": "Sede de la Cabalgata, Escultor Duque Cornejo, 4",
-   "noticia": "cabalgata-reyes-2027-cortejo-carrozas-horas-paso",
-   "hasta": "2026-12-23"
   },
   {
    "cuando": "Dom 27 dic, 10.00 (carrera) y 11.00 (marcha)",
@@ -390,9 +376,438 @@ window.EP = {
    "donde": "Calle Nuestra Señora del Águila, 30",
    "noticia": "navidad-cofrade-san-juan-evangelista-27-diciembre-nacimiento-consejo-alcala",
    "hasta": "2027-01-06"
+  },
+  {
+   "cuando": "Jue 24 dic, 19.30",
+   "que": "Misa de Nochebuena",
+   "donde": "Parroquia de San Agustín",
+   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
+   "hasta": "2026-12-24"
+  },
+  {
+   "cuando": "Vie 25 dic, 12.00",
+   "que": "Misa de Navidad",
+   "donde": "Parroquia de San Agustín",
+   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
+   "hasta": "2026-12-25"
+  },
+  {
+   "cuando": "Sáb 26 dic, 12.00",
+   "que": "Misa de San Juan Evangelista de la Hermandad de Jesús y oración de los jóvenes",
+   "donde": "Parroquia de Santiago el Mayor",
+   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
+   "hasta": "2026-12-26"
+  },
+  {
+   "cuando": "Sáb 26 dic, 16.30-19.00",
+   "que": "Cartero Real de la Divina Pastora",
+   "donde": "Patio de la parroquia de San Agustín",
+   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
+   "hasta": "2026-12-26"
+  },
+  {
+   "cuando": "Dom 27 dic, 19.00",
+   "que": "Misa de San Juan Evangelista del Santo Entierro",
+   "donde": "Capilla del Santo Entierro",
+   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
+   "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "Lun 28 dic",
+   "que": "Torneo infantil de ajedrez",
+   "donde": "Biblioteca Editor José Manuel Lara",
+   "noticia": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
+   "hasta": "2026-12-28"
+  },
+  {
+   "cuando": "Mié 30 dic",
+   "que": "Talleres navideños infantiles",
+   "donde": "Biblioteca Editor José Manuel Lara",
+   "noticia": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
+   "hasta": "2026-12-30"
+  },
+  {
+   "cuando": "Lun 4 ene, 10.30-12.00",
+   "que": "«Pequeños Cuentistas», taller para niños de 6 a 11 años",
+   "donde": "Biblioteca Editor José Manuel Lara",
+   "noticia": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
+   "hasta": "2027-01-04"
   }
  ],
  "noticias": [
+  {
+   "id": "tasa-bomberos-2027-ordenanza-definitiva-10-por-ciento-seguro-20-euros",
+   "sec": "alcala",
+   "kicker": "Impuestos y tasas",
+   "iso": "2026-12-24",
+   "hora": "07:25",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Boletín Oficial de la Provincia de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-definitiva-de-la-modificacion-de-las-ordenanzas-fiscales-para-2027/",
+   "title": "La nueva tasa de bomberos de Alcalá cobrará el 10 % del seguro o 20 euros por cada inmueble sin asegurar",
+   "sub": "El BOP publica la ordenanza definitiva, que se aplica desde el 1 de enero de 2027, y las respuestas municipales a las alegaciones de un vecino",
+   "caption": "Presentación del camión de bomberos que Alcalá de Guadaíra incorporó en octubre de 2026.",
+   "foto": "tasa-bomberos-alcala-2027-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La nueva tasa por el servicio de bomberos de Alcalá de Guadaíra se aplicará desde el 1 de enero de 2027.",
+    "En los inmuebles asegurados, la cuota será el 10 % de la prima contra incendios y la ingresará la aseguradora.",
+    "Los propietarios de inmuebles sin seguro tendrán que presentar una autoliquidación de 20 euros por cada uno, entre el 15 de mayo y el 15 de julio.",
+    "El Ayuntamiento calcula que la tasa pasará de cubrir el 6 % del coste del servicio al 22,15 %."
+   ],
+   "body": [
+    "La nueva tasa por el mantenimiento del servicio de bomberos de Alcalá de Guadaíra se aplicará desde el 1 de enero de 2027. Será el 10 % de la prima del seguro contra incendios en los inmuebles asegurados y 20 euros por cada inmueble sin seguro. El <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Aprobacion-definitiva-de-la-modificacion-de-las-ordenanzas-fiscales-para-2027/' target='_blank' rel='noopener'>Boletín Oficial de la Provincia (BOP) de Sevilla del 24 de diciembre de 2026</a> publica la ordenanza definitiva.",
+    "El Pleno la aprobó el martes 22 de diciembre, en la misma sesión extraordinaria en la que salió adelante <a href='#presupuesto-2027-aprobado-pleno-oposicion-abandona-salon'>el presupuesto municipal de 2027</a>. El texto sustituye a la ordenanza de diciembre de 2024, en vigor desde el 1 de enero de 2025.",
+    "## Quién paga y cómo",
+    "En los inmuebles con seguro, el contribuyente es el titular de la póliza, pero quien ingresa la tasa en el Ayuntamiento es la compañía aseguradora, antes del 15 de julio de cada año. Se calcula sobre las primas del ejercicio anterior. En los seguros de incendio cuenta toda la prima. En los multirriesgo que cubren incendios, solo la mitad.",
+    "En los inmuebles sin seguro contra incendios, el contribuyente es quien los ocupa, aunque el obligado a pagar ante el Ayuntamiento es el propietario. Tendrá que presentar una autoliquidación de 20 euros por inmueble en la oficina virtual del contribuyente, entre el 15 de mayo y el 15 de julio. La cuota es la misma para cualquier tipo de inmueble, y no hay más exenciones que las que fijen las leyes.",
+    "## Del 6 % al 22,15 % del coste",
+    "El preámbulo explica dos objetivos: adaptar la tasa a las últimas sentencias y acercar lo que se recauda a lo que cuesta el servicio. Con la ordenanza anterior la tasa cubría el 6 % del coste. Con la nueva, el Ayuntamiento estima que cubrirá el 22,15 %. La ordenanza anterior pedía a las aseguradoras <a href='https://ovc.alcaladeguadaira.es/sta/CarpetaPublic/public?APP_CODE=STA&PAGE_CODE=ORDENANZAS_2025' target='_blank' rel='noopener'>el 5 % de las primas de incendio y el 2,5 % de las multirriesgo</a>. Ahora serán el 10 % y, al contar la mitad de la prima, el 5 %: el doble en los dos casos.",
+    "El gobierno municipal presentó en octubre las ordenanzas de 2027 como <a href='https://www.alcaladeguadaira.es/noticias/9935/el-ayuntamiento-congela-un-ano-mas-los-impuestos' target='_blank' rel='noopener'>una congelación de los impuestos con «modificaciones exclusivamente técnicas»</a>. Aquella nota citaba el IBI, el impuesto de vehículos, el de actividades económicas y la tasa del agua, y no mencionaba la de bomberos. La oposición votó en contra en ese Pleno. En diciembre, la delegada de Hacienda, Ángeles Ballesteros (PSOE), aseguró que <a href='#presupuestos-2027-psoe-ballesteros-presentacion-diciembre'>las ordenanzas no contemplan subidas de impuestos</a>.",
+    "## Las alegaciones de un vecino",
+    "Durante la exposición pública, del 27 de octubre al 11 de diciembre, solo se presentó un escrito de reclamación, el de un vecino propietario de un inmueble. Sostenía que la cuota no está bien definida, que la ordenanza no permite identificar lo que corresponde a cada contribuyente y que los 20 euros se cobran sin distinguir uso, superficie ni valor. También alegaba que quien no tiene seguro puede pagar más que quien abona una prima inferior a 200 euros.",
+    "El Pleno desestimó todas las alegaciones. El informe municipal responde que la aseguradora debe entregar la información que permite comprobar las cuotas. Añade que los inmuebles sin seguro son, en general, los de menor valor, por lo que los asegurados pagarán normalmente más. Los casos concretos, como las pólizas de comunidades de propietarios, se resolverán al gestionar la tasa.",
+    "## Otros cambios en las ordenanzas",
+    "Las obras de vivienda protegida tendrán una reducción del 95 % en la tasa por ocupar la vía pública con vallas, andamios o zanjas. En el impuesto de actividades económicas, las empresas que pidan la bonificación por crear empleo deberán hacerlo en enero o febrero y podrán justificarla con un informe de cotización, porque la Seguridad Social no expide el certificado que se pedía hasta ahora.",
+    "<span class='howto'><b>Tasa de bomberos 2027.</b> Con seguro contra incendios: la ingresa la aseguradora. Sin seguro: autoliquidación de 20 euros por inmueble del 15 de mayo al 15 de julio en ovc.alcaladeguadaira.es. Contra la ordenanza cabe recurso contencioso-administrativo en los dos meses siguientes a su publicación, el 24 de diciembre de 2026.</span>"
+   ],
+   "seo": [
+    "tasa-bomberos-alcala-guadaira-2027",
+    "Tasa de bomberos en Alcalá 2027: quién paga y cuánto",
+    "La nueva tasa de bomberos de Alcalá de Guadaíra se aplica desde el 1 de enero de 2027: 10 % del seguro de incendios o 20 euros por inmueble sin seguro.",
+    [
+     "tasa de bomberos",
+     "ordenanzas fiscales 2027",
+     "Servicio de Extinción de Incendios",
+     "Ayuntamiento de Alcalá de Guadaíra",
+     "seguro de hogar",
+     "BOP de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "hacienda-la-boticaria-visita-obras-fase-final-salones-alcaldesa-prodetur",
+   "sec": "economia",
+   "kicker": "Turismo",
+   "iso": "2026-12-24",
+   "hora": "07:25",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10104/la-alcaldesa-y-el-vicepresidente-de-prodetur-visitan-hacienda-la-boticaria-a-tres-meses-de-su-apertura",
+   "title": "La Hacienda La Boticaria entra en la fase final de obras con un salón para 2.220 personas",
+   "sub": "La alcaldesa y el vicepresidente de Prodetur visitan el hotel, que abrirá el 17 de marzo de 2027 con 130 habitaciones y una veintena de espacios para eventos",
+   "caption": "Fachada de la Hacienda La Boticaria durante la visita institucional de diciembre de 2026.",
+   "foto": "hacienda-la-boticaria-visita-diciembre-2026-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Las obras de la Hacienda La Boticaria, en Alcalá de Guadaíra, están en su fase final, según el Ayuntamiento.",
+    "El hotel, de la cadena AZZ Hoteles, abrirá el 17 de marzo de 2027 con 130 habitaciones y suites.",
+    "Tendrá una veintena de salones, patios y jardines para eventos; el mayor, el Salón Sevilla, admite 2.220 personas."
+   ],
+   "body": [
+    "Las obras de la Hacienda La Boticaria, en Alcalá de Guadaíra, están en su fase final a menos de tres meses de la apertura del hotel, prevista para el 17 de marzo de 2027. La alcaldesa, Ana Isabel Jiménez (PSOE), y el vicepresidente de Prodetur, Rodrigo Rodríguez Hans, recorrieron las instalaciones el martes 22 de diciembre de 2026.",
+    "Prodetur es la sociedad de la Diputación de Sevilla que promueve el turismo en la provincia. Los recibieron el consejero delegado de AZZ Hoteles, Nicolás Álvarez-Cervera, y Alberto Blanca, al frente de la dirección del establecimiento. La cadena ha recuperado los edificios antiguos y los jardines de la finca, <a href='#hacienda-la-boticaria-reabre-17-marzo-2027-azz-hoteles'>cerrada desde enero de 2012</a>.",
+    "## Salones y jardines para eventos",
+    "El complejo suma más de 37.000 metros cuadrados construidos en una finca de 100 hectáreas. Tendrá 130 habitaciones y suites para 267 huéspedes, y una veintena de salones, patios y jardines para congresos y celebraciones.",
+    "El espacio mayor es el Salón Sevilla, de más de 2.000 metros cuadrados y con capacidad para 2.220 personas. Habrá además tres comedores privados y 215 plazas de aparcamiento.",
+    "La oferta se completa con un spa con piscina interior, dos piscinas exteriores, gimnasio, dos jardines botánicos, una huerta, un picadero y un Museo de Carruajes que también servirá de comedor.",
+    "## Qué dicen las administraciones y la empresa",
+    "«Muchos alcalareños se casaron o celebraron algo importante en La Boticaria, y nos alegra verla otra vez abierta», afirmó la alcaldesa. Rodríguez Hans considera que el hotel ayudará a atraer visitantes a la provincia más allá de la capital, según la <a href='https://www.dipusevilla.es/comunicacion/noticias/Rodriguez-Hans-valora-la-incorporacion-de-Hacienda-La-Boticaria-a-la-oferta-turistica-de-la-provincia-de-Sevilla/' target='_blank' rel='noopener'>nota de la Diputación</a>. Álvarez-Cervera define el proyecto como «una arquitectura de experiencias».",
+    "AZZ Hoteles, fundada en 2017 y perteneciente al Grupo Visasur, tiene 12 establecimientos y quiere llegar a 20 en 2030. Las notas de las dos administraciones no detallan la inversión ni los empleos que creará la apertura.",
+    "El otro gran hotel cerrado de la ciudad sigue en trámites. El Ayuntamiento recibe ofertas para la concesión del Hotel Oromana <a href='#hotel-oromana-tercera-licitacion-concesion-plazo-18-enero'>hasta el 18 de enero</a>.",
+    "<span class='howto'><b>Hacienda La Boticaria.</b> Carretera Alcalá-Utrera, kilómetro 2,5. Apertura: 17 de marzo de 2027. Reservas: azzhoteles.com.</span>"
+   ],
+   "seo": [
+    "hacienda-la-boticaria-obras-fase-final-salon-sevilla",
+    "Hacienda La Boticaria: así será el hotel en 2027",
+    "La Hacienda La Boticaria de Alcalá de Guadaíra ultima sus obras: abrirá el 17 de marzo de 2027 con 130 habitaciones y un salón para 2.220 personas.",
+    [
+     "Hacienda La Boticaria",
+     "AZZ Hoteles",
+     "Prodetur",
+     "turismo",
+     "Ana Isabel Jiménez",
+     "hoteles"
+    ]
+   ]
+  },
+  {
+   "id": "palio-virgen-socorro-contrato-bambalinas-joaquin-salcedo-semana-santa-2029",
+   "sec": "hermandades",
+   "kicker": "Patrimonio",
+   "iso": "2026-12-24",
+   "hora": "07:25",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad de Jesús (Facebook)",
+   "fuente_url": "https://www.facebook.com/jesusdealcala/posts/pfbid0DKgzPANKyr9mSDjHeMcmbaeoBiGqiFmvL9cTXrizhEnnELV6myi51bsPw9qhTHBvl",
+   "title": "Joaquín Salcedo bordará en oro las bambalinas del palio de la Virgen del Socorro, que se estrenarán en 2029",
+   "sub": "La Hermandad de Jesús firma el contrato de las piezas delantera y trasera tras aprobar el diseño en cabildo este mes",
+   "caption": "Firma del contrato para las nuevas bambalinas del palio de la Virgen del Socorro, en la Hermandad de Jesús de Alcalá de Guadaíra.",
+   "foto": "palio-virgen-socorro-firma-contrato-bambalinas-fb.jpg",
+   "fotocredito": "Facebook de la Hermandad de Jesús",
+   "claves": [
+    "La Hermandad de Jesús Nazareno de Alcalá de Guadaíra ha firmado con el taller de Joaquín Salcedo el contrato de las bambalinas delantera y trasera del palio de la Virgen del Socorro.",
+    "Las piezas irán bordadas en oro fino y se estrenarán en la Semana Santa de 2029.",
+    "Es el primer encargo de la reforma del palio, aprobada en cabildo el 17 de diciembre de 2026."
+   ],
+   "body": [
+    "El taller de Joaquín Salcedo bordará las bambalinas delantera y trasera del nuevo palio de María Santísima del Socorro, de la Hermandad de Jesús Nazareno de Alcalá de Guadaíra. La corporación ha firmado el contrato, según ha publicado en su perfil de Facebook, y prevé estrenar las piezas en la Semana Santa de 2029.",
+    "Las bambalinas son las caídas de tela bordada que cuelgan del techo del palio. Las dos piezas contratadas, la frontal y la posterior, se bordarán en oro fino. La hermandad no ha publicado el importe del contrato.",
+    "## Primer paso de la reforma",
+    "El encargo pone en marcha la remodelación del paso. El cabildo general extraordinario <a href='#hermandad-jesus-palio-virgen-socorro-reforma-integral-sanchez-de-los-reyes'>aprobó el jueves 17 de diciembre de 2026 el diseño</a>, obra de Javier Sánchez de los Reyes, que renovará las proporciones del palio, las bambalinas, los respiraderos y la orfebrería.",
+    "La hermandad ya había adelantado que empezaría por las bambalinas, de las piezas que más necesitan la renovación. En octubre, el hermano mayor, Ángel Gutiérrez Oliveros, explicó a El Panadero que la intención es que el conjunto se parezca lo más posible al actual, aunque tenga bordados nuevos. La publicación no da fechas para las bambalinas laterales ni para el resto del paso.",
+    "La Virgen del Socorro, obra de Sebastián Santos, salió por primera vez bajo palio en 1963. Cierra el cortejo de la hermandad en la madrugada del Viernes Santo, detrás de los pasos de Nuestro Padre Jesús Nazareno y de San Juan Evangelista.",
+    "## Misa de San Juan el sábado 26",
+    "El siguiente culto de la hermandad es la misa solemne en honor de San Juan Evangelista, el sábado 26 de diciembre a las 12:00. La oficiará Pedro Sola Sola, párroco de Santiago el Mayor y director espiritual de la corporación. Al terminar se celebrará la oración de los jóvenes de las hermandades, que organiza el Consejo General de Hermandades y Cofradías. <a href='#cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro'>Otras hermandades también celebran a San Juan ese fin de semana</a>."
+   ],
+   "seo": [
+    "bambalinas-palio-virgen-socorro-joaquin-salcedo",
+    "Palio de la Virgen del Socorro: bambalinas para 2029",
+    "La Hermandad de Jesús de Alcalá de Guadaíra encarga a Joaquín Salcedo las bambalinas del palio de la Virgen del Socorro, que se estrenarán en 2029.",
+    [
+     "Hermandad de Jesús Nazareno",
+     "Virgen del Socorro",
+     "Joaquín Salcedo",
+     "bordado en oro",
+     "paso de palio",
+     "Semana Santa 2029"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "ayudas-carne-conducir-615-reserva-segunda-convocatoria-2027",
+   "sec": "economia",
+   "kicker": "Empleo",
+   "iso": "2026-12-24",
+   "hora": "07:25",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10103/publicado-el-listado-definitivo-de-las-personas-beneficiarias-con-las-ayudas-para-el-carnet-de-conducir",
+   "title": "Las ayudas al carné de conducir de Alcalá dejan a 615 personas en reserva a la espera de otra convocatoria",
+   "sub": "El Ayuntamiento recibió 1.082 solicitudes para 108 plazas y prevé atender a la lista de espera a principios de 2027, cuando se apruebe el presupuesto",
+   "caption": "Sala de prensa del Ayuntamiento de Alcalá, en la imagen con la que se ha anunciado la lista definitiva de las ayudas.",
+   "foto": "ayudas-carne-conducir-lista-definitiva-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Ayuntamiento de Alcalá de Guadaíra recibió 1.082 solicitudes para las ayudas al carné de conducir de 2026.",
+    "La lista definitiva tiene 108 beneficiarios y 615 personas en reserva; otras 359 solicitudes no se admitieron o fueron desistidas.",
+    "El gobierno municipal prevé ampliar las ayudas a principios de 2027 para quienes cumplen los requisitos y están en reserva.",
+    "La ayuda cubre hasta 700 euros para el permiso B y hasta 1.400 para el C con el CAP."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha publicado la lista definitiva de las ayudas al carné de conducir de 2026, con 108 beneficiarios y 615 personas en reserva. La convocatoria, dotada con 80.000 euros, recibió 1.082 solicitudes, según la información municipal difundida el 23 de diciembre.",
+    "De esas solicitudes, 723 se admitieron y se puntuaron. Las otras 359 no se admitieron o se dieron por desistidas. Entre las admitidas, una de cada siete ha conseguido la ayuda en esta primera lista.",
+    "## Una ampliación para la lista de espera",
+    "El Ayuntamiento prevé atender a principios de 2027 a quienes están en reserva, tienen la puntuación necesaria y cumplen los requisitos. Lo hará cuando esté aprobado el presupuesto del próximo año. «Ante el éxito de esta convocatoria, se ha decidido ampliar la convocatoria para el inicio de 2027», ha señalado la delegada de Juventud, Formación y Empleo, Paula Fuster (PSOE). La nota no indica cuánto dinero se destinará a esa ampliación.",
+    "El Pleno aprobó inicialmente el presupuesto el 22 de diciembre, y ahora está en exposición pública. <a href='#presupuesto-2027-aprobado-pleno-oposicion-abandona-salon'>El gobierno municipal espera la aprobación definitiva en enero</a>.",
+    "La lista definitiva pasó por la Junta de Gobierno Local del 18 de diciembre, <a href='#junta-gobierno-subvenciones-31-entidades-deportivas-carne-conducir-jefatura'>junto con las subvenciones a 31 entidades deportivas</a>. En la edición de 2025 hubo 486 beneficiarios, con un presupuesto de 299.910 euros.",
+    "## Qué cubre la ayuda",
+    "La ayuda paga hasta el 100 % del coste de la autoescuela. El máximo es de 700 euros para el permiso B y de 1.400 euros para el permiso C con el certificado de aptitud profesional (CAP), necesario para trabajar como transportista. El dinero se entrega por adelantado.",
+    "Las bases exigen ser mayor de edad, llevar al menos un año empadronado en Alcalá y estar en desempleo o trabajar con una jornada de hasta el 50 %. La formación debe hacerse en una autoescuela de la ciudad.",
+    "<span class='howto'><b>Consultar la lista.</b> Está en <a href='https://www.alcaladeguadaira.es/servicios-municipales/empleo/listado-de-personas-beneficiarias-de-la-linea-5_2026-ayudas-a-la-obtencion-de-permisos-de-conducir' target='_blank' rel='noopener'>la página de Empleo de la web municipal</a> (línea 5 de 2026). Los beneficiarios tienen hasta el 30 de noviembre de 2027 para terminar la formación.</span>"
+   ],
+   "seo": [
+    "ayudas-carne-conducir-alcala-lista-definitiva-reserva",
+    "Ayudas al carné en Alcalá: 108 becas y 615 en reserva",
+    "Alcalá de Guadaíra publica la lista definitiva de las ayudas al carné de conducir: 108 beneficiarios y 615 en reserva, que esperan otra convocatoria.",
+    [
+     "ayudas carné de conducir",
+     "empleo",
+     "Paula Fuster",
+     "permiso B",
+     "CAP",
+     "Ayuntamiento de Alcalá de Guadaíra"
+    ]
+   ]
+  },
+  {
+   "id": "empleo-publico-cuatro-guardas-mantenedores-psicologo-cmim-bases-bop",
+   "sec": "economia",
+   "kicker": "Empleo público",
+   "iso": "2026-12-24",
+   "hora": "07:25",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Boletín Oficial de la Provincia de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-23_12_2026-7cc3a708-fe03-11f1-af27-0050569ff69d-1797984080449.pdf",
+   "title": "Alcalá publica las bases para cuatro plazas fijas de guarda mantenedor y una de psicólogo",
+   "sub": "El plazo de solicitud, de 20 días hábiles, empezará cuando el Boletín Oficial del Estado publique la convocatoria",
+   "caption": "Centro de la Igualdad de Alcalá de Guadaíra, en una imagen de archivo.",
+   "foto": "empleo-publico-centro-igualdad-alcala-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El BOP de Sevilla del 23 de diciembre de 2026 publica las bases de cuatro plazas fijas de guarda mantenedor en el Ayuntamiento de Alcalá de Guadaíra.",
+    "También salen las bases de una plaza fija de psicólogo para el Centro Municipal de Información a la Mujer.",
+    "El plazo para presentarse será de 20 días hábiles desde el día siguiente al anuncio en el Boletín Oficial del Estado."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha publicado las bases para cubrir cuatro plazas fijas de guarda mantenedor y una de psicólogo, todas de personal laboral y por turno libre. Están en el <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-23_12_2026-7cc3a708-fe03-11f1-af27-0050569ff69d-1797984080449.pdf' target='_blank' rel='noopener'>Boletín Oficial de la Provincia (BOP) de Sevilla del 23 de diciembre de 2026</a>.",
+    "El plazo para presentarse todavía no ha empezado. Será de 20 días hábiles desde el día siguiente a que el Boletín Oficial del Estado (BOE) publique la convocatoria. La Junta de Gobierno Local <a href='#junta-gobierno-vial-intermedio-campo-beatas-jubilacion-parcial'>aprobó las bases el 11 de diciembre</a>.",
+    "## Guarda mantenedor: cuatro plazas",
+    "Las cuatro plazas corresponden a la oferta de empleo público de 2025. Para optar a ellas basta con el graduado escolar, la ESO, la Formación Profesional de primer grado o un título equivalente. Son del subgrupo C2.",
+    "La selección es por oposición, con dos ejercicios. El primero es un test de 70 preguntas en 90 minutos. El segundo es una prueba práctica de albañilería, electricidad, fontanería, jardinería y pintura. La tasa es de 9,82 euros, o de 4,87 para quien acredite que es demandante de empleo.",
+    "## Psicólogo para el Centro de la Mujer",
+    "La plaza de psicólogo procede de la oferta de 2023 y su destino es el Centro Municipal de Información a la Mujer. Se exige el grado o la licenciatura en Psicología, al menos 200 horas de formación en igualdad entre mujeres y hombres y un año de experiencia en esa materia en entidades públicas o privadas.",
+    "El sistema es el concurso-oposición. La primera prueba es un test de 120 preguntas en 150 minutos, y pasarán al siguiente ejercicio las 20 mejores notas. Quienes aprueben ese test entrarán en la bolsa de empleo. La tasa es de 24,67 euros, o de 12,34 para quienes lleven al menos seis meses seguidos en paro.",
+    "El mismo centro tiene abierta otra convocatoria: <a href='#empleo-publico-asesor-juridico-cmim-plazo-8-enero'>una plaza fija de asesor jurídico, con plazo hasta el 8 de enero</a>. El BOP publica además un concurso para la jefatura de la Sección de Nóminas y Seguridad Social, reservado a funcionarios del Ayuntamiento.",
+    "<span class='howto'><b>Cómo presentarse.</b> Solo por internet, en alcalaguadaira.convoca.online, con DNI electrónico, certificado o Cl@ve, una vez que el BOE publique la convocatoria. La tasa se paga en el mismo formulario o por ingreso bancario, siempre dentro del plazo.</span>"
+   ],
+   "seo": [
+    "empleo-publico-alcala-guarda-mantenedor-psicologo-bases",
+    "Empleo en Alcalá: 4 plazas de guarda mantenedor",
+    "El Ayuntamiento de Alcalá de Guadaíra publica las bases de cuatro plazas fijas de guarda mantenedor y una de psicólogo. El plazo se abrirá con el BOE.",
+    [
+     "empleo público",
+     "guarda mantenedor",
+     "psicólogo",
+     "Centro Municipal de Información a la Mujer",
+     "oposiciones",
+     "BOP de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
+   "sec": "hermandades",
+   "kicker": "Navidad cofrade",
+   "iso": "2026-12-24",
+   "hora": "07:25",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad del Santo Entierro (Facebook)",
+   "fuente_url": "https://www.facebook.com/HdadStoEntierro/posts/pfbid025a55uZE2TACcW8hpTRfHDLsDpMuQUWjNB4ZPCtE9RfvyKEM3akMo1WJRKtPUHRsWl",
+   "title": "Misas de Navidad y cultos a San Juan: los horarios de las hermandades de Alcalá hasta el 28 de diciembre",
+   "sub": "San Agustín celebra la misa de Nochebuena a las 19:30 y el Santo Entierro cierra su capilla del 24 al 26 de diciembre",
+   "caption": "Altar de la capilla de la Hermandad del Santo Entierro, en Alcalá de Guadaíra.",
+   "foto": "santo-entierro-capilla-navidad-2026-fb.jpg",
+   "fotocredito": "Rubén Díaz / Facebook de la Hermandad del Santo Entierro",
+   "claves": [
+    "La parroquia de San Agustín, en Alcalá de Guadaíra, celebra la misa de Nochebuena el 24 de diciembre de 2026 a las 19:30 y la de Navidad el día 25 a las 12:00.",
+    "La capilla del Santo Entierro cierra los días 24, 25 y 26 de diciembre.",
+    "La Hermandad de Jesús celebra a San Juan Evangelista el sábado 26 a las 12:00, y el Santo Entierro, el domingo 27 a las 19:00."
+   ],
+   "body": [
+    "La parroquia de San Agustín, en Alcalá de Guadaíra, celebrará la misa de Nochebuena el jueves 24 de diciembre de 2026 a las 19:30 y la de Navidad el viernes 25 a las 12:00. El horario lo ha publicado en Facebook la Asociación Parroquial de la Divina Pastora. Varias hermandades han anunciado también sus cultos de estos días.",
+    "## El Santo Entierro cierra tres días",
+    "La Hermandad del Santo Entierro mantendrá cerrada su capilla los días 24, 25 y 26 de diciembre, según ha informado en su perfil de Facebook. Reabrirá el domingo 27 para la misa de San Juan Evangelista, a las 19:00. San Juan es titular de la hermandad y patrón de la juventud cofrade.",
+    "El lunes 28 no habrá la misa habitual en honor de San Judas Tadeo. La capilla sí abrirá para la veneración, de 10:00 a 12:00 y de 17:30 a 19:30.",
+    "## San Juan, también en Jesús y el Perdón",
+    "La Hermandad de Jesús adelanta su misa solemne al sábado 26, a las 12:00, víspera de la fiesta. Después se celebrará la oración de los jóvenes que organiza el Consejo de Hermandades. La corporación acaba de firmar <a href='#palio-virgen-socorro-contrato-bambalinas-joaquin-salcedo-semana-santa-2029'>el contrato para las nuevas bambalinas del palio de la Virgen del Socorro</a>.",
+    "El Perdón celebra a San Juan el domingo 27 a las 12:00 en la parroquia de la Inmaculada Concepción, <a href='#navidad-cofrade-san-juan-evangelista-27-diciembre-nacimiento-consejo-alcala'>con la participación del grupo joven de la Borriquita</a>.",
+    "## Cartero Real y Rosco solidario, el sábado 26",
+    "El Cartero Real visita la parroquia de San Agustín el sábado 26, de 16:30 a 19:00, en el patio de la iglesia. La Divina Pastora ha preparado pintacaras, juegos y regalos para los niños.",
+    "A la misma hora, a las 16:30, empieza en La Plazuela <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>el Rosco de Reyes Solidario de la Tercera Palabra</a>, aplazado una semana por la lluvia. La hermandad ha confirmado la hora y el lugar, con cinco actuaciones y porciones de rosco con café o chocolate a 3 euros.",
+    "La Amargura, por su parte, admite a niños y jóvenes, sean o no hermanos, en <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>la procesión del Niño Dios del 2 de enero</a>. Se pueden apuntar en la casa hermandad, en el horario de visita del belén.",
+    "<span class='howto'><b>Horarios.</b> 24 dic: misa de Nochebuena en San Agustín, 19:30. 25 dic: misa de Navidad en San Agustín, 12:00. 26 dic: misa de San Juan de la Hermandad de Jesús, 12:00; Cartero Real en San Agustín, 16:30-19:00; Rosco Solidario en La Plazuela, 16:30. 27 dic: misa de San Juan del Perdón, 12:00, y del Santo Entierro, 19:00. 28 dic: capilla del Santo Entierro, 10:00-12:00 y 17:30-19:30.</span>"
+   ],
+   "seo": [
+    "misas-navidad-alcala-guadaira-2026-horarios",
+    "Misas de Navidad en Alcalá 2026: horarios y cultos",
+    "Horarios de la misa de Nochebuena y de Navidad en San Agustín y de los cultos de las hermandades de Alcalá de Guadaíra del 24 al 28 de diciembre.",
+    [
+     "misas de Navidad",
+     "Santo Entierro",
+     "San Juan Evangelista",
+     "parroquia de San Agustín",
+     "Hermandad de Jesús Nazareno",
+     "Divina Pastora"
+    ]
+   ]
+  },
+  {
+   "id": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-24",
+   "hora": "07:25",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=GzeEfsNAWvU&t=861s",
+   "title": "Ajedrez, talleres y teatro: planes para los niños en Alcalá hasta la vuelta al colegio, el 11 de enero",
+   "sub": "La Biblioteca José Manuel Lara programa actividades infantiles los días 28 y 30 de diciembre y 4 de enero, antes de las cabalgatas",
+   "caption": "Biblioteca Pública Municipal Editor José Manuel Lara, en una imagen de archivo.",
+   "foto": "biblioteca-jose-manuel-lara-navidad-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Los escolares de Alcalá de Guadaíra terminaron las clases el 23 de diciembre de 2026 y volverán el 11 de enero de 2027.",
+    "La Biblioteca Municipal Editor José Manuel Lara organiza un torneo infantil de ajedrez el 28 de diciembre y talleres navideños el día 30.",
+    "El 4 de enero acoge «Pequeños Cuentistas», un taller para niños de 6 a 11 años.",
+    "El domingo 27 de diciembre hay teatro infantil en la Harinera y un musical en el Auditorio Riberas del Guadaíra."
+   ],
+   "body": [
+    "Los escolares de Alcalá de Guadaíra están de vacaciones desde el miércoles 23 de diciembre de 2026 y volverán a clase el lunes 11 de enero de 2027. Hasta entonces, la ciudad tiene actividades infantiles en la biblioteca, el auditorio, la Harinera y los complejos deportivos, además de cuatro cabalgatas y desfiles de Reyes.",
+    "## La biblioteca, los días 28, 30 y 4",
+    "La Biblioteca Municipal Editor José Manuel Lara acoge un torneo infantil de ajedrez el lunes 28 de diciembre y talleres navideños el miércoles 30. El lunes 4 de enero, de 10:30 a 12:00, será el turno de «Pequeños Cuentistas», un taller para niños de 6 a 11 años.",
+    "## Teatro y musical el domingo 27",
+    "El domingo 27 de diciembre coinciden dos propuestas. La Harinera del Guadaíra abre de 12:00 a 20:00 <a href='#ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil'>«La ciudad de los cuentos de Navidad»</a>, con cuatro obras, talleres y un concurso de postales. A las 12:30, el Auditorio Riberas del Guadaíra programa «El libro de la selva, el musical de la jungla», con entradas en Giglon.",
+    "Para quien necesite varios días seguidos están las <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>Actividades Multideportivas de Navidad</a>, el 28, 29 y 30 de diciembre y el 4, 7 y 8 de enero, en los complejos de Malasmañanas y Distrito Sur. El Aula Concilia, el servicio municipal gratuito para niños de 3 a 12 años en el Centro de la Igualdad, cerró la inscripción el 22 de diciembre.",
+    "## Los Reyes, del 4 al 6 de enero",
+    "Los Heraldos Reales salen a caballo el lunes 4 de enero a las 18:30 desde la plaza del Derribo. La Cabalgata de Reyes Magos parte el martes 5 a las 17:00 de la calle Escultor Duque Cornejo. El miércoles 6 hay otras dos: la del Campo de las Beatas, a las 11:30, y ReyeSilos, a las 17:00. Los <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>recorridos completos</a> ya son públicos.",
+    "El belén del Ayuntamiento se puede visitar gratis <a href='#belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata'>hasta el 5 de enero</a>, de lunes a viernes de 10:00 a 14:00.",
+    "<span class='howto'><b>Fechas.</b> 27 dic: Harinera (12:00-20:00) y musical (12:30). 28 dic: torneo de ajedrez en la biblioteca. 30 dic: talleres navideños en la biblioteca. 4 ene: «Pequeños Cuentistas» (10:30-12:00) y Heraldos (18:30). 5 ene: Cabalgata (17:00). 6 ene: Campo de las Beatas (11:30) y ReyeSilos (17:00). 11 ene: vuelta al colegio.</span>"
+   ],
+   "seo": [
+    "planes-ninos-navidad-alcala-guadaira-2026",
+    "Planes con niños en Alcalá en Navidad: fechas y horas",
+    "Ajedrez, talleres, teatro, deporte y cabalgatas: agenda de planes para niños en Alcalá de Guadaíra desde el 27 de diciembre hasta el 6 de enero de 2027.",
+    [
+     "Navidad 2026",
+     "planes con niños",
+     "Biblioteca José Manuel Lara",
+     "Cabalgata de Reyes",
+     "Harinera del Guadaíra",
+     "vacaciones escolares"
+    ]
+   ]
+  },
+  {
+   "id": "suplemento-credito-1-2-millones-inversiones-definitivo-reclamaciones-presupuesto-exposicion",
+   "sec": "politica",
+   "kicker": "Hacienda municipal",
+   "iso": "2026-12-24",
+   "hora": "07:25",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Boletín Oficial de la Provincia de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-23_12_2026-7cc3a708-fe03-11f1-af27-0050569ff69d-1797984080449.pdf",
+   "title": "Alcalá aprueba 1,21 millones más para inversiones de 2026 tras rechazar las reclamaciones",
+   "sub": "El dinero procede de recortar otras inversiones por 643.309 euros y de 569.959 euros de activos financieros",
+   "caption": "Salón de plenos del Ayuntamiento de Alcalá de Guadaíra, en una imagen de archivo.",
+   "foto": "suplemento-credito-salon-plenos-alcala-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Pleno de Alcalá de Guadaíra aprobó el 22 de diciembre de 2026 de forma definitiva un suplemento de crédito de 1.213.268,77 euros para inversiones.",
+    "El Ayuntamiento rechazó las reclamaciones presentadas durante la exposición pública.",
+    "El presupuesto de 2027 está en exposición pública durante 15 días desde el 24 de diciembre."
+   ],
+   "body": [
+    "El Pleno del Ayuntamiento de Alcalá de Guadaíra aprobó de forma definitiva el martes 22 de diciembre de 2026 un suplemento de crédito de 1.213.268,77 euros para inversiones. También rechazó las reclamaciones presentadas contra el expediente. El acuerdo está en el <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-23_12_2026-7cc3a708-fe03-11f1-af27-0050569ff69d-1797984080449.pdf' target='_blank' rel='noopener'>Boletín Oficial de la Provincia (BOP) de Sevilla del 23 de diciembre</a>.",
+    "Un suplemento de crédito añade dinero a una partida del presupuesto en vigor que se ha quedado corta. En este caso sirve para cubrir compromisos de gasto repartidos en varios años, según el anuncio, que no enumera las obras o contratos a los que se destina.",
+    "El dinero sale de dos vías. Una parte, 643.309,62 euros, procede de reducir otras inversiones del mismo capítulo. Los 569.959,15 euros restantes figuran como activos financieros, el capítulo de ingresos en el que los ayuntamientos suelen anotar el remanente de tesorería que utilizan.",
+    "El Pleno dio el primer visto bueno el 17 de noviembre. El expediente, el 15720/2026, estuvo expuesto al público del 23 de noviembre al 15 de diciembre. El anuncio no dice quién presentó las reclamaciones ni qué pedían.",
+    "La comisión que lo estudió fue una de las que provocaron <a href='#pp-ausente-comisiones-presupuesto-2027-vox-plazos-convocatoria'>las quejas de Vox por los plazos de convocatoria</a>. La votación definitiva se celebró en la misma sesión que <a href='#presupuesto-2027-aprobado-pleno-oposicion-abandona-salon'>la del presupuesto de 2027</a>.",
+    "El mismo boletín abre la exposición pública de ese presupuesto y de la plantilla de personal. Los interesados tienen 15 días desde el 24 de diciembre para consultarlos y presentar reclamaciones ante el Pleno. Si no hay ninguna, la aprobación será definitiva sin otra votación.",
+    "<span class='howto'><b>Consultar los documentos.</b> El presupuesto de 2027 y sus anexos están en el portal de transparencia de la sede electrónica municipal, ciudadalcala.sedelectronica.es. Contra el suplemento de crédito ya aprobado solo cabe recurso contencioso-administrativo.</span>"
+   ],
+   "seo": [
+    "suplemento-credito-alcala-inversiones-2026",
+    "Alcalá suma 1,21 millones a sus inversiones de 2026",
+    "El Pleno de Alcalá de Guadaíra aprueba de forma definitiva un suplemento de crédito de 1,21 millones para inversiones y rechaza las reclamaciones.",
+    [
+     "suplemento de crédito",
+     "presupuesto municipal",
+     "Pleno de Alcalá",
+     "inversiones municipales",
+     "BOP de Sevilla"
+    ]
+   ]
+  },
   {
    "id": "hotel-oromana-tribunal-inadmite-tercer-recurso-multa-1500-euros",
    "sec": "economia",
@@ -820,8 +1235,7 @@ window.EP = {
     ]
    ],
    "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "destacado": true
+   "elaboracion": "ia"
   },
   {
    "id": "ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil",
@@ -1736,14 +2150,14 @@ window.EP = {
    ],
    "body": [
     "La Hermandad de la Tercera Palabra de Alcalá de Guadaíra ha aplazado al sábado 26 de diciembre de 2026 el Rosco de Reyes Solidario que iba a repartir el sábado 19 en La Plazuela. La hermandad lo anunció el viernes en su perfil de Facebook y lo atribuye a la amenaza de lluvia para la tarde del sábado.",
-    "La Agencia Estatal de Meteorología (AEMET) daba para ese sábado un 100 % de probabilidad de lluvia durante todo el día en Alcalá. La publicación de la hermandad solo fija la nueva fecha. El <a href='#rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre'>programa inicial</a> preveía el reparto desde las 16.30, con cuatro actuaciones y porciones a 3 euros con café o chocolate.",
+    "La Agencia Estatal de Meteorología (AEMET) daba para ese sábado un 100 % de probabilidad de lluvia durante todo el día en Alcalá. La hermandad ha confirmado después que el reparto será en La Plazuela desde las 16.30. El <a href='#rosco-reyes-solidario-2026-tercera-palabra-plazuela-19-diciembre'>programa inicial</a> preveía el reparto desde las 16.30, con cuatro actuaciones y porciones a 3 euros con café o chocolate.",
     "## Casi 300 metros de rosco",
     "El jueves, en declaraciones a El Panadero en el programa Alcalá Cofrade, los responsables de la hermandad aún confiaban en mantener la fecha. Explicaron que tenían varias alternativas y que no decidirían hasta ver la previsión de última hora.",
     "Esta será la séptima edición. El diputado de caridad, Marcos Bermúdez, calculó que el rosco, que elabora la panadería Nueva Florida, rondará este año los 300 metros. También recordó que la edición anterior dejó, según sus cuentas, más de 5.000 euros para la Cáritas de la parroquia de Santa María y San Miguel.",
     "El hermano mayor, Manolo García, defendió que la cita se haga en el centro, lejos de la feligresía porque ayuda a que toda la ciudad se sume, aunque obligue a trasladar la infraestructura. Muchos vecinos, recordaban los responsables, conocieron antes a la hermandad por el rosco que por su paso.",
     "## Otra cita navideña que se mueve",
     "Es el segundo acto al aire libre del fin de semana que cambia de fecha. El Ayuntamiento ya había pasado <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>«La ciudad de los cuentos de Navidad»</a> del domingo 20 al domingo 27 de diciembre, en la Harinera del Guadaíra. El resto de las citas están en <a href='#fin-de-semana-19-20-diciembre-planes-lluvia'>la agenda del fin de semana</a>.",
-    "<span class='howto'><b>Rosco de Reyes Solidario 2026.</b> Nueva fecha: sábado 26 de diciembre. La hermandad no ha detallado cambios en la hora ni en el lugar: el cartel inicial fijaba las 16.30 en La Plazuela. Precio anunciado: 3 euros la porción con café o chocolate.</span>"
+    "<span class='howto'><b>Rosco de Reyes Solidario 2026.</b> Sábado 26 de diciembre, desde las 16.30, en La Plazuela, según ha confirmado la hermandad en Facebook. Precio: 3 euros la porción con café o chocolate. Actuaciones: Academia Conchi Ávila, Coro de Luis Velázquez Peña, Yanyo, zambomba Al Compás del Guadaíra y Adolfo López.</span>"
    ],
    "seo": [
     "rosco-reyes-solidario-alcala-aplazado-26-diciembre",
@@ -1757,7 +2171,8 @@ window.EP = {
      "Navidad 2026",
      "lluvia"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-24T07:25"
   },
   {
    "id": "presupuesto-2027-gobierno-responde-oposicion-pleno-22-diciembre-pp-axsi",
@@ -11794,551 +12209,6 @@ window.EP = {
    ],
    "encuadre": "contain",
    "actualizada": "2026-11-25T22:09"
-  },
-  {
-   "id": "moreno-mitin-pp-alcala-tranvia-2027-29n",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-23",
-   "src": "El Panadero",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Juanma Moreno sitúa en 2027 la puesta en servicio del tranvía en un mitin del PP en Alcalá",
-   "sub": "El presidente de la Junta cifró la obra en más de 300 millones y respaldó a Sandra González, candidata del PP a la Alcaldía",
-   "caption": "Acto de campaña del PP con Juanma Moreno, el domingo 22 de noviembre en Alcalá de Guadaíra.",
-   "foto": "moreno-mitin-pp-alcala-29n-apaisada-of.jpg",
-   "fotocredito": "Facebook del PP de Alcalá de Guadaíra",
-   "claves": [
-    "Juanma Moreno, presidente de la Junta y del PP andaluz, afirmó el domingo 22 de noviembre en Alcalá de Guadaíra que el tranvía entrará en servicio en 2027.",
-    "Según Moreno, el proyecto supera los 300 millones de euros; responsabilizó de su paralización a los anteriores gobiernos socialistas de la Junta.",
-    "El acto, de cara a las elecciones generales del 29 de noviembre, contó con la candidata del PP a la Alcaldía, Sandra González, y los cabezas de lista Juan Bravo y Juan Ávila."
-   ],
-   "body": [
-    "El presidente de la Junta de Andalucía y del PP andaluz, Juanma Moreno, afirmó el domingo 22 de noviembre de 2026 en Alcalá de Guadaíra que el tranvía de la ciudad entrará en servicio en 2027. Lo dijo en un acto de campaña del PP para las elecciones generales del domingo 29 de noviembre, en Celebraciones Zambra.",
-    "El tranvía unirá Alcalá con el Metro de Sevilla en Montequinto. Moreno responsabilizó de la paralización del proyecto a los anteriores gobiernos socialistas de la Junta y aseguró que tuvo que negociar en Bruselas para recuperar los fondos europeos de la obra. Según sus cifras, la inversión total supera los 300 millones de euros.",
-    "La fecha llega en plena discusión sobre los retrasos de la obra. El proyecto de presupuestos de la Junta para 2027 reserva una partida para terminarla y ponerla en marcha, y Adelante Andalucía <a href='#campana-29n-adelante-tranvia-pp-moreno-vox-plazuela'>criticó el viernes en Alcalá</a> que se hable de inauguraciones de un tranvía que los vecinos todavía no pueden usar.",
-    "## Críticas al urbanismo municipal",
-    "Moreno defendió el potencial económico de Alcalá, que según dijo cuenta con más de 30 polígonos industriales y podría duplicar esa cifra. También criticó lo que considera desorden urbanístico en la ciudad, gobernada por el PSOE, y pidió apoyo para la candidata del PP a la Alcaldía y presidenta del partido en Alcalá, Sandra González.",
-    "En el acto participaron además los cabezas de lista del PP por la provincia de Sevilla al Congreso y al Senado, Juan Bravo y Juan Ávila, según ha publicado el PP de Alcalá en su perfil de Facebook. Moreno pidió a los asistentes que se movilicen para que Alberto Núñez Feijóo llegue a la Presidencia del Gobierno.",
-    "El mitin cierra la agenda del PP en Alcalá en el fin de semana, después de que el sábado la candidata local y varias candidatas al Congreso visitaran empresas y barrios. Vox y Adelante Andalucía también han hecho campaña esta semana en la ciudad.",
-    "<span class='howto'><b>Elecciones generales.</b> Domingo 29 de noviembre de 2026. La campaña electoral termina a las 00.00 del viernes 27 al sábado 28 de noviembre; el sábado 28 es jornada de reflexión.</span>"
-   ],
-   "seo": [
-    "juanma-moreno-tranvia-alcala-2027-mitin-pp",
-    "Moreno sitúa en 2027 el tranvía de Alcalá en un mitin",
-    "Juanma Moreno afirma en un acto del PP en Alcalá de Guadaíra que el tranvía entrará en servicio en 2027 y cifra en más de 300 millones la inversión.",
-    [
-     "Juanma Moreno",
-     "tranvía de Alcalá",
-     "PP de Alcalá",
-     "Sandra González",
-     "elecciones generales 29N",
-     "Junta de Andalucía"
-    ]
-   ],
-   "hora": "21:55"
-  },
-  {
-   "id": "documental-entre-el-pan-y-el-olvido-jornadas-memoria-democratica",
-   "sec": "cultura",
-   "kicker": "Memoria democrática",
-   "iso": "2026-11-23",
-   "hora": "21:53",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10030/el-documental-entre-el-pan-y-el-olvido-recupera-testimonios-reales-en-las-iii-jornadas-de-memoria-democratica-de-alcala",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El documental «Entre el pan y el olvido» cierra en Alcalá las III Jornadas de Memoria Democrática",
-   "sub": "La película de Pablo Coca reúne testimonios de familias alcalareñas marcadas por la represión que siguió al golpe de julio de 1936",
-   "caption": "Público en una de las sesiones de las III Jornadas de Memoria Democrática de Alcalá de Guadaíra.",
-   "foto": "jornadas-memoria-democratica-publico-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El documental «Entre el pan y el olvido», del productor y director gaditano Pablo Coca, se proyectó en el Auditorio Riberas del Guadaíra en la última sesión de las III Jornadas de Memoria Democrática de Alcalá de Guadaíra.",
-    "La película reconstruye la historia de Alcalá desde la Segunda República hasta la represión posterior al golpe de 1936 con testimonios de vecinos y familias, imágenes de archivo y referencias a las exhumaciones de fosas.",
-    "Tras la proyección, el historiador José María García Márquez dio la conferencia «La represión franquista en Sevilla. El caso de Alcalá de Guadaíra».",
-    "Las jornadas, con el lema «Memoria, Democracia e Identidad», las organizan el Ayuntamiento y la Asociación de Memoria Histórica y Democrática Siglo XXI."
-   ],
-   "body": [
-    "El documental «Entre el pan y el olvido», del productor y director gaditano Pablo Coca, cerró las III Jornadas de Memoria Democrática de Alcalá de Guadaíra con una proyección en el Auditorio Riberas del Guadaíra, según ha informado el Ayuntamiento este lunes 23 de noviembre. La película recoge testimonios de vecinos y familias que vivieron el golpe de Estado de julio de 1936 en la ciudad.",
-    "Las jornadas, que este año llevan el lema «Memoria, Democracia e Identidad», las organizan el Ayuntamiento y la Asociación de Memoria Histórica y Democrática Siglo XXI. Según la nota municipal, su objetivo es preservar la memoria colectiva y fortalecer los valores democráticos. La edición de 2026 se abrió con la presentación del <a href='#memorial-circulo-memoria-cementerio-san-mateo'>«Círculo de la Memoria», el futuro memorial a las víctimas de la represión en el cementerio de San Mateo</a>.",
-    "## De las panaderías a las fosas",
-    "El relato del documental parte de la Alcalá de las panaderías, los hornos y los molinos y de los cambios sociales durante la Segunda República. A partir de ahí muestra cómo la violencia política, las detenciones y los asesinatos que siguieron al golpe alteraron la vida de la ciudad. Las voces de las familias se combinan con explicaciones históricas, imágenes de archivo y referencias a las investigaciones y a las exhumaciones de fosas.",
-    "Tras la proyección, el historiador José María García Márquez impartió la conferencia «La represión franquista en Sevilla. El caso de Alcalá de Guadaíra», con la colaboración de Vicente Pérez. La sesión terminó con un coloquio en el que participaron el propio cineasta y algunas de las personas que aparecen en el documental, entre ellas Francisco Falcón, Ana Jiménez y Manuela Genicio.",
-    "## Lo que dice la delegación",
-    "El responsable del Área de Identidad y delegado de Memoria Democrática, Christopher Rivas, sostiene que estas terceras jornadas mantienen el objetivo de recuperar y difundir la memoria histórica local, profundizar en el conocimiento de la represión franquista y abrir espacios de reflexión sobre los derechos humanos y las libertades. Según la nota municipal, su delegación seguirá impulsando actividades de divulgación e investigación.",
-    "El Ayuntamiento señala que, aunque las jornadas de 2026 han terminado, la colaboración con la Asociación de Memoria Histórica y Democrática Siglo XXI continúa. La nota no detalla qué actividades concretas se programarán a partir de ahora ni sus fechas.",
-    "<span class='howto'>Qué fue: proyección del documental «Entre el pan y el olvido» (dirección de Pablo Coca), conferencia de José María García Márquez y coloquio. Dónde: Auditorio Riberas del Guadaíra. Organizan: Ayuntamiento de Alcalá de Guadaíra (delegación de Memoria Democrática) y Asociación de Memoria Histórica y Democrática Siglo XXI. Fue la última sesión de las III Jornadas de Memoria Democrática.</span>"
-   ],
-   "seo": [
-    "documental-entre-pan-olvido-memoria-democratica-alcala",
-    "«Entre el pan y el olvido» cierra la memoria en Alcalá",
-    "El documental de Pablo Coca sobre la represión tras el golpe de 1936 en Alcalá de Guadaíra cerró las III Jornadas de Memoria Democrática en el Riberas.",
-    [
-     "Entre el pan y el olvido",
-     "Pablo Coca",
-     "memoria democrática",
-     "Christopher Rivas",
-     "José María García Márquez",
-     "Auditorio Riberas del Guadaíra"
-    ]
-   ]
-  },
-  {
-   "id": "ofrenda-inmaculada-2026-capilla-santo-entierro",
-   "sec": "hermandades",
-   "kicker": "Inmaculada",
-   "iso": "2026-11-23",
-   "hora": "21:53",
-   "src": "Consejo de Hermandades de Alcalá",
-   "fuente_url": "https://www.consejohermandadesalcala.es/2026/11/23/la-capilla-del-santo-entierro-acogera-la-ofrenda-a-la-inmaculada/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La capilla del Santo Entierro acogerá este año la ofrenda floral de las hermandades a la Inmaculada",
-   "sub": "El Consejo de Hermandades lo propuso y la hermandad del Viernes Santo, que tendrá un papel especial en el acto, aceptó",
-   "caption": "Fachada de la capilla del Santo Entierro de Alcalá de Guadaíra.",
-   "foto": "capilla-santo-entierro-ofrenda-inmaculada-of.jpg",
-   "fotocredito": "Consejo de Hermandades de Alcalá",
-   "claves": [
-    "La ofrenda de flores de las hermandades de Alcalá de Guadaíra a la Inmaculada será el lunes 7 de diciembre a las 19.00 en la capilla del Santo Entierro, en la víspera de la festividad.",
-    "La sede la propuso la Junta Superior del Consejo de Hermandades y la Hermandad del Santo Entierro aceptó.",
-    "El altar estará presidido por la pintura de la Inmaculada de la capilla, obra del pintor alcalareño Manuel Márquez."
-   ],
-   "body": [
-    "La capilla del Santo Entierro será este año el templo de la ofrenda de flores que las hermandades de Alcalá de Guadaíra dedican a la Inmaculada en la víspera de su festividad, según ha anunciado el Consejo General de Hermandades y Cofradías el lunes 23 de noviembre en su web y en sus redes sociales.",
-    "El Consejo ha fijado después la hora del acto: será el lunes 7 de diciembre a las 19.00, según ha publicado en su perfil de Facebook el domingo 29 de noviembre.",
-    "La elección partió de una propuesta de la Junta Superior del Consejo, que la Hermandad del Santo Entierro aceptó, según la nota. En el acto participarán todas las hermandades alcalareñas, que ofrecerán flores y oraciones, con una participación especial de la Hermandad del Santo Entierro, la del Viernes Santo.",
-    "## La Inmaculada de Manuel Márquez",
-    "El altar de la ofrenda estará presidido por la pintura de la Inmaculada que se conserva en la capilla, obra del pintor alcalareño Manuel Márquez, según el Consejo.",
-    "La festividad de la Inmaculada Concepción se celebra el 8 de diciembre, por lo que la ofrenda corresponde al lunes 7 de diciembre, a las 19.00. El Consejo no ha detallado el orden de participación de las hermandades.",
-    "La ofrenda llega en plena actividad de cultos de las hermandades de la ciudad en el final del año litúrgico, que este domingo 22 de noviembre incluyó la solemnidad de Cristo Rey, con la <a href='#cristo-rey-2026-borriquita-procesion-eucaristica-san-agustin'>procesión eucarística de la Borriquita por San Agustín</a>.",
-    "<span class='howto'>Qué: ofrenda de flores de las hermandades a la Inmaculada. Dónde: capilla del Santo Entierro. Cuándo: lunes 7 de diciembre, víspera de la Inmaculada, a las 19.00. Participan: todas las hermandades de Alcalá, con especial participación de la Hermandad del Santo Entierro. Organiza: Consejo General de Hermandades y Cofradías de Alcalá de Guadaíra.</span>"
-   ],
-   "seo": [
-    "ofrenda-floral-inmaculada-capilla-santo-entierro-alcala",
-    "Ofrenda a la Inmaculada en el Santo Entierro de Alcalá",
-    "Las hermandades de Alcalá de Guadaíra harán su ofrenda floral a la Inmaculada en la capilla del Santo Entierro, ante la pintura de Manuel Márquez.",
-    [
-     "Inmaculada",
-     "Hermandad del Santo Entierro",
-     "Consejo de Hermandades",
-     "ofrenda floral",
-     "Manuel Márquez"
-    ]
-   ],
-   "actualizada": "2026-11-30T06:55"
-  },
-  {
-   "id": "rescate-conductor-furgoneta-a92-km12-bomberos",
-   "sec": "sucesos",
-   "kicker": "Tráfico",
-   "iso": "2026-11-23",
-   "hora": "17:47",
-   "src": "El Panadero",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Los bomberos rescatan al conductor de una furgoneta que se salió de la A-92 en Alcalá",
-   "sub": "El hombre, único ocupante del vehículo, estaba semiinconsciente y en una posición que dificultaba sacarlo; el accidente no causó retenciones",
-   "caption": "Imagen de archivo de la sección de sucesos.",
-   "foto": "generica-sucesos.jpg",
-   "fotocredito": "Archivo El Panadero",
-   "claves": [
-    "Una furgoneta se salió de la A-92 en el kilómetro 12, sentido Sevilla, en el término de Alcalá de Guadaíra, la mañana del lunes 23 de noviembre.",
-    "El aviso llegó a las 9.13 a través del 112 Andalucía e informaba de una persona atrapada en el vehículo.",
-    "Bomberos de los parques de Alcalá y Mairena del Alcor liberaron al conductor, que viajaba solo y estaba semiinconsciente.",
-    "No se ha informado del estado del herido ni de las causas de la salida de vía."
-   ],
-   "body": [
-    "Los bomberos rescataron la mañana del lunes 23 de noviembre al conductor de una furgoneta que se salió de la autovía A-92 en el kilómetro 12, sentido Sevilla, dentro del término de Alcalá de Guadaíra. El hombre viajaba solo y estaba semiinconsciente cuando llegaron los equipos de emergencia.",
-    "El aviso entró a las 9.13 en el centro de coordinación del Consorcio de Prevención, Extinción de Incendios y Salvamento de la Provincia de Sevilla, a través del 112 Andalucía. La primera información alertaba de una furgoneta que había sufrido una salida de vía y de una persona atrapada en su interior.",
-    "Al lugar acudieron dotaciones de los parques de bomberos de Alcalá de Guadaíra y de Mairena del Alcor. El conductor estaba en una posición que complicaba sacarlo del vehículo. Los bomberos lo liberaron y facilitaron su evacuación. En el dispositivo participaron también la Policía Nacional y la Guardia Civil, y se avisó a los servicios de mantenimiento de carreteras.",
-    "## Sin cortes en la autovía",
-    "El accidente no provocó retenciones ni cortes de circulación en la A-92. Una vez terminado el rescate, las dotaciones regresaron a sus parques.",
-    "No se ha informado de la evolución del conductor, de si fue trasladado a un hospital ni de las circunstancias en que la furgoneta abandonó la calzada.",
-    "## La vía con más accidentes del término",
-    "La A-92 es la carretera que más accidentes con víctimas acumula en el término municipal. Según los microdatos de la Dirección General de Tráfico, <a href='#accidentes-trafico-alcala-2025-dgt'>Alcalá registró 204 accidentes con víctimas en 2025</a>, y 33 de ellos se produjeron en esta autovía, frente a 18 el año anterior. Los dos fallecidos en accidentes de tráfico de 2025 en el municipio murieron en la A-92, en sendas salidas de vía en febrero y mayo.",
-    "<span class='howto'><b>Si presencias un accidente.</b> Llama al 112, indica la carretera, el kilómetro y el sentido, y señaliza el vehículo con la baliza V-16 sin ponerte en peligro. No muevas a los heridos salvo riesgo inmediato.</span>"
-   ],
-   "seo": [
-    "rescate-conductor-furgoneta-a-92-alcala-bomberos",
-    "Rescate en la A-92: bomberos liberan a un conductor",
-    "Bomberos de Alcalá y Mairena del Alcor rescatan al conductor semiinconsciente de una furgoneta que se salió de la A-92 en el kilómetro 12, sentido Sevilla.",
-    [
-     "A-92",
-     "bomberos",
-     "accidente de tráfico",
-     "Mairena del Alcor",
-     "112 Andalucía",
-     "rescate"
-    ]
-   ]
-  },
-  {
-   "id": "plan-vertidos-ilegales-camaras-moviles-vigilancia",
-   "sec": "alcala",
-   "kicker": "Medio ambiente",
-   "iso": "2026-11-23",
-   "hora": "17:47",
-   "src": "El Panadero",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá comprará cámaras móviles para vigilar los puntos de vertidos ilegales",
-   "sub": "El plan municipal refuerza la vigilancia en polígonos, caminos, zonas rurales y espacios urbanos e incluye carteles sobre sanciones y campañas por los excrementos de perros",
-   "caption": "Reunión de coordinación en la que se acordaron las líneas del plan contra los vertidos ilegales.",
-   "foto": "plan-vertidos-reunion-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha puesto en marcha un plan contra los vertidos ilegales que incluye la compra de cámaras móviles.",
-    "Participan las delegaciones de Urbanismo, Hábitat Urbano y Medio Ambiente, la Policía Local y la empresa municipal AIRA Gestión Ambiental.",
-    "La vigilancia se reforzará en polígonos industriales, caminos, zonas rurales y espacios urbanos, con atención a los puntos negros.",
-    "El Ayuntamiento no ha detallado cuántas cámaras comprará, su coste ni los plazos."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha puesto en marcha un plan de actuación contra los vertidos ilegales que incluye la compra de cámaras móviles para vigilar los lugares donde se producen vertidos. Las líneas del plan salieron de una reunión de coordinación encabezada por la alcaldesa, Ana Isabel Jiménez, cuyo contenido se conoció el lunes 23 de noviembre.",
-    "En el plan trabajan las delegaciones de Urbanismo, Hábitat Urbano y Medio Ambiente, la Policía Local y la empresa municipal AIRA Gestión Ambiental. Según el Ayuntamiento, el objetivo es detectar a quienes tiran residuos fuera de los lugares autorizados y sancionarlos.",
-    "## Dónde se vigilará",
-    "La vigilancia se reforzará en los polígonos industriales, en los caminos, en las zonas rurales y en los espacios urbanos, con un seguimiento específico de los puntos negros, los lugares donde los vertidos se repiten.",
-    "El plan prevé también la instalación de carteles que informen de las sanciones administrativas y de las posibles consecuencias penales de los vertidos, y campañas dirigidas a los dueños de perros para que recojan los excrementos de sus animales en la vía pública.",
-    "El Ayuntamiento no ha detallado cuántas cámaras comprará, cuánto costarán ni cuándo empezarán a funcionar.",
-    "## Casos recientes",
-    "En octubre, la Policía Local identificó y denunció al autor de los vertidos de aceites y sustancias tóxicas en La Pirotecnia, junto a una casa abandonada, tras la queja de un vecino. El responsable admitió los hechos y el Ayuntamiento le abrió un expediente sancionador. A finales de septiembre, la Policía Local tenía a doce personas y empresas investigadas por vertidos en polígonos y caminos del término.",
-    "<span class='howto'><b>Dónde dejar los residuos.</b> El punto limpio de San Juan, gestionado por AIRA, recibe aceites y otros residuos que no pueden ir al contenedor, y abre también los sábados y los domingos. AIRA retira además muebles y enseres a domicilio de forma gratuita.</span>"
-   ],
-   "seo": [
-    "plan-vertidos-ilegales-camaras-moviles-alcala",
-    "Vertidos ilegales: Alcalá tendrá cámaras móviles",
-    "El Ayuntamiento de Alcalá de Guadaíra comprará cámaras móviles y reforzará la vigilancia en polígonos, caminos y zonas rurales contra vertidos ilegales.",
-    [
-     "vertidos ilegales",
-     "Policía Local",
-     "AIRA Gestión Ambiental",
-     "Ana Isabel Jiménez",
-     "medio ambiente",
-     "puntos negros"
-    ]
-   ]
-  },
-  {
-   "id": "maria-pavon-oro-mejor-boxeadora-antequera",
-   "sec": "deportes",
-   "kicker": "Boxeo",
-   "iso": "2026-11-23",
-   "hora": "17:47",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8446/la-alcalarena-maria-pavon-conquista-un-nuevo-oro-y-el-trofeo-a-la-mejor-boxeadora-en-antequera",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La alcalareña María Pavón gana el oro y el trofeo a la mejor boxeadora en Antequera",
-   "sub": "La deportista, de 11 años, se impuso en la categoría infantil femenina de un campeonato con unos 90 participantes de toda Andalucía y suma ya nueve oros",
-   "caption": "María Pavón, con la medalla de oro y el trofeo a la mejor boxeadora en Antequera.",
-   "foto": "maria-pavon-oro-antequera-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "La boxeadora alcalareña María Pavón Salguero, de 11 años, ganó la medalla de oro en la categoría infantil femenina del Campeonato de Boxeo Formas de Antequera.",
-    "También recibió el trofeo a la mejor boxeadora del campeonato, que reunió a unos 90 participantes de 5 a 14 años de varias provincias andaluzas.",
-    "Con este resultado acumula nueve medallas de oro y seis trofeos a la mejor boxeadora, según el portal deportivo municipal."
-   ],
-   "body": [
-    "La boxeadora alcalareña María Pavón Salguero, de 11 años, ha ganado la medalla de oro en la categoría infantil femenina del Campeonato de Boxeo Formas celebrado en Antequera (Málaga). Además, la organización le entregó el trofeo a la mejor boxeadora de la competición, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento de Alcalá de Guadaíra.",
-    "El campeonato reunió a unos 90 deportistas de entre 5 y 14 años llegados de distintas provincias andaluzas. María Pavón compite con el Carmonense Club Toro Boxing.",
-    "## Nueve oros",
-    "Con el de Antequera, la joven deportista suma nueve medallas de oro y seis trofeos a la mejor boxeadora en las competiciones en las que ha participado, según el mismo portal municipal, que no detalla en qué campeonatos los ha conseguido.",
-    "El resultado se suma a otros éxitos recientes de deportistas alcalareños en los deportes de contacto. Otro deportista alcalareño, el luchador Diogo Miguel Silva, <a href='#diogo-miguel-silva-campeon-mundo-k1-fabio-loisi'>se proclamó campeón del mundo de K1</a> en una velada celebrada en El Puerto de Santa María."
-   ],
-   "seo": [
-    "maria-pavon-oro-mejor-boxeadora-antequera",
-    "María Pavón, oro y mejor boxeadora en Antequera",
-    "La alcalareña María Pavón, de 11 años, gana el oro infantil femenino y el trofeo a la mejor boxeadora en el Campeonato de Boxeo Formas de Antequera.",
-    [
-     "María Pavón",
-     "boxeo",
-     "Antequera",
-     "Carmonense Club Toro Boxing",
-     "deporte base",
-     "Alcalá+Deporte"
-    ]
-   ]
-  },
-  {
-   "id": "copa-andalucia-escalada-bloque-wiseclimb-celebrada",
-   "sec": "deportes",
-   "kicker": "Escalada",
-   "iso": "2026-11-23",
-   "hora": "17:47",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8447/alcala-de-guadaira-reune-a-la-escalada-andaluza-en-la-ii-prueba-de-la-copa-de-andalucia-de-bloque",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Wiseclimb reúne a la escalada andaluza en la segunda prueba de la Copa de Andalucía de Bloque",
-   "sub": "La competición se disputó el sábado 21 y el domingo 22 de noviembre en Alcalá, con categorías desde sub-9 hasta absoluta",
-   "caption": "Montaje de presas en el rocódromo de Wiseclimb antes de la Copa de Andalucía de Bloque.",
-   "foto": "wiseclimb-rocodromo-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Alcalá de Guadaíra acogió el 21 y el 22 de noviembre la II Prueba de la Copa de Andalucía de Escalada de Bloque, en las instalaciones de Wiseclimb.",
-    "La organizó el CD Climbing Canyon, bajo la supervisión de Emilio Acosta Granados, con la Federación Andaluza de Deportes de Montaña, Escalada y Senderismo (FADMES).",
-    "Compitieron escaladores de todas las categorías, de sub-9 a absoluta; no se han publicado los resultados ni el número de participantes."
-   ],
-   "body": [
-    "Las instalaciones de Wiseclimb, en Alcalá de Guadaíra, acogieron el sábado 21 y el domingo 22 de noviembre la segunda prueba de la Copa de Andalucía de Escalada de Bloque, con escaladores de todas las categorías, desde sub-9 hasta absoluta, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
-    "La prueba la organizó el Club Deportivo Climbing Canyon, bajo la supervisión de Emilio Acosta Granados, junto con la Federación Andaluza de Deportes de Montaña, Escalada y Senderismo (FADMES).",
-    "## Una prueba puntuable",
-    "La escalada de bloque se practica en paredes de poca altura, sin cuerda y con colchonetas en el suelo. La Copa de Andalucía se compone de varias pruebas que suman puntos en una clasificación acumulada. Como se explicó al <a href='#copa-andalucia-escalada-bloque-wiseclimb-21-22-noviembre'>anunciar la cita de Alcalá</a>, solo los deportistas con licencia federativa anual de la FADMES o de la Federación Española de Deportes de Montaña y Escalada (FEDME) podían optar al podio y puntuar en la general. Quienes tenían una licencia de medio año o de un día pudieron competir, pero sin opción a podio ni a puntos.",
-    "Alcalá+Deporte no ha publicado el número de participantes ni las clasificaciones de la prueba. Tampoco ha detallado si hubo escaladores de clubes alcalareños entre los premiados."
-   ],
-   "seo": [
-    "copa-andalucia-escalada-bloque-alcala-wiseclimb",
-    "Copa de Andalucía de Escalada de Bloque en Alcalá",
-    "Wiseclimb, en Alcalá de Guadaíra, acogió el 21 y 22 de noviembre la II Prueba de la Copa de Andalucía de Escalada de Bloque, de sub-9 a absoluta.",
-    [
-     "escalada",
-     "Copa de Andalucía de Bloque",
-     "Wiseclimb",
-     "CD Climbing Canyon",
-     "FADMES",
-     "Emilio Acosta Granados"
-    ]
-   ]
-  },
-  {
-   "id": "alcala-generales-secciones-2016-2023",
-   "sec": "politica",
-   "kicker": "Elecciones",
-   "iso": "2026-11-23",
-   "hora": "07:40",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El PSOE ganó en Alcalá las cuatro últimas generales y el PP fue primero en 12 de sus 49 secciones en 2023",
-   "sub": "La participación de 2023 osciló entre el 81,9 % de la sección más votante y el 45,4 % de la que menos, según los resultados por mesa del Ministerio del Interior",
-   "caption": "Voto válido del PSOE, el PP y Vox en Alcalá de Guadaíra en las generales de 2016, abril de 2019, noviembre de 2019 y 2023. El PSOE fue primero en las cuatro.",
-   "foto": "alcala-generales-secciones-2016-2023-gfx2.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "El PSOE fue el partido más votado en Alcalá de Guadaíra en las generales de 2016, abril de 2019, noviembre de 2019 y 2023.",
-    "En 2023 el PP fue primero en 12 de las 49 secciones censales del municipio, frente a 4 en las dos elecciones de 2019 y 13 en 2016.",
-    "La participación en Alcalá fue del 66,0 % en 2023, con un máximo del 81,9 % y un mínimo del 45,4 % según la sección.",
-    "Los datos salen de los resultados por mesa del Ministerio del Interior y no incluyen el voto de los residentes en el extranjero."
-   ],
-   "body": [
-    "El PSOE fue el partido más votado en Alcalá de Guadaíra en las cuatro elecciones generales celebradas entre 2016 y 2023, pero el mapa por secciones cambió. En julio de 2023 el PP fue primero en 12 de las 49 secciones censales, según los resultados por mesa del Ministerio del Interior analizados por El Panadero.",
-    "El análisis llega a seis días de las generales del domingo 29 de noviembre. Una sección censal es la unidad mínima del censo electoral: agrupa a unos pocos miles de electores de unas calles concretas y vota en una o varias mesas. Alcalá tenía 47 secciones en 2016, 48 en las dos elecciones de 2019 y 49 en 2023.",
-    "## Cuatro generales en el conjunto de Alcalá",
-    "En 2016 el PSOE obtuvo el 32,5 % del voto válido en Alcalá, por delante del PP (25,1 %), la candidatura de Podemos e IU (22,3 %) y Ciudadanos (15,6 %). En abril de 2019 subió al 35,0 %, con Ciudadanos (18,1 %) como segunda fuerza. En noviembre de 2019 logró el 33,5 % y Vox fue segundo con el 19,6 %.",
-    "En 2023 el PSOE alcanzó el 36,1 %, su mejor resultado de las cuatro citas, y el PP pasó al 30,5 %, frente al 15,0 % de noviembre de 2019. Vox se quedó en el 15,5 % y Sumar, en el 14,4 %. Ciudadanos no se presentó.",
-    "## Dónde ganó cada partido",
-    "El PSOE fue primero en 32 secciones en 2016, en 43 en abril de 2019, en 42 en noviembre de 2019 y en 37 en 2023. El PP ganó en 13 en 2016, en cuatro en cada elección de 2019 y en 12 en 2023. Vox fue primero en una sección en abril de 2019 y en dos en noviembre de ese año.",
-    "El mejor porcentaje del PP en 2023 fue el 58,6 % de la sección del centro histórico que incluye la plaza de Cervantes, la plaza del Cabildo y la calle Alcalá y Orti. Casi igualó esa cifra, con el 58,4 %, la sección de las urbanizaciones Sevilla-Golf, Torrequinto y El Regidor, donde Vox obtuvo su mejor dato (28,0 %) y el PSOE, el peor (7,9 %). El mejor resultado del PSOE, el 57,3 %, fue en la sección de las calles Écija, Paradas y Morón de la Frontera.",
-    "## Diferencias de participación",
-    "En 2023 votaron 39.323 de los 59.569 electores residentes en Alcalá, el 66,0 %. La participación fue del 66,2 % en 2016, del 71,4 % en abril de 2019 y del 66,9 % en noviembre de 2019. Por secciones, en 2023 fue del 81,9 % en la de las calles Pino Blanco, Pino Real y Pino Piñonero, y del 45,4 % en la de la avenida de Salud Gutiérrez y las calles Pintor Luna Rubio y Maestro José Gandulfo.",
-    "Las cifras de participación se calculan sobre el censo de residentes en España y no incluyen el voto de los alcalareños que viven en el extranjero, que se cuenta aparte. Los límites de algunas secciones cambian entre elecciones, por lo que las comparaciones sección a sección entre años son aproximadas.",
-    "<span class='howto'>Datos: resultados por mesa de las elecciones generales de junio de 2016, abril de 2019, noviembre de 2019 y julio de 2023 (Ministerio del Interior, área de descargas de Infoelectoral). Las calles de cada sección salen del callejero del censo electoral del INE de julio de 2023. Porcentajes de voto sobre voto válido. Los colegios abren el domingo 29 de noviembre de 9.00 a 20.00. El Panadero publicará el lunes 30 los resultados del 29N en Alcalá.</span>"
-   ],
-   "seo": [
-    "voto-secciones-alcala-generales-psoe-pp",
-    "Voto por secciones en Alcalá: generales de 2016 a 2023",
-    "El PSOE ganó en Alcalá de Guadaíra las generales de 2016 a 2023 y el PP fue primero en 12 de sus 49 secciones censales en 2023, según Interior.",
-    [
-     "elecciones generales",
-     "secciones censales",
-     "participación electoral",
-     "PSOE",
-     "PP",
-     "Vox",
-     "Ministerio del Interior"
-    ]
-   ]
-  },
-  {
-   "id": "accidentes-trafico-alcala-2025-dgt",
-   "sec": "sucesos",
-   "kicker": "Tráfico",
-   "iso": "2026-11-23",
-   "hora": "07:40",
-   "src": "DGT",
-   "fuente_url": "https://www.dgt.es/menusecundario/dgt-en-cifras/dgt-en-cifras-resultados/dgt-en-cifras-detalle/Ficheros-de-microdatos-de-accidentes-con-victimas-2025/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá registró 204 accidentes con víctimas en 2025, la cifra más alta desde 2016",
-   "sub": "Los siniestros subieron un 25,2 % en un año, frente al 4,2 % de la provincia, y la A-92 concentró 33, según los microdatos de la DGT",
-   "caption": "Accidentes de tráfico con víctimas en Alcalá de Guadaíra entre 2016 y 2025, según los microdatos de la DGT.",
-   "foto": "accidentes-trafico-alcala-2025-dgt-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "Alcalá de Guadaíra registró 204 accidentes de tráfico con víctimas en 2025, frente a 163 en 2024.",
-    "Es la cifra más alta de la serie de la DGT desde 2016; el máximo anterior eran los 169 accidentes de 2022.",
-    "Los accidentes de 2025 dejaron 296 víctimas: dos fallecidos, 22 heridos hospitalizados y 272 heridos no hospitalizados.",
-    "La A-92 sumó 33 accidentes con víctimas en el término municipal en 2025, frente a 18 en 2024."
-   ],
-   "body": [
-    "Alcalá de Guadaíra registró 204 accidentes de tráfico con víctimas en 2025, un 25,2 % más que los 163 de 2024 y la cifra más alta desde 2016, según los microdatos de la Dirección General de Tráfico (DGT) publicados en octubre de 2026. En la provincia de Sevilla la subida fue del 4,2 %.",
-    "Esos 204 accidentes dejaron 296 víctimas en el término municipal: dos personas fallecidas en los 30 días siguientes, 22 heridos que necesitaron hospitalización y 272 heridos leves. En 2024 hubo 221 víctimas, con dos fallecidos y 20 heridos hospitalizados.",
-    "## Más accidentes en ciudad y en carretera",
-    "De los 204 accidentes, 118 ocurrieron en vías urbanas y 86 en vías interurbanas. Los 86 interurbanos son el dato más alto de la serie: en 2016 fueron 59. La A-92 concentró 33 de ellos en 2025, frente a 18 el año anterior. Le siguieron la A-376 (ocho), la SE-40 (siete), la A-392 (seis) y la A-360 (seis).",
-    "Los dos fallecidos de 2025 murieron en accidentes en la A-92, en febrero y en mayo, en salidas de la vía. Entre 2016 y 2025 los accidentes en el término de Alcalá causaron 31 muertes, según la misma estadística.",
-    "Por tipo, los más frecuentes fueron las colisiones fronto-laterales (43), los alcances (35) y los atropellos a personas (25). Hubo además 19 caídas, una categoría que la DGT reserva sobre todo a motocicletas y bicicletas.",
-    "## Alcalá frente a sus vecinos",
-    "Dos Hermanas pasó de 172 accidentes con víctimas en 2024 a 263 en 2025. Utrera bajó de 103 a 85. La serie de Alcalá tuvo su mínimo en 2020, con 116 accidentes, el año de las restricciones de movilidad por la pandemia, y bajó de nuevo a 121 en 2023 antes de subir en los dos años siguientes.",
-    "La estadística de la DGT recoge los accidentes con al menos un herido o fallecido de los que informan la Guardia Civil y las policías locales. No incluye los choques con daños materiales. La cifra de un municipio depende de la vía donde ocurre el accidente, no del domicilio de los conductores, por lo que en Alcalá pesa el tráfico de paso por la A-92 y la SE-40. En 2025, 126 accidentes de la provincia figuran sin municipio asignado.",
-    "Los datos de 2026 no están aún publicados. En lo que va de año, El Panadero ha informado de sucesos como el <a href='#atropello-mortal-autobus-cabeza-hermosa'>atropello mortal en la urbanización Cabeza Hermosa</a>.",
-    "<span class='howto'>Datos: microdatos de accidentes con víctimas de la DGT, años 2016 a 2025 (el de 2025 se publicó el 20 de octubre de 2026). Fallecidos y heridos computados a 30 días. Accidente urbano o interurbano según la vía. La DGT publica cada otoño los microdatos del año anterior: los de 2026 saldrán previsiblemente en el otoño de 2027.</span>"
-   ],
-   "seo": [
-    "accidentes-trafico-alcala-2025-dgt-a92",
-    "Accidentes de tráfico en Alcalá: 204 con víctimas en 2025",
-    "Alcalá de Guadaíra tuvo 204 accidentes de tráfico con víctimas en 2025, un 25,2 % más que en 2024, con 33 en la A-92, según los microdatos de la DGT.",
-    [
-     "accidentes de tráfico",
-     "DGT",
-     "A-92",
-     "seguridad vial",
-     "SE-40",
-     "víctimas de tráfico"
-    ]
-   ]
-  },
-  {
-   "id": "sociedades-creadas-alcala-2026-borme",
-   "sec": "economia",
-   "kicker": "Empresas",
-   "iso": "2026-11-23",
-   "hora": "07:40",
-   "src": "BORME",
-   "fuente_url": "https://www.boe.es/diario_borme/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá suma 168 sociedades nuevas en 2026, dos más que hace un año, y es el tercer municipio de Sevilla",
-   "sub": "La provincia crece un 10,8 % en constituciones de empresas hasta el 20 de noviembre; dos de cada tres sociedades alcalareñas nacen con 3.000 euros de capital o menos",
-   "caption": "Sociedades mercantiles constituidas por cada 10.000 habitantes en Alcalá de Guadaíra, Dos Hermanas, Utrera y la provincia de Sevilla en 2026.",
-   "foto": "sociedades-creadas-alcala-2026-borme-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "El BORME publicó entre el 1 de enero y el 20 de noviembre de 2026 la constitución de 168 sociedades con domicilio en Alcalá de Guadaíra, frente a 166 en el mismo periodo de 2025.",
-    "Alcalá es el tercer municipio de la provincia de Sevilla por número de sociedades creadas, tras Sevilla (2.047) y Dos Hermanas (329).",
-    "En toda la provincia se constituyeron 4.669 sociedades, un 10,8 % más que en 2025.",
-    "Alcalá registra 21,7 sociedades nuevas por cada 10.000 habitantes, por debajo de la media provincial de 23,6."
-   ],
-   "body": [
-    "El Boletín Oficial del Registro Mercantil (BORME) publicó entre el 1 de enero y el 20 de noviembre de 2026 la constitución de 168 sociedades con domicilio social en Alcalá de Guadaíra, dos más que en el mismo periodo de 2025, según el recuento de El Panadero. La provincia de Sevilla creció un 10,8 %.",
-    "Con esas 168 sociedades, Alcalá es el tercer municipio de la provincia por número de empresas creadas, después de Sevilla (2.047) y Dos Hermanas (329), y por delante de Mairena del Aljarafe (163) y Utrera (135). En todo el territorio del Registro Mercantil de Sevilla se constituyeron 4.669 sociedades, frente a 4.215 en el mismo periodo del año anterior.",
-    "## Crecen menos que la provincia",
-    "El aumento de Alcalá, del 1,2 %, queda lejos del de sus vecinos. Dos Hermanas pasó de 299 a 329 sociedades nuevas (un 10,0 % más) y Utrera, de 106 a 135 (un 27,4 % más).",
-    "En relación con su población, Alcalá suma 21,7 sociedades nuevas por cada 10.000 habitantes, con el padrón del INE a 1 de enero de 2025. La media de la provincia es de 23,6. Dos Hermanas registra 23,1 y Utrera, 25,8.",
-    "## Pequeñas y sin un sector dominante",
-    "La mayoría de las sociedades alcalareñas nace con poco capital. De las 168, 111 declararon 3.000 euros o menos, dos de cada tres. Solo 16 superaron los 60.000 euros, y la mayor se constituyó con cinco millones. Desde la Ley 18/2022, de creación y crecimiento de empresas, una sociedad limitada puede constituirse con un euro, pero ninguna de las de Alcalá declaró menos de 3.000.",
-    "La construcción y la actividad inmobiliaria aparecen en el objeto social de 32 de las nuevas sociedades, frente a 51 en el mismo periodo de 2025. La hostelería figura en 18. Muchas empresas declaran varias actividades a la vez, por lo que estas cifras no suman el total.",
-    "El recuento no mide toda la actividad emprendedora: no incluye a los trabajadores autónomos, que no se inscriben en el Registro Mercantil, ni descuenta las sociedades que se disuelven. El domicilio social es el que figura en la escritura de constitución y no siempre coincide con el lugar donde la empresa trabaja. El Panadero informó este mes de las <a href='#bop-bases-ayudas-comercios-pai-edil'>bases de las ayudas europeas para que pymes y autónomos modernicen sus comercios</a>.",
-    "<span class='howto'>Datos: anuncios de constitución publicados en la sección primera del BORME (Registro Mercantil de Sevilla) del 1 de enero al 20 de noviembre de 2025 y de 2026, contados por el municipio del domicilio social. Población: padrón continuo del INE a 1 de enero de 2025. El BORME se publica cada día laborable; El Panadero actualizará el recuento con el año completo en enero.</span>"
-   ],
-   "seo": [
-    "sociedades-creadas-alcala-2026-borme",
-    "Sociedades creadas en Alcalá en 2026: 168 según el BORME",
-    "El BORME publicó hasta el 20 de noviembre 168 sociedades nuevas con domicilio en Alcalá de Guadaíra, dos más que en 2025; la provincia creció un 10,8 %.",
-    [
-     "creación de empresas",
-     "BORME",
-     "Registro Mercantil de Sevilla",
-     "sociedades limitadas",
-     "emprendimiento",
-     "Dos Hermanas"
-    ]
-   ]
-  },
-  {
-   "id": "bomberos-oposicion-cinco-plazas-primera-prueba-2-diciembre",
-   "sec": "economia",
-   "kicker": "Empleo público",
-   "iso": "2026-11-23",
-   "hora": "06:55",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-y-fecha-de-comienzo-de-las-pruebas-de-la-convocatoria-para-la-provision-en-turno-libre-de-cinco-plazas-de-Bombero-vacantes-en-la-plantilla-de-pers/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La oposición a cinco plazas de bombero de Alcalá arranca el 2 de diciembre con 409 aspirantes admitidos",
-   "sub": "El BOP publica la lista definitiva del proceso, con 11 excluidos, y cita a los opositores a la primera prueba a las 16.00 en el IES Albero",
-   "caption": "Datos de la convocatoria de cinco plazas de bombero del Ayuntamiento de Alcalá de Guadaíra.",
-   "foto": "bomberos-oposicion-cinco-plazas-primera-prueba-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha aprobado la lista definitiva de su oposición a cinco plazas de bombero, de turno libre y de la oferta de empleo público de 2026.",
-    "Hay 409 aspirantes admitidos y 11 excluidos, diez de ellos por no acreditar seis meses como demandantes de empleo.",
-    "La primera prueba será el miércoles 2 de diciembre a las 16.00 en el IES Albero, en la avenida del Tren de los Panaderos.",
-    "La plantilla de bomberos reclama al menos nueve efectivos más para el parque de la ciudad."
-   ],
-   "body": [
-    "La oposición del Ayuntamiento de Alcalá de Guadaíra para cubrir cinco plazas de bombero empezará el miércoles 2 de diciembre, a las 16.00, con 409 aspirantes admitidos. El Boletín Oficial de la Provincia (BOP) de Sevilla publica este lunes 23 de noviembre la lista definitiva del proceso y la fecha, el lugar y la hora de la primera prueba.",
-    "Las plazas son de bombero o bombera, del subgrupo C1, para personal funcionario, y se cubren por turno libre dentro de la oferta de empleo público de 2026. La lista se aprobó por la resolución 5903/2026, del 12 de noviembre, según el <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Lista-definitiva-de-personas-admitidas-y-excluidas-y-fecha-de-comienzo-de-las-pruebas-de-la-convocatoria-para-la-provision-en-turno-libre-de-cinco-plazas-de-Bombero-vacantes-en-la-plantilla-de-pers/'>anuncio del BOP</a>.",
-    "La primera prueba se celebrará en el Instituto de Educación Secundaria Albero, en el número 13 de la avenida del Tren de los Panaderos. El anuncio autoriza además a la presidencia del tribunal a convocar sus sesiones fuera de la jornada de trabajo.",
-    "## Once aspirantes excluidos",
-    "La lista definitiva deja fuera a 11 aspirantes. Diez no acreditaron seis meses de antigüedad como demandantes de empleo a la fecha en que la convocatoria se publicó en el Boletín Oficial del Estado, y uno no aportó el justificante de pago de la tasa. Las bases recogen también la exclusión por presentar la solicitud fuera de plazo, aunque en la lista definitiva nadie queda fuera por ese motivo.",
-    "El Ayuntamiento publica la misma relación en su tablón de anuncios y en el portal de transparencia, a través de la sede electrónica municipal.",
-    "## Una plantilla que pide refuerzos",
-    "La convocatoria llega en plena reclamación de los bomberos de la ciudad. La plantilla explicó el jueves 19 de noviembre a El Panadero que el parque cuenta con 31 bomberos operativos, tres de ellos interinos, y que <a href='#bomberos-alcala-denuncian-falta-plantilla-vehiculo-altura'>pide al menos nueve efectivos más</a>, además del pago de los servicios de refuerzo que asegura que se le adeudan. Según su versión, los procesos selectivos en marcha tardarán al menos año y medio en dar bomberos operativos.",
-    "El Sindicato Andaluz de Bomberos había pedido a principios de mes que la oferta de empleo de 2027 aumente la plantilla. Por parte del gobierno municipal, la delegada de Hacienda, Mª de los Ángeles Ballesteros, sostuvo a finales de octubre que el parque ha incorporado cinco bomberos en 2026 y que habrá nuevas plazas de bombero en 2027, sin concretar cuántas.",
-    "<span class='howto'><b>Oposición a bombero (cinco plazas, turno libre).</b> Primera prueba: miércoles 2 de diciembre de 2026, a las 16.00. Lugar: IES Albero, avenida del Tren de los Panaderos, 13, Alcalá de Guadaíra. Lista definitiva de admitidos y excluidos: BOP de Sevilla núm. 226, del 23 de noviembre, y sede electrónica del Ayuntamiento (ciudadalcala.sedelectronica.es).</span>"
-   ],
-   "seo": [
-    "oposicion-bombero-alcala-cinco-plazas-primera-prueba",
-    "Oposición a bombero en Alcalá: 1.ª prueba el 2 de diciembre",
-    "Alcalá de Guadaíra publica la lista definitiva de la oposición a cinco plazas de bombero: 409 admitidos y 1.ª prueba el 2 de diciembre en el IES Albero.",
-    [
-     "oposiciones",
-     "bomberos de Alcalá",
-     "empleo público",
-     "BOP de Sevilla",
-     "IES Albero",
-     "oferta de empleo público 2026"
-    ]
-   ]
-  },
-  {
-   "id": "cartel-reyesilos-2027-eliseo-leon-rodriguez",
-   "sec": "cultura",
-   "kicker": "Cabalgatas de Reyes",
-   "iso": "2026-11-23",
-   "hora": "06:55",
-   "src": "Cabalgata ReyeSilos (Facebook)",
-   "fuente_url": "https://www.facebook.com/1517510493848468/posts/1523577439908440",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Eliseo León Rodríguez firma el cartel de la Cabalgata ReyeSilos de 2027, un día después de la coronación",
-   "sub": "La obra, con el lema «Donde nace la ilusión, comienza la magia», presenta a los tres Reyes Magos sobre una estrella dorada",
-   "caption": "Cartel de la Cabalgata ReyeSilos de Alcalá de Guadaíra para 2027, obra de Eliseo León Rodríguez.",
-   "foto": "cartel-reyesilos-2027-eliseo-leon-of.jpg",
-   "fotocredito": "Facebook de la Cabalgata ReyeSilos",
-   "encuadre": "contain",
-   "claves": [
-    "La Cabalgata ReyeSilos, del barrio de Silos, ha presentado su cartel de 2027, obra de Eliseo León Rodríguez.",
-    "El cartel muestra a los tres Reyes Magos, cada uno en un color, alrededor de una estrella dorada, con el lema «Donde nace la ilusión, comienza la magia».",
-    "La asociación coronó el sábado 21 de noviembre en la Hacienda La Caridad a sus Reyes Magos y a su Estrella de 2027."
-   ],
-   "body": [
-    "La Cabalgata ReyeSilos, la del barrio de Silos de Alcalá de Guadaíra, ha presentado el cartel de su desfile de 2027, obra de Eliseo León Rodríguez. La asociación lo dio a conocer el domingo 22 de noviembre en su perfil de Facebook, un día después de coronar a los Reyes Magos y a la Estrella que saldrán en la cabalgata.",
-    "El cartel presenta a los tres Reyes Magos dibujados cada uno en un color, rojo, azul y verde, alrededor de una gran estrella dorada. El rey del centro, con turbante, abraza a un niño, y el de la derecha le tiende un pequeño regalo. En la parte superior se lee «Reyes Silos 2027» y, abajo, el lema «Donde nace la ilusión, comienza la magia». La asociación ha puesto la obra también como imagen de portada de su perfil.",
-    "## Coronación en la Hacienda La Caridad",
-    "La asociación coronó el sábado 21 de noviembre, en un almuerzo en la Hacienda La Caridad, a sus Reyes de 2027, que recibieron las coronas de los monarcas salientes, como <a href='#cabalgatas-beduinos-campo-beatas-almuerzo-coronacion-reyesilos'>adelantó El Panadero</a>. David Martínez Naranjo será Melchor; Álvaro Gómez García, Gaspar, y Diego Fuentes Cruz, Baltasar. Ángela Harana Sánchez será la Estrella de la Ilusión. Al acto asistieron miembros de la Corporación municipal, encabezados por la alcaldesa, Ana Isabel Jiménez, que agradeció el trabajo de la Asociación Reyes Magos Silos, según la nota del <a href='https://www.alcaladeguadaira.es/noticias/10025/la-coronacion-de-ssmm-los-reyes-magos-de-la-cabalgata-silos-adelanta-la-ilusion-navidena-en-alcala'>Ayuntamiento</a>.",
-    "Según el Ayuntamiento, Martínez Naranjo es licenciado en Historia del Arte y ha ocupado cargos directivos y de entrenador en clubes de fútbol base de Alcalá. Gómez García es empresario y pertenece a las hermandades del Perdón y del Rocío. Fuentes Cruz regenta un pequeño negocio en la calle Silos. La Estrella está vinculada a la cabalgata desde niña y es conocida en la Hermandad del Rosario.",
-    "La Hermandad de San Mateo ha informado en sus redes de que una representación suya acompañó a Gómez García, hermano de la corporación, en su coronación como Gaspar para el próximo 6 de enero.",
-    "La cabalgata del barrio se suma a la que organiza la Asociación de la Cabalgata de Reyes la tarde del 5 de enero, cuyo cartel, obra de Mariano Fernández Goncer, <a href='#cartel-cabalgata-reyes-2027-mariano-fernandez-goncer'>se presentó el viernes 20 de noviembre</a>."
-   ],
-   "seo": [
-    "cartel-cabalgata-reyesilos-2027-eliseo-leon",
-    "Cartel de la Cabalgata ReyeSilos 2027 en Alcalá",
-    "La Cabalgata ReyeSilos de Alcalá de Guadaíra presenta su cartel de 2027, obra de Eliseo León Rodríguez, tras coronar a sus Reyes Magos y a su Estrella.",
-    [
-     "Cabalgata ReyeSilos",
-     "barrio de Silos",
-     "Reyes Magos 2027",
-     "Eliseo León Rodríguez",
-     "cartel",
-     "Hacienda La Caridad"
-    ]
-   ]
   }
  ]
 };
