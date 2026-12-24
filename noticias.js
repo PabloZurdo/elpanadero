@@ -432,6 +432,20 @@ window.EP = {
    "donde": "Biblioteca Editor José Manuel Lara",
    "noticia": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
    "hasta": "2027-01-04"
+  },
+  {
+   "cuando": "Vie 25 dic, 11.00",
+   "que": "Misa de Navidad",
+   "donde": "Santuario de Nuestra Señora del Águila",
+   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
+   "hasta": "2026-12-25"
+  },
+  {
+   "cuando": "Del 25 ene al 5 feb",
+   "que": "Plazo para pedir las ayudas al alquiler para personas vulnerables",
+   "donde": "Sede electrónica de la Junta de Andalucía y registros",
+   "noticia": "ayudas-alquiler-vulnerables-junta-2027-plazo-25-enero-500-euros-mes",
+   "hasta": "2027-02-05"
   }
  ],
  "noticias": [
@@ -483,6 +497,98 @@ window.EP = {
      "Ayuntamiento de Alcalá de Guadaíra",
      "seguro de hogar",
      "BOP de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "ayudas-alquiler-vulnerables-junta-2027-plazo-25-enero-500-euros-mes",
+   "sec": "economia",
+   "kicker": "Vivienda",
+   "iso": "2026-12-24",
+   "hora": "22:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Junta de Andalucía",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/520/BOJA26-520-00003-16970-01_00348194.pdf",
+   "title": "La Junta pagará hasta 500 euros al mes de alquiler a familias vulnerables: el plazo abre el 25 de enero",
+   "sub": "La provincia de Sevilla dispone de 3,4 millones y las solicitudes se atienden por orden de llegada; se puede pedir desde Alcalá",
+   "caption": "Una persona sostiene las llaves de una vivienda, en una imagen de archivo de la Junta de Andalucía.",
+   "foto": "ayudas-alquiler-vulnerables-junta-llaves.jpg",
+   "fotocredito": "Junta de Andalucía",
+   "claves": [
+    "Las solicitudes se presentan desde las 9:00 del 25 de enero hasta las 23:59 del 5 de febrero de 2027, salvo que el dinero se agote antes.",
+    "La ayuda llega a 500 euros mensuales por una vivienda y a 200 por una habitación, y cubre el alquiler pagado en 2026.",
+    "La provincia de Sevilla recibe 3.413.532 euros de los 17 millones de la convocatoria."
+   ],
+   "body": [
+    "La Junta de Andalucía abrirá el 25 de enero de 2027 el plazo para pedir ayudas al alquiler de hasta 500 euros al mes, dirigidas a personas y familias especialmente vulnerables. La convocatoria se publicó el miércoles 23 de diciembre en el Boletín Oficial de la Junta de Andalucía (BOJA) y pueden acogerse a ella los vecinos de Alcalá de Guadaíra que cumplan los requisitos.",
+    "El presupuesto es de 17 millones de euros para toda Andalucía. A la provincia de Sevilla le corresponden 3.413.532 euros, la segunda cantidad más alta después de la de Málaga. La Junta calcula una ayuda media de 4.200 euros, con la que podría atender unas 4.000 solicitudes en la comunidad. Con esa misma media, el dinero de Sevilla daría para unas 800.",
+    "## Por orden de llegada",
+    "Las peticiones se resuelven en cada provincia por orden de entrada, sin comparar unas con otras, hasta que se acabe el dinero. El plazo termina el 5 de febrero a las 23:59, pero se cerrará antes si se agota el crédito. La subvención se abona en un solo pago, según la Consejería de Vivienda.",
+    "La ayuda cubre meses de alquiler del 1 de enero al 31 de diciembre de 2026, y cada solicitante indica cuáles pide. El máximo es de 6.000 euros por una vivienda y de 2.400 euros, a razón de 200 al mes, por una habitación. En esas cantidades entran los gastos de comunidad. Las fianzas, los garajes y los trasteros quedan fuera.",
+    "## Quién puede pedirla",
+    "La convocatoria se dirige a víctimas de violencia de género, de violencia sexual o de trata; familias monoparentales; personas desahuciadas de su vivienda habitual; personas sin hogar, y quienes viven en infravivienda o en emergencia habitacional. También caben otras personas vulnerables con dificultades para pagar el alquiler, si lo acredita un informe de los servicios sociales de la Junta o del ayuntamiento.",
+    "El alquiler no puede pasar de 1.000 euros al mes si es una vivienda ni de 600 si es una habitación. Los ingresos del hogar deben ser como máximo tres veces el IPREM, el indicador público que se usa para las ayudas. El límite sube a cuatro o cinco veces en familias numerosas o monoparentales y en hogares con personas con discapacidad, según el caso.",
+    "Se exige además estar empadronado en Andalucía con más de cinco años de antigüedad, con excepciones que deben motivar los servicios sociales. No puede recibirla quien tenga otra vivienda disponible ni quien sea familiar de primer o segundo grado del casero.",
+    "## Otras vías en Alcalá",
+    "En la ciudad sigue abierto hasta el 31 de diciembre el plazo para optar a las 84 viviendas en alquiler asequible de la Cornisa del Zacatín, según Vive Alcalá. El martes 29 se celebra <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>el sorteo de las 107 viviendas protegidas de Mar Mediterráneo</a>, que son en venta. El valor de la vivienda en Alcalá <a href='#precio-vivienda-alcala-sube-18-5-por-ciento-tercer-trimestre'>subió un 18,5 % en un año</a>, según el barómetro de Global Analytics del tercer trimestre.",
+    "<span class='howto'><b>Cómo pedir la ayuda.</b> Plazo: del 25 de enero de 2027, a las 9:00, al 5 de febrero, a las 23:59. Por internet, en la <a href='https://www.juntadeandalucia.es/servicios/sede/tramites/procedimientos/detalle/26047.html'>sede electrónica de la Junta</a>, o en persona en los registros oficiales. Conviene tener a mano el contrato de alquiler y el documento que acredite la situación de vulnerabilidad. Información sobre vivienda de la Junta: 955 060 998.</span>"
+   ],
+   "seo": [
+    "ayudas-alquiler-vulnerables-junta-andalucia-2027",
+    "Ayudas al alquiler 2027 en Andalucía: plazo y requisitos",
+    "La Junta abre el 25 de enero las ayudas al alquiler de hasta 500 euros al mes para familias vulnerables. Sevilla tiene 3,4 millones: requisitos y plazo.",
+    [
+     "ayudas al alquiler",
+     "Junta de Andalucía",
+     "vivienda",
+     "familias vulnerables",
+     "BOJA",
+     "Rocío Díaz"
+    ]
+   ]
+  },
+  {
+   "id": "clarisas-alcala-solete-guia-repsol-dulces-belen-convento-santa-clara",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-24",
+   "hora": "22:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Las clarisas de Alcalá ganan un Solete de la Guía Repsol por sus dulces y montan su belén de Navidad",
+   "sub": "El convento de Santa Clara, fundado en 1597, elabora más de 50 especialidades y es uno de los cuatro andaluces distinguidos este año",
+   "caption": "Escena del belén del convento de Santa Clara de Alcalá de Guadaíra, con un molino, una torre almenada y un río.",
+   "foto": "clarisas-belen-convento-santa-clara-molino-fb.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "claves": [
+    "La Guía Repsol concedió el 3 de diciembre de 2026 un Solete al convento de Santa Clara de Alcalá de Guadaíra por su repostería.",
+    "Es uno de los 14 conventos españoles, cuatro de ellos andaluces, que se suman este año a la lista.",
+    "Las clarisas venden sus dulces en el despacho de la calle Alcalá y Ortí, 39."
+   ],
+   "body": [
+    "El convento de Santa Clara de Alcalá de Guadaíra ha entrado este mes en la Guía Repsol con un Solete, la distinción que la publicación da a locales recomendables por su cocina o sus productos. El reconocimiento es para los dulces de las hermanas clarisas y se dio a conocer el 3 de diciembre de 2026 en Badajoz, según la Fundación DeClausura, que apoya a monasterios y conventos.",
+    "La guía añadió este año 14 obradores conventuales a los 27 que había reconocido en diciembre de 2025. Cuatro de los nuevos son andaluces: el de Alcalá y los de Jerez de la Frontera, Aracena y Antequera. En su ficha, la Guía Repsol destaca que las clarisas alcalareñas mantienen más de 50 especialidades artesanas, entre ellas mantecados, yemas de almendra, mazapanes rellenos, troncos de Navidad y tortas de Alcalá.",
+    "## Un molino en el belén",
+    "Las religiosas han montado también su belén. La alcaldesa, Ana Isabel Jiménez, lo visitó y publicó varias imágenes el miércoles 23 de diciembre en su perfil de Facebook. El nacimiento tiene un Misterio bajo un techo de madera y varias escenas iluminadas en vitrinas. En una de ellas aparecen un molino y una torre almenada junto a un río, con pastores y ovejas alrededor de una hoguera.",
+    "La publicación no detalla el horario de visita. La Fundación DeClausura indica en su web que el convento recibe visitas de 9:00 a 13:00 y de 16:00 a 19:00, aunque no precisa si ese horario se mantiene en Navidad. El belén se suma a <a href='#nacimiento-consejo-hermandades-sede-calle-aguila-horario'>otros abiertos estos días en la ciudad</a>, como el del Consejo de Hermandades, en la misma calle Nuestra Señora del Águila.",
+    "## Más de cuatro siglos en La Mina",
+    "El convento se fundó en 1597 con licencia del cardenal Rodrigo de Castro. El Ayuntamiento aportó 2.000 ducados para levantarlo, según la reseña histórica municipal. Es de clausura y permanece cerrado al público la mayor parte del año, pero acoge un ciclo municipal de visitas guiadas gratuitas, que lleva tres ediciones. En 2026 fueron cuatro sábados, entre febrero y mayo.",
+    "El 5 de enero tendrá otra visita: los Reyes Magos pasarán por el convento <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>antes de la Cabalgata</a>, según el programa de la asociación.",
+    "<span class='howto'><b>Dulces de las clarisas.</b> Convento de Santa Clara, calle Alcalá y Ortí, 39. Teléfono: 955 684 264. Conviene llamar antes para confirmar el horario de estos días y para hacer encargos.</span>"
+   ],
+   "seo": [
+    "clarisas-alcala-solete-guia-repsol-dulces-belen",
+    "Clarisas de Alcalá: Solete Guía Repsol por sus dulces",
+    "El convento de Santa Clara de Alcalá de Guadaíra recibe un Solete de la Guía Repsol por su repostería y monta su belén en plena calle La Mina en Navidad.",
+    [
+     "clarisas",
+     "convento de Santa Clara",
+     "Guía Repsol",
+     "dulces de convento",
+     "belenes",
+     "calle La Mina"
     ]
    ]
   },
@@ -688,11 +794,14 @@ window.EP = {
    "fotocredito": "Rubén Díaz / Facebook de la Hermandad del Santo Entierro",
    "claves": [
     "La parroquia de San Agustín, en Alcalá de Guadaíra, celebra la misa de Nochebuena el 24 de diciembre de 2026 a las 19:30 y la de Navidad el día 25 a las 12:00.",
+    "El Santuario del Águila celebra la misa de Navidad el viernes 25 a las 11:00 y cierra esa tarde.",
     "La capilla del Santo Entierro cierra los días 24, 25 y 26 de diciembre.",
     "La Hermandad de Jesús celebra a San Juan Evangelista el sábado 26 a las 12:00, y el Santo Entierro, el domingo 27 a las 19:00."
    ],
    "body": [
     "La parroquia de San Agustín, en Alcalá de Guadaíra, celebrará la misa de Nochebuena el jueves 24 de diciembre de 2026 a las 19:30 y la de Navidad el viernes 25 a las 12:00. El horario lo ha publicado en Facebook la Asociación Parroquial de la Divina Pastora. Varias hermandades han anunciado también sus cultos de estos días.",
+    "## El Santuario del Águila cierra la tarde del 25",
+    "El Santuario de Nuestra Señora del Águila tendrá misa de Navidad el viernes 25 a las 11:00 y permanecerá cerrado esa tarde, según ha publicado en Facebook la Hermandad de la Virgen del Águila. La misa de vísperas estaba prevista para el jueves 24 a las 17:00, con la bendición de las figuras del Niño Jesús que llevaran los fieles.",
     "## El Santo Entierro cierra tres días",
     "La Hermandad del Santo Entierro mantendrá cerrada su capilla los días 24, 25 y 26 de diciembre, según ha informado en su perfil de Facebook. Reabrirá el domingo 27 para la misa de San Juan Evangelista, a las 19:00. San Juan es titular de la hermandad y patrón de la juventud cofrade.",
     "El lunes 28 no habrá la misa habitual en honor de San Judas Tadeo. La capilla sí abrirá para la veneración, de 10:00 a 12:00 y de 17:30 a 19:30.",
@@ -703,7 +812,7 @@ window.EP = {
     "El Cartero Real visita la parroquia de San Agustín el sábado 26, de 16:30 a 19:00, en el patio de la iglesia. La Divina Pastora ha preparado pintacaras, juegos y regalos para los niños.",
     "A la misma hora, a las 16:30, empieza en La Plazuela <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>el Rosco de Reyes Solidario de la Tercera Palabra</a>, aplazado una semana por la lluvia. La hermandad ha confirmado la hora y el lugar, con cinco actuaciones y porciones de rosco con café o chocolate a 3 euros.",
     "La Amargura, por su parte, admite a niños y jóvenes, sean o no hermanos, en <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>la procesión del Niño Dios del 2 de enero</a>. Se pueden apuntar en la casa hermandad, en el horario de visita del belén.",
-    "<span class='howto'><b>Horarios.</b> 24 dic: misa de Nochebuena en San Agustín, 19:30. 25 dic: misa de Navidad en San Agustín, 12:00. 26 dic: misa de San Juan de la Hermandad de Jesús, 12:00; Cartero Real en San Agustín, 16:30-19:00; Rosco Solidario en La Plazuela, 16:30. 27 dic: misa de San Juan del Perdón, 12:00, y del Santo Entierro, 19:00. 28 dic: capilla del Santo Entierro, 10:00-12:00 y 17:30-19:30.</span>"
+    "<span class='howto'><b>Horarios.</b> 25 dic: misa de Navidad en el Santuario del Águila, 11:00, y en San Agustín, 12:00. 26 dic: misa de San Juan de la Hermandad de Jesús, 12:00; Cartero Real en San Agustín, 16:30-19:00; Rosco Solidario en La Plazuela, 16:30. 27 dic: misa de San Juan del Perdón, 12:00, y del Santo Entierro, 19:00. 28 dic: capilla del Santo Entierro, 10:00-12:00 y 17:30-19:30.</span>"
    ],
    "seo": [
     "misas-navidad-alcala-guadaira-2026-horarios",
@@ -717,7 +826,8 @@ window.EP = {
      "Hermandad de Jesús Nazareno",
      "Divina Pastora"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-24T22:20"
   },
   {
    "id": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
