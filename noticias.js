@@ -6,10 +6,6 @@ window.EP = {
   "apertura": 2,
   "destacado_historial": [
    {
-    "id": "perdon-angustias-40-aniversario-ajuar-amargura-exaltacion-navidad",
-    "fecha": "2026-12-10"
-   },
-   {
     "id": "adrian-perez-vikingo-campeon-espana-boxeo-elite-salto-profesional",
     "fecha": "2026-12-11"
    },
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "palio-virgen-socorro-contrato-bambalinas-joaquin-salcedo-semana-santa-2029",
     "fecha": "2026-12-24"
+   },
+   {
+    "id": "zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion",
+    "fecha": "2026-12-25"
    }
   ]
  },
@@ -147,13 +147,6 @@ window.EP = {
    "donde": "Peña Flamenca La Soleá",
    "noticia": null,
    "hasta": "2027-01-16"
-  },
-  {
-   "cuando": "Hasta 24 dic",
-   "que": "Plazo de la plaza de oficial de primera de mantenimiento",
-   "donde": "Web municipal",
-   "noticia": "convocatoria-plaza-oficial-primera-mantenimiento-24-diciembre",
-   "hasta": "2026-12-24"
   },
   {
    "cuando": "27 dic, 10.00",
@@ -378,13 +371,6 @@ window.EP = {
    "hasta": "2027-01-06"
   },
   {
-   "cuando": "Jue 24 dic, 19.30",
-   "que": "Misa de Nochebuena",
-   "donde": "Parroquia de San Agustín",
-   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
-   "hasta": "2026-12-24"
-  },
-  {
    "cuando": "Vie 25 dic, 12.00",
    "que": "Misa de Navidad",
    "donde": "Parroquia de San Agustín",
@@ -446,9 +432,279 @@ window.EP = {
    "donde": "Sede electrónica de la Junta de Andalucía y registros",
    "noticia": "ayudas-alquiler-vulnerables-junta-2027-plazo-25-enero-500-euros-mes",
    "hasta": "2027-02-05"
+  },
+  {
+   "cuando": "Dom 27 dic, 13.30",
+   "que": "Convivencia del Día de la Sagrada Familia (cada asistente lleva comida y bebida para compartir)",
+   "donde": "Parroquia de Santa María y San Miguel",
+   "noticia": null,
+   "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "Mié 30 dic",
+   "que": "Fiesta de las Precampanadas",
+   "donde": "Plaza del Duque",
+   "noticia": "musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas",
+   "hasta": "2026-12-30"
+  },
+  {
+   "cuando": "Jue 31 dic, 16.30",
+   "que": "Música en la calle de Nochevieja, «Alcalá suena a Navidad»",
+   "donde": "La Plazuela, Plaza del Cabildo y Parque Centro",
+   "noticia": "musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas",
+   "hasta": "2026-12-31"
+  },
+  {
+   "cuando": "Mié 6 ene, 11.45-15.15",
+   "que": "Visitas de los Reyes de ReyeSilos a centros y parroquias",
+   "donde": "Seis paradas, desde Paz y Bien hasta la Ciudad San Juan de Dios",
+   "noticia": "reyesilos-visitas-reyes-magos-6-enero-residencia-afar-paz-bien-san-juan-dios",
+   "hasta": "2027-01-06"
+  },
+  {
+   "cuando": "Mié 6 ene, 18.00",
+   "que": "Música en la calle, «Alcalá suena a Navidad»",
+   "donde": "Plaza del Cabildo",
+   "noticia": "musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas",
+   "hasta": "2027-01-06"
   }
  ],
  "noticias": [
+  {
+   "id": "fin-de-semana-26-27-diciembre-planes-alcala-rosco-san-silvestre-belenes",
+   "sec": "cultura",
+   "kicker": "Agenda",
+   "iso": "2026-12-25",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Qué hacer en Alcalá el 26 y 27 de diciembre: rosco solidario, San Silvestre, cuentos y belenes",
+   "sub": "La AEMET no da lluvia para ninguno de los dos días; el sábado se concentra en la tarde y el domingo hay actos desde las 10.00",
+   "caption": "Belén de Playmobil visitado por la alcaldesa en Alcalá de Guadaíra, en una imagen difundida el 23 de diciembre de 2026.",
+   "foto": "belen-playmobil-alcala-navidad-2026-fb.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez Contreras",
+   "claves": [
+    "El sábado 26 de diciembre de 2026, a las 16.30, coinciden en Alcalá de Guadaíra el Rosco de Reyes Solidario de La Plazuela y el Cartero Real de San Agustín.",
+    "El domingo 27, la I San Silvestre Solidaria sale a las 10.00 del Club de Tenis Oromana y la marcha, a las 11.00.",
+    "«La ciudad de los cuentos de Navidad» ocupa el exterior de la Harinera el domingo, de 12.00 a 20.00.",
+    "La AEMET prevé un 0 % de probabilidad de lluvia el sábado y el domingo."
+   ],
+   "body": [
+    "Alcalá de Guadaíra reúne el sábado 26 y el domingo 27 de diciembre de 2026 una decena de citas navideñas, entre ellas el Rosco de Reyes Solidario de La Plazuela, la I San Silvestre Solidaria y «La ciudad de los cuentos de Navidad» en la Harinera. Las dos últimas coinciden el domingo, con salida de la carrera a las 10.00.",
+    "La Agencia Estatal de Meteorología (AEMET) no prevé lluvia. En su predicción de la noche del jueves 24 da para el sábado una máxima de 20 grados y una mínima de cinco, con cielo poco nuboso. El domingo bajará a 18 y cuatro grados, con nubes altas. El lunes 28 la probabilidad de lluvia sube al 25 %.",
+    "## Sábado 26: Cartero Real y rosco en La Plazuela",
+    "La jornada empieza a las 12.00 en la parroquia de Santiago el Mayor, con la misa de San Juan Evangelista de la Hermandad de Jesús. Después será la oración de los jóvenes que organiza el Consejo de Hermandades.",
+    "Por la tarde hay dos planes a la misma hora. La Hermandad de la Tercera Palabra reparte desde las 16.30 <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>su Rosco de Reyes Solidario en La Plazuela</a>, aplazado una semana por la lluvia. La porción, con café o chocolate, cuesta tres euros y la recaudación es para Cáritas. De 16.30 a 19.00, el Cartero Real recoge las cartas de los niños en el patio de la parroquia de San Agustín, con juegos y pintacaras de la Divina Pastora.",
+    "## Domingo 27: carrera, cuentos y teatro",
+    "La <a href='#i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda'>I San Silvestre Solidaria</a> sale a las 10.00 del Club de Tenis Oromana y la marcha, a las 11.00. Son cinco kilómetros y la inscripción cuesta cinco euros, que irán a una escuela de Mundo Orenda en Angola.",
+    "De 12.00 a 20.00, el exterior de la Harinera del Guadaíra acoge <a href='#ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil'>«La ciudad de los cuentos de Navidad»</a>, con obras a las 12.30, 14.00, 16.00 y 17.30 y talleres hasta las 18.30. También a las 12.30 empieza en el Auditorio Riberas del Guadaíra el musical «El libro de la selva», con entradas en giglon.com.",
+    "La agenda municipal anuncia además para el domingo un concierto de la Asociación Musical Nuestra Señora del Águila, sin hora ni lugar en la ficha publicada. Las hermandades del Perdón y del Santo Entierro celebran <a href='#cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro'>sus misas de San Juan</a> a las 12.00 y a las 19.00.",
+    "## Belenes abiertos",
+    "El del Consejo de Hermandades, en la calle Nuestra Señora del Águila, 30, abre el sábado de 11.30 a 13.30 y de 18.00 a 20.00, y el domingo solo por la mañana. El de la comunidad cristiana Emanuel, en la avenida Antonio Mairena, 60, se visita los dos días de 17.00 a 20.00.",
+    "La Cabalgata de Reyes tiene otros dos en la calle Mairena: el tradicional, en el número 27, y uno de Playmobil, en el 36. El del Ayuntamiento cierra el fin de semana y vuelve a abrir el lunes, de 10.00 a 14.00.",
+    "<span class='howto'><b>Sábado 26.</b> Misa de San Juan, 12.00, Santiago. Rosco solidario, 16.30, La Plazuela. Cartero Real, 16.30-19.00, San Agustín. <b>Domingo 27.</b> San Silvestre, 10.00 (carrera) y 11.00 (marcha), Club de Tenis Oromana. Cuentos de Navidad, 12.00-20.00, Harinera. «El libro de la selva», 12.30, Auditorio, con entrada. Misas de San Juan: 12.00, Inmaculada Concepción; 19.00, capilla del Santo Entierro.</span>"
+   ],
+   "seo": [
+    "que-hacer-alcala-guadaira-26-27-diciembre-2026",
+    "Qué hacer en Alcalá el 26 y 27 de diciembre",
+    "Rosco solidario, San Silvestre, cuentos en la Harinera y belenes: horarios y lugares de los planes del 26 y 27 de diciembre en Alcalá de Guadaíra.",
+    [
+     "Navidad 2026",
+     "agenda de Alcalá",
+     "Rosco de Reyes Solidario",
+     "San Silvestre Solidaria",
+     "Harinera del Guadaíra",
+     "belenes"
+    ]
+   ]
+  },
+  {
+   "id": "zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion",
+   "sec": "alcala",
+   "kicker": "Inclusión",
+   "iso": "2026-12-25",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Asociación ZALO (Facebook)",
+   "fuente_url": "https://www.facebook.com/asociacionZALO/posts/pfbid0sKYvFUCWA8EhprwL6xbn4mDHEG4PPcdvsUL9C9g5RDRWbwe6TGnChZbHLXWfZCVQl",
+   "title": "Usuarios de ZALO reman en el Guadalquivir con un programa que acerca el piragüismo a la discapacidad",
+   "sub": "La asociación de Alcalá cierra su participación en la tercera edición de The Crew Together, de la Dársena Deportiva de Sevilla",
+   "caption": "Una de las canoas del programa The Crew Together, en el que ha participado la Asociación ZALO de Alcalá de Guadaíra.",
+   "foto": "zalo-remo-the-crew-together-guadalquivir-fb.jpg",
+   "fotocredito": "Facebook de Asociación ZALO",
+   "claves": [
+    "La Asociación ZALO, de Alcalá de Guadaíra, ha participado en la tercera edición de The Crew Together, un programa de remo y piragüismo inclusivo de Sevilla.",
+    "El proyecto lo impulsa la asociación Dársena Deportiva Sevilla, que lo creó para la integración de personas refugiadas.",
+    "La entidad trabaja también con personas con discapacidad y, este año, con cuatro asociaciones de salud mental."
+   ],
+   "body": [
+    "La Asociación ZALO, entidad de Alcalá de Guadaíra que trabaja con personas con discapacidad, ha participado en la tercera edición de The Crew Together, un programa que utiliza el piragüismo y el remo como herramienta de inclusión en Sevilla. La asociación anunció el lunes 21 de diciembre de 2026, en su perfil de Facebook, que esta edición ha terminado.",
+    "ZALO ha sido una de las entidades beneficiarias. En su mensaje resume lo que se llevan sus usuarios de las sesiones en el agua: «en cada palada somos capaces de avanzar», escribe, y añade que lo hacen «a nuestro ritmo». La asociación no ha detallado cuántas personas han participado ni cuántas sesiones ha habido.",
+    "En una de las jornadas los acompañó Mariola Rus Rufino, directora general de la Junta de Andalucía en el área de deporte. ZALO le agradece en su mensaje la visita.",
+    "## Un proyecto que nació con personas refugiadas",
+    "The Crew Together es una iniciativa de la asociación Dársena Deportiva Sevilla. Nació del Foro España con los Refugiados de 2023 para facilitar la integración de personas refugiadas a través del piragüismo, según contó en mayo de 2024 <a href='https://www.acnur.org/es-es/noticias/historias/una-tripulacion-unida-remando-por-la-inclusion-en-sevilla'>la Agencia de la ONU para los Refugiados (ACNUR)</a>. Entonces habían pasado por él unas 300 personas.",
+    "El programa se ha abierto después a otros colectivos. La Dársena <a href='https://www.darsenadeportivasevilla.org/noticias/the-crew-together?elem=400655'>presentó en noviembre la nueva edición</a> con la participación de cuatro asociaciones del ámbito de la salud mental, y explicó que mantiene su trabajo con personas refugiadas y con discapacidad.",
+    "Las actividades se adaptan a cada grupo y cuentan con el equipo técnico y el voluntariado de la Dársena. El objetivo, según la entidad sevillana, es que quienes encuentran más barreras para hacer deporte puedan practicar piragüismo en un entorno seguro, relacionarse y reforzar su autoestima.",
+    "## La actividad de ZALO en Alcalá",
+    "El remo se suma a otras líneas de trabajo de la asociación. En noviembre, el alumnado de su programa de Transición a la Vida Adulta <a href='#zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint'>aprendió a estampar tazas, gorras y tejidos</a> con una máquina comprada gracias a una ayuda municipal.",
+    "ZALO forma parte también de la Mesa de las Capacidades, que reúne a la Delegación municipal de Servicios Sociales y a 11 entidades de la ciudad. La Mesa cumplió diez años este otoño y lo celebró con una gala en la que participaron usuarios y familias.",
+    "<span class='howto'><b>The Crew Together.</b> Qué es: programa de piragüismo y remo inclusivo. Quién lo organiza: Dársena Deportiva Sevilla (darsenadeportivasevilla.org). Con quién trabaja: personas refugiadas, con discapacidad, del ámbito de la salud mental y otros colectivos vulnerables. Entidad de Alcalá participante: Asociación ZALO.</span>"
+   ],
+   "seo": [
+    "zalo-alcala-remo-piraguismo-the-crew-together",
+    "ZALO rema en el Guadalquivir con The Crew Together",
+    "La Asociación ZALO de Alcalá de Guadaíra participa en The Crew Together, el programa de remo y piragüismo inclusivo de la Dársena Deportiva de Sevilla.",
+    [
+     "Asociación ZALO",
+     "The Crew Together",
+     "piragüismo inclusivo",
+     "discapacidad",
+     "Dársena Deportiva Sevilla",
+     "Mesa de las Capacidades"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "reyesilos-visitas-reyes-magos-6-enero-residencia-afar-paz-bien-san-juan-dios",
+   "sec": "cultura",
+   "kicker": "Cabalgatas",
+   "iso": "2026-12-25",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Cabalgata ReyeSilos (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo.php?fbid=1556797199919797&set=pb.100067685942930.-2207520000&type=3",
+   "title": "Los Reyes de Silos visitarán seis centros y templos de Alcalá la mañana del 6 de enero, antes de la cabalgata",
+   "sub": "La comitiva pasará por Paz y Bien, AFAR, la residencia Cristo de la Salud y la Ciudad San Juan de Dios entre las 11.45 y las 15.15",
+   "caption": "Presentación de las carrozas de la Cabalgata ReyeSilos de 2027, en la sede de la asociación, en Alcalá de Guadaíra.",
+   "foto": "reyesilos-visitas-6-enero-2027-carrozas-fb.jpg",
+   "fotocredito": "Facebook de Cabalgata ReyeSilos",
+   "claves": [
+    "Los Reyes Magos de la Cabalgata ReyeSilos harán seis visitas el miércoles 6 de enero de 2027 en Alcalá de Guadaíra, entre las 11.45 y las 15.15.",
+    "Irán a la Asociación Paz y Bien, AFAR, la parroquia de la Inmaculada, el Santuario del Águila, la residencia Cristo de la Salud y la Ciudad San Juan de Dios.",
+    "La cabalgata sale a las 17.00 de la avenida Mar Mediterráneo y termina a las 21.00 en Mar Egeo."
+   ],
+   "body": [
+    "Los Reyes Magos de la Cabalgata ReyeSilos visitarán el miércoles 6 de enero de 2027 cuatro entidades y centros asistenciales y dos templos de Alcalá de Guadaíra antes de salir en cabalgata por la tarde. La asociación del barrio de Silos ha publicado los horarios en su perfil de Facebook.",
+    "El Cortejo Real se reunirá a las 11.00 en la sede de la asociación. La primera parada será a las 11.45 en la Asociación Paz y Bien y la segunda, a las 12.15, en AFAR, la entidad que este otoño <a href='#afar-vivienda-acogida-reforma-obramat-voluntarios-alcala'>ha reformado una vivienda de acogida con voluntarios</a>.",
+    "A las 13.00 está previsto que lleguen a la parroquia de la Inmaculada y a las 14.00, al Santuario de la Virgen del Águila. Desde allí irán a la residencia Cristo de la Salud, a las 14.45, y a la Ciudad San Juan de Dios, a las 15.15. El regreso a la sede está fijado para las 16.30, media hora antes de la cabalgata.",
+    "## Quiénes son los Reyes de Silos",
+    "David Martínez Naranjo será Melchor; Álvaro Gómez García, Gaspar, y Diego Fuentes Cruz, Baltasar. Los acompaña Ángela Harana Sánchez, la Estrella de la Ilusión. La asociación <a href='#reyesilos-presenta-carrozas-cortejo-real-6-enero-2027'>presentó sus carrozas el sábado 12 de diciembre</a>.",
+    "## La cabalgata, a las 17.00",
+    "ReyeSilos sale a las 17.00 de la avenida Mar Mediterráneo y termina a las 21.00 en Mar Egeo. Es la segunda cabalgata del día en Alcalá: la del Campo de las Beatas recorre la zona sur de 11.30 a 14.30. La víspera, el martes 5, sale la principal. Los itinerarios calle a calle están en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de recorridos de las tres cabalgatas</a>.",
+    "La asociación vende balconeras para decorar las fachadas al paso del cortejo y décimos del sorteo del Niño, que se celebra ese mismo 6 de enero. Juega el número 17157, a 23 euros. Varias <a href='#loteria-nino-2027-hermandades-alcala-numeros'>hermandades de la ciudad</a> también tienen número propio.",
+    "<span class='howto'><b>Visitas del 6 de enero.</b> 11.00, reunión en la sede. 11.45, Asociación Paz y Bien. 12.15, AFAR. 13.00, parroquia de la Inmaculada. 14.00, Santuario de la Virgen del Águila. 14.45, residencia Cristo de la Salud. 15.15, Ciudad San Juan de Dios. 16.30, vuelta a la sede. <b>Cabalgata:</b> 17.00-21.00, de la avenida Mar Mediterráneo a Mar Egeo.</span>"
+   ],
+   "seo": [
+    "reyesilos-visitas-reyes-magos-6-enero-2027",
+    "ReyeSilos: visitas de los Reyes el 6 de enero en Alcalá",
+    "Los Reyes de la Cabalgata ReyeSilos visitan el 6 de enero Paz y Bien, AFAR, la residencia Cristo de la Salud y San Juan de Dios en Alcalá de Guadaíra.",
+    [
+     "Cabalgata ReyeSilos",
+     "Reyes Magos 2027",
+     "barrio de Silos",
+     "AFAR",
+     "Paz y Bien",
+     "Ciudad San Juan de Dios"
+    ]
+   ]
+  },
+  {
+   "id": "felicitaciones-navidad-hermandades-alcala-nuria-barrera-cautivo-roman-naranjo-rosario",
+   "sec": "hermandades",
+   "kicker": "Navidad",
+   "iso": "2026-12-25",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad Servita de Jesús Cautivo (Facebook)",
+   "fuente_url": "https://www.facebook.com/cautivoalcala",
+   "title": "Nuria Barrera pinta la felicitación de Navidad del Cautivo y José Román Naranjo dibuja la del Rosario",
+   "sub": "La del Consejo de Hermandades de Alcalá, obra de Miguel Caiceo, ya se ha enviado por correo y por redes sociales",
+   "caption": "La pintora Nuria Barrera, autora de la felicitación de Navidad de 2026 de la Hermandad del Cautivo de Alcalá de Guadaíra, en su estudio.",
+   "foto": "nuria-barrera-felicitacion-cautivo-navidad-2026-fb.jpg",
+   "fotocredito": "Facebook de la Hermandad del Cautivo",
+   "claves": [
+    "La pintora Nuria Barrera, nacida en Carmona, firma la felicitación de Navidad de 2026 de la Hermandad del Cautivo de Alcalá de Guadaíra.",
+    "La Hermandad del Rosario felicita las fiestas con un dibujo del Nacimiento de José Román Naranjo.",
+    "El Consejo de Hermandades ha enviado la suya, obra de Miguel Caiceo, por correo y por redes sociales."
+   ],
+   "body": [
+    "La pintora Nuria Barrera firma la felicitación de Navidad de 2026 de la Hermandad Servita de Jesús Cautivo de Alcalá de Guadaíra, y José Román Naranjo, la de la Hermandad del Rosario. Las dos corporaciones han difundido las obras esta semana en sus perfiles de Facebook. El Consejo de Hermandades ha enviado la suya, de Miguel Caiceo.",
+    "## El rostro de la Virgen, por Nuria Barrera",
+    "La tarjeta del Cautivo reproduce una pintura de Barrera con el rostro de una Virgen. La hermandad presentó a la autora el lunes 21 de diciembre y publicó la felicitación el jueves 24. En su mensaje le agradece su «sensibilidad artística».",
+    "Barrera nació en Carmona y vive en Sevilla, según <a href='https://www.nuriabarrera.es/'>su web</a>. Estudió Bellas Artes en la Universidad de Sevilla, en la especialidad de Conservación y Restauración, entre 1991 y 1996. En 2021 pintó un mural en el Hospital Virgen Macarena y en 2025 expuso en el Hotel Colón de Sevilla la muestra «Suena Sevilla Cofradiera».",
+    "## Un dibujo en azul para el Rosario",
+    "La Hermandad del Rosario publicó la suya el miércoles 23. Es un dibujo en tonos azules del Nacimiento y lo firma José Román Naranjo. La hermandad mantiene abierto además el belén de su casa de hermandad hasta el 4 de enero, de 11.00 a 13.00 y de 18.00 a 20.30.",
+    "## La del Consejo, con tortas de Alcalá",
+    "El Consejo General de Hermandades y Cofradías ha repartido por correo y por redes sociales «Los niños ofrecen tortas de Alcalá al Niño Dios», <a href='#consejo-felicitacion-navidad-miguel-caiceo-tortas-foro-formacion'>la obra de pintura y collage que Miguel Caiceo presentó el 1 de diciembre</a>. El Consejo lo ha contado en <a href='https://www.consejohermandadesalcala.es/2026/12/23/felicitacion-de-navidad-del-consejo-5/'>una nota en su web</a>.",
+    "No todas han recurrido a un artista actual. El Santo Entierro ha elegido para su mensaje una pintura barroca, «La Adoración de los Magos», del flamenco Gerard Seghers, fechada hacia 1630. La hermandad reabre su capilla el domingo 27 para la misa de San Juan, dentro de <a href='#cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro'>los cultos de estos días</a>.",
+    "<span class='howto'><b>Las felicitaciones de 2026.</b> Cautivo: pintura de Nuria Barrera. Rosario: dibujo de José Román Naranjo. Consejo de Hermandades: «Los niños ofrecen tortas de Alcalá al Niño Dios», de Miguel Caiceo. Santo Entierro: «La Adoración de los Magos», de Gerard Seghers. Se pueden ver en los perfiles de Facebook de cada entidad.</span>"
+   ],
+   "seo": [
+    "felicitaciones-navidad-hermandades-alcala-nuria-barrera",
+    "Nuria Barrera pinta la felicitación del Cautivo de Alcalá",
+    "La pintora Nuria Barrera firma la felicitación navideña del Cautivo de Alcalá de Guadaíra y José Román Naranjo, la del Rosario; Caiceo, la del Consejo.",
+    [
+     "Nuria Barrera",
+     "Hermandad del Cautivo",
+     "Hermandad del Rosario",
+     "José Román Naranjo",
+     "Miguel Caiceo",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-25",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Asociación de Hosteleros de Alcalá (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo.php?fbid=1587271093436076&set=pb.100064596016661.-2207520000&type=3",
+   "title": "Música en La Plazuela, el Cabildo y Parque Centro para la tarde de Nochevieja en Alcalá",
+   "sub": "Los hosteleros programan actuaciones el 31 de diciembre a las 16.30 y el día de Reyes a las 18.00; las Precampanadas son el 30",
+   "caption": "Cartel de «Alcalá suena a Navidad», el programa de música en la calle de la Asociación de Hosteleros de Alcalá.",
+   "foto": "alcala-suena-a-navidad-hosteleros-2026-cartel-fb.jpg",
+   "fotocredito": "Facebook de la Asociación de Hosteleros de Alcalá",
+   "encuadre": "contain",
+   "claves": [
+    "La tarde del 31 de diciembre de 2026 habrá música desde las 16.30 en La Plazuela, la Plaza del Cabildo y Parque Centro, en Alcalá de Guadaíra.",
+    "El 6 de enero de 2027, a las 18.00, la música vuelve a la Plaza del Cabildo.",
+    "El Ayuntamiento celebra las Precampanadas el miércoles 30 de diciembre en la plaza del Duque."
+   ],
+   "body": [
+    "La Asociación de Hosteleros de Alcalá de Guadaíra ha programado música en la calle para la tarde del jueves 31 de diciembre de 2026, desde las 16.30, en La Plazuela, la Plaza del Cabildo y Parque Centro. El programa se llama «Alcalá suena a Navidad», lleva el logotipo del Ayuntamiento y se ha publicado en el perfil de Facebook de la asociación.",
+    "La primera tanda estaba fijada para la tarde de Nochebuena, el jueves 24, a la misma hora y en los mismos lugares. El cartel añade una última cita el miércoles 6 de enero de 2027, a las 18.00, solo en la Plaza del Cabildo.",
+    "## Dónde suena la música",
+    "Cada punto va unido a los bares de la zona. En La Plazuela participan La Nueva Boba, Plazuela 4 y Karnivora. En la Plaza del Cabildo, Bliss, que repite el día de Reyes. En Parque Centro, New Central Park. El cartel no indica qué grupos o disyóqueis actúan ni la hora a la que termina la música.",
+    "La Plaza del Cabildo es uno de los dos espacios del centro que el Ayuntamiento ha abierto para estas fiestas antes de acabar las obras. <a href='#la-mina-abierta-navidad-alcaldesa-pp-garantias-seguridad'>La calle La Mina y la plaza</a> se pueden usar durante la Navidad y los trabajos se reanudarán después de Reyes.",
+    "## Las Precampanadas, un día antes",
+    "El miércoles 30 de diciembre es la fiesta municipal de las Precampanadas, en la plaza del Duque. La delegada de Fiestas Mayores, Rocío Bastida, la destacó al presentar <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>el programa de más de 50 actividades gratuitas de Navidad</a>.",
+    "La Agencia Estatal de Meteorología (AEMET) da para ese día en Alcalá cielo nuboso, una máxima de 16 grados y un 35 % de probabilidad de lluvia, según la predicción elaborada la noche del 24. Para el 31 esa predicción aún no da datos.",
+    "El 6 de enero, la música del Cabildo coincide con la Cabalgata ReyeSilos, que recorre Alcalá de 17.00 a 21.00 y pasa por la plaza de Cervantes, La Plata y la plaza del Paraíso, según <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>los recorridos publicados por el Ayuntamiento</a>.",
+    "<span class='howto'><b>Precampanadas:</b> miércoles 30 de diciembre, plaza del Duque. <b>Alcalá suena a Navidad:</b> jueves 31 de diciembre, 16.30, en La Plazuela (La Nueva Boba, Plazuela 4 y Karnivora), Plaza del Cabildo (Bliss) y Parque Centro (New Central Park); miércoles 6 de enero, 18.00, Plaza del Cabildo (Bliss).</span>"
+   ],
+   "seo": [
+    "musica-nochevieja-alcala-plazuela-cabildo-hosteleros",
+    "Nochevieja en Alcalá: música en la calle el 31",
+    "Los hosteleros de Alcalá de Guadaíra programan música el 31 de diciembre a las 16.30 en La Plazuela, el Cabildo y Parque Centro, y el 6 de enero.",
+    [
+     "Nochevieja 2026",
+     "Asociación de Hosteleros de Alcalá",
+     "La Plazuela",
+     "Plaza del Cabildo",
+     "Parque Centro",
+     "Precampanadas"
+    ]
+   ]
+  },
   {
    "id": "tasa-bomberos-2027-ordenanza-definitiva-10-por-ciento-seguro-20-euros",
    "sec": "alcala",
@@ -731,8 +987,7 @@ window.EP = {
      "paso de palio",
      "Semana Santa 2029"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "ayudas-carne-conducir-615-reserva-segunda-convocatoria-2027",
@@ -12043,332 +12298,6 @@ window.EP = {
      "demografía"
     ]
    ]
-  },
-  {
-   "iso": "2026-11-24",
-   "hora": "21:54",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "temporada-plantaciones-1200-arboles-plaza-lima",
-   "sec": "alcala",
-   "kicker": "Medio ambiente",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10033/alcala-inicia-una-nueva-temporada-de-plantaciones-con-mas-de-1200-nuevos-arboles",
-   "title": "Alcalá arranca una temporada de plantaciones con más de 1.200 árboles nuevos",
-   "sub": "La campaña empezó con un abeto en la Plaza de Lima, pedido por los vecinos, y llegará a colegios, alcorques vacíos, el Monumento Natural y el futuro parque del Cerro de la Era",
-   "caption": "Comienzo de la nueva temporada de plantaciones de árboles en Alcalá de Guadaíra.",
-   "foto": "temporada-plantaciones-plaza-lima-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra prevé plantar más de 1.200 árboles en la temporada que acaba de empezar.",
-    "La campaña arrancó con la plantación de un abeto en la zona central de la Plaza de Lima, una petición de los vecinos.",
-    "Incluye 115 árboles en 16 colegios públicos, reposición en alcorques vacíos y nuevas plantaciones en el Monumento Natural Riberas del Guadaíra.",
-    "Las actuaciones forman parte del Plan de Reforestación 2024-2027 «Alcalá Más Verde», que se fijó como meta 5.000 árboles y 10.000 arbustos."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha comenzado una nueva temporada de plantaciones en la que prevé incorporar más de 1.200 árboles en barrios, centros educativos, parques y espacios naturales del municipio. La campaña arrancó el martes 24 de noviembre con la plantación de un abeto en la Plaza de Lima.",
-    "El abeto se ha colocado en la zona central de la plaza. Según el Ayuntamiento, era una demanda que los vecinos de la zona trasladaban desde hacía tiempo, y la idea es que el árbol se convierta en un símbolo de ese espacio y pueda adornarse en las fiestas de Navidad.",
-    "La delegada de Monumento Natural, Medioambiente y Sostenibilidad, Luisa Campos, ha explicado que el objetivo de la campaña es «recuperar el arbolado que se ha perdido y llevar nuevos ejemplares a aquellos lugares donde hacen falta». Campos ha defendido que el aumento de la masa arbórea ayudará a reducir la temperatura en el entorno de cada ejemplar durante los veranos.",
-    "## Dónde se plantará",
-    "El programa reúne varias actuaciones. Una de ellas es la plantación de 115 árboles en 16 colegios públicos para crear sombra en los patios, un proyecto que El Panadero ya contó cuando el Ayuntamiento <a href='#arbolado-colegios-115-arboles-16-centros'>lo sacó a licitación</a> el 17 de noviembre.",
-    "También seguirá la reposición de árboles en alcorques vacíos de calles y espacios públicos y habrá nuevas plantaciones en el Monumento Natural Riberas del Guadaíra. La nota municipal cita además otras ubicaciones urbanas: la entrada al túnel, el carril bici, la calle Malasmañanas y el futuro parque del Cerro de la Era. El Ayuntamiento no ha detallado cuántos ejemplares irán a cada punto ni el presupuesto total de la temporada.",
-    "## El plan Alcalá Más Verde",
-    "Todas estas plantaciones se enmarcan en el Plan de Reforestación 2024-2027 «Alcalá Más Verde», que se marcó como objetivo plantar 5.000 árboles y 10.000 arbustos entre espacios urbanos, parques, colegios y enclaves naturales. Según los datos que el propio Ayuntamiento dio al cerrar la campaña 2025-2026, el plan sumaba entonces más de 4.200 árboles plantados desde 2024.",
-    "El Ayuntamiento trabaja además en el primer Plan Director del Arbolado de Alcalá, un documento técnico para conocer el estado de los árboles municipales, elegir las especies adecuadas para cada sitio y fijar criterios de conservación y mantenimiento. No hay fecha pública para su aprobación.",
-    "<span class='howto'>Qué es: nueva temporada de plantaciones de arbolado municipal. Cuántos: más de 1.200 árboles, según la previsión del Ayuntamiento. Dónde: 16 colegios públicos, alcorques vacíos, Monumento Natural Riberas del Guadaíra, entrada al túnel, carril bici, calle Malasmañanas y parque del Cerro de la Era, entre otros. Información: Delegación de Monumento Natural, Medioambiente y Sostenibilidad.</span>"
-   ],
-   "seo": [
-    "plantaciones-1200-arboles-alcala-mas-verde",
-    "Alcalá plantará más de 1.200 árboles esta temporada",
-    "El Ayuntamiento de Alcalá de Guadaíra inicia la temporada de plantaciones con más de 1.200 árboles en colegios, barrios y el Monumento Natural.",
-    [
-     "Alcalá Más Verde",
-     "arbolado",
-     "Luisa Campos",
-     "Plaza de Lima",
-     "Monumento Natural Riberas del Guadaíra",
-     "Cerro de la Era"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-24",
-   "hora": "21:54",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "parques-empresariales-euc-un-millon-venta-liebre-cabeza-hermosa",
-   "sec": "economia",
-   "kicker": "Industria",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10028/alcala-destina-a-la-conservacion-de-parques-empresariales-mas-de-un-millon-de-euros-a-traves-de-las-subvenciones-a-las-entidades-de-conservacion",
-   "title": "El Ayuntamiento destina más de un millón de euros a la conservación de los parques empresariales",
-   "sub": "Las ayudas financian obras como la mejora de viales y alumbrado en Venta la Liebre, de 220.000 euros, y las zonas verdes de Cabeza Hermosa",
-   "caption": "Visita municipal a uno de los parques empresariales de Alcalá de Guadaíra.",
-   "foto": "parques-empresariales-euc-visita-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra destina más de un millón de euros a la conservación de parques empresariales mediante subvenciones a las Entidades Urbanísticas de Conservación.",
-    "En Venta la Liebre se ejecuta una mejora de 220.000 euros, de los que el Ayuntamiento aporta más de 160.000.",
-    "En Cabeza Hermosa, la primera fase de mejoras cuesta 110.000 euros y la aportación municipal es de 90.000.",
-    "Las dos actuaciones están acogidas a la primera convocatoria de estas ayudas."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra destina más de un millón de euros a la conservación de sus parques empresariales a través de las convocatorias de subvenciones a las Entidades Urbanísticas de Conservación (EUC), que gestionan el mantenimiento de los polígonos. Lo ha informado este martes 24 de noviembre.",
-    "La alcaldesa, Ana Isabel Jiménez, recorrió las intervenciones con el delegado de Urbanismo y Planificación Estratégica, Jesús Mora, y el delegado de Desarrollo e Industria, Pablo Chain. Las EUC agrupan a los propietarios de cada polígono. Jiménez enmarcó estas ayudas en el Plan Estratégico Industrial «Alcalá, Corazón Industrial de Andalucía» y defendió la cooperación público-privada para mejorar los polígonos.",
-    "## Venta la Liebre y Cabeza Hermosa",
-    "La actuación de más importe es la del Parque Empresarial Venta la Liebre: 220.000 euros, de los que el Ayuntamiento aporta más de 160.000. Incluye limpieza y asfaltado de viales, pavimentos, bordillos, recogida de aguas y reparación de arquetas, además de un proyecto de alumbrado que sustituye luminarias y renueva acometidas, cuadros eléctricos y cableado. También se mejora la señalización vertical para ordenar la circulación.",
-    "En el Parque Cabeza Hermosa se desarrolla la primera fase de mejoras, con un coste de 110.000 euros, de los que el Ayuntamiento paga 90.000. Se centra en rehabilitar y rediseñar las zonas verdes para dar más sombra y abaratar su mantenimiento, e incluye infraestructuras de recogida y tratamiento de residuos.",
-    "Las dos obras están acogidas a la primera convocatoria de estas subvenciones. El Ayuntamiento no ha detallado a qué otras entidades y proyectos se reparte el resto del millón de euros.",
-    "## El modelo de las entidades de conservación",
-    "Pablo Chain explicó que la ordenanza municipal de las EUC busca que todas las zonas industriales de Alcalá se constituyan en entidades de conservación, porque, según el Ayuntamiento, dan más agilidad que las comunidades de propietarios en servicios como el alumbrado o los puntos limpios. Entre los proyectos que cita el gobierno municipal figuran también la videovigilancia, la gestión de emergencias y la regulación del tráfico en los polígonos.",
-    "Jesús Mora sostuvo que Alcalá es «un referente industrial» y que el objetivo es que los parques empresariales sean «espacios innovadores, competitivos y atractivos para nuevos inversores».",
-    "<span class='howto'>Qué son las EUC: entidades de los propietarios de un polígono que se ocupan de su conservación en colaboración con el Ayuntamiento. Ayuda municipal: más de un millón de euros en total, según el Ayuntamiento. Obras en marcha: Venta la Liebre (220.000 euros) y Cabeza Hermosa (110.000 euros, primera fase). Información: Delegación de Desarrollo e Industria.</span>"
-   ],
-   "seo": [
-    "parques-empresariales-entidades-conservacion-ayudas",
-    "Un millón para conservar los parques empresariales",
-    "Alcalá de Guadaíra destina más de un millón de euros a las entidades de conservación de polígonos, con obras en Venta la Liebre y Cabeza Hermosa.",
-    [
-     "Venta la Liebre",
-     "Cabeza Hermosa",
-     "Entidades Urbanísticas de Conservación",
-     "polígonos industriales",
-     "Ana Isabel Jiménez",
-     "Pablo Chain"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-24",
-   "hora": "21:54",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "estrella-san-agustin-utrera-b-rabesa-denuncia-incidentes",
-   "sec": "deportes",
-   "kicker": "Fútbol",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=63vzr2jOBaw&t=1004s",
-   "title": "El CD Utrera denuncia agresiones e insultos racistas en Rabesa y la Estrella San Agustín lo niega",
-   "sub": "Los hechos ocurrieron al acabar el partido del domingo 22, que ganó el Utrera B por 1-2; los dos clubes llevarán su versión al Comité de Competición",
-   "caption": "Campo de fútbol de Rabesa, en Alcalá de Guadaíra, en una imagen de archivo.",
-   "foto": "estrella-san-agustin-campo-rabesa-of.jpg",
-   "fotocredito": "Archivo El Panadero",
-   "claves": [
-    "El CD Utrera denuncia que jugadores de su equipo sénior B sufrieron agresiones e insultos racistas al acabar el partido del domingo 22 de noviembre en Rabesa.",
-    "La Estrella San Agustín reconoce un enfrentamiento entre jugadores de los dos equipos, pero niega que desde el club se profirieran insultos racistas.",
-    "Según el CD Utrera, intervinieron siete agentes de la Policía Local.",
-    "Ambos clubes llevarán la información de la que disponen al Comité de Competición."
-   ],
-   "body": [
-    "El CD Utrera ha denunciado que varios jugadores de su equipo sénior B sufrieron agresiones físicas e insultos racistas al terminar el partido que jugaron el domingo 22 de noviembre en el campo de Rabesa, en Alcalá de Guadaíra, ante la Estrella San Agustín, que rechaza las acusaciones. El partido, del grupo primero de Segunda Andaluza sénior, lo ganó el Utrera B por 1-2.",
-    "## La versión del CD Utrera",
-    "En un comunicado, el CD Utrera sostiene que tras el pitido final se produjeron agresiones y vejaciones racistas contra algunos de sus futbolistas, hechos que califica de «intolerables». El club afirma que siete agentes de la Policía Local tuvieron que intervenir para frenar la situación y garantizar la seguridad de jugadores y cuerpo técnico, y agradece su actuación. Añade que sus servicios jurídicos reúnen el acta arbitral, partes médicos y otras pruebas para llevarlas a la Real Federación Andaluza de Fútbol y a las autoridades competentes.",
-    "## La versión de la Estrella San Agustín",
-    "La Estrella San Agustín ha respondido con otro comunicado. Reconoce que, como recoge el acta arbitral, al acabar el partido hubo un enfrentamiento entre jugadores de los dos equipos, pero asegura que nadie de su club profirió insultos racistas. Según su relato, varios miembros de la directiva entraron en el terreno de juego solo para separar a los implicados y evitar que el incidente fuera a más, y cuando llegaron los agentes el enfrentamiento ya había terminado. Ha anunciado además que estudiará acciones para defender su imagen ante lo que considera acusaciones falsas.",
-    "El club alcalareño expresa su rechazo a cualquier tipo de violencia y a todo comportamiento racista o discriminatorio, y subraya que esos valores deben estar presentes en el deporte, en especial en el fútbol base.",
-    "## Al Comité de Competición",
-    "Las dos entidades han anunciado que emprenderán acciones por la vía que corresponda y que entregarán al Comité de Competición toda la información de que disponen. Será ese órgano federativo el que valore el acta arbitral y los informes de las partes.",
-    "La Policía Local no ha informado públicamente sobre su intervención en el campo de Rabesa.",
-    "<span class='howto'>Qué pasó: incidentes al final del partido Estrella San Agustín - Utrera B (1-2), el domingo 22 de noviembre en el campo de Rabesa. Versiones: el CD Utrera denuncia agresiones e insultos racistas; la Estrella San Agustín reconoce un enfrentamiento y niega los insultos racistas. Próximo paso: Comité de Competición.</span>"
-   ],
-   "seo": [
-    "estrella-san-agustin-utrera-rabesa-incidentes",
-    "Utrera denuncia racismo en Rabesa; la Estrella lo niega",
-    "El CD Utrera denuncia agresiones e insultos racistas tras su partido en Rabesa ante la Estrella San Agustín, que lo niega. Irá al Comité de Competición.",
-    [
-     "Estrella San Agustín",
-     "CD Utrera",
-     "Rabesa",
-     "Comité de Competición",
-     "racismo en el fútbol",
-     "fútbol base"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-24",
-   "hora": "21:54",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "alvaro-dominguez-mingorance-campeon-andalucia-motocross-85",
-   "sec": "deportes",
-   "kicker": "Motocross",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8449/alvaro-dominguez-mingorance-se-proclama-campeon-de-andalucia-de-motocross-2026",
-   "title": "Álvaro Domínguez Mingorance, campeón de Andalucía de Motocross en 85 cc con nueve victorias en diez carreras",
-   "sub": "El piloto alcalareño, de 13 años, se aseguró el título el domingo 22 de noviembre a falta de la última prueba, el 6 de diciembre en Sanlúcar de Barrameda",
-   "caption": "Cartel de Álvaro Domínguez Mingorance como campeón de Andalucía de Motocross 2026 en 85 cc.",
-   "foto": "alvaro-dominguez-campeon-motocross-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "El alcalareño Álvaro Domínguez Mingorance se ha proclamado campeón de Andalucía de Motocross 2026 en la categoría de 85 cc.",
-    "Ganó la penúltima prueba el domingo 22 de noviembre y sumó los 50 puntos que le aseguraban el título.",
-    "Lleva nueve victorias en las diez carreras disputadas esta temporada.",
-    "El campeonato termina el 6 de diciembre en Sanlúcar de Barrameda (Cádiz)."
-   ],
-   "body": [
-    "El piloto alcalareño Álvaro Domínguez Mingorance, de 13 años, se proclamó el domingo 22 de noviembre campeón de Andalucía de Motocross 2026 en la categoría de 85 cc. Ganó la penúltima prueba del campeonato y se aseguró matemáticamente el título a falta de una carrera, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento de Alcalá de Guadaíra.",
-    "Domínguez Mingorance, que corre con la escudería Eduardo Castro, terminó primero en esa prueba y sumó los 50 puntos que necesitaba para que ningún rival pudiera alcanzarle en la clasificación general.",
-    "## Nueve de diez",
-    "El balance de su temporada es de nueve victorias en las diez carreras disputadas.",
-    "El campeonato autonómico se cerrará el domingo 6 de diciembre en Sanlúcar de Barrameda (Cádiz), donde el alcalareño correrá ya con el título asegurado.",
-    "## Un otoño de títulos",
-    "El de Domínguez Mingorance se suma a otros éxitos de deportistas de Alcalá en las últimas semanas. Diogo Miguel Silva <a href='#diogo-miguel-silva-campeon-mundo-k1-fabio-loisi'>se proclamó campeón del mundo de K1</a> y la joven boxeadora María Pavón <a href='#maria-pavon-oro-mejor-boxeadora-antequera'>ganó un nuevo oro y el trofeo a la mejor boxeadora</a> en Antequera.",
-    "Alcalá+Deporte no ha detallado en qué circuito se disputó la penúltima prueba ni la ventaja de puntos con la que el piloto llega a la última cita.",
-    "<span class='howto'>Campeonato de Andalucía de Motocross 2026, categoría 85 cc. Campeón: Álvaro Domínguez Mingorance (escudería Eduardo Castro). Balance: nueve victorias en diez carreras. Última prueba: domingo 6 de diciembre, en Sanlúcar de Barrameda (Cádiz).</span>"
-   ],
-   "seo": [
-    "alvaro-dominguez-mingorance-campeon-andalucia-motocross",
-    "Álvaro Domínguez, campeón andaluz de motocross 85 cc",
-    "El alcalareño Álvaro Domínguez Mingorance, de 13 años, gana el Campeonato de Andalucía de Motocross 2026 en 85 cc con nueve victorias en diez carreras.",
-    [
-     "Álvaro Domínguez Mingorance",
-     "motocross",
-     "Campeonato de Andalucía de Motocross",
-     "85 cc",
-     "escudería Eduardo Castro",
-     "deporte alcalareño"
-    ]
-   ],
-   "encuadre": "contain"
-  },
-  {
-   "iso": "2026-11-24",
-   "hora": "21:54",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "concierto-santa-cecilia-auditorio-riberas-29-noviembre",
-   "sec": "cultura",
-   "kicker": "Música",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10032/alcala-de-guadaira-celebra-este-domingo-el-concierto-de-santa-cecilia-una-espectacular-oportunidad-para-disfrutar-de-la-musica",
-   "title": "La Asociación Musical del Águila celebra Santa Cecilia el domingo 29 en el Auditorio Riberas del Guadaíra",
-   "sub": "Actuarán la Coral Polifónica, la Orquesta de Cámara Ciudad de Alcalá, la Banda Académica, la Banda de Música y el coro infantil de su escuela; la entrada cuesta 5 euros",
-   "caption": "Concierto de la Asociación Musical Nuestra Señora del Águila en el Auditorio Riberas del Guadaíra, en una imagen difundida por el Ayuntamiento.",
-   "foto": "concierto-santa-cecilia-banda-aguila-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El concierto de Santa Cecilia será el domingo 29 de noviembre, a las 12.00, en el Auditorio Riberas del Guadaíra.",
-    "Lo organiza la Asociación Musical Nuestra Señora del Águila con la Delegación de Cultura del Ayuntamiento.",
-    "Participan cuatro formaciones de la asociación y el coro infantil de su escuela de música.",
-    "Las entradas cuestan 5 euros y se venden en entradas.alcaladeguadaira.es."
-   ],
-   "body": [
-    "La Asociación Musical Nuestra Señora del Águila celebrará el domingo 29 de noviembre, a las 12.00, su tradicional concierto de Santa Cecilia, patrona de los músicos, en el Auditorio Riberas del Guadaíra de Alcalá de Guadaíra. Lo organiza junto a la Delegación de Cultura del Ayuntamiento y las entradas cuestan 5 euros.",
-    "Sobre el escenario estarán las formaciones de la asociación: la Coral Polifónica de Alcalá de Guadaíra, la Orquesta de Cámara Ciudad de Alcalá, la Banda Académica Nuestra Señora del Águila y la Banda de Música de Alcalá de Guadaíra. A ellas se sumará el coro infantil de la escuela de música.",
-    "Según la nota municipal, la banda tiene más de 160 años de trayectoria. El programa combinará piezas de las distintas agrupaciones; el Ayuntamiento no ha publicado el repertorio.",
-    "## Una semana de conciertos",
-    "El delegado de Cultura, Christopher Rivas, animó a los vecinos a acudir y destacó el trabajo musical y educativo de la asociación. El concierto llega en una semana con otras citas musicales en la ciudad: la final del XXXIII Concurso Nacional de Cante Flamenco «Soleá de Alcalá», prevista para el sábado 28 a las 21.00, según ha publicado el Ayuntamiento en sus redes sociales.",
-    "La Banda de Música de Alcalá ha sido noticia este mes por otros motivos: la hermandad de Los Estudiantes <a href='#estudiantes-banda-musica-alcala-fin-25-anos'>decidió prescindir de ella</a> tras 25 años acompañando su paso de palio.",
-    "<span class='howto'>Concierto de Santa Cecilia. Cuándo: domingo 29 de noviembre de 2026, a las 12.00. Dónde: Auditorio Riberas del Guadaíra. Precio: 5 euros. Entradas: entradas.alcaladeguadaira.es. Organiza: Asociación Musical Nuestra Señora del Águila, con la Delegación de Cultura.</span>"
-   ],
-   "seo": [
-    "concierto-santa-cecilia-auditorio-riberas",
-    "Concierto de Santa Cecilia en Alcalá: domingo 29",
-    "La Asociación Musical del Águila celebra Santa Cecilia el domingo 29 de noviembre a las 12.00 en el Auditorio Riberas del Guadaíra. Entradas, 5 euros.",
-    [
-     "Santa Cecilia",
-     "Asociación Musical Nuestra Señora del Águila",
-     "Banda de Música de Alcalá",
-     "Auditorio Riberas del Guadaíra",
-     "Coral Polifónica",
-     "Christopher Rivas"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-24",
-   "hora": "06:53",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "jesus-mora-suplente-senado-psoe-sevilla-29n",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=RO4Wfs0CSN4&t=0s",
-   "title": "Jesús Mora concurre al Senado como suplente de Rosario Andújar en la lista del PSOE por Sevilla",
-   "sub": "El primer teniente de alcaldesa explica que el cambio respecto a Antonio Gutiérrez Limones responde a la regla de listas cremallera del partido",
-   "caption": "Jesús Mora, primer teniente de alcaldesa de Alcalá de Guadaíra (PSOE).",
-   "foto": "jesus-mora-entrevista-plato-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Jesús Mora, primer teniente de alcaldesa de Alcalá de Guadaíra y delegado de Urbanismo, es suplente en la candidatura del PSOE al Senado por la provincia de Sevilla en las generales del 29 de noviembre.",
-    "Será suplente de Rosario Andújar, número uno de la lista socialista al Senado por Sevilla, y no de Antonio Gutiérrez Limones, como se había apuntado al principio.",
-    "Mora atribuye el ajuste a los estatutos del PSOE, que obligan a alternar hombre y mujer en las listas.",
-    "Defendió en una entrevista a El Panadero las propuestas de vivienda de su partido y citó las 84 viviendas en alquiler y las 107 en venta de la empresa municipal Vive Alcalá."
-   ],
-   "body": [
-    "Jesús Mora, primer teniente de alcaldesa de Alcalá de Guadaíra y delegado de Urbanismo, concurre a las generales del domingo 29 de noviembre como suplente de Rosario Andújar, que encabeza la lista del PSOE al Senado por la provincia de Sevilla. Lo explicó el lunes 23 en una entrevista a El Panadero.",
-    "En un primer momento se había apuntado que Mora sería suplente de Antonio Gutiérrez Limones, senador hasta ahora y también alcalareño, que vuelve a presentarse. Mora explicó que los estatutos del partido obligan a que las listas sean «cremallera», alternando hombre y mujer, y que la candidatura de Sevilla se ajustó para cumplir esa norma interna. Mora es además miembro de la ejecutiva provincial del PSOE.",
-    "Preguntado por qué supone para Alcalá tener uno o dos vecinos en el Senado, sostuvo que la ciudad, tercer municipio de la provincia, necesita representación en los centros de decisión «para traer inversiones» y mantener el diálogo con los ministerios. Citó también que la alcaldesa, Ana Isabel Jiménez, es vicepresidenta de la Diputación de Sevilla.",
-    "## Vivienda, el eje de su intervención",
-    "Como delegado de Urbanismo, Mora dedicó buena parte de la entrevista a la vivienda. Defendió los reales decretos que, según dijo, aprobó el jueves pasado la Diputación Permanente del Congreso y que prorrogan dos años los contratos de alquiler y limitan las subidas, y la propuesta de su partido de destinar el 1 % del PIB a vivienda pública. Puso como ejemplo local la empresa municipal Vive Alcalá, que según dijo tiene en marcha dos promociones: 84 viviendas en alquiler, ya en construcción, y 107 en régimen de compraventa.",
-    "Sobre la campaña, afirmó que su partido afronta la última semana «con optimismo» y que, si la participación ronda el 75 % en el conjunto de España, el PSOE volverá a gobernar. Como autocrítica, señaló que la política territorial del Gobierno «no se ha sabido comunicar», y, sobre las causas que afectan a antiguos miembros de su partido, sostuvo que el PSOE ha expulsado a todos los implicados.",
-    "La entrevista llega un día después de que el presidente de la Junta y del PP andaluz, Juanma Moreno, <a href='#moreno-mitin-pp-alcala-tranvia-2027-29n'>visitara Alcalá en un mitin de campaña</a> en el que situó en 2027 la puesta en servicio del tranvía. El PSOE ha ganado en Alcalá las cuatro últimas elecciones generales, como recoge el <a href='#alcala-generales-secciones-2016-2023'>análisis por secciones censales</a> que publicó El Panadero.",
-    "<span class='howto'><b>Elecciones generales.</b> Domingo 29 de noviembre de 2026. Se eligen diputados al Congreso y senadores. La provincia de Sevilla elige cuatro senadores; cada elector puede marcar hasta tres candidatos en la papeleta del Senado. Entrevista completa: informativo del lunes 23 de noviembre, en el vídeo enlazado como fuente.</span>"
-   ],
-   "seo": [
-    "jesus-mora-suplente-senado-psoe-sevilla",
-    "Jesús Mora, suplente al Senado por el PSOE de Sevilla",
-    "El primer teniente de alcaldesa de Alcalá, Jesús Mora, es suplente de Rosario Andújar en la lista del PSOE al Senado por Sevilla para el 29 de noviembre.",
-    [
-     "Jesús Mora",
-     "PSOE de Sevilla",
-     "Senado",
-     "Elecciones generales 2026",
-     "Rosario Andújar",
-     "Antonio Gutiérrez Limones",
-     "Vive Alcalá"
-    ]
-   ]
-  },
-  {
-   "iso": "2026-11-24",
-   "hora": "06:53",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "id": "jesus-nazareno-ponencia-restauracion-paso-san-juan-museo",
-   "sec": "hermandades",
-   "kicker": "Patrimonio cofrade",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10035/la-restauracion-del-retablo-de-la-inmaculada-concepcion-de-la-parroquia-de-santiago-cierra-manana-el-%E2%80%9Cii-ciclo-de-conservacion-preventiva%E2%80%9D",
-   "title": "El paso de San Juan y el retablo de la Inmaculada de Santiago cierran el jueves el ciclo de conservación",
-   "sub": "Sus restauradores explicarán los trabajos en el Museo de Alcalá en la última sesión del II Ciclo de Conservación Preventiva del patrimonio de las hermandades",
-   "caption": "Cartel de la ponencia sobre la restauración del paso de San Juan Evangelista.",
-   "foto": "jesus-nazareno-ponencia-paso-san-juan-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de Jesús Nazareno",
-   "claves": [
-    "El II Ciclo de Conservación Preventiva del patrimonio de las hermandades se cierra el jueves 26 de noviembre en el Museo de Alcalá de Guadaíra.",
-    "Carmen Palacios y María José Cordero presentarán la restauración de elementos del retablo de la Inmaculada Concepción de la parroquia de Santiago.",
-    "Manuel Lozano, María de la Cruz Gabarro y Pablo Tejero explicarán la intervención en el paso de San Juan Evangelista de la Hermandad de Jesús Nazareno.",
-    "El Ayuntamiento sitúa el inicio a las 20.00 y el Consejo de Hermandades, a las 19.30."
-   ],
-   "body": [
-    "El II Ciclo de Conservación Preventiva del patrimonio de las hermandades de Alcalá de Guadaíra se cierra el jueves 26 de noviembre en el Museo de Alcalá con dos presentaciones: la restauración de elementos del retablo de la Inmaculada Concepción de la parroquia de Santiago y la del paso de San Juan Evangelista de la Hermandad de Jesús Nazareno.",
-    "El ciclo lo organizan la Delegación de Cultura del Ayuntamiento y el Consejo General de Hermandades y Cofradías. Las restauradoras Carmen Palacios y María José Cordero explicarán su trabajo en el retablo, y Manuel Lozano, María de la Cruz Gabarro y Pablo Tejero, el del paso. La hora no coincide en las dos fuentes: el Ayuntamiento la fija a las 20.00 y el Consejo de Hermandades, a las 19.30. El ciclo es de participación libre y gratuita.",
-    "El delegado de Cultura, Patrimonio y Museos, Christopher Rivas (Andalucía Por Sí), defendió la importancia de «dar a conocer todas las intervenciones realizadas sobre bienes patrimoniales». La Delegación de Cultura ha publicado además un vídeo que resume las restauraciones presentadas en esta segunda edición, que empezó en septiembre en la capilla de los Salesianos con el retablo de San Juan Bosco.",
-    "La ponencia llega cinco días después de que la hermandad <a href='#jesus-paso-san-juan-cartel-semana-santa-foro-formacion'>abriera su casa de hermandad para mostrar el paso restaurado</a>, el sábado 21 de noviembre, con visitas guiadas por los propios restauradores.",
-    "## Seis meses de trabajo",
-    "La intervención se hizo entre enero y julio de 2026 y la firmaron Jesús Manuel Lozano Muñoz, María de la Cruz Gabarro Bando y Pablo Tejero Cárdenas. El Ayuntamiento de Alcalá ha financiado una parte del coste, cuya cuantía no se ha detallado. La hermandad se acogió para ello al II Ciclo de Conservación Preventiva que organizan la Delegación de Patrimonio y el Consejo General de Hermandades y Cofradías.",
-    "La canastilla nació en las primeras décadas del siglo XX como paso de la Virgen, está ligada a San Juan desde 1943 y recibió en 1980 la reforma neobarroca de Manuel Guzmán Bejarano. Según la hermandad, presentaba ataques de insectos xilófagos, grietas, pérdidas de dorado y barnices oxidados. Los restauradores consolidaron la estructura, limpiaron y fijaron el dorado y recuperaron la policromía de los cuatro ángeles de las esquinas.",
-    "El mismo ciclo llevó al Museo en octubre la conferencia del restaurador Pedro Manzano sobre la manipulación de las imágenes, y el 18 de noviembre la presentación de dos pinturas restauradas de la parroquia de San Sebastián.",
-    "<span class='howto'><b>Cierre del II Ciclo de Conservación Preventiva.</b> Jueves 26 de noviembre de 2026. Museo de Alcalá de Guadaíra. Hora: 20.00 según el Ayuntamiento; 19.30 según el Consejo de Hermandades. Presentaciones: retablo de la Inmaculada de Santiago y paso de San Juan Evangelista de la Hermandad de Jesús Nazareno. Entrada libre y gratuita.</span>"
-   ],
-   "seo": [
-    "cierre-ciclo-conservacion-preventiva-retablo-inmaculada-paso-san-juan",
-    "Retablo de Santiago y paso de San Juan, en el Museo",
-    "El ciclo de conservación de las hermandades de Alcalá se cierra el jueves 26 en el Museo con el retablo de la Inmaculada de Santiago y el paso de San Juan.",
-    [
-     "Conservación Preventiva",
-     "retablo de la Inmaculada",
-     "parroquia de Santiago",
-     "Hermandad de Jesús Nazareno",
-     "San Juan Evangelista",
-     "Museo de Alcalá"
-    ]
-   ],
-   "encuadre": "contain",
-   "actualizada": "2026-11-25T22:09"
   }
  ]
 };
