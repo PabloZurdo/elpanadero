@@ -520,6 +520,145 @@ window.EP = {
    ]
   },
   {
+   "id": "vox-exige-disculpas-hotel-oromana-multa-1500-euros-navarro",
+   "sec": "politica",
+   "kicker": "Hotel Oromana",
+   "iso": "2026-12-25",
+   "hora": "22:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Vox Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/VOXAlcalaGuadaira",
+   "title": "Vox exige disculpas al gobierno de Alcalá por difundir la multa de 1.500 euros por el Hotel Oromana",
+   "sub": "Pedro Navarro sostiene que el Ayuntamiento señala a una empresa para no asumir que el hotel va por su tercera licitación",
+   "caption": "El portavoz de Vox en Alcalá de Guadaíra, Pedro Navarro, ante el Hotel Oromana, en una imagen difundida por el partido.",
+   "foto": "vox-pedro-navarro-hotel-oromana-disculpas-fb.jpg",
+   "fotocredito": "Facebook de Vox Alcalá de Guadaíra",
+   "claves": [
+    "Vox pide a la alcaldesa de Alcalá de Guadaíra, Ana Isabel Jiménez, y al delegado de Turismo, Christopher Rivas, que se disculpen por su comunicado sobre el Hotel Oromana.",
+    "El tribunal de contratos de Andalucía multó con 1.500 euros a la empresa que presentó el tercer recurso, al apreciar temeridad manifiesta.",
+    "La concesión del hotel está en su tercera licitación y admite solicitudes hasta el 18 de enero de 2027."
+   ],
+   "body": [
+    "Vox ha exigido al gobierno municipal de Alcalá de Guadaíra que se disculpe por el comunicado en el que informó de la multa de 1.500 euros a una empresa que recurrió la licitación del Hotel Oromana. El partido lo reclama en una nota fechada el jueves 24 de diciembre de 2026, que ha publicado este viernes en su perfil de Facebook.",
+    "Vox se dirige a la alcaldesa, Ana Isabel Jiménez (PSOE), y al delegado de Turismo, Christopher Rivas (Andalucía Por Sí). Les acusa de celebrar una sanción a una empresa privada en lugar de asumir que han tenido que sacar el hotel a concurso tres veces.",
+    "«Es de una soberbia y torpeza política intolerable que intenten tapar su incompetencia señalando a una empresa», afirma el portavoz de Vox, Pedro Navarro. El partido cree que esa forma de actuar ahuyenta la inversión, y suma al caso del hotel los retrasos en las licitaciones del Museo y de los molinos.",
+    "## De dónde viene la multa",
+    "La sanción la impuso el Tribunal Administrativo de Recursos Contractuales de Andalucía, un órgano de la Junta. En una resolución del 15 de diciembre <a href='#hotel-oromana-tribunal-inadmite-tercer-recurso-multa-1500-euros'>rechazó el tercer recurso contra la concesión</a>, presentado por Iniciativas Sociales Productivas S.L., y apreció «temeridad manifiesta».",
+    "El Ayuntamiento informó de la decisión el miércoles 23 de diciembre. En esa nota, Rivas defendió que el objetivo es avanzar en un procedimiento que permita renovar y ampliar el hotel, con las condiciones de la concesión «claramente definidas».",
+    "El mismo tribunal había estimado en parte el recurso anterior. El 18 de noviembre <a href='#hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion'>anuló varios apartados de los pliegos</a> por falta de claridad, y el Ayuntamiento tuvo que corregirlos y abrir otro plazo.",
+    "## El Museo y los molinos",
+    "Las otras dos licitaciones que cita Vox también se han repetido. La primera convocatoria para ampliar el Museo quedó desierta y el Ayuntamiento <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>la ha vuelto a sacar por 1,16 millones de euros</a>. Tampoco hubo ofertas en 2025 para reparar los molinos de San Juan y del Realaje, que <a href='#molinos-san-juan-realaje-licitacion-235452-euros-8-enero'>han vuelto a concurso por 235.452 euros</a>.",
+    "Vox ya había criticado al gobierno por el hotel y el Museo a principios de diciembre. Rivas <a href='#vox-plan-turismo-oromana-museo-rivas-responde-cuestiones-tecnicas'>atribuyó entonces los problemas a cuestiones técnicas</a>, recordó que los pliegos los redactan los servicios municipales y acusó a la oposición de «mala fe».",
+    "<span class='howto'><b>Plazos abiertos.</b> Hotel Oromana: solicitudes hasta el 18 de enero de 2027. Ampliación del Museo y reparación de los molinos: ofertas hasta el 8 de enero. Los tres expedientes están en la Plataforma de Contratación del Sector Público.</span>"
+   ],
+   "seo": [
+    "vox-exige-disculpas-hotel-oromana-multa",
+    "Hotel Oromana: Vox pide disculpas al gobierno de Alcalá",
+    "Vox exige disculpas al gobierno de Alcalá de Guadaíra por difundir la multa de 1.500 euros a la empresa que recurrió el concurso del Hotel Oromana.",
+    [
+     "Hotel Oromana",
+     "Vox Alcalá",
+     "Pedro Navarro",
+     "Christopher Rivas",
+     "contratación pública",
+     "turismo"
+    ]
+   ]
+  },
+  {
+   "id": "axsi-reivindica-tunel-tren-panaderos-propuesta-pleno-2018",
+   "sec": "politica",
+   "kicker": "Patrimonio",
+   "iso": "2026-12-25",
+   "hora": "22:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Andalucía Por Sí Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1514242957469512",
+   "title": "Andalucía Por Sí reivindica que llevó al Pleno de Alcalá en 2018 la recuperación del túnel de los panaderos",
+   "sub": "El socio de gobierno del PSOE sitúa la obra entre los puntos que incorporó a su acuerdo para gobernar",
+   "caption": "Un grupo de Andalucía Por Sí junto a una de las bocas del túnel del tren de los panaderos, en Alcalá de Guadaíra.",
+   "foto": "axsi-tunel-tren-panaderos-fb.jpg",
+   "fotocredito": "Facebook de Andalucía Por Sí Alcalá de Guadaíra",
+   "claves": [
+    "Andalucía Por Sí afirma que llevó al Pleno de Alcalá de Guadaíra en 2018 la propuesta de recuperar el túnel del tren de los panaderos.",
+    "El partido gobierna en coalición con el PSOE y dice que incorporó la iniciativa al acuerdo de gobierno.",
+    "El túnel, construido en 1873, reabrió el 5 de diciembre de 2026 como paso para peatones y bicicletas."
+   ],
+   "body": [
+    "Andalucía Por Sí (AxSí) ha reivindicado su papel en la recuperación del túnel del tren de los panaderos de Alcalá de Guadaíra, abierto desde el 5 de diciembre de 2026 como paso para peatones y bicicletas. El partido afirma que llevó la iniciativa al Pleno municipal en 2018 y que después la incorporó al acuerdo de gobierno.",
+    "La formación andalucista lo ha publicado este viernes 25 de diciembre en su perfil de Facebook, junto a dos fotografías de grupo tomadas en el túnel. «Para esto sirve llegar a acuerdos y estar en el gobierno: para defender propuestas propias y convertirlas en realidades que mejoran Alcalá», sostiene.",
+    "El partido no detalla en la publicación la fecha del Pleno ni el resultado de la votación.",
+    "## Socio del PSOE desde 2023",
+    "AxSí gobierna Alcalá en coalición con el PSOE. Los dos partidos <a href='https://www.alcaladeguadaira.es/noticias/7485/el-acuerdo-de-gobierno-para-alcala-contempla-100-medidas-que-definiran-el-futuro-de-la-ciudad' target='_blank' rel='noopener'>presentaron en junio de 2023 un acuerdo de cien medidas</a> para este mandato, que terminará con las elecciones municipales de 2027.",
+    "La alcaldesa, Ana Isabel Jiménez (PSOE), <a href='#tunel-tren-panaderos-inaugurado-paso-peatonal-ciclista-carril-bici-upo'>inauguró el túnel el 5 de diciembre</a>. Antes había visitado los trabajos con el delegado de Urbanismo y Planificación Estratégica, Jesús Mora, y los presentó como una forma de rescatar el patrimonio de Alcalá, proteger el medioambiente y fomentar el turismo.",
+    "## Un paso de 370 metros bajo el Castillo",
+    "El túnel se construyó en 1873 para el ferrocarril que unía Alcalá con Sevilla y en el que viajaban los panaderos con su carga. La línea dejó de funcionar en 1975. La galería mide 370 metros y une la zona del Auditorio Riberas del Guadaíra con la plaza del Perejil. A mitad del recorrido conserva <a href='#tunel-tren-panaderos-lumbrera-1873-estaciones-punto-san-francisco'>la lumbrera que le da luz y ventilación</a>.",
+    "Es el primer tramo de la vía ciclista del Guadaíra, que tendrá unos nueve kilómetros y llegará hasta la Universidad Pablo de Olavide. El conjunto cuesta 5,3 millones de euros, financiados por el Gobierno de España, con fondos europeos, y por el Ayuntamiento. El resto del trazado sigue en obras y no tiene fecha de apertura.",
+    "<span class='howto'><b>El túnel.</b> Accesos: entorno del Auditorio Riberas del Guadaíra y plaza del Perejil. Longitud: 370 metros. Uso: peatones y bicicletas, con espacios separados.</span>"
+   ],
+   "seo": [
+    "axsi-tunel-tren-panaderos-pleno-2018",
+    "AxSí reivindica el túnel del tren de los panaderos",
+    "Andalucía Por Sí afirma que llevó al Pleno de Alcalá de Guadaíra en 2018 la recuperación del túnel del tren de los panaderos, abierto este diciembre.",
+    [
+     "Andalucía Por Sí",
+     "Tren de los Panaderos",
+     "túnel",
+     "vía ciclista del Guadaíra",
+     "acuerdo de gobierno",
+     "patrimonio ferroviario"
+    ]
+   ]
+  },
+  {
+   "id": "afar-navidad-mayores-soledad-desayuno-christmas-personas-sin-hogar",
+   "sec": "alcala",
+   "kicker": "Solidaridad",
+   "iso": "2026-12-25",
+   "hora": "22:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Asociación Nacional AFAR (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1620992070065222",
+   "title": "Mayores en soledad y personas sin hogar celebran la Navidad en Alcalá con la asociación AFAR",
+   "sub": "La entidad ha organizado un desayuno el día de la Lotería, un taller de manualidades y un concurso de tarjetas",
+   "caption": "Una persona del programa de mayores de AFAR prepara una tarjeta navideña, en Alcalá de Guadaíra.",
+   "foto": "afar-navidad-mayores-taller-tarjetas-fb.jpg",
+   "fotocredito": "Facebook de la Asociación Nacional AFAR",
+   "claves": [
+    "La Asociación Nacional AFAR ha celebrado la Navidad en Alcalá de Guadaíra con los participantes de su programa para mayores en soledad no deseada.",
+    "Los mayores compartieron un desayuno el 22 de diciembre mientras seguían el sorteo de la Lotería de Navidad.",
+    "Los usuarios del Centro de Personas Sin Hogar han participado en el concurso de tarjetas navideñas de la entidad."
+   ],
+   "body": [
+    "La Asociación Nacional AFAR ha reunido estos días en Alcalá de Guadaíra a los participantes de su programa para personas mayores en situación de soledad no deseada. El martes 22 de diciembre de 2026 compartieron un desayuno y siguieron juntos el sorteo de la Lotería de Navidad, según ha publicado la entidad en su perfil de Facebook.",
+    "El grupo también ha participado en un taller de manualidades. Los mayores hicieron tarjetas de felicitación en cartulina roja, con muñecos de nieve y purpurina.",
+    "La asociación explica que busca crear momentos de compañía en unas fechas señaladas. «La Navidad no va solo de premios ni de regalos, sino de compartir tiempo, crear vínculos y disfrutar de la compañía de quienes nos rodean», señala en su publicación. No ha indicado cuántas personas forman parte del programa.",
+    "## Tarjetas hechas en el centro de acogida",
+    "AFAR ha celebrado además su concurso de tarjetas navideñas, que presenta como una tradición de la casa. Los autores son los usuarios de su Centro de Personas Sin Hogar de Alcalá.",
+    "Con esta actividad, la entidad quiere recuperar recuerdos de la infancia y tradiciones populares, y que cada persona «se sienta valorada, reconocida y parte de la comunidad».",
+    "## Una vivienda de acogida y un concierto",
+    "La asociación, con sede en Alcalá, gestiona recursos de acogida para personas sin hogar. Este otoño ha reformado <a href='#afar-vivienda-acogida-reforma-obramat-voluntarios-alcala'>una casa heredada para convertirla en vivienda de acogida</a>, destinada a quienes terminan su proceso en los centros y buscan empleo antes de vivir por su cuenta.",
+    "El domingo 20 de diciembre, la Coral Polifónica Nuestro Padre Jesús Nazareno ofreció en la parroquia de Santiago <a href='#coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre'>un concierto a beneficio de la entidad</a>. AFAR ha agradecido la ayuda a la coral y al párroco, Pedro Sola.",
+    "La próxima cita será el miércoles 6 de enero de 2027, cuando los Reyes Magos de la asociación ReyeSilos incluyan a AFAR en <a href='#reyesilos-visitas-reyes-magos-6-enero-residencia-afar-paz-bien-san-juan-dios'>su recorrido de visitas de la mañana</a>. La entidad cumplirá 40 años en 2027.",
+    "<span class='howto'><b>Contacto de AFAR.</b> Dirección: carretera de Alcalá a Dos Hermanas, km 1,5. Teléfono: 955 68 71 76. Correo: asociacion@afar.es.</span>"
+   ],
+   "seo": [
+    "afar-navidad-mayores-soledad-no-deseada",
+    "AFAR: Navidad con mayores en soledad en Alcalá",
+    "AFAR celebra la Navidad en Alcalá de Guadaíra con mayores en soledad no deseada y personas sin hogar: un desayuno, un taller y un concurso de tarjetas.",
+    [
+     "AFAR",
+     "soledad no deseada",
+     "personas mayores",
+     "personas sin hogar",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
    "id": "zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion",
    "sec": "alcala",
    "kicker": "Inclusión",
