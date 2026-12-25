@@ -811,11 +811,11 @@ html.ep-sub #app[data-previa]{visibility:hidden;min-height:100vh}
 <div class="skyrail" id="sky-r" role="complementary" aria-label="Publicidad"></div>
 <div class="ad-sticky" id="ad-sticky" role="complementary" aria-label="Publicidad"></div>
 
-<script src="noticias.js?v=202612252202"></script>
-<script src="publi/anuncios.js?v=202612252202"></script>
-<script src="publi/animacion.js?v=202612252202"></script>
-<script src="tiempo.js?v=202612252202"></script>
-<script src="guardias.js?v=202612252202"></script>
+<script src="noticias.js?v=202612252209"></script>
+<script src="publi/anuncios.js?v=202612252209"></script>
+<script src="publi/animacion.js?v=202612252209"></script>
+<script src="tiempo.js?v=202612252209"></script>
+<script src="guardias.js?v=202612252209"></script>
 <script>
 // Previa de la Mesa: si esta página se abre dentro de la Mesa, enseña las noticias que le pasa la Mesa.
 try{var P=window.parent&&window.parent!==window&&window.parent.EP_PREVIEW;if(P)window.EP=JSON.parse(JSON.stringify(P));}catch(e){}
@@ -833,12 +833,12 @@ const A = EP.noticias;
 const HOY = EP.meta.actualizado;
 const AGENDA = EP.agenda.filter(x => x.hasta >= HOY);
 const byId = Object.fromEntries(A.map(a => [a.id, a]));
-const SITE = "https://www.elpanadero.es";
+const SITE = "https://elpanadero.es";
 const SEO = {};
 const MESES = ["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
 A.forEach(a => { SEO[a.id] = [a.iso, ...a.seo]; const [y, m, d] = a.iso.split("-").map(Number); a.date = `${d} ${MESES[m - 1]} ${y}`; });
 const ORDER = A.map((a, i) => [a, i]).sort((x, y) => y[0].iso.localeCompare(x[0].iso) || x[1] - y[1]).map(x => x[0]);
-const seoOf = id => { const [date, slug, title, desc, tags] = SEO[id]; const sec = byId[id].sec; return { date, slug, title, desc, tags, url: `${SITE}/${sec}/${slug}` }; };
+const seoOf = id => { const [date, slug, title, desc, tags] = SEO[id]; const sec = byId[id].sec; return { date, slug, title, desc, tags, url: `${SITE}/n/${id}` }; };
 const HOME_SEO = { title: "El Panadero | Noticias de Alcalá de Guadaíra", desc: "Diario digital de Alcalá de Guadaíra: actualidad local, política municipal, empleo, cultura, deportes y agenda de la ciudad.", url: SITE + "/" };
 const secName = id => SECTIONS.find(s => s[0] === id)[1];
 function setMeta(attr, key, val) {
