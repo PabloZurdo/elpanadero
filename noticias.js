@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -497,6 +497,56 @@ window.EP = {
      "Ayuntamiento de Alcalá de Guadaíra",
      "seguro de hogar",
      "BOP de Sevilla"
+    ]
+   ]
+  },
+  {
+   "id": "alumnos-infantil-primaria-alcala-2021-2025-junta",
+   "sec": "alcala",
+   "kicker": "Educación",
+   "iso": "2026-12-25",
+   "hora": "04:26",
+   "src": "El Panadero",
+   "fuente_url": "https://www.juntadeandalucia.es/datosabiertos/portal/dataset/alumnado-matriculado-por-centro-educativo-no-universitario-en-andalucia",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá pierde 1.025 alumnos de Infantil y Primaria en tres cursos, un 13,1 %, más que la provincia",
+   "sub": "De los 19 colegios públicos, 17 tenían menos alumnos en el curso 2024/2025 que en 2021/2022; Bachillerato crece un 17,1 %",
+   "caption": "Gráfico con el alumnado de segundo ciclo de Infantil y de Primaria en Alcalá de Guadaíra del curso 2021/2022 al 2024/2025, según la Junta de Andalucía.",
+   "foto": "alumnos-infantil-primaria-alcala-2021-2025-junta-gfx.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "Los colegios de Alcalá de Guadaíra tenían 6.810 alumnos de segundo ciclo de Infantil y de Primaria en el curso 2024/2025, 1.025 menos que en 2021/2022, según los datos de la Junta de Andalucía.",
+    "La caída es del 13,1 %, frente al 8,2 % de la provincia de Sevilla, el 8,1 % de Utrera y el 7,1 % de Dos Hermanas.",
+    "De los 19 colegios públicos, 17 perdieron alumnos en ese periodo, uno se mantuvo igual y otro ganó cuatro.",
+    "La ESO baja un 5,7 % y el Bachillerato ordinario sube un 17,1 %."
+   ],
+   "body": [
+    "Los colegios de Alcalá de Guadaíra tenían 6.810 alumnos de segundo ciclo de Infantil y de Primaria en el curso 2024/2025, 1.025 menos que en 2021/2022, según los datos por centro de la Junta de Andalucía que ha analizado El Panadero. Es una caída del 13,1 % en tres cursos. En la provincia de Sevilla fue del 8,2 %.",
+    "El curso 2024/2025 es el último con cifras definitivas centro a centro. La Consejería de Educación ya ha publicado un avance de 2025/2026, pero solo por provincias. Las cuentas incluyen los centros públicos, concertados y privados.",
+    "La mayor parte del descenso está en Primaria, que pasa de 5.759 a 4.934 alumnos, un 14,3 % menos. El segundo ciclo de Infantil, de tres a seis años, baja de 2.076 a 1.876, un 9,6 %. En los dos municipios de comparación la pérdida es menor: un 8,1 % en Utrera y un 7,1 % en Dos Hermanas, sumadas las dos etapas.",
+    "## Colegio a colegio",
+    "De los 19 colegios públicos de Alcalá, 17 tenían menos alumnos en 2024/2025 que tres cursos antes. En números absolutos, el que más pierde es el Alcalde Joaquín García, con 116 menos: de 535 a 419. En proporción es el Concepción Vázquez, que pasa de 181 a 110, un 39,2 % menos. San Mateo baja un 28,1 %, de 292 a 210.",
+    "El Oromana se mantiene en 453 alumnos y el Antonio Rodríguez Almodóvar gana cuatro, hasta 445. El Silos pierde cinco y se queda también en 445. El José Ramón sigue siendo el colegio público con más alumnado de estas etapas, con 482, aunque tenía 565.",
+    "## Menos nacimientos",
+    "El descenso coincide con el de la natalidad. Los niños que cursaban Infantil en 2021/2022 habían nacido entre 2016 y 2018, años en los que Alcalá sumó 1.955 nacimientos. Los de 2024/2025 son de 2019 a 2021, con 1.723, un 11,9 % menos, según el Instituto Nacional de Estadística (INE). Entre 2022 y 2024 fueron 1.506. El Panadero contó en noviembre que <a href='#nacimientos-defunciones-alcala-2025-ine'>Alcalá suma cinco años con más muertes que nacimientos</a>.",
+    "La bajada empieza a llegar a los institutos. La ESO tenía 4.491 alumnos en 2024/2025, un 5,7 % menos que tres cursos antes, después de tocar techo en 2022/2023 con 4.789. El Bachillerato ordinario va en sentido contrario: sube de 1.150 a 1.347 alumnos, un 17,1 %. En la provincia crece un 6,3 %.",
+    "Las escuelas infantiles de cero a tres años apenas varían: 990 niños en 2024/2025, 15 menos que en 2021/2022.",
+    "<span class='howto'><b>De dónde salen los datos.</b> Junta de Andalucía, <a href='https://www.juntadeandalucia.es/datosabiertos/portal/dataset/alumnado-matriculado-por-centro-educativo-no-universitario-en-andalucia'>alumnado matriculado por centro educativo no universitario</a>, cursos 2021/2022 a 2024/2025 (datos definitivos), e INE, nacimientos por municipio de residencia de la madre. <b>Método:</b> se suman los alumnos de los centros situados en el municipio, vivan o no en él. El Bachillerato no incluye el de personas adultas ni el semipresencial. La educación especial en aula o centro específico no está en las cifras de Infantil y Primaria.</span>"
+   ],
+   "seo": [
+    "alumnos-infantil-primaria-alcala-guadaira-2025",
+    "Alumnos de Infantil y Primaria en Alcalá: 13,1 % menos",
+    "Alcalá de Guadaíra tenía 6.810 alumnos de Infantil y Primaria en 2024/2025, 1.025 menos que tres cursos antes. Los datos de cada colegio público.",
+    [
+     "alumnado",
+     "colegios públicos",
+     "Educación Primaria",
+     "Educación Infantil",
+     "natalidad",
+     "Junta de Andalucía",
+     "Bachillerato"
     ]
    ]
   },
