@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-25",
+  "actualizado": "2026-12-26",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "adrian-perez-vikingo-campeon-espana-boxeo-elite-salto-profesional",
-    "fecha": "2026-12-11"
-   },
    {
     "id": "centro-civico-medina-de-haro-inaugurado-distrito-este-juegos-tradicionales",
     "fecha": "2026-12-12"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion",
     "fecha": "2026-12-25"
+   },
+   {
+    "id": "afar-navidad-mayores-soledad-desayuno-christmas-personas-sin-hogar",
+    "fecha": "2026-12-26"
    }
   ]
  },
@@ -371,16 +371,9 @@ window.EP = {
    "hasta": "2027-01-06"
   },
   {
-   "cuando": "Vie 25 dic, 12.00",
-   "que": "Misa de Navidad",
-   "donde": "Parroquia de San Agustín",
-   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
-   "hasta": "2026-12-25"
-  },
-  {
    "cuando": "Sáb 26 dic, 12.00",
    "que": "Misa de San Juan Evangelista de la Hermandad de Jesús y oración de los jóvenes",
-   "donde": "Parroquia de Santiago el Mayor",
+   "donde": "Hermandad de Jesús (sede: parroquia de Santiago el Mayor)",
    "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
    "hasta": "2026-12-26"
   },
@@ -418,13 +411,6 @@ window.EP = {
    "donde": "Biblioteca Editor José Manuel Lara",
    "noticia": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
    "hasta": "2027-01-04"
-  },
-  {
-   "cuando": "Vie 25 dic, 11.00",
-   "que": "Misa de Navidad",
-   "donde": "Santuario de Nuestra Señora del Águila",
-   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
-   "hasta": "2026-12-25"
   },
   {
    "cuando": "Del 25 ene al 5 feb",
@@ -467,9 +453,164 @@ window.EP = {
    "donde": "Plaza del Cabildo",
    "noticia": "musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas",
    "hasta": "2027-01-06"
+  },
+  {
+   "cuando": "Sáb 26 dic, 18.30",
+   "que": "III Concierto de Villancicos del Coro del Rocío (chocolate con churros desde las 16.30)",
+   "donde": "Capilla de los Salesianos",
+   "noticia": "rocio-iii-concierto-villancicos-coro-salesianos-26-diciembre",
+   "hasta": "2026-12-26"
+  },
+  {
+   "cuando": "Mié 6 ene, 13.00",
+   "que": "Concurso de balcones y fachadas de ReyeSilos (decoración puesta antes de esa hora)",
+   "donde": "Recorrido de la Cabalgata ReyeSilos",
+   "noticia": "reyesilos-concurso-balcones-fachadas-6-enero-2027-cheque-100-euros",
+   "hasta": "2027-01-06"
+  },
+  {
+   "cuando": "Vie 29 ene, 20.00",
+   "que": "Misa de la Hermandad del Cautivo (aplazada del 25 de diciembre)",
+   "donde": "Parroquia de San Sebastián",
+   "noticia": null,
+   "hasta": "2027-01-29"
   }
  ],
  "noticias": [
+  {
+   "id": "presupuesto-2027-izquierda-alcalarena-reclamacion-deuda-personal-exposicion-publica",
+   "sec": "politica",
+   "kicker": "Presupuesto 2027",
+   "iso": "2026-12-26",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Izquierda Alcalareña",
+   "fuente_url": "https://xn--izquierdaalcalarea-30b.es/izquierda-alcalarena-detecta-incoherencias-en-el-presupuesto-municipal-2027-y-pide-correccion-antes-de-aprobacion-definitiva/",
+   "title": "Izquierda Alcalareña reclama contra el presupuesto de 2027 porque ve dos cifras distintas de deuda",
+   "sub": "La formación pide corregir las cuentas antes de su aprobación definitiva y publicar los informes de personal que cita el expediente",
+   "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra, en una imagen de archivo de 2022.",
+   "foto": "presupuesto-2027-reclamacion-izquierda-ayuntamiento-cc.jpg",
+   "fotocredito": "CarlosVdeHabsburgo / Wikimedia Commons (CC BY-SA 4.0)",
+   "claves": [
+    "Izquierda Alcalareña registró el 23 de diciembre de 2026 una reclamación contra el presupuesto municipal de 2027 de Alcalá de Guadaíra y la documentación de la plantilla.",
+    "Según el partido, el expediente recoge dos cifras de deuda para el cierre de 2027: 62,8 y 61,3 millones de euros.",
+    "También pide explicar por qué el gasto de personal sube 7,04 millones cuando el informe de Recursos Humanos calcula 2,86 millones más de coste de plantilla.",
+    "La formación asegura que no quiere bloquear las cuentas, sino que se corrijan antes de la aprobación definitiva, prevista en enero."
+   ],
+   "body": [
+    "Izquierda Alcalareña ha presentado una reclamación contra el presupuesto de 2027 del Ayuntamiento de Alcalá de Guadaíra porque sostiene que contiene cifras que no coinciden entre sí, entre ellas las de la deuda. El partido la registró el 23 de diciembre de 2026 y la dio a conocer el día 25 en su web.",
+    "El Pleno <a href='#presupuesto-2027-aprobado-pleno-oposicion-abandona-salon'>aprobó inicialmente las cuentas el martes 22</a>, con los votos de PSOE y Andalucía Por Sí y sin la oposición en el salón. Están expuestas al público desde el día 24, y en ese plazo cualquier vecino puede presentar reclamaciones.",
+    "## Dos cifras de deuda",
+    "Según la nota del partido, el estado de la deuda incluye dos totales para el 31 de diciembre de 2027: 62.816.762,84 euros y 61.286.070,85 euros. La diferencia es de 1,53 millones. El mismo documento fija la deuda viva en el 75,988 %, mientras que la suma de sus filas da un 85,47 %, siempre según Izquierda Alcalareña.",
+    "La formación señala otro desajuste en las cuentas consolidadas, que suman las del Ayuntamiento y sus empresas. Los gastos por clasificación económica rondan los 198,8 millones de euros y los ingresos, los 183,8 millones. El partido pide un documento que explique esos 15 millones.",
+    "## El gasto de personal",
+    "La reclamación se detiene en el capítulo de personal, que aumenta 7,04 millones de euros. El informe de Recursos Humanos calcula una subida del coste de la plantilla de 2,86 millones. Izquierda Alcalareña dice que la documentación expuesta no justifica lo suficiente la diferencia, de unos 4,2 millones.",
+    "Añade que ese informe, fechado el 20 de noviembre, la memoria de los cambios y las plantillas orgánica y presupuestaria se citan en el expediente, pero no están entre los documentos publicados. Pide que se incorporen y que se dé un plazo para revisarlos. También solicita a la Intervención municipal un informe complementario sobre las previsiones de ingresos, porque, según la nota, el suyo ve algunas sin justificación técnica suficiente.",
+    "«No pedimos bloquear los presupuestos ni impedir la gestión municipal. Pedimos rigor, transparencia y responsabilidad», afirma en la nota Rubén Ballesteros, responsable económico del partido.",
+    "El gobierno municipal defiende que es el presupuesto más alto de la historia de la ciudad, con 161 millones de euros para el Ayuntamiento. Tras el Pleno, la delegada de Hacienda, Ángeles Ballesteros (PSOE), sostuvo que cumple los compromisos del mandato.",
+    "## El abandono del Pleno",
+    "En otra nota, difundida el 24 de diciembre en su perfil de Facebook, Izquierda Alcalareña niega que fuera histórico el <a href='#oposicion-comparecencia-conjunta-presupuesto-2027-abandono-pleno-axsi'>abandono del Pleno por parte de PP, Vox, Alcalá Nos Importa y el concejal no adscrito</a>. Recuerda que el 21 de enero de 2022 ya se marcharon de una sesión sus concejales de entonces, los del PP y los de Andalucía Por Sí, que hoy gobierna con el PSOE. Según esa nota, los de Vox también salieron, pero regresaron para defender sus mociones.",
+    "<span class='howto'><b>Cómo reclamar.</b> El presupuesto se puede consultar en el portal de transparencia de la sede electrónica municipal (ciudadalcala.sedelectronica.es). El plazo para presentar reclamaciones ante el Pleno es de 15 días hábiles desde el 24 de diciembre de 2026. El gobierno prevé la aprobación definitiva en enero de 2027.</span>"
+   ],
+   "seo": [
+    "presupuesto-2027-alcala-reclamacion-izquierda-alcalarena",
+    "Presupuesto 2027 de Alcalá: reclamación por la deuda",
+    "Izquierda Alcalareña reclama contra el presupuesto de 2027 de Alcalá de Guadaíra: ve dos cifras de deuda y pide explicar el gasto de personal.",
+    [
+     "presupuesto municipal 2027",
+     "Izquierda Alcalareña",
+     "Rubén Ballesteros",
+     "deuda municipal",
+     "gasto de personal",
+     "Ayuntamiento de Alcalá de Guadaíra"
+    ]
+   ]
+  },
+  {
+   "id": "rocio-iii-concierto-villancicos-coro-salesianos-26-diciembre",
+   "sec": "hermandades",
+   "kicker": "Hermandad del Rocío",
+   "iso": "2026-12-26",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad del Rocío de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122225415728593541",
+   "title": "El coro del Rocío de Alcalá canta villancicos este sábado en la capilla de los Salesianos",
+   "sub": "La tarde empieza a las 16.30 con chocolate y churros en el patio, el concierto es a las 18.30 y después habrá zambomba",
+   "caption": "Coro Infantil de la Hermandad del Rocío de Alcalá de Guadaíra, que cantó en la misa de la hermandad del 19 de diciembre de 2026.",
+   "foto": "rocio-coro-infantil-navidad-2026-fb.jpg",
+   "fotocredito": "Facebook de Hermandad del Rocío de Alcalá de Guadaíra",
+   "claves": [
+    "La Hermandad del Rocío de Alcalá de Guadaíra celebra el sábado 26 de diciembre de 2026, a las 18.30, el III Concierto de Villancicos de su coro.",
+    "Es en la capilla de los Salesianos, con chocolate y churros en el patio desde las 16.30.",
+    "Participan el Coro Infantil y el tamborilero de la hermandad, Álvaro Román."
+   ],
+   "body": [
+    "El Coro de Nuestra Señora del Rocío de Alcalá de Guadaíra ofrece este sábado 26 de diciembre de 2026, a las 18.30, su III Concierto de Villancicos en la capilla de los Salesianos. La Hermandad del Rocío lo ha recordado en su perfil de Facebook, donde ha publicado el programa de la tarde.",
+    "La cita comienza a las 16.30 en el patio de los Salesianos, con un chocolate con churros que ofrece la hermandad. Dos horas después empieza el concierto, que presenta Evaristo Téllez Roldán. Junto al coro de la hermandad cantará su Coro Infantil, y también intervendrá el tamborilero, Álvaro Román.",
+    "Al terminar, el patio seguirá abierto con una barra de montaditos y hamburguesas a precios populares y una zambomba en la que podrán participar los asistentes. La publicación no menciona entradas ni reserva previa.",
+    "El coro llega a esta actuación una semana después de participar en <a href='#banda-alcala-concierto-navidad-2026-cronica-160-anos-escuela-musica'>el Concierto de Navidad de la Banda de Música de Alcalá</a>, el sábado 19, en el Auditorio Riberas del Guadaíra. Ese mismo día, el Coro Infantil cantó en la misa mensual de la hermandad.",
+    "El concierto coincide por la tarde con el <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>Rosco de Reyes Solidario de La Plazuela</a> y con el Cartero Real de la parroquia de San Agustín, los dos desde las 16.30. El resto de actos está en <a href='#fin-de-semana-26-27-diciembre-planes-alcala-rosco-san-silvestre-belenes'>la agenda del fin de semana</a>.",
+    "<span class='howto'><b>Programa del sábado 26.</b> 16.30, chocolate con churros en el patio de los Salesianos. 18.30, III Concierto de Villancicos en la capilla. Al terminar, ambigú y zambomba en el patio.</span>"
+   ],
+   "seo": [
+    "concierto-villancicos-coro-rocio-alcala-salesianos",
+    "Concierto de villancicos del Rocío de Alcalá en Salesianos",
+    "El Coro de la Hermandad del Rocío de Alcalá de Guadaíra canta villancicos el 26 de diciembre a las 18.30 en los Salesianos, con zambomba al final.",
+    [
+     "Hermandad del Rocío",
+     "concierto de villancicos",
+     "Salesianos de Alcalá",
+     "Navidad 2026",
+     "Álvaro Román",
+     "zambomba"
+    ]
+   ]
+  },
+  {
+   "id": "reyesilos-concurso-balcones-fachadas-6-enero-2027-cheque-100-euros",
+   "sec": "cultura",
+   "kicker": "Cabalgatas",
+   "iso": "2026-12-26",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Cabalgata ReyeSilos (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1558931723039678",
+   "title": "ReyeSilos premia con 100 euros el mejor balcón o fachada de su cabalgata del 6 de enero en Alcalá",
+   "sub": "Los vecinos tienen que decorar sus casas antes de las 13.00 del día de Reyes, cuando la asociación empezará a visitarlas",
+   "caption": "Cartel del concurso de fachadas y balcones de la Cabalgata ReyeSilos para el 6 de enero de 2027.",
+   "foto": "reyesilos-concurso-balcones-fachadas-2027-fb.jpg",
+   "fotocredito": "Facebook de Cabalgata ReyeSilos",
+   "claves": [
+    "La Cabalgata ReyeSilos de Alcalá de Guadaíra convoca su concurso de balcones y fachadas para el miércoles 6 de enero de 2027.",
+    "Hay que tener la decoración puesta antes de las 13.00, hora a la que empiezan las visitas.",
+    "El premio es un cheque de 100 euros para gastar en dos comercios anunciantes de su revista, 50 en cada uno."
+   ],
+   "body": [
+    "La Cabalgata ReyeSilos de Alcalá de Guadaíra ha convocado su concurso de balcones y fachadas para el miércoles 6 de enero de 2027, con un cheque de 100 euros para el ganador. Los vecinos que quieran participar deben tener la decoración lista antes de las 13.00, según ha publicado la asociación en su perfil de Facebook.",
+    "A partir de esa hora, la cabalgata recorrerá los balcones y fachadas para valorarlos. El cartel indica que quien los engalane a tiempo entra directamente en el concurso, y la convocatoria no menciona inscripción previa.",
+    "La propia asociación avisará al ganador. El cheque se gasta en dos comercios, 50 euros en cada uno, elegidos entre los anunciantes de la revista de la cabalgata. En la sede, en la calle Cabalgata ReySilos, siguen a la venta sus balconeras.",
+    "## Por dónde pasa el cortejo",
+    "El concurso busca adornar las calles del recorrido. ReyeSilos sale a las 17.00 de la avenida Mar Mediterráneo y termina a las 21.00 en Mar Egeo. Pasa, entre otras, por la avenida de la Constitución, Silos, Trigo, Espiga, Maíz, la plaza de España, Gestoso, la plaza de Cervantes y Barrio Obrero. El itinerario completo está en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de las tres cabalgatas</a>.",
+    "Las visitas coinciden con la ronda que harán los Reyes de Silos esa mañana, <a href='#reyesilos-visitas-reyes-magos-6-enero-residencia-afar-paz-bien-san-juan-dios'>con seis paradas entre las 11.45 y las 15.15</a> en centros asistenciales y templos de la ciudad.",
+    "<span class='howto'><b>Concurso de balcones y fachadas.</b> Miércoles 6 de enero de 2027. Decoración puesta antes de las 13.00. Premio: cheque de 100 euros (50 y 50) en dos comercios. <b>Teléfono de la asociación:</b> 687 05 26 76.</span>"
+   ],
+   "seo": [
+    "reyesilos-concurso-balcones-fachadas-2027",
+    "ReyeSilos: concurso de balcones y fachadas del 6 de enero",
+    "La Cabalgata ReyeSilos premia con un cheque de 100 euros el mejor balcón o fachada del 6 de enero en Alcalá: hay que decorar antes de las 13.00.",
+    [
+     "Cabalgata ReyeSilos",
+     "concurso de balcones",
+     "Reyes Magos 2027",
+     "barrio de Silos",
+     "comercio local"
+    ]
+   ]
+  },
   {
    "id": "fin-de-semana-26-27-diciembre-planes-alcala-rosco-san-silvestre-belenes",
    "sec": "cultura",
@@ -485,17 +626,18 @@ window.EP = {
    "foto": "belen-playmobil-alcala-navidad-2026-fb.jpg",
    "fotocredito": "Facebook de Ana Isabel Jiménez Contreras",
    "claves": [
-    "El sábado 26 de diciembre de 2026, a las 16.30, coinciden en Alcalá de Guadaíra el Rosco de Reyes Solidario de La Plazuela y el Cartero Real de San Agustín.",
+    "El sábado 26 de diciembre de 2026, a las 16.30, coinciden en Alcalá de Guadaíra el Rosco de Reyes Solidario de La Plazuela, el Cartero Real de San Agustín y el chocolate previo al concierto del coro del Rocío.",
     "El domingo 27, la I San Silvestre Solidaria sale a las 10.00 del Club de Tenis Oromana y la marcha, a las 11.00.",
     "«La ciudad de los cuentos de Navidad» ocupa el exterior de la Harinera el domingo, de 12.00 a 20.00.",
     "La AEMET prevé un 0 % de probabilidad de lluvia el sábado y el domingo."
    ],
    "body": [
     "Alcalá de Guadaíra reúne el sábado 26 y el domingo 27 de diciembre de 2026 una decena de citas navideñas, entre ellas el Rosco de Reyes Solidario de La Plazuela, la I San Silvestre Solidaria y «La ciudad de los cuentos de Navidad» en la Harinera. Las dos últimas coinciden el domingo, con salida de la carrera a las 10.00.",
-    "La Agencia Estatal de Meteorología (AEMET) no prevé lluvia. En su predicción de la noche del jueves 24 da para el sábado una máxima de 20 grados y una mínima de cinco, con cielo poco nuboso. El domingo bajará a 18 y cuatro grados, con nubes altas. El lunes 28 la probabilidad de lluvia sube al 25 %.",
+    "La Agencia Estatal de Meteorología (AEMET) no prevé lluvia. En su predicción de la noche del viernes 25 da para el sábado una máxima de 20 grados y una mínima de cinco, con cielo poco nuboso. El domingo serán 19 y cinco grados, con nubes altas. Para el lunes 28, la probabilidad de lluvia es del 5 %.",
     "## Sábado 26: Cartero Real y rosco en La Plazuela",
-    "La jornada empieza a las 12.00 en la parroquia de Santiago el Mayor, con la misa de San Juan Evangelista de la Hermandad de Jesús. Después será la oración de los jóvenes que organiza el Consejo de Hermandades.",
-    "Por la tarde hay dos planes a la misma hora. La Hermandad de la Tercera Palabra reparte desde las 16.30 <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>su Rosco de Reyes Solidario en La Plazuela</a>, aplazado una semana por la lluvia. La porción, con café o chocolate, cuesta tres euros y la recaudación es para Cáritas. De 16.30 a 19.00, el Cartero Real recoge las cartas de los niños en el patio de la parroquia de San Agustín, con juegos y pintacaras de la Divina Pastora.",
+    "La jornada empieza a las 12.00 con la misa de San Juan Evangelista de la Hermandad de Jesús, que tiene su sede en la parroquia de Santiago el Mayor. Después será la oración de los jóvenes que organiza el Consejo de Hermandades.",
+    "Por la tarde hay tres planes a la misma hora. La Hermandad de la Tercera Palabra reparte desde las 16.30 <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>su Rosco de Reyes Solidario en La Plazuela</a>, aplazado una semana por la lluvia. La porción, con café o chocolate, cuesta tres euros y la recaudación es para Cáritas. De 16.30 a 19.00, el Cartero Real recoge las cartas de los niños en el patio de la parroquia de San Agustín, con juegos y pintacaras de la Divina Pastora.",
+    "El tercero es de la Hermandad del Rocío, en los Salesianos: chocolate con churros en el patio a las 16.30 y, a las 18.30, <a href='#rocio-iii-concierto-villancicos-coro-salesianos-26-diciembre'>el III Concierto de Villancicos de su coro</a> en la capilla, con zambomba al terminar.",
     "## Domingo 27: carrera, cuentos y teatro",
     "La <a href='#i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda'>I San Silvestre Solidaria</a> sale a las 10.00 del Club de Tenis Oromana y la marcha, a las 11.00. Son cinco kilómetros y la inscripción cuesta cinco euros, que irán a una escuela de Mundo Orenda en Angola.",
     "De 12.00 a 20.00, el exterior de la Harinera del Guadaíra acoge <a href='#ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil'>«La ciudad de los cuentos de Navidad»</a>, con obras a las 12.30, 14.00, 16.00 y 17.30 y talleres hasta las 18.30. También a las 12.30 empieza en el Auditorio Riberas del Guadaíra el musical «El libro de la selva», con entradas en giglon.com.",
@@ -503,7 +645,7 @@ window.EP = {
     "## Belenes abiertos",
     "El del Consejo de Hermandades, en la calle Nuestra Señora del Águila, 30, abre el sábado de 11.30 a 13.30 y de 18.00 a 20.00, y el domingo solo por la mañana. El de la comunidad cristiana Emanuel, en la avenida Antonio Mairena, 60, se visita los dos días de 17.00 a 20.00.",
     "La Cabalgata de Reyes tiene otros dos en la calle Mairena: el tradicional, en el número 27, y uno de Playmobil, en el 36. El del Ayuntamiento cierra el fin de semana y vuelve a abrir el lunes, de 10.00 a 14.00.",
-    "<span class='howto'><b>Sábado 26.</b> Misa de San Juan, 12.00, Santiago. Rosco solidario, 16.30, La Plazuela. Cartero Real, 16.30-19.00, San Agustín. <b>Domingo 27.</b> San Silvestre, 10.00 (carrera) y 11.00 (marcha), Club de Tenis Oromana. Cuentos de Navidad, 12.00-20.00, Harinera. «El libro de la selva», 12.30, Auditorio, con entrada. Misas de San Juan: 12.00, Inmaculada Concepción; 19.00, capilla del Santo Entierro.</span>"
+    "<span class='howto'><b>Sábado 26.</b> Misa de San Juan, 12.00, Hermandad de Jesús. Rosco solidario, 16.30, La Plazuela. Cartero Real, 16.30-19.00, San Agustín. Concierto de villancicos del Rocío, 18.30, Salesianos. <b>Domingo 27.</b> San Silvestre, 10.00 (carrera) y 11.00 (marcha), Club de Tenis Oromana. Cuentos de Navidad, 12.00-20.00, Harinera. «El libro de la selva», 12.30, Auditorio, con entrada. Misas de San Juan: 12.00, Inmaculada Concepción; 19.00, capilla del Santo Entierro.</span>"
    ],
    "seo": [
     "que-hacer-alcala-guadaira-26-27-diciembre-2026",
@@ -517,7 +659,8 @@ window.EP = {
      "Harinera del Guadaíra",
      "belenes"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-26T07:20"
   },
   {
    "id": "vox-exige-disculpas-hotel-oromana-multa-1500-euros-navarro",
@@ -529,18 +672,18 @@ window.EP = {
    "elaboracion": "ia",
    "src": "Vox Alcalá de Guadaíra (Facebook)",
    "fuente_url": "https://www.facebook.com/VOXAlcalaGuadaira",
-   "title": "Vox exige disculpas al gobierno de Alcalá por difundir la multa de 1.500 euros por el Hotel Oromana",
+   "title": "Vox exige disculpas al gobierno de Alcalá por su gestión del Hotel Oromana y rechaza la nota de la multa",
    "sub": "Pedro Navarro sostiene que el Ayuntamiento señala a una empresa para no asumir que el hotel va por su tercera licitación",
    "caption": "El portavoz de Vox en Alcalá de Guadaíra, Pedro Navarro, ante el Hotel Oromana, en una imagen difundida por el partido.",
    "foto": "vox-pedro-navarro-hotel-oromana-disculpas-fb.jpg",
    "fotocredito": "Facebook de Vox Alcalá de Guadaíra",
    "claves": [
-    "Vox pide a la alcaldesa de Alcalá de Guadaíra, Ana Isabel Jiménez, y al delegado de Turismo, Christopher Rivas, que se disculpen por su comunicado sobre el Hotel Oromana.",
+    "Vox pide a la alcaldesa de Alcalá de Guadaíra, Ana Isabel Jiménez, y al delegado de Turismo, Christopher Rivas, que se disculpen por su gestión del Hotel Oromana.",
     "El tribunal de contratos de Andalucía multó con 1.500 euros a la empresa que presentó el tercer recurso, al apreciar temeridad manifiesta.",
     "La concesión del hotel está en su tercera licitación y admite solicitudes hasta el 18 de enero de 2027."
    ],
    "body": [
-    "Vox ha exigido al gobierno municipal de Alcalá de Guadaíra que se disculpe por el comunicado en el que informó de la multa de 1.500 euros a una empresa que recurrió la licitación del Hotel Oromana. El partido lo reclama en una nota fechada el jueves 24 de diciembre de 2026, que ha publicado este viernes en su perfil de Facebook.",
+    "Vox ha exigido al gobierno municipal de Alcalá de Guadaíra que se disculpe por su gestión del Hotel Oromana y ha rechazado el comunicado en el que informó de la multa de 1.500 euros a una empresa que recurrió la licitación. El partido lo reclama en una nota fechada el jueves 24 de diciembre de 2026, que ha publicado este viernes en su perfil de Facebook.",
     "Vox se dirige a la alcaldesa, Ana Isabel Jiménez (PSOE), y al delegado de Turismo, Christopher Rivas (Andalucía Por Sí). Les acusa de celebrar una sanción a una empresa privada en lugar de asumir que han tenido que sacar el hotel a concurso tres veces.",
     "«Es de una soberbia y torpeza política intolerable que intenten tapar su incompetencia señalando a una empresa», afirma el portavoz de Vox, Pedro Navarro. El partido cree que esa forma de actuar ahuyenta la inversión, y suma al caso del hotel los retrasos en las licitaciones del Museo y de los molinos.",
     "## De dónde viene la multa",
@@ -550,12 +693,13 @@ window.EP = {
     "## El Museo y los molinos",
     "Las otras dos licitaciones que cita Vox también se han repetido. La primera convocatoria para ampliar el Museo quedó desierta y el Ayuntamiento <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>la ha vuelto a sacar por 1,16 millones de euros</a>. Tampoco hubo ofertas en 2025 para reparar los molinos de San Juan y del Realaje, que <a href='#molinos-san-juan-realaje-licitacion-235452-euros-8-enero'>han vuelto a concurso por 235.452 euros</a>.",
     "Vox ya había criticado al gobierno por el hotel y el Museo a principios de diciembre. Rivas <a href='#vox-plan-turismo-oromana-museo-rivas-responde-cuestiones-tecnicas'>atribuyó entonces los problemas a cuestiones técnicas</a>, recordó que los pliegos los redactan los servicios municipales y acusó a la oposición de «mala fe».",
-    "<span class='howto'><b>Plazos abiertos.</b> Hotel Oromana: solicitudes hasta el 18 de enero de 2027. Ampliación del Museo y reparación de los molinos: ofertas hasta el 8 de enero. Los tres expedientes están en la Plataforma de Contratación del Sector Público.</span>"
+    "<span class='howto'><b>Plazos abiertos.</b> Hotel Oromana: solicitudes hasta el 18 de enero de 2027. Ampliación del Museo y reparación de los molinos: ofertas hasta el 8 de enero. Los tres expedientes están en la Plataforma de Contratación del Sector Público.</span>",
+    "Rectificación, 26 de diciembre de 2026: la primera versión de esta noticia decía que Vox pedía disculpas por difundir la multa. El partido las pide por la gestión del hotel; el comunicado sobre la multa lo rechaza."
    ],
    "seo": [
     "vox-exige-disculpas-hotel-oromana-multa",
     "Hotel Oromana: Vox pide disculpas al gobierno de Alcalá",
-    "Vox exige disculpas al gobierno de Alcalá de Guadaíra por difundir la multa de 1.500 euros a la empresa que recurrió el concurso del Hotel Oromana.",
+    "Vox exige disculpas al gobierno de Alcalá de Guadaíra por la gestión del Hotel Oromana y rechaza el comunicado sobre la multa a una empresa.",
     [
      "Hotel Oromana",
      "Vox Alcalá",
@@ -588,7 +732,7 @@ window.EP = {
    ],
    "body": [
     "Andalucía Por Sí (AxSí) ha reivindicado su papel en la recuperación del túnel del tren de los panaderos de Alcalá de Guadaíra, abierto desde el 5 de diciembre de 2026 como paso para peatones y bicicletas. El partido afirma que llevó la iniciativa al Pleno municipal en 2018 y que después la incorporó al acuerdo de gobierno.",
-    "La formación andalucista lo ha publicado este viernes 25 de diciembre en su perfil de Facebook, junto a dos fotografías de grupo tomadas en el túnel. «Para esto sirve llegar a acuerdos y estar en el gobierno: para defender propuestas propias y convertirlas en realidades que mejoran Alcalá», sostiene.",
+    "La formación andalucista lo ha publicado este viernes 25 de diciembre en su perfil de Facebook, junto a dos fotografías de grupo tomadas en el túnel. Sostiene que «para esto sirve llegar a acuerdos y estar en el gobierno: para defender propuestas propias y convertirlas en realidades que mejoran Alcalá».",
     "El partido no detalla en la publicación la fecha del Pleno ni el resultado de la votación.",
     "## Socio del PSOE desde 2023",
     "AxSí gobierna Alcalá en coalición con el PSOE. Los dos partidos <a href='https://www.alcaladeguadaira.es/noticias/7485/el-acuerdo-de-gobierno-para-alcala-contempla-100-medidas-que-definiran-el-futuro-de-la-ciudad' target='_blank' rel='noopener'>presentaron en junio de 2023 un acuerdo de cien medidas</a> para este mandato, que terminará con las elecciones municipales de 2027.",
@@ -641,7 +785,7 @@ window.EP = {
     "Con esta actividad, la entidad quiere recuperar recuerdos de la infancia y tradiciones populares, y que cada persona «se sienta valorada, reconocida y parte de la comunidad».",
     "## Una vivienda de acogida y un concierto",
     "La asociación, con sede en Alcalá, gestiona recursos de acogida para personas sin hogar. Este otoño ha reformado <a href='#afar-vivienda-acogida-reforma-obramat-voluntarios-alcala'>una casa heredada para convertirla en vivienda de acogida</a>, destinada a quienes terminan su proceso en los centros y buscan empleo antes de vivir por su cuenta.",
-    "El domingo 20 de diciembre, la Coral Polifónica Nuestro Padre Jesús Nazareno ofreció en la parroquia de Santiago <a href='#coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre'>un concierto a beneficio de la entidad</a>. AFAR ha agradecido la ayuda a la coral y al párroco, Pedro Sola.",
+    "El domingo 20 de diciembre, la Coral Polifónica Nuestro Padre Jesús Nazareno ofreció en la parroquia de Santiago <a href='#coral-jesus-nazareno-concierto-navidad-afar-santiago-20-diciembre'>un concierto a beneficio de la entidad</a>. AFAR ha dado las gracias al párroco, Pedro Sola, y a quienes lo hicieron posible.",
     "La próxima cita será el miércoles 6 de enero de 2027, cuando los Reyes Magos de la asociación ReyeSilos incluyan a AFAR en <a href='#reyesilos-visitas-reyes-magos-6-enero-residencia-afar-paz-bien-san-juan-dios'>su recorrido de visitas de la mañana</a>. La entidad cumplirá 40 años en 2027.",
     "<span class='howto'><b>Contacto de AFAR.</b> Dirección: carretera de Alcalá a Dos Hermanas, km 1,5. Teléfono: 955 68 71 76. Correo: asociacion@afar.es.</span>"
    ],
@@ -656,7 +800,8 @@ window.EP = {
      "personas sin hogar",
      "Navidad 2026"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion",
@@ -703,8 +848,7 @@ window.EP = {
      "Dársena Deportiva Sevilla",
      "Mesa de las Capacidades"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "reyesilos-visitas-reyes-magos-6-enero-residencia-afar-paz-bien-san-juan-dios",
@@ -925,7 +1069,7 @@ window.EP = {
     "De los 19 colegios públicos de Alcalá, 17 tenían menos alumnos en 2024/2025 que tres cursos antes. En números absolutos, el que más pierde es el Alcalde Joaquín García, con 116 menos: de 535 a 419. En proporción es el Concepción Vázquez, que pasa de 181 a 110, un 39,2 % menos. San Mateo baja un 28,1 %, de 292 a 210.",
     "El Oromana se mantiene en 453 alumnos y el Antonio Rodríguez Almodóvar gana cuatro, hasta 445. El Silos pierde cinco y se queda también en 445. El José Ramón sigue siendo el colegio público con más alumnado de estas etapas, con 482, aunque tenía 565.",
     "## Menos nacimientos",
-    "El descenso coincide con el de la natalidad. Los niños que cursaban Infantil en 2021/2022 habían nacido entre 2016 y 2018, años en los que Alcalá sumó 1.955 nacimientos. Los de 2024/2025 son de 2019 a 2021, con 1.723, un 11,9 % menos, según el Instituto Nacional de Estadística (INE). Entre 2022 y 2024 fueron 1.506. El Panadero contó en noviembre que <a href='#nacimientos-defunciones-alcala-2025-ine'>Alcalá suma cinco años con más muertes que nacimientos</a>.",
+    "El descenso coincide con el de la natalidad. Los niños que cursaban Infantil en 2021/2022 habían nacido entre 2016 y 2018, años en los que Alcalá sumó 1.955 nacimientos. Los de 2024/2025 son de 2019 a 2021, con 1.723, un 11,9 % menos, según el Instituto Nacional de Estadística (INE). Entre 2022 y 2024 fueron 1.506. El Panadero contó en noviembre que Alcalá suma cinco años con más muertes que nacimientos.",
     "La bajada empieza a llegar a los institutos. La ESO tenía 4.491 alumnos en 2024/2025, un 5,7 % menos que tres cursos antes, después de tocar techo en 2022/2023 con 4.789. El Bachillerato ordinario va en sentido contrario: sube de 1.150 a 1.347 alumnos, un 17,1 %. En la provincia crece un 6,3 %.",
     "Las escuelas infantiles de cero a tres años apenas varían: 990 niños en 2024/2025, 15 menos que en 2021/2022.",
     "<span class='howto'><b>De dónde salen los datos.</b> Junta de Andalucía, <a href='https://www.juntadeandalucia.es/datosabiertos/portal/dataset/alumnado-matriculado-por-centro-educativo-no-universitario-en-andalucia'>alumnado matriculado por centro educativo no universitario</a>, cursos 2021/2022 a 2024/2025 (datos definitivos), e INE, nacimientos por municipio de residencia de la madre. <b>Método:</b> se suman los alumnos de los centros situados en el municipio, vivan o no en él. El Bachillerato no incluye el de personas adultas ni el semipresencial. La educación especial en aula o centro específico no está en las cifras de Infantil y Primaria.</span>"
@@ -976,7 +1120,7 @@ window.EP = {
     "El alquiler no puede pasar de 1.000 euros al mes si es una vivienda ni de 600 si es una habitación. Los ingresos del hogar deben ser como máximo tres veces el IPREM, el indicador público que se usa para las ayudas. El límite sube a cuatro o cinco veces en familias numerosas o monoparentales y en hogares con personas con discapacidad, según el caso.",
     "Se exige además estar empadronado en Andalucía con más de cinco años de antigüedad, con excepciones que deben motivar los servicios sociales. No puede recibirla quien tenga otra vivienda disponible ni quien sea familiar de primer o segundo grado del casero.",
     "## Otras vías en Alcalá",
-    "En la ciudad sigue abierto hasta el 31 de diciembre el plazo para optar a las 84 viviendas en alquiler asequible de la Cornisa del Zacatín, según Vive Alcalá. El martes 29 se celebra <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>el sorteo de las 107 viviendas protegidas de Mar Mediterráneo</a>, que son en venta. El valor de la vivienda en Alcalá <a href='#precio-vivienda-alcala-sube-18-5-por-ciento-tercer-trimestre'>subió un 18,5 % en un año</a>, según el barómetro de Global Analytics del tercer trimestre.",
+    "En la ciudad sigue abierto hasta el 31 de diciembre el plazo para optar a las 84 viviendas en alquiler asequible de la Cornisa del Zacatín, según Vive Alcalá. El martes 29 se celebra <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>el sorteo de las 107 viviendas protegidas de Mar Mediterráneo</a>, que son en venta. El valor de la vivienda en Alcalá subió un 18,5 % en un año, según el barómetro de Global Analytics del tercer trimestre.",
     "<span class='howto'><b>Cómo pedir la ayuda.</b> Plazo: del 25 de enero de 2027, a las 9:00, al 5 de febrero, a las 23:59. Por internet, en la <a href='https://www.juntadeandalucia.es/servicios/sede/tramites/procedimientos/detalle/26047.html'>sede electrónica de la Junta</a>, o en persona en los registros oficiales. Conviene tener a mano el contrato de alquiler y el documento que acredite la situación de vulnerabilidad. Información sobre vivienda de la Junta: 955 060 998.</span>"
    ],
    "seo": [
@@ -1911,7 +2055,7 @@ window.EP = {
     "## Cinco zonas, cinco subidas",
     "La Paz-Montecarmelo supera en 5,8 puntos la subida media de la ciudad. Le siguen Nueva Alcalá, con un 15,6 % más (1.700 euros el metro cuadrado), y el Centro, con un 14 % (1.829 euros). Oromana sube un 11,2 % y es la zona más cara, con 1.832 euros. Los Molinos es la que menos crece: un 1,4 %, hasta 1.642 euros.",
     "Con esos precios medios, un piso de 90 metros cuadrados costaría unos 164.880 euros en Oromana y unos 152.460 euros en La Paz-Montecarmelo. La diferencia entre las dos zonas es de 12.420 euros.",
-    "La subida coincide con la llegada del tranvía metropolitano, cuya línea pasa por ese eje y cuya <a href='#tranvia-alcala-2027-plan-transporte-metropolitano-sevilla-munoz-atanet'>puesta en servicio está prevista para 2027</a>. En noviembre, otro informe, el barómetro de la consultora Global Analytics, situó a Alcalá como <a href='#precio-vivienda-alcala-sube-18-5-por-ciento-tercer-trimestre'>el municipio del área metropolitana donde más subió el valor de la vivienda</a>, un 18,5 % en un año.",
+    "La subida coincide con la llegada del tranvía metropolitano, cuya línea pasa por ese eje y cuya <a href='#tranvia-alcala-2027-plan-transporte-metropolitano-sevilla-munoz-atanet'>puesta en servicio está prevista para 2027</a>. En noviembre, otro informe, el barómetro de la consultora Global Analytics, situó a Alcalá como el municipio del área metropolitana donde más subió el valor de la vivienda, un 18,5 % en un año.",
     "## Reacción del PP y planes municipales",
     "El PP de Alcalá ha atribuido la subida a la política de vivienda del gobierno local. «En solo un año, el precio de una casa en La Paz-Montecarmelo ha aumentado un 17,8 %. Es lo que tiene llevar 10 años en el poder sin poner un solo ladrillo», ha publicado el partido en su perfil de Facebook.",
     "El Ayuntamiento estudia ampliar la oferta a través de su empresa de vivienda, Vive Alcalá, con planteamientos iniciales de 100 viviendas en Montecarmelo y 600 en Los Cercadillos. Vive Alcalá ya ha publicado <a href='#listas-definitivas-107-viviendas-mar-mediterraneo-vive-sorteo'>las listas definitivas del sorteo de 107 viviendas protegidas en Mar Mediterráneo</a>, cuya fecha está por anunciar.",
@@ -3307,7 +3451,7 @@ window.EP = {
     "El plano incluye en la zona de Malasmañanas la avenida de la Asunción, Esperanza de la Trinidad y Escultor Ruiz Gijón. El <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>recorrido que difundió el Ayuntamiento</a> cita en ese tramo Los Claveles y Ortega y Gasset. La hora de salida y la de llegada coinciden en los dos.",
     "## El orden de las carrozas",
     "Abre la Estrella de la Ilusión, seguida del Nacimiento, dedicado este año al Dulce Nombre de Alcalá, los Pájaros de Colores y la carroza de la academia Gran Allegro, que cumple 25 años. Tras el Gran Visir irán «Toy Story 5», la Floristería de Oromana, Harry Potter y «Chitty Chitty Bang Bang».",
-    "Detrás de Melchor desfilarán el Principito, España campeona del mundo, «20.000 leguas de viaje submarino» y la Historia de Alcalá. A Gaspar le siguen la Sinfonía del Mar, África, la Cenicienta y el Embrujo de Alcalá, inspirada en el Castillo. Baltasar cierra el cortejo. <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>Las carrozas se construyen desde hace meses</a> en el taller de la asociación.",
+    "Detrás de Melchor desfilarán el Principito, España campeona del mundo, «20.000 leguas de viaje submarino» y la Historia de Alcalá. A Gaspar le siguen la Sinfonía del Mar, África, la Cenicienta y el Embrujo de Alcalá, inspirada en el Castillo. Baltasar cierra el cortejo. Las carrozas se construyen desde hace meses en el taller de la asociación.",
     "Pondrán la música las agrupaciones Discípulos de San Juan, de Puertollano; Nuestro Señor de la Resurrección, de Granada, y Santísimo Cristo de la Bondad, de Alcalá, además de las bandas juveniles de Nuestra Señora del Águila y de Cruz Roja de Sevilla.",
     "## La mañana de los Reyes",
     "Antes del desfile, los Reyes visitarán el Santuario del Águila a las 12.30 y recibirán las llaves de la ciudad en el Ayuntamiento a las 13.15. También pasarán por el convento de las Clarisas, por cuatro residencias de mayores, por la unidad de estancia diurna Las Moreras y por la parroquia de la Inmaculada, donde está San Mateo.",
@@ -3844,7 +3988,7 @@ window.EP = {
     "La otra reivindicación se dirige al Ayuntamiento: que asuma la gestión directa del servicio. «Mientras haya intermediarios cuyo único fin es el ánimo de lucro, no habrá ni mejoría en el servicio de Ayuda a Domicilio ni evolución laboral», sostiene el sindicato.",
     "Las trabajadoras aseguran que la falta de personal llega a los usuarios, con casos en los que no acude ningún profesional o nadie atiende el teléfono. Añaden que en periodos de vacaciones ha habido personas sin atención.",
     "## Un contrato de más de 15 millones",
-    "La Junta de Gobierno Local ya dio luz verde al nuevo contrato, de más de 15 millones de euros para dos años. El servicio atiende a más de un millar de personas, según la Delegación de Servicios Sociales, que informó de ello al anunciar <a href='#contrato-comidas-domicilio-2-millones-58944-comidas'>la adjudicación de las comidas a domicilio</a>.",
+    "La Junta de Gobierno Local ya dio luz verde al nuevo contrato, de más de 15 millones de euros para dos años. El servicio atiende a más de un millar de personas, según la Delegación de Servicios Sociales, que informó de ello al anunciar la adjudicación de las comidas a domicilio.",
     "El PP de Alcalá ha respaldado las quejas en su perfil de Facebook, donde acusa al gobierno de PSOE y Andalucía por Sí de «ninguneo» a las trabajadoras.",
     "<span class='howto'>Manifestación de la ayuda a domicilio. Cuándo: lunes 28 de diciembre de 2026. Salida: 10.00, sede de Servicios Sociales. Parada: 11.00, ante la oficina de la empresa concesionaria. Final: de 11.50 a 12.30, frente al Ayuntamiento, en la plaza del Duque. Convoca: CCOO. Lema: «¡No maltrates las manos que te cuidan!».</span>"
    ],
@@ -4448,7 +4592,7 @@ window.EP = {
     "## Lunes 4: los Heraldos Reales",
     "El cortejo a caballo de la Asociación Amigos de los Reyes Magos sale a las 18.30 de la plaza del Derribo. Pasa por José Lafita, plaza del Duque, La Mina, Cervantes, la Plazuela, Mairena, Santa Ana, San Sebastián, plaza de la Almazara y Pepe Luces. Llega a la Casa de la Cultura a las 20.30.",
     "## Martes 5: la Cabalgata de Reyes Magos",
-    "La misma asociación, que lleva <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>meses construyendo sus carrozas</a>, organiza la comitiva principal. Sale a las 17.00 de la calle Escultor Duque Cornejo y entra a las 21.00 en el mismo punto.",
+    "La misma asociación, que lleva meses construyendo sus carrozas, organiza la comitiva principal. Sale a las 17.00 de la calle Escultor Duque Cornejo y entra a las 21.00 en el mismo punto.",
     "El itinerario incluye, por este orden, avenida Escultora la Roldana, Antonio Maura, Sagasta, 28 de Febrero, Pepe Corzo, Antón de Medellín, Alonso Gascón, Princesa Sofía, Federico García Lorca, Jorge Guillén, Esperanza Macarena, Los Claveles, Ortega y Gasset, Malasmañanas, Garci Pérez de Vargas, Fernando Arias de Saavedra, Joaquín Hazañas, General Prim, Pepe Luces y San Sebastián.",
     "Sigue por Cristo del Amor, Gutiérrez de Alba, plaza del Paraíso, La Plata, Alcalá y Ortí, Herreros, La Mina, plaza de Cervantes, la Plazuela, Antonio Mairena, rotonda de Beca, 28 de Febrero, Salud Gutiérrez, Zuloaga y Escultora la Roldana.",
     "## Miércoles 6: Campo de las Beatas y Silos",
@@ -5100,7 +5244,7 @@ window.EP = {
     "El aumento es de 9,5 millones de euros sobre las cuentas de 2026, que el Pleno aprobó con 151,5 millones. El Ayuntamiento asegura que el crecimiento parte de «la subida cero de los impuestos» y que el informe de Intervención recoge que el Consistorio mantiene la capacidad de financiación consolidada.",
     "## A qué se destinan las inversiones",
     "El gobierno municipal cifra las inversiones en 59,5 millones de euros una vez incorporado el remanente, un 11 % más que en 2026. La misma nota sitúa en otro apartado las inversiones en más de 38 millones, sin explicar la diferencia entre las dos cantidades ni cuánto se asigna a cada obra.",
-    "En la lista figuran el Palacio de Justicia, el final de las obras de <a href='#cabildo-la-mina-uso-peatonal-navidad-23-diciembre'>la calle La Mina</a>, el <a href='#cercadillos-centro-deportivo-obras-50-por-ciento'>centro deportivo de Los Cercadillos</a>, la nueva piscina de Cabeza Hermosa, la terminación de la Ronda Sur, la <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>ampliación del Museo</a>, el intercambiador de transporte y el centro de participación vecinal de Pablo VI.",
+    "En la lista figuran el Palacio de Justicia, el final de las obras de <a href='#cabildo-la-mina-uso-peatonal-navidad-23-diciembre'>la calle La Mina</a>, el centro deportivo de Los Cercadillos, la nueva piscina de Cabeza Hermosa, la terminación de la Ronda Sur, la <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>ampliación del Museo</a>, el intercambiador de transporte y el centro de participación vecinal de Pablo VI.",
     "También aparecen la renovación del alumbrado público, mejoras en los parques empresariales y en el Auditorio, nuevas fases del Plan Almena en el Castillo, reformas en la piscina de Malasmañanas, la eliminación de barreras arquitectónicas y la reforma del Parque Centro.",
     "La alcaldesa, Ana Isabel Jiménez, defiende que las cuentas aseguran la financiación para acabar los proyectos en marcha. «Al inicio del mandato el Gobierno Municipal planteó un ambicioso plan para transformar Alcalá con nuevas dotaciones públicas y con la mejora de la ciudad», afirma en la nota municipal.",
     "## Servicios, personal y empresas municipales",
@@ -5582,7 +5726,7 @@ window.EP = {
     "David Martínez Naranjo encarnará a Melchor; Álvaro Gómez García, a Gaspar, y Diego Fuentes Cruz, a Baltasar. Ángela Harana Sánchez será la Estrella de la Ilusión. Los cuatro fueron coronados el 21 de noviembre en un almuerzo en la Hacienda La Caridad.",
     "El programa del sábado incluía el encendido del cortejo, la visita del Cartero Real, música y un ambigú a precios populares, tal como <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>había anunciado la asociación</a>.",
     "## Dos cabalgatas en dos días",
-    "La de Silos sale el día de Reyes, un día después de la Cabalgata de Reyes Magos de Alcalá, que recorre la ciudad la tarde del 5 de enero y que también <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>construye sus carrozas desde hace meses</a>. ReyeSilos saldrá a las 17.00 de la avenida Mar Mediterráneo y terminará a las 21.00 en Mar Egeo, según <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>los horarios y recorridos de las tres cabalgatas</a> que ha publicado el Ayuntamiento.",
+    "La de Silos sale el día de Reyes, un día después de la Cabalgata de Reyes Magos de Alcalá, que recorre la ciudad la tarde del 5 de enero y que también construye sus carrozas desde hace meses. ReyeSilos saldrá a las 17.00 de la avenida Mar Mediterráneo y terminará a las 21.00 en Mar Egeo, según <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>los horarios y recorridos de las tres cabalgatas</a> que ha publicado el Ayuntamiento.",
     "La entidad mantiene abierta su campaña de captación de socios, con los que financia la actividad de todo el año.",
     "<span class='howto'>Cabalgata ReyeSilos: miércoles 6 de enero de 2027, de 17.00 a 21.00, con salida de la avenida Mar Mediterráneo. Información para hacerse socio: 687 05 26 76.</span>"
    ],
@@ -6351,7 +6495,7 @@ window.EP = {
     "## Más de 4.000 ejemplares para los niños de Alcalá",
     "Ballesteros destacó que la iniciativa acerca la lectura y la imaginación a los niños y les une a las tradiciones de la ciudad, según la nota municipal. La portavoz defendió también el papel de los cuentos frente a las pantallas para estimular el pensamiento crítico y transmitir valores.",
     "Al terminar el acto, las autoras firmaron ejemplares en la sede del Consejo de Hermandades y Cofradías, en la calle Nuestra Señora del Águila, 30, según ha publicado el Consejo en su web. El Ayuntamiento no ha detallado cómo se distribuye el cuento entre los niños ni si se puede adquirir.",
-    "El cuento forma parte de la actividad de la Cabalgata fuera del desfile. La asociación construye en su taller <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>más de una docena de carrozas nuevas</a> para la tarde del 5 de enero de 2027, cuyo cartel firma Mariano Fernández Goncer. Mantiene además abierto su Nacimiento en dos locales de la calle Mairena, uno tradicional en el número 27 y otro de Playmobil en el número 36.",
+    "El cuento forma parte de la actividad de la Cabalgata fuera del desfile. La asociación construye en su taller más de una docena de carrozas nuevas para la tarde del 5 de enero de 2027, cuyo cartel firma Mariano Fernández Goncer. Mantiene además abierto su Nacimiento en dos locales de la calle Mairena, uno tradicional en el número 27 y otro de Playmobil en el número 36.",
     "<span class='howto'>Cabalgata de Reyes Magos de Alcalá: salida el martes 5 de enero de 2027. Nacimiento de la Cabalgata: calle Mairena, 27 (tradicional) y 36 (Playmobil).</span>"
    ],
    "seo": [
@@ -7565,7 +7709,7 @@ window.EP = {
     "## Qué es el CMIM",
     "El Centro Municipal de Información a la Mujer es el servicio del Ayuntamiento que informa y asesora a las mujeres sobre sus derechos y atiende a víctimas de violencia de género. Estos centros, que existen en muchos municipios andaluces, suelen contar con asesoría jurídica, atención psicológica e información sobre empleo y recursos sociales.",
     "## Otra plaza abierta",
-    "El Ayuntamiento recuerda que sigue abierto hasta el jueves 24 de diciembre el plazo de la <a href='#convocatoria-plaza-oficial-primera-mantenimiento-24-diciembre'>plaza de oficial de primera de mantenimiento</a>, también de personal laboral fijo por turno libre. Sus bases y su formulario están en la misma plataforma.",
+    "El Ayuntamiento recuerda que sigue abierto hasta el jueves 24 de diciembre el plazo de la plaza de oficial de primera de mantenimiento, también de personal laboral fijo por turno libre. Sus bases y su formulario están en la misma plataforma.",
     "Las dos plazas se suman a otros procesos de empleo público en marcha en la ciudad, como la oposición a cinco plazas de bombero, que celebró su primera prueba el 2 de diciembre.",
     "<span class='howto'><b>Asesor/a jurídico/a del CMIM (una plaza).</b> Tipo: personal laboral en propiedad, turno libre. Plazo: del 9 de diciembre de 2026 al 8 de enero de 2027. <b>Oficial de primera de mantenimiento (una plaza):</b> plazo hasta el 24 de diciembre de 2026. Bases y formulario: alcalaguadaira.convoca.online.</span>"
    ],
@@ -7882,7 +8026,7 @@ window.EP = {
     "La presentación tendrá música. Intervendrá la Escolanía de María Santísima de la Trinidad, según la invitación que ha difundido la asociación. El teatro está en la calle Nuestra Señora del Águila, número 49.",
     "## Una semana cargada para la Cabalgata",
     "La presentación llega en plena cuenta atrás hacia el 5 de enero de 2027. Este martes 8 de diciembre, a las 13:00, la Cabalgata inaugura y bendice su Nacimiento, repartido en dos locales de la calle Mairena: uno tradicional en el número 27 y otro de Playmobil en el número 36, como recogió El Panadero en <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>su agenda de belenes y zambombas</a>.",
-    "La asociación mantiene además su IX Ciclo de Teatro Infantil. El sábado 12 de diciembre, a las 12:00, la compañía Teatro Divertido representará «Cazadores de tesoros» en la calle Antonio Guerra Ojeda. En su taller siguen los trabajos de <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>las más de doce carrozas nuevas</a> que saldrán a la calle la tarde del 5 de enero. El cartel de esa salida lo firma Mariano Fernández Goncer.",
+    "La asociación mantiene además su IX Ciclo de Teatro Infantil. El sábado 12 de diciembre, a las 12:00, la compañía Teatro Divertido representará «Cazadores de tesoros» en la calle Antonio Guerra Ojeda. En su taller siguen los trabajos de las más de doce carrozas nuevas que saldrán a la calle la tarde del 5 de enero. El cartel de esa salida lo firma Mariano Fernández Goncer.",
     "<span class='howto'>Presentación de «Los niños de oro»: jueves 10 de diciembre, 20:00. Teatro Gutiérrez de Alba, calle Nuestra Señora del Águila, 49. Entrada libre hasta completar aforo.</span>"
    ],
    "seo": [
@@ -8529,7 +8673,7 @@ window.EP = {
     "En la imagen difundida por el Consejo, Caiceo posa junto a la obra enmarcada y colocada en un caballete. La composición reúne a un grupo de niños en torno a una escena del Niño Dios, con una fuente de tortas en primer plano, sobre un fondo de piezas de colores y triángulos rojos recortados.",
     "El motivo une la Navidad con las tortas de Alcalá, uno de los dulces tradicionales de la ciudad. La nota del Consejo no detalla la técnica de cada parte de la obra ni el número de ejemplares que se editarán.",
     "## Arranca el Foro de Formación",
-    "El mismo martes 1 de diciembre, el Consejo celebró una nueva sesión de su Foro de Formación, que <a href='#agenda-cofrade-triduo-angeles-zambomba-rosario-foro-consejo'>había anunciado a finales de noviembre</a>. La abrió José Antonio Martínez Jiménez, arcipreste de la ciudad y director espiritual del Consejo, con la ponencia «El desafío de evangelizar hoy desde nuestras Hermandades a la luz de la visita del Papa a España».",
+    "El mismo martes 1 de diciembre, el Consejo celebró una nueva sesión de su Foro de Formación, que había anunciado a finales de noviembre. La abrió José Antonio Martínez Jiménez, arcipreste de la ciudad y director espiritual del Consejo, con la ponencia «El desafío de evangelizar hoy desde nuestras Hermandades a la luz de la visita del Papa a España».",
     "Según la crónica publicada por el Consejo en su web el miércoles 2 de diciembre, el ponente centró su reflexión en la misión evangelizadora e invitó a las hermandades a profundizar en su compromiso eclesial y en el testimonio de sus hermanos.",
     "La próxima cita del Consejo con todas las hermandades es la ofrenda floral a la Inmaculada, que este año se celebra en la capilla del Santo Entierro.",
     "<span class='howto'><b>Agenda del Consejo.</b> Ofrenda floral de las hermandades a la Inmaculada: lunes 7 de diciembre, 19.00, capilla del Santo Entierro. La felicitación de Navidad se envía por correo a las personas e instituciones que elige el Consejo; no se ha anunciado su venta ni su exposición pública.</span>"
@@ -9458,7 +9602,7 @@ window.EP = {
     "## Comercio, hostelería y productos de Alcalá",
     "Junto al escudo municipal, el cartel reúne los logotipos de la Federación de Industriales y Comerciantes de Alcalá (FICA), la Asociación de Hosteleros de Alcalá de Guadaíra, las marcas Pan de Alcalá y Tortas de Alcalá y el propio instituto de la autora.",
     "Según el texto con el que el Ayuntamiento acompaña el cartel, comprar en los establecimientos de Alcalá ayuda a generar empleo, a mantener vivas las calles y a sostener la economía de la ciudad. La campaña se difunde con el lema «Esta Navidad, compra en Alcalá».",
-    "La campaña llega días después de la que FICA lanzó para el Black Friday, con la que la federación pidió <a href='#fica-black-friday-campana-comercio-local'>comprar en las tiendas de Alcalá</a> durante las semanas de descuentos. El Ayuntamiento no ha detallado si la campaña de Navidad incluye sorteos, descuentos u otras acciones además del cartel.",
+    "La campaña llega días después de la que FICA lanzó para el Black Friday, con la que la federación pidió comprar en las tiendas de Alcalá durante las semanas de descuentos. El Ayuntamiento no ha detallado si la campaña de Navidad incluye sorteos, descuentos u otras acciones además del cartel.",
     "## El alumbrado, el viernes 4",
     "La temporada de compras navideñas arranca oficialmente en Alcalá con el <a href='#alumbrado-navidad-4-diciembre-plaza-almazara-r-que-r'>encendido del alumbrado del viernes 4 de diciembre</a> en la plaza de la Almazara. Según el Ayuntamiento, 900.000 lámparas led y 345 motivos navideños decorarán calles y zonas comerciales, edificios públicos y rotondas.",
     "<span class='howto'>Campaña «Esta Navidad, compra en Alcalá». Promueve: Ayuntamiento de Alcalá de Guadaíra. Cartel: Sofía Martín Bono, alumna de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván. Encendido del alumbrado: viernes 4 de diciembre, 19.00, plaza de la Almazara (fiesta desde las 16.30).</span>"
@@ -9507,7 +9651,7 @@ window.EP = {
     "Cuando termine el plazo de alegaciones, VIVE Alcalá emitirá un certificado con la lista definitiva. Después, su Consejo de Administración aprobará la fecha, el lugar y la hora del sorteo, que se hará en un espacio público con aforo suficiente y ante notario. El Ayuntamiento habla de «las próximas semanas», sin fecha concreta.",
     "## Préstamo de 11 millones",
     "La promoción se financia con el préstamo de 11 millones de euros que el Pleno aprobó el 17 de noviembre para VIVE Alcalá. Según explicó entonces el gobierno municipal, el crédito hipotecario se subrogará a los compradores cuando firmen sus hipotecas.",
-    "La alcaldesa, Ana Isabel Jiménez, sostiene en la nota municipal que el objetivo es ofrecer viviendas protegidas «con precios realmente asequibles, por debajo de los valores del mercado, que estén al alcance de la mayoría de las familias alcalareñas». El precio de la vivienda en Alcalá subió un 18,5 % en un año en el tercer trimestre, según <a href='#precio-vivienda-alcala-sube-18-5-por-ciento-tercer-trimestre'>los datos que publicó El Panadero</a>.",
+    "La alcaldesa, Ana Isabel Jiménez, sostiene en la nota municipal que el objetivo es ofrecer viviendas protegidas «con precios realmente asequibles, por debajo de los valores del mercado, que estén al alcance de la mayoría de las familias alcalareñas». El precio de la vivienda en Alcalá subió un 18,5 % en un año en el tercer trimestre, según los datos que publicó El Panadero.",
     "<span class='howto'>Qué: listas provisionales del sorteo de 107 viviendas protegidas en compraventa en la avenida Mar Mediterráneo. Plazo de alegaciones: cinco días desde el martes 1 de diciembre de 2026. Dónde reclamar: sede electrónica de VIVE Alcalá (vivealcaladeguadaira.sedelectronica.es). Precio: 115.000 euros más 15.000 euros de garaje y trastero. Sorteo: ante notario, en fecha por anunciar.</span>"
    ],
    "seo": [
@@ -9880,7 +10024,7 @@ window.EP = {
     "El complejo alberga también una Unidad Activa de Ejercicio Físico (UAEF), que funciona en colaboración con los centros de salud de Alcalá para promover la actividad física como forma de mejorar la calidad de vida.",
     "Gracia sostiene que la instalación da servicio a toda la ciudad, pero en especial a los vecinos de su entorno, una zona que, según el delegado, está creciendo con la construcción de cientos de viviendas en las proximidades del complejo. «Es una pieza fundamental para dar servicio de proximidad a todas las personas que las habitarán», afirmó.",
     "## Sede de campus y competiciones",
-    "El Distrito Sur es una de las dos sedes, junto al complejo de Malasmañanas, del <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>campus deportivo de Navidad que organiza el Ayuntamiento</a> para niños de 4 a 14 años, y su pabellón acoge los partidos del CB Alcalá, que ganó allí 76-70 al CB San Fernando. La ciudad tiene en obras otra gran instalación, el <a href='#cercadillos-centro-deportivo-obras-50-por-ciento'>Centro Deportivo Los Cercadillos</a>, que alcanzó el 50 % de ejecución en noviembre.",
+    "El Distrito Sur es una de las dos sedes, junto al complejo de Malasmañanas, del <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>campus deportivo de Navidad que organiza el Ayuntamiento</a> para niños de 4 a 14 años, y su pabellón acoge los partidos del CB Alcalá, que ganó allí 76-70 al CB San Fernando. La ciudad tiene en obras otra gran instalación, el Centro Deportivo Los Cercadillos, que alcanzó el 50 % de ejecución en noviembre.",
     "<span class='howto'><b>Complejo Deportivo Urbano Distrito Sur.</b> Gestión: Delegación de Deportes del Ayuntamiento de Alcalá de Guadaíra. Servicios adjudicados: mantenimiento, socorrismo, monitores, control de acceso y servicios auxiliares, por 888.870 euros al año. Instalaciones: piscinas cubiertas, pabellón, campo de fútbol, pádel, vóley playa y salas de entrenamiento. Abierto todo el año.</span>"
    ],
    "seo": [
@@ -10564,7 +10708,7 @@ window.EP = {
    "body": [
     "El cantaor sevillano Juan Ruiz, «El Juana», ganó la noche del sábado 28 de noviembre el 33.º Concurso Nacional de Cante Flamenco de la Peña Flamenca Soleá de Alcalá de Guadaíra, según ha informado el Ayuntamiento en Facebook. La peña organiza el certamen con la Delegación municipal de Cultura.",
     "Por detrás del ganador, la gaditana Susana Romero logró el premio Excelentísimo Ayuntamiento, que la sitúa en segundo lugar; el onubense Estéfano Molin, «El Nani», se llevó el premio Peña Flamenca, y el alcalareño Diego Benítez obtuvo el segundo accésit de la noche. Más de 40 cantaores se inscribieron en el concurso y 40 pasaron por las sesiones de semifinales, que se celebraron durante un mes en la sede de la peña.",
-    "Con su victoria en la final, El Juana se suma al cuadro de honor de esta edición, en el que ya figuraban los dos premios especiales que la peña había dado a conocer antes de la gala: la cantaora Julia Moreno, «La Debla», de Lopera (Jaén), con el premio Manolito el de María, y el gaditano de San Roque Pedro Cortés Cortés, con el premio Soleá de Alcalá. El Panadero adelantó esos dos nombres en la <a href='#pena-solea-gala-33-concurso-nacional-cante-diego-benitez'>previa de la gala</a>.",
+    "Con su victoria en la final, El Juana se suma al cuadro de honor de esta edición, en el que ya figuraban los dos premios especiales que la peña había dado a conocer antes de la gala: la cantaora Julia Moreno, «La Debla», de Lopera (Jaén), con el premio Manolito el de María, y el gaditano de San Roque Pedro Cortés Cortés, con el premio Soleá de Alcalá. El Panadero adelantó esos dos nombres en la previa de la gala.",
     "## Cinco cantaores en la final",
     "El cartel de la final lo formaban cinco cantaores: el alicantino Iván Segura, «El Chaskío»; la gaditana de Vejer de la Frontera Susana Romero; el propio Juan Ruiz «El Juana»; el onubense Estéfano Molin, «El Nani», y el alcalareño Diego Benítez, único representante de la ciudad entre los finalistas. El Ayuntamiento no ha detallado la cuantía de los premios.",
     "El delegado municipal de Cultura, Christopher Rivas, describió la final como «una noche para el recuerdo» y sostuvo que el resultado reafirma «la tradición y la fuerza de Alcalá de Guadaíra como vértice de nuestro arte flamenco». Rivas felicitó a los cinco finalistas y agradeció el trabajo de la Peña Soleá.",
@@ -11076,7 +11220,7 @@ window.EP = {
     "Con su felicitación, la hermandad recuerda que el trabajo de ese equipo es el que permite que cada Lunes Santo el Señor de San Miguel recorra las calles de Alcalá.",
     "## Función y besamanos",
     "Los cultos a Madre de Dios de los Ángeles terminan este domingo 29 de noviembre, primer domingo de Adviento. A las 11.00 se celebrará la función solemne en la parroquia de Santa María y San Miguel y, al terminar, la Virgen quedará expuesta en besamanos. Durante el triduo, la imagen ha estado vestida por José Antonio Grande de León.",
-    "La hermandad ya había anunciado estos cultos en la <a href='#agenda-cofrade-triduo-angeles-zambomba-rosario-foro-consejo'>agenda cofrade de la semana</a>, junto a la zambomba del Rosario y el foro de formación del Consejo de Hermandades.",
+    "La hermandad ya había anunciado estos cultos en la agenda cofrade de la semana, junto a la zambomba del Rosario y el foro de formación del Consejo de Hermandades.",
     "<span class='howto'><b>Función y besamanos.</b> Domingo 29 de noviembre de 2026, 11.00, parroquia de Santa María y San Miguel. Al terminar la función, besamanos de Madre de Dios de los Ángeles.</span>"
    ],
    "seo": [
@@ -11304,7 +11448,7 @@ window.EP = {
     "La delegada de Igualdad explicó, según la nota municipal, que la jornada busca crear «un espacio interprofesional de sensibilización, formación y reflexión práctica» sobre el impacto de la violencia de género. Castillo defendió que una primera respuesta «adecuada, coordinada y libre de revictimización» es clave para proteger a las mujeres, y que hay que entender sus reacciones en situaciones de crisis e identificar las necesidades de cada una.",
     "## Programa financiado por el Pacto de Estado",
     "Las jornadas se enmarcan en el programa municipal «Alcalá Actúa contra la Violencia de Género», financiado con fondos que transfiere el Ministerio de Igualdad a través del Pacto de Estado contra la Violencia de Género. Incluye talleres, conferencias y encuentros para centros educativos, jóvenes, asociaciones y familias.",
-    "La programación del 25N incluyó el miércoles el <a href='#25n-acto-institucional-centro-igualdad-marchas-escolares'>acto institucional en el Centro de la Igualdad, con marchas de escolares</a>, en el que se reclamó un juzgado especializado para Alcalá.",
+    "La programación del 25N incluyó el miércoles el acto institucional en el Centro de la Igualdad, con marchas de escolares, en el que se reclamó un juzgado especializado para Alcalá.",
     "<span class='howto'><b>Ayuda a víctimas de violencia de género.</b> Teléfono 016, gratuito y que no deja rastro en la factura; también por WhatsApp en el 600 000 016. Emergencias: 112. En Alcalá, el Centro de la Igualdad atiende a mujeres durante todo el año.</span>"
    ],
    "seo": [
@@ -11441,7 +11585,7 @@ window.EP = {
     "La Cabalgata ReyeSilos, la del barrio de Silos, reparte este fin de semana las papeletas de sitio para los beduinos que quieran acompañar a sus Reyes en 2027, según ha anunciado en sus redes sociales. La primera convocatoria fue el viernes 27, de 17.00 a 20.00, y la segunda es el sábado 28, de 11.00 a 13.00. Las dos se atienden en la sede de la cabalgata.",
     "La organización fija una edad mínima de 11 años, cumplidos, y no pone límite de edad máxima. En el caso de los menores, la papeleta tiene que tramitarla su padre o su madre. ReyeSilos no ha detallado el precio de la papeleta en la información difundida.",
     "ReyeSilos coronó el 21 de noviembre a sus Reyes y su Estrella y ya tiene cartel para 2027. La cabalgata colabora además con Cáritas Parroquial de la Inmaculada junto a las hermandades del Perdón y San Mateo.",
-    "Las cabalgatas de barrio completan en Alcalá el desfile principal de la tarde del 5 de enero, que organiza la Asociación de la Cabalgata de Reyes, cuyo taller <a href='#cabalgata-reyes-2027-construccion-carrozas-taller-grinch'>construye más de una docena de carrozas nuevas</a>.",
+    "Las cabalgatas de barrio completan en Alcalá el desfile principal de la tarde del 5 de enero, que organiza la Asociación de la Cabalgata de Reyes, cuyo taller construye más de una docena de carrozas nuevas.",
     "<span class='howto'><b>Coronación del Campo de las Beatas.</b> Domingo 29 de noviembre, desde el mediodía, restaurante Zambra. <b>Papeletas de beduino de ReyeSilos.</b> Sábado 28 de noviembre, de 11.00 a 13.00, en la sede de la cabalgata. Edad mínima: 11 años; los menores, con su padre o su madre.</span>"
    ],
    "seo": [
@@ -11486,7 +11630,7 @@ window.EP = {
     "La Cámara otorga este reconocimiento junto a los ayuntamientos y las asociaciones empresariales de la provincia. Está reservado a comercios con más de cuatro décadas de trayectoria y se enmarca en su programa de apoyo al comercio minorista, que incluye acciones de promoción, digitalización y campañas para impulsar el consumo responsable, según la nota municipal.",
     "Según el Ayuntamiento, el distintivo busca también apoyar la consolidación de estos negocios y su continuidad entre generaciones, además de su promoción y modernización.",
     "La alcaldesa presentó a los dos negocios como un ejemplo del carácter emprendedor de Alcalá y de la perseverancia de los comerciantes frente a las crisis, y destacó, según la nota, su «cercanía y calidad de servicio a la ciudadanía». En su perfil de Facebook, Jiménez añadió que ambos están «muy presentes en la memoria de los alcalareños».",
-    "La Federación de Industriales y Comerciantes de Alcalá (FICA) también ha felicitado a las dos empresas en sus redes sociales por el reconocimiento a «su trayectoria, esfuerzo y compromiso con el comercio local». La federación lleva esta semana una campaña para animar a comprar en las tiendas de la ciudad, como contó El Panadero en <a href='#fica-black-friday-campana-comercio-local'>su llamamiento por el Black Friday</a>.",
+    "La Federación de Industriales y Comerciantes de Alcalá (FICA) también ha felicitado a las dos empresas en sus redes sociales por el reconocimiento a «su trayectoria, esfuerzo y compromiso con el comercio local». La federación lleva esta semana una campaña para animar a comprar en las tiendas de la ciudad, como contó El Panadero en su llamamiento por el Black Friday.",
     "La Cámara ha concedido este año el distintivo a 15 negocios de 10 municipios de la provincia, entre ellos los dos de Alcalá, dentro del Plan de Comercio Minorista 2026. La historia de Ferretería Mora arranca en 1928 como una pequeña ferretería de barrio en el centro de Alcalá; hoy está especializada en suministro industrial y cuenta con una nave de exposición de más de 650 metros cuadrados y un almacén de 900. Pedro Rusillo es otro nombre ligado durante décadas al comercio tradicional de la ciudad.",
     "<span class='howto'><b>Comercios Emblemáticos de la Provincia.</b> Lo concede la Cámara de Comercio de Sevilla con ayuntamientos y asociaciones empresariales. Requisito: más de 40 años de trayectoria. Distinguidos este año: 15 negocios de 10 municipios; en Alcalá, Ferretería Mora y Pedro Rusillo (26 de noviembre de 2026).</span>"
    ],
@@ -11774,7 +11918,7 @@ window.EP = {
     "De las 40 secciones que han conservado un tamaño parecido en las cuatro citas, 39 votaron menos en 2023 que en abril de 2019 y 24 votaron menos que en 2016.",
     "El domingo, el Ministerio del Interior ofrecerá dos avances de participación, a las 14.00 y a las 18.00. En julio de 2023 había votado en Alcalá el 42,3 % del censo a las 14.00 y el 51,6 % a las 18.00.",
     "Las cifras se calculan sobre el censo de residentes en España y no incluyen el voto de los alcalareños que viven en el extranjero. El dato municipal de 2016 (65,5 %) procede del fichero de resultados por municipio de Interior; la suma de las secciones de la pieza del 23 de noviembre, que no recoge una parte del censo de aquel año, daba un 66,2 %.",
-    "<span class='howto'><b>Para votar el domingo 29 de noviembre.</b> Horario: de 9.00 a 20.00; quien esté a esa hora en el colegio o en su acceso todavía puede votar. Identificación: DNI físico o digital (aplicación MiDNI), pasaporte o permiso de conducir, originales y con fotografía; el pasaporte y el permiso de conducir valen aunque estén caducados. No sirven las fotocopias ni el resguardo del DNI en trámite. Dónde votar: lo indica la tarjeta censal, que se envía desde el 2 de noviembre; también se consulta en la sede electrónica del INE con Cl@ve y en el teléfono de la Oficina del Censo Electoral, 900 343 232. Quien trabaje el domingo tiene derecho a hasta cuatro horas retribuidas para votar. Quien pidió el voto por correo debe entregarlo en Correos dentro del plazo fijado por la Junta Electoral Central (<a href='#voto-correo-plazo-ampliado-jueves-26-noviembre-29n'>plazo de entrega en Alcalá</a>). Fuentes: Ministerio del Interior y Junta Electoral Central. Datos de participación: Infoelectoral, resultados por municipio y por mesa de 2016 a 2023. Próxima actualización: el lunes 30 de noviembre, con los resultados del 29N en Alcalá.</span>"
+    "<span class='howto'><b>Para votar el domingo 29 de noviembre.</b> Horario: de 9.00 a 20.00; quien esté a esa hora en el colegio o en su acceso todavía puede votar. Identificación: DNI físico o digital (aplicación MiDNI), pasaporte o permiso de conducir, originales y con fotografía; el pasaporte y el permiso de conducir valen aunque estén caducados. No sirven las fotocopias ni el resguardo del DNI en trámite. Dónde votar: lo indica la tarjeta censal, que se envía desde el 2 de noviembre; también se consulta en la sede electrónica del INE con Cl@ve y en el teléfono de la Oficina del Censo Electoral, 900 343 232. Quien trabaje el domingo tiene derecho a hasta cuatro horas retribuidas para votar. Quien pidió el voto por correo debe entregarlo en Correos dentro del plazo fijado por la Junta Electoral Central (plazo de entrega en Alcalá). Fuentes: Ministerio del Interior y Junta Electoral Central. Datos de participación: Infoelectoral, resultados por municipio y por mesa de 2016 a 2023. Próxima actualización: el lunes 30 de noviembre, con los resultados del 29N en Alcalá.</span>"
    ],
    "seo": [
     "participacion-alcala-generales-secciones-29n",
@@ -11836,607 +11980,6 @@ window.EP = {
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "hora": "07:54"
-  },
-  {
-   "id": "25n-acto-institucional-centro-igualdad-marchas-escolares",
-   "sec": "alcala",
-   "kicker": "25N",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=kWkauvpYWE8&t=155s",
-   "title": "Alcalá pide implicación social contra la violencia machista en el 25N y reclama un juzgado específico",
-   "sub": "El acto institucional en el Centro de la Igualdad dio voz a alumnado de Secundaria y a la Asociación Alcalareña de Educación Especial, mientras los colegios marchaban hasta el Parque Centro",
-   "caption": "Alumnas del IES Cristóbal de Monroy, durante el acto institucional del 25N en el Centro de la Igualdad de Alcalá de Guadaíra.",
-   "foto": "25n-acto-institucional-centro-igualdad-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra celebró el miércoles 25 de noviembre el acto institucional del Día Internacional de la Eliminación de la Violencia contra las Mujeres en el Centro de la Igualdad.",
-    "La creadora de contenido Alba Guisado Olivares leyó el manifiesto; intervinieron alumnas del IES Cristóbal de Monroy y usuarios de la Asociación Alcalareña de Educación Especial.",
-    "La alcaldesa, Ana Isabel Jiménez, dijo que el Ayuntamiento está solicitando un juzgado específico de violencia de género en Alcalá.",
-    "Los centros educativos recorrieron la ciudad hasta el Parque Centro en la marcha escolar del 25N."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra conmemoró el miércoles 25 de noviembre el Día Internacional de la Eliminación de la Violencia contra las Mujeres con un acto institucional en el Centro de la Igualdad, en el que reclamó la implicación de toda la sociedad. Los colegios marcharon esa mañana hasta el Parque Centro.",
-    "El acto reunió a miembros de la corporación municipal y a vecinos. La lectura del manifiesto institucional corrió a cargo de Alba Guisado Olivares, creadora de contenido alcalareña que trabaja temas de concienciación social. El texto pide a toda la sociedad, «especialmente a los hombres y a los jóvenes», su máxima implicación contra la desigualdad y la violencia de género.",
-    "Alumnas del IES Cristóbal de Monroy hablaron de los celos y del control en las relaciones de pareja jóvenes, y usuarios de la Asociación Alcalareña de Educación Especial (AAEE) pusieron el foco en las mujeres con discapacidad. «Pedimos que ninguna mujer con o sin discapacidad tenga que vivir la violencia en silencio», dijeron en su intervención.",
-    "## Un juzgado específico",
-    "La alcaldesa, Ana Isabel Jiménez (PSOE), explicó a El Panadero que el Ayuntamiento trabaja con los juzgados, la Fiscalía y la Policía Nacional y que está solicitando «un juzgado específico de violencia de género en Alcalá». Según el Ayuntamiento, la alcaldesa insistió además en la prevención en el entorno digital, el más usado por los jóvenes. La delegada de Igualdad, Abril Castillo Sarmiento (PSOE), recordó la programación «Alcalá Actúa contra la Violencia de Género», financiada con fondos del Pacto de Estado.",
-    "Andalucía por Sí, por su parte, ha pedido con motivo del 25N reforzar las plantillas y los medios del Partido Judicial de Alcalá, de la Fiscalía especializada y de las unidades policiales del sistema VioGén, aplicar el Plan Municipal de Igualdad y dar una dotación estable al Centro Municipal de Información a la Mujer.",
-    "## La marcha de los colegios",
-    "En la marcha educativa, escolares de distintos centros confluyeron en el Parque Centro, donde interpretaron en lengua de signos el estribillo de la canción «Ni una más». El Ayuntamiento colabora con la cesión de camisetas.",
-    "Según la Delegación del Gobierno contra la Violencia de Género, con datos a 23 de noviembre, 47 mujeres han sido asesinadas en España por sus parejas o exparejas en 2026, 12 de ellas en Andalucía. Desde 2003 la cifra asciende a 1.388 en España y a 282 en Andalucía.",
-    "<span class='howto'>Ayuda: el teléfono 016 atiende a víctimas de violencia de género las 24 horas, es gratuito y no deja rastro en la factura. En Alcalá, el Centro Municipal de Información a la Mujer ofrece atención y asesoramiento. En una emergencia, 112.</span>"
-   ],
-   "seo": [
-    "25n-alcala-acto-institucional-centro-igualdad",
-    "25N en Alcalá: acto institucional y marcha escolar",
-    "Alcalá de Guadaíra conmemora el 25N en el Centro de la Igualdad, pide implicación social y reclama un juzgado de violencia de género para la ciudad.",
-    [
-     "25N",
-     "violencia de género",
-     "Centro de la Igualdad",
-     "Ana Isabel Jiménez",
-     "IES Cristóbal de Monroy",
-     "Asociación Alcalareña de Educación Especial"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "voto-correo-plazo-ampliado-jueves-26-noviembre-29n",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=kWkauvpYWE8&t=1301s",
-   "title": "Los votantes por correo de Alcalá tienen hasta el jueves 26 a las 14.00 para entregar su voto",
-   "sub": "La Junta Electoral Central ha ampliado un día el plazo, que acababa este miércoles; solo afecta a quienes ya pidieron votar por correo",
-   "caption": "Oficina de Correos en Alcalá de Guadaíra.",
-   "foto": "voto-correo-plazo-jueves-26-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Junta Electoral Central ha ampliado hasta el jueves 26 de noviembre el plazo para depositar el voto por correo de las generales del 29 de noviembre.",
-    "El sobre se entrega en persona en cualquier oficina de Correos, en su horario habitual y en todo caso antes de las 14.00.",
-    "La ampliación solo afecta a quienes solicitaron el voto por correo, cuyo plazo de solicitud terminó el 19 de noviembre."
-   ],
-   "body": [
-    "Los electores de Alcalá de Guadaíra que pidieron votar por correo en las elecciones generales del domingo 29 de noviembre tienen hasta el jueves 26, como máximo a las 14.00, para entregar su voto en una oficina de Correos. La Junta Electoral Central ha ampliado un día el plazo, que inicialmente terminaba el miércoles 25.",
-    "La medida solo afecta a quienes ya solicitaron esta modalidad y han recibido la documentación electoral en casa. El plazo para pedir el voto por correo terminó el 19 de noviembre, así que no es posible solicitarlo ahora.",
-    "## Cómo se entrega",
-    "El elector debe llevar personalmente a cualquier oficina postal el sobre con la documentación y acreditar su identidad con el DNI, el pasaporte o el permiso de conducir. La entrega se hace dentro del horario habitual de cada oficina y, en cualquier caso, antes de las dos de la tarde del jueves.",
-    "Si no puede acudir, puede autorizar a otra persona para que lo entregue en su nombre. Para ello hace falta una autorización firmada por el elector y copia de los documentos de identidad de los dos.",
-    "Correos trasladará después los sobres a las mesas electorales que correspondan, para que se cuenten el domingo junto al resto de papeletas.",
-    "En las generales de 2023, el voto por correo registró en toda España una demanda muy superior a la habitual por coincidir con el verano. En esta convocatoria de noviembre no se ha dado a conocer el número de solicitudes en Alcalá.",
-    "Para quien quiera contexto antes de votar, El Panadero publicó el 23 de noviembre cómo votó la ciudad por secciones entre 2016 y 2023.",
-    "<span class='howto'><b>Voto por correo, elecciones generales del 29N.</b> Último día para entregarlo: jueves 26 de noviembre, hasta las 14.00 como máximo. Dónde: cualquier oficina de Correos. Qué llevar: el sobre con la documentación y el DNI, pasaporte o permiso de conducir. Por otra persona: autorización firmada y copias de los documentos de ambos.</span>"
-   ],
-   "seo": [
-    "voto-correo-plazo-ampliado-jueves-26-noviembre",
-    "Voto por correo: plazo hasta el jueves 26 a las 14.00",
-    "La Junta Electoral Central amplía hasta el jueves 26 de noviembre, a las 14.00, el plazo para entregar en Correos el voto de las generales del 29N.",
-    [
-     "voto por correo",
-     "elecciones generales 29N",
-     "Junta Electoral Central",
-     "Correos",
-     "Alcalá de Guadaíra"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "clinicas-vivanta-oralis-cierre-pacientes-reclamar",
-   "sec": "alcala",
-   "kicker": "Consumo",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=kWkauvpYWE8&t=1142s",
-   "title": "Los pacientes de Vivanta en Alcalá pueden reclamar el dinero de los tratamientos que quedaron sin hacer",
-   "sub": "El grupo Aestes Dental, dueño de Vivanta y Oralis, está en liquidación; Consumo de la Junta explica cómo pedir la devolución y el historial clínico",
-   "caption": "Fachada de una clínica de Vivanta Dental.",
-   "foto": "clinicas-vivanta-oralis-cierre-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El cierre de clínicas del grupo Aestes Dental, que opera con las marcas Vivanta y Oralis, afecta también a pacientes de Alcalá de Guadaíra, donde la cadena tiene un centro.",
-    "La compañía está en concurso de acreedores y en fase de liquidación.",
-    "Los afectados pueden reclamar a la administración concursal, FTI & Partners, la parte pagada de los tratamientos no realizados.",
-    "Quien financió el tratamiento con un crédito vinculado puede pedir a la financiera que suspenda los pagos, pero antes debe reclamar por escrito."
-   ],
-   "body": [
-    "Los pacientes de las clínicas dentales Vivanta y Oralis con tratamientos pagados o financiados a medias pueden reclamar la devolución proporcional de lo que no recibieron. El cierre de centros del grupo Aestes Dental, en concurso de acreedores y en fase de liquidación, afecta también a vecinos de Alcalá de Guadaíra, donde la cadena tiene una clínica.",
-    "La Dirección General de Consumo de la Junta de Andalucía ha detallado los pasos. El primero es reunir toda la documentación: contratos, presupuestos, facturas, justificantes de pago y cualquier papel que permita acreditar qué parte del tratamiento se hizo y cuál quedó pendiente.",
-    "## A quién reclamar",
-    "Las cantidades se comunican a la administración concursal, que gestiona FTI & Partners. El plazo ordinario para comunicar créditos ya ha terminado, pero Consumo aconseja enviar la documentación cuanto antes y preguntar si se admiten solicitudes fuera de plazo.",
-    "Los pacientes tienen derecho a pedir copia de su historia clínica: historial odontológico, radiografías, fotografías, pruebas diagnósticas e informes, además de información sobre lo hecho y lo pendiente. Se solicita en los formularios de las webs de Vivanta y Oralis.",
-    "## Si hay un crédito",
-    "Quien pagó con un crédito vinculado puede pedir a la entidad financiera que suspenda los pagos y devuelva lo correspondiente a los servicios no prestados. La Junta advierte de que, antes de dejar de pagar cuotas, hay que presentar una reclamación formal por escrito a la financiera, para evitar consecuencias por impago.",
-    "Ni el grupo ni la administración concursal han informado públicamente de cuántos pacientes de la clínica de Alcalá están afectados.",
-    "<span class='howto'><b>Afectados por Vivanta y Oralis.</b> 1) Reúna contratos, facturas y justificantes. 2) Comunique lo pagado y no recibido a la administración concursal (FTI & Partners). 3) Pida su historia clínica en los formularios de las webs de Vivanta y Oralis. 4) Si hay crédito vinculado, reclame por escrito a la financiera antes de dejar de pagar. Dudas: Oficina Municipal de Información al Consumidor (OMIC) del Ayuntamiento o el servicio gratuito Consumo Responde de la Junta.</span>"
-   ],
-   "seo": [
-    "vivanta-oralis-cierre-pacientes-reclamar-alcala",
-    "Vivanta y Oralis: cómo reclamar en Alcalá",
-    "Los pacientes de Vivanta y Oralis en Alcalá pueden reclamar lo pagado y no recibido tras la liquidación de Aestes Dental. Pasos que indica Consumo.",
-    [
-     "Vivanta",
-     "Oralis",
-     "Aestes Dental",
-     "consumo",
-     "OMIC",
-     "Consumo Responde"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "precio-vivienda-alcala-sube-18-5-por-ciento-tercer-trimestre",
-   "sec": "economia",
-   "kicker": "Vivienda",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=63vzr2jOBaw&t=141s",
-   "title": "El valor de la vivienda en Alcalá sube un 18,5 % en un año, la mayor subida del área metropolitana",
-   "sub": "El barómetro de Global Analytics del tercer trimestre sitúa a Alcalá por delante de Camas, Tomares, Castilleja de la Cuesta y Dos Hermanas",
-   "caption": "Viviendas en una calle de Alcalá de Guadaíra.",
-   "foto": "vivienda-precio-alcala-18-por-ciento-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El valor residencial de Alcalá de Guadaíra subió un 18,5 % interanual en el tercer trimestre de 2026, según el barómetro de Global Analytics.",
-    "Es el mayor incremento del área metropolitana de Sevilla, donde el valor medio es de 1.872 euros por metro cuadrado, un 12,6 % más.",
-    "Idealista situaba en septiembre el precio anunciado en Alcalá en 1.704 euros por metro cuadrado, un 13,4 % más que un año antes.",
-    "El Ministerio de Vivienda daba un valor tasado de la vivienda libre de unos 1.701 euros por metro cuadrado en el segundo trimestre, un 17,6 % más."
-   ],
-   "body": [
-    "El valor de la vivienda en Alcalá de Guadaíra subió un 18,5 % entre el tercer trimestre de 2025 y el de 2026, el mayor incremento del área metropolitana de Sevilla. Así lo recoge el último barómetro del mercado residencial de Andalucía, elaborado por la consultora Global Analytics.",
-    "La subida de Alcalá supera a la de Camas, del 16,2 %, y a las de Tomares, Castilleja de la Cuesta y Dos Hermanas, todas por encima del 15 %. En el conjunto del área metropolitana el valor medio alcanza los 1.872 euros por metro cuadrado, con un crecimiento anual del 12,6 %. En Sevilla capital se sitúa en 2.740 euros, un 11,2 % más que hace un año.",
-    "## Otros indicadores",
-    "Otras fuentes apuntan en la misma dirección. El portal Idealista situaba en septiembre el precio de la vivienda anunciada en Alcalá en 1.704 euros por metro cuadrado, un 13,4 % más que un año antes. Por zonas, el centro registraba la mayor subida, del 24,9 %, y Pinar de Oromana la más moderada, del 3,7 %.",
-    "Los datos del Ministerio de Vivienda del segundo trimestre situaban el valor tasado de la vivienda libre en Alcalá en torno a 1.701 euros por metro cuadrado, con un aumento anual del 17,6 %.",
-    "Las tres fuentes miden cosas distintas: el barómetro estima el valor residencial, Idealista recoge lo que piden los vendedores en sus anuncios y el Ministerio, el valor de tasación. Por eso las cifras no coinciden, aunque todas reflejan una subida de dos dígitos.",
-    "## Debate en campaña",
-    "El dato ha entrado en la campaña. El PP de Alcalá ha publicado en su perfil de Facebook que la subida se debe a que no se ha construido vivienda pública en una década, una crítica al gobierno de Ana Isabel Jiménez (PSOE). El Ayuntamiento sostiene que proyectos como el de Los Cercadillos, con 600 viviendas protegidas, buscan facilitar el acceso a la vivienda.",
-    "El Panadero ya informó en octubre de la evolución de las compraventas y los precios en la ciudad.",
-    "<span class='howto'>Datos: barómetro del mercado residencial de Andalucía de Global Analytics (tercer trimestre de 2026), Idealista (septiembre de 2026) y Ministerio de Vivienda (valor tasado, segundo trimestre de 2026).</span>"
-   ],
-   "seo": [
-    "precio-vivienda-alcala-sube-18-por-ciento",
-    "La vivienda en Alcalá sube un 18,5 % en un año",
-    "El valor de la vivienda en Alcalá de Guadaíra sube un 18,5 % interanual, la mayor subida del área metropolitana de Sevilla según Global Analytics.",
-    [
-     "precio de la vivienda",
-     "Global Analytics",
-     "Idealista",
-     "Ministerio de Vivienda",
-     "área metropolitana de Sevilla",
-     "Pinar de Oromana"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "contrato-comidas-domicilio-2-millones-58944-comidas",
-   "sec": "alcala",
-   "kicker": "Servicios sociales",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=63vzr2jOBaw&t=397s",
-   "title": "Alcalá adjudica por más de dos millones el servicio de comidas a domicilio para mayores y dependientes",
-   "sub": "El contrato, para cuatro años, prevé 58.944 comidas al año para usuarios de la ayuda a domicilio y menores de familias con pocos recursos",
-   "caption": "Preparación de menús en bandejas para el reparto a domicilio.",
-   "foto": "comidas-domicilio-contrato-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Junta de Gobierno Local de Alcalá de Guadaíra ha adjudicado el servicio de comidas a domicilio por más de dos millones de euros para cuatro años.",
-    "El contrato prevé 58.944 comidas al año, con primer y segundo plato, pan y postre.",
-    "Va dirigido a mayores y dependientes del Servicio de Ayuda a Domicilio con esta prestación prescrita y a menores en riesgo de exclusión social.",
-    "El personal de reparto podrá avisar a los servicios sociales de incidencias que detecte en los domicilios."
-   ],
-   "body": [
-    "La Junta de Gobierno Local de Alcalá de Guadaíra ha adjudicado el servicio de comidas a domicilio vinculado a la ayuda a domicilio por un importe de más de dos millones de euros para los próximos cuatro años. El contrato prevé 58.944 comidas al año.",
-    "El servicio se dirige sobre todo a personas mayores y dependientes que son usuarias del Servicio de Ayuda a Domicilio y que tienen prescrita esta prestación. Incluye también a menores en riesgo de exclusión social de familias con escasos recursos económicos.",
-    "## Qué incluye",
-    "La empresa adjudicataria se encarga de elaborar, conservar, envasar, transportar y entregar las comidas en casa, con un sistema de línea refrigerada. Cada menú tendrá primer plato, segundo, pan y postre, preferentemente fruta fresca de temporada.",
-    "Según la teniente de alcaldesa de Cohesión Social y delegada de Servicios Sociales, Rocío Bastida (PSOE), los menús se adaptan a las necesidades y a las prescripciones médicas de cada usuario. La delegada explicó a El Panadero que la prestación facilita la vida a personas que no tienen movilidad o suficiente apoyo familiar.",
-    "El contrato incluye un seguimiento de los usuarios: el personal que reparte las comidas podrá comunicar a los servicios sociales las incidencias o situaciones de vulnerabilidad que detecte en los domicilios.",
-    "## Junto a la ayuda a domicilio",
-    "La adjudicación llega después de que la Junta de Gobierno diera luz verde al nuevo contrato del Servicio de Ayuda a Domicilio, de más de 15 millones de euros para dos años y que atiende a más de un millar de personas, según la misma delegación.",
-    "El Ayuntamiento no ha detallado en esta información qué empresa ha resultado adjudicataria ni cuándo empezará a prestar el servicio.",
-    "<span class='howto'><b>Comidas a domicilio.</b> Para quién: usuarios del Servicio de Ayuda a Domicilio con la prestación prescrita y menores en riesgo de exclusión. Cómo acceder: a través de los Servicios Sociales municipales. Contrato: más de 2 millones de euros, cuatro años, 58.944 comidas al año.</span>"
-   ],
-   "seo": [
-    "contrato-comidas-domicilio-alcala-mayores-dependientes",
-    "Comidas a domicilio en Alcalá: contrato de 2 millones",
-    "Alcalá adjudica por más de dos millones y cuatro años el servicio de comidas a domicilio: 58.944 comidas al año para mayores, dependientes y menores.",
-    [
-     "comidas a domicilio",
-     "Servicio de Ayuda a Domicilio",
-     "Servicios Sociales",
-     "Junta de Gobierno Local",
-     "mayores",
-     "dependencia"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "cercadillos-centro-deportivo-obras-50-por-ciento",
-   "sec": "deportes",
-   "kicker": "Instalaciones",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10034/las-obras-del-centro-deportivo-de-los-cercadillos-se-encuentran-al-50-de-su-ejecucion",
-   "title": "Las obras del Centro Deportivo Los Cercadillos llegan al 50 % con la pista de atletismo de ocho calles",
-   "sub": "El Ayuntamiento cifra la inversión en más de 7 millones; ahora se trabaja en el edificio principal y en un graderío de 531 asientos",
-   "caption": "La alcaldesa, Ana Isabel Jiménez, recorre las obras del Centro Deportivo Los Cercadillos junto a técnicos.",
-   "foto": "cercadillos-obras-50-por-ciento-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "Las obras del Centro Deportivo Los Cercadillos, en Alcalá de Guadaíra, están al 50 % de ejecución, según el Ayuntamiento.",
-    "La instalación tendrá una pista de atletismo de ocho calles y 400 metros de cuerda apta para competiciones oficiales.",
-    "El graderío tendrá 531 asientos, 18 adaptados, y el recinto 80 plazas de aparcamiento.",
-    "La inversión supera los 7 millones de euros, según la alcaldesa, Ana Isabel Jiménez."
-   ],
-   "body": [
-    "Las obras del Centro Deportivo Los Cercadillos, en Alcalá de Guadaíra, han alcanzado el 50 % de su ejecución, según ha informado el Ayuntamiento tras la visita de la alcaldesa, Ana Isabel Jiménez (PSOE), el miércoles 25 de noviembre. Los trabajos se centran ahora en el edificio principal y en el graderío.",
-    "La pieza central será una pista de atletismo de ocho calles y 400 metros de cuerda, con la que la ciudad podrá acoger competiciones oficiales. El proyecto incluye zonas para salto de longitud y triple, altura, pértiga y lanzamientos de peso y jabalina, además de una pista polifuncional en el espacio central para otros deportes.",
-    "## Graderío y edificio",
-    "El graderío tendrá 531 asientos, 18 de ellos adaptados a personas con movilidad reducida. La edificación, de 1.593 metros cuadrados, albergará vestuarios, gimnasio, zonas administrativas, consulta médica y espacio para los clubes. El recinto tendrá 80 plazas de aparcamiento, arbolado perimetral y una plaza pública nueva en la calle Hogaza, que se reurbaniza.",
-    "La alcaldesa cifró la inversión en más de 7 millones de euros y calificó el centro como «uno de los proyectos clave de este mandato». Según el Ayuntamiento, la instalación servirá al deporte federado y al deporte base, y también para actividades educativas.",
-    "## 600 viviendas protegidas",
-    "El centro deportivo será el eje de un nuevo ámbito urbano de 56.000 metros cuadrados de suelo municipal, fruto de un acuerdo entre el Ayuntamiento y la Fundación San Francisco de Paula. Allí se levantarán 600 viviendas, todas protegidas, según la información municipal.",
-    "El Ayuntamiento no ha precisado en esta información la fecha prevista de finalización de las obras ni la empresa que las ejecuta. Los Cercadillos ya apareció en el debate de las aportaciones de los grupos al presupuesto de 2027.",
-    "<span class='howto'><b>Centro Deportivo Los Cercadillos.</b> Estado: 50 % de ejecución (25 de noviembre de 2026). Inversión: más de 7 millones de euros. Equipamiento: pista de atletismo de ocho calles, pista polifuncional, graderío de 531 asientos, 80 plazas de aparcamiento.</span>"
-   ],
-   "seo": [
-    "centro-deportivo-cercadillos-obras-50-por-ciento",
-    "Los Cercadillos, al 50 %: pista de atletismo en Alcalá",
-    "Las obras del Centro Deportivo Los Cercadillos de Alcalá llegan al 50 %: pista de atletismo de ocho calles, graderío de 531 asientos y más de 7 millones.",
-    [
-     "Los Cercadillos",
-     "pista de atletismo",
-     "instalaciones deportivas",
-     "Ana Isabel Jiménez",
-     "Fundación San Francisco de Paula",
-     "vivienda protegida"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "permiso-nacimiento-20-semanas-boe-1-marzo-2027",
-   "sec": "economia",
-   "kicker": "Conciliación",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=kWkauvpYWE8&t=924s",
-   "title": "El permiso por nacimiento sube a 20 semanas por progenitor; la semana extra se podrá pedir desde marzo",
-   "sub": "Las familias monoparentales tendrán 34 semanas; la norma, publicada en el BOE, entra en vigor el jueves 26 de noviembre",
-   "caption": "Una mujer embarazada en su casa. Imagen de recurso.",
-   "foto": "permiso-nacimiento-20-semanas-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El permiso por nacimiento y cuidado del menor pasa de 19 a 20 semanas por progenitor, retribuidas al 100 %.",
-    "Las familias monoparentales tendrán 34 semanas.",
-    "El real decreto-ley se publicó en el BOE el miércoles 25 de noviembre y entra en vigor el 26, pero la semana adicional solo podrá disfrutarse desde el 1 de marzo de 2027.",
-    "Seis semanas son obligatorias tras el parto, 11 se reparten en el primer año y tres pueden usarse hasta que el menor cumpla ocho años."
-   ],
-   "body": [
-    "El permiso por nacimiento y cuidado del menor pasa de 19 a 20 semanas para cada progenitor, retribuidas al 100 %, y alcanza las 34 semanas en las familias monoparentales. El real decreto-ley que lo regula se publicó el miércoles 25 de noviembre en el Boletín Oficial del Estado (BOE) y se aplica también en Alcalá de Guadaíra.",
-    "La norma entra en vigor el jueves 26 de noviembre, pero la semana adicional solo podrá solicitarse y disfrutarse a partir del 1 de marzo de 2027. Se aplicará a los nacimientos y demás situaciones que se produzcan desde la entrada en vigor.",
-    "## Cómo se reparte",
-    "De las 20 semanas, seis deben disfrutarse de forma obligatoria inmediatamente después del nacimiento. Otras 11 pueden distribuirse de manera flexible durante el primer año de vida del bebé. Las tres restantes se pueden usar de forma acumulada o por semanas hasta que el menor cumpla ocho años.",
-    "En las familias monoparentales, las 34 semanas se dividen en seis de descanso obligatorio, 22 durante el primer año y otras seis que pueden disfrutarse hasta los ocho años del menor.",
-    "## Adopción y acogimiento",
-    "La ampliación se aplica también a la adopción, la guarda con fines de adopción y el acogimiento. Los permisos son individuales e intransferibles: un progenitor no puede ceder sus semanas al otro.",
-    "El cambio supone una semana más respecto al permiso que estaba en vigor hasta ahora, de 19 semanas por progenitor.",
-    "<span class='howto'><b>Permiso por nacimiento y cuidado del menor.</b> Duración: 20 semanas por progenitor (34 en familias monoparentales), al 100 % del salario. Entrada en vigor: 26 de noviembre de 2026. Semana adicional: disfrutable desde el 1 de marzo de 2027. Reparto: 6 obligatorias tras el nacimiento, 11 en el primer año y 3 hasta los ocho años. La prestación se solicita a la Seguridad Social.</span>"
-   ],
-   "seo": [
-    "permiso-nacimiento-20-semanas-progenitor",
-    "Permiso por nacimiento: 20 semanas por progenitor",
-    "El permiso por nacimiento sube a 20 semanas por progenitor y 34 en familias monoparentales; la semana extra se podrá disfrutar desde el 1 de marzo de 2027.",
-    [
-     "permiso por nacimiento",
-     "BOE",
-     "conciliación",
-     "familias monoparentales",
-     "Seguridad Social",
-     "maternidad y paternidad"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "pena-solea-gala-33-concurso-nacional-cante-diego-benitez",
-   "sec": "cultura",
-   "kicker": "Flamenco",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=63vzr2jOBaw&t=672s",
-   "title": "La Peña Soleá entrega el sábado 28 los premios de su 33.º Concurso Nacional de Cante con el alcalareño Diego Benítez en la final",
-   "sub": "La jaenera Julia Moreno «La Debla» y el gaditano Pedro Cortés Cortés, ganadores; actúan también los cinco finalistas desde las 21.00",
-   "caption": "Un cantaor y un guitarrista en el escenario de la Peña Cultural Flamenca Soleá de Alcalá, en una imagen de archivo.",
-   "foto": "pena-solea-gala-concurso-cante-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Peña Cultural Flamenca Soleá de Alcalá de Guadaíra celebra el sábado 28 de noviembre, a las 21.00, la gala de ganadores y finalistas de su 33.º Concurso Nacional de Cante Flamenco.",
-    "Julia Moreno «La Debla», de Jaén, recibe el premio Manolito el de María, y Pedro Cortés Cortés, de San Roque (Cádiz), el premio Soleá de Alcalá.",
-    "Entre los cinco finalistas está el cantaor alcalareño Diego Benítez."
-   ],
-   "body": [
-    "La Peña Cultural Flamenca Soleá de Alcalá de Guadaíra celebra el sábado 28 de noviembre, a las 21.00, la gala de ganadores y finalistas de su Concurso Nacional de Cante Flamenco, que llega a su 33.ª edición. En la final actuará el cantaor alcalareño Diego Benítez.",
-    "Los dos ganadores de este año son Julia Moreno, conocida como «La Debla», procedente de la provincia de Jaén, que recibirá el premio Manolito el de María, y Pedro Cortés Cortés, de San Roque (Cádiz), que se lleva el premio Soleá de Alcalá.",
-    "## Cinco finalistas",
-    "El premio Manolito el de María lleva el nombre de un cantaor alcalareño de referencia en la soleá de Alcalá, el estilo que también da nombre a la peña. El otro galardón, el premio Soleá de Alcalá, remite a ese mismo cante, uno de los más ligados a la historia flamenca de la ciudad y al que la peña dedica buena parte de su actividad.",
-    "Junto a ellos subirán al escenario los cinco finalistas: Iván Segura «El Chasquío», de Alicante; Susana Romero, de Vejer de la Frontera (Cádiz); Juan Ruiz «El Juana», de Sevilla; Stefano Molín «El Nani», de Huelva, y el alcalareño Diego Benítez.",
-    "El concurso reúne cada año a cantaores de distintas provincias y comunidades autónomas. Es una de las citas centrales del calendario de la peña, que mantiene una programación estable de cante y actividades de difusión.",
-    "## Una peña con escuela",
-    "La Soleá abrió sus puertas la semana pasada a 125 alumnos de tres institutos de Alcalá con motivo del Día del Flamenco, una de sus actividades con centros educativos.",
-    "El fin de semana musical de la ciudad se completa el domingo 29 con el concierto de Santa Cecilia en el Auditorio Riberas del Guadaíra.",
-    "<span class='howto'><b>Gala del 33.º Concurso Nacional de Cante Flamenco.</b> Sábado 28 de noviembre de 2026, a las 21.00. Organiza: Peña Cultural Flamenca Soleá de Alcalá. Ganadores: Julia Moreno «La Debla» (premio Manolito el de María) y Pedro Cortés Cortés (premio Soleá de Alcalá). La peña no ha detallado el precio de la entrada.</span>"
-   ],
-   "seo": [
-    "pena-solea-gala-concurso-nacional-cante-flamenco",
-    "Peña Soleá: gala del 33.º Concurso de Cante, el sábado 28",
-    "La Peña Soleá de Alcalá celebra el sábado 28 la gala de su 33.º Concurso Nacional de Cante Flamenco, con el alcalareño Diego Benítez entre los finalistas.",
-    [
-     "Peña Soleá",
-     "cante flamenco",
-     "Diego Benítez",
-     "concurso nacional de cante",
-     "La Debla",
-     "flamenco en Alcalá"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "cabalgata-reyes-2027-construccion-carrozas-taller-grinch",
-   "sec": "cultura",
-   "kicker": "Navidad",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=63vzr2jOBaw&t=815s",
-   "title": "La Cabalgata de Reyes de Alcalá construye más de una docena de carrozas nuevas para el 5 de enero",
-   "sub": "Diseñadores y carpinteros trabajan desde hace meses en el taller; habrá una carroza dedicada al Castillo y el viernes 27 sigue el ciclo de teatro infantil con «El Grinch»",
-   "caption": "Una carroza de la Cabalgata de Reyes en construcción en su taller.",
-   "foto": "cabalgata-carrozas-2027-taller-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Cabalgata de Reyes Magos de Alcalá de Guadaíra estrena cada 5 de enero prácticamente todas sus carrozas: más de una docena de creaciones nuevas al año.",
-    "Solo se conservan los tronos de los Reyes Magos, que se actualizan.",
-    "Una de las carrozas de 2027 estará dedicada al Castillo de Alcalá.",
-    "El IX Ciclo de Teatro Infantil de la Cabalgata sigue el viernes 27 de noviembre con «El Grinch» en la plaza de los Molinos, con entrada gratuita."
-   ],
-   "body": [
-    "La Cabalgata de Reyes Magos de Alcalá de Guadaíra trabaja desde hace meses en la construcción de las carrozas que saldrán a la calle el 5 de enero de 2027. Como cada año, el cortejo estrenará prácticamente todas: son más de una docena de creaciones nuevas, que diseñadores y carpinteros levantan en su taller.",
-    "La única excepción son los tronos de los Reyes Magos, que se conservan de un año a otro y se someten a trabajos de actualización para mantenerlos en buen estado.",
-    "## Del boceto a la estructura",
-    "El proceso empieza mucho antes de la Navidad. Primero llega el diseño; después, la estructura, y por último los elementos decorativos y los acabados. «Esto es poner la obra en tres dimensiones», explicó a El Panadero uno de los diseñadores, que destacó el momento en que los niños suben a las carrozas y «le dan vida» al tema.",
-    "El mismo diseñador contó que le gusta cuidar la temática local y recordó que en ediciones anteriores el cortejo ha llevado versiones del tren de Alcalá, de los molinos y del Hotel Oromana. Para 2027 prepara una carroza dedicada al Castillo.",
-    "Los responsables del taller subrayan que la seguridad de las estructuras es una de sus prioridades, para que el cortejo salga a la calle con garantías.",
-    "## Teatro infantil",
-    "Mientras tanto, la Cabalgata mantiene su IX Ciclo de Teatro Infantil, según ha publicado en su perfil de Facebook. El viernes 27 de noviembre, a las 18.00, la compañía Pequeños Duendes representa «El Grinch» en la plaza de los Molinos. El sábado 12 de diciembre, a las 12.00, Teatro Divertido pondrá en escena «Cazadores de tesoros» en la calle Antonio Guerra Ojeda.",
-    "El cartel de la próxima salida ya se conoce: lo firma Mariano Fernández Goncer.",
-    "<span class='howto'><b>Teatro infantil de la Cabalgata.</b> «El Grinch»: viernes 27 de noviembre, 18.00, plaza de los Molinos. «Cazadores de tesoros»: sábado 12 de diciembre, 12.00, calle Antonio Guerra Ojeda. Entrada gratuita, para todos los públicos. Cabalgata de Reyes: 5 de enero de 2027.</span>"
-   ],
-   "seo": [
-    "cabalgata-reyes-alcala-2027-carrozas-taller",
-    "Cabalgata de Alcalá: carrozas nuevas para 2027",
-    "La Cabalgata de Reyes de Alcalá construye más de una docena de carrozas nuevas para el 5 de enero, una dedicada al Castillo, y sigue su teatro infantil.",
-    [
-     "Cabalgata de Reyes Magos",
-     "carrozas",
-     "Navidad en Alcalá",
-     "teatro infantil",
-     "El Grinch",
-     "Castillo de Alcalá"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "agenda-cofrade-triduo-angeles-zambomba-rosario-foro-consejo",
-   "sec": "hermandades",
-   "kicker": "Agenda cofrade",
-   "src": "Hermandad de la Tercera Palabra (Facebook)",
-   "fuente_url": "https://www.facebook.com/reel/1653900296179934/",
-   "title": "La Madre de Dios de los Ángeles abre su triduo y el Consejo inicia el 1 de diciembre su Foro de Formación",
-   "sub": "La Tercera Palabra celebra la función y el besamanos el domingo 29; el Rosario organiza el sábado su IV Zambomba en los Salesianos",
-   "caption": "La Madre de Dios de los Ángeles, ataviada para los cultos en su honor.",
-   "foto": "tercera-palabra-madre-de-dios-angeles-triduo-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Tercera Palabra",
-   "claves": [
-    "La Hermandad de la Tercera Palabra celebra el triduo a la Madre de Dios de los Ángeles los días 25, 26 y 27 de noviembre a las 20.30, y la función principal y el besamanos el domingo 29 a las 11.00.",
-    "La Hermandad del Rosario celebra el sábado 28 su IV Zambomba en el patio del Colegio Salesianos desde las 16.30, con Juan Tejero, el grupo Tiritrán y DJ; la entrada cuesta 5 euros con consumición.",
-    "El Consejo General de Hermandades y Cofradías abre el 1 de diciembre su Foro de Formación con una ponencia del arcipreste, José Antonio Martínez Jiménez."
-   ],
-   "body": [
-    "La Hermandad de la Tercera Palabra de Alcalá de Guadaíra celebra del miércoles 25 al viernes 27 de noviembre, a las 20.30, el triduo a la Madre de Dios de los Ángeles. La función principal será el domingo 29 a las 11.00 y terminará con devoto besamanos, según ha publicado la hermandad en su perfil de Facebook.",
-    "La cofradía ha abierto además un horario para fotógrafos y devotos que quieran fotografiar a la dolorosa: de 19.00 a 20.00 los días del triduo.",
-    "## Zambomba del Rosario",
-    "La Hermandad del Rosario, que ya anunció a primeros de mes su IV Zambomba en el patio del Colegio Salesianos el sábado 28 de noviembre, ha publicado en Facebook el orden de actuaciones. El programa empieza a las 16.30 con la zambomba de Juan Tejero; a las 18.30 actúa el grupo flamenco Tiritrán y a las 20.00, DJ Alejandroff. La hermandad vende también adornos navideños con sus titulares a beneficio de su bolsa de caridad, a 3 euros la unidad y 5 la pareja.",
-    "La entrada cuesta 5 euros e incluye una consumición, un plato de garbanzos, según explicó la hermandad a El Panadero. Se vende en la casa hermandad, a través de los miembros de la junta y en línea. La jornada lleva por lema «Que suenen los villancicos y se encienda la Navidad», tendrá ambigú a precios populares y lo recaudado ayuda a financiar la bolsa de caridad, la restauración de enseres y los estrenos de la cofradía.",
-    "Ese mismo sábado, a las 17.30, la Hermandad de la Borriquita celebra su retiro de Adviento en la parroquia de San Agustín, dirigido por el párroco, José Antonio Martínez Jiménez.",
-    "## Foro de Formación",
-    "El Consejo General de Hermandades y Cofradías de Alcalá abre el martes 1 de diciembre su Foro de Formación con la ponencia «El desafío de evangelizar hoy desde nuestras Hermandades a la luz de la visita del Papa a España». La imparte José Antonio Martínez Jiménez, arcipreste de la ciudad y director espiritual del Consejo, según ha publicado este en Facebook. La inscripción se hace a través de un formulario en línea.",
-    "El jueves 26, el Consejo y el Ayuntamiento cierran en el Museo el ciclo de conservación del patrimonio con la presentación del retablo de la Inmaculada y del paso de San Juan.",
-    "<span class='howto'><b>Agenda.</b> Triduo a la Madre de Dios de los Ángeles: 25, 26 y 27 de noviembre, 20.30; función y besamanos: domingo 29, 11.00. IV Zambomba del Rosario: sábado 28, desde las 16.30, Colegio Salesianos; entrada, 5 euros con consumición. Retiro de Adviento de la Borriquita: sábado 28, 17.30, San Agustín. Foro de Formación del Consejo: martes 1 de diciembre, inscripción en forms.gle/FMRBp1FkAi8b4gne8.</span>"
-   ],
-   "seo": [
-    "triduo-madre-de-dios-angeles-zambomba-rosario-foro-consejo",
-    "Agenda cofrade: triduo de los Ángeles y zambomba",
-    "La Tercera Palabra celebra el triduo a la Madre de Dios de los Ángeles, el Rosario su IV Zambomba y el Consejo abre el 1 de diciembre su Foro de Formación.",
-    [
-     "Hermandad de la Tercera Palabra",
-     "Madre de Dios de los Ángeles",
-     "Hermandad del Rosario",
-     "zambomba",
-     "Consejo de Hermandades",
-     "Foro de Formación"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "actualizada": "2026-11-26T22:20"
-  },
-  {
-   "id": "fica-black-friday-campana-comercio-local",
-   "sec": "economia",
-   "kicker": "Comercio",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=kWkauvpYWE8&t=1017s",
-   "title": "FICA llama a comprar en las tiendas de Alcalá durante el Black Friday",
-   "sub": "La federación de comerciantes lanza la campaña «Compra cerca, ahorra y apoya a nuestros comercios»",
-   "caption": "Una calle comercial del centro de Alcalá de Guadaíra.",
-   "foto": "fica-black-friday-comercio-calle-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Federación de Industriales y Comerciantes de Alcalá (FICA) ha lanzado una campaña por el Black Friday para animar a comprar en los comercios de la ciudad.",
-    "El lema es «Compra cerca, ahorra y apoya a nuestros comercios».",
-    "FICA sostiene que el gasto en el comercio local mantiene negocios abiertos y empleo en Alcalá."
-   ],
-   "body": [
-    "La Federación de Industriales y Comerciantes de Alcalá (FICA) ha lanzado una campaña con motivo del Black Friday para animar a los vecinos de Alcalá de Guadaíra a aprovechar las ofertas y promociones de los negocios de la ciudad. El lema resume su mensaje: «Compra cerca, ahorra y apoya a nuestros comercios».",
-    "El Black Friday, que este año cae el viernes 28 de noviembre, se ha convertido en una de las semanas comerciales más importantes del año, con descuentos que muchos consumidores usan para adelantar las compras de Navidad. FICA, que lo ha difundido también en su perfil de Facebook, quiere que parte de ese gasto se quede en Alcalá.",
-    "## El argumento de los comerciantes",
-    "Según la federación, comprar en los establecimientos locales contribuye a mantener los negocios abiertos, sostener puestos de trabajo y la actividad de autónomos y pequeños empresarios que trabajan en la ciudad. FICA sostiene que ese dinero dinamiza la economía local, genera oportunidades para otros negocios y mantiene la vida en las calles y en los barrios.",
-    "La federación añade a esos argumentos las ventajas que atribuye al comercio de proximidad: el trato directo, la atención personalizada y el conocimiento que los comerciantes tienen de sus clientes.",
-    "FICA no ha detallado cuántos establecimientos participan con ofertas propias en la campaña ni si existe un distintivo para identificarlos.",
-    "## Antes de la campaña de Navidad",
-    "La campaña llega a las puertas de la temporada navideña, la de más ventas para el comercio. En los próximos días suelen sumarse las iniciativas de dinamización del centro y de los barrios que organizan el Ayuntamiento y las asociaciones de comerciantes.",
-    "<span class='howto'><b>Black Friday en Alcalá.</b> Viernes 28 de noviembre de 2026 (muchas tiendas amplían las ofertas a toda la semana). Campaña de FICA: «Compra cerca, ahorra y apoya a nuestros comercios». Consejo de consumo: compare el precio anterior del producto y guarde el tique para cambios y garantías.</span>"
-   ],
-   "seo": [
-    "fica-black-friday-comercio-local-alcala",
-    "FICA anima a comprar en Alcalá en el Black Friday",
-    "La Federación de Industriales y Comerciantes de Alcalá (FICA) lanza una campaña por el Black Friday para que los vecinos compren en el comercio local.",
-    [
-     "FICA",
-     "Black Friday",
-     "comercio local",
-     "comercio de proximidad",
-     "Federación de Industriales y Comerciantes de Alcalá"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "convocatoria-plaza-oficial-primera-mantenimiento-24-diciembre",
-   "sec": "economia",
-   "kicker": "Empleo público",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1615814840590856",
-   "title": "El Ayuntamiento de Alcalá convoca una plaza fija de oficial de primera de mantenimiento hasta el 24 de diciembre",
-   "sub": "Es una plaza de personal laboral fijo por turno libre; la convocatoria salió en el BOE el 24 de noviembre y las bases están en la web municipal",
-   "caption": "Cartel municipal de la oferta de empleo público.",
-   "foto": "oficial-primera-mantenimiento-convocatoria-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "encuadre": "contain",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra convoca una plaza de personal laboral fijo, por turno libre, de oficial de primera de mantenimiento.",
-    "El plazo de solicitudes va del 25 de noviembre al 24 de diciembre de 2026.",
-    "El anuncio de la convocatoria se publicó en el BOE el 24 de noviembre; las bases y el formulario están en la plataforma municipal de convocatorias."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha abierto la convocatoria de una plaza en propiedad de personal laboral fijo, por turno libre, de oficial de primera de mantenimiento. Las solicitudes pueden presentarse entre el 25 de noviembre y el 24 de diciembre de 2026, según ha informado el Ayuntamiento en su perfil de Facebook.",
-    "El Boletín Oficial del Estado (BOE) publicó el martes 24 de noviembre el <a href='https://www.boe.es/boe/dias/2026/11/24/pdfs/BOE-A-2026-24668.pdf' target='_blank'>anuncio de la resolución de 18 de noviembre</a> por la que se convoca la plaza. Esa publicación es la que abre el plazo de presentación.",
-    "## Bases y solicitud",
-    "La convocatoria y las bases generales y específicas pueden consultarse en la web municipal, donde también está el formulario de inscripción, dentro de la plataforma de convocatorias del Ayuntamiento. Allí figuran los requisitos de titulación, el sistema de selección, las pruebas y la tasa de examen, que el Ayuntamiento no ha detallado en su anuncio.",
-    "Al ser turno libre, puede presentarse cualquier persona que cumpla los requisitos de las bases, no solo personal que ya trabaje en el Ayuntamiento.",
-    "## Otros procesos abiertos",
-    "La plaza se suma a otros procesos de empleo público en marcha en la ciudad: la oposición a cinco plazas de bombero arranca con su primera prueba el 2 de diciembre.",
-    "<span class='howto'><b>Oficial de primera de mantenimiento (una plaza).</b> Tipo: personal laboral fijo, turno libre. Plazo: del 25 de noviembre al 24 de diciembre de 2026. Bases y formulario: web municipal, en alcalaguadaira.convoca.online. Anuncio: BOE de 24 de noviembre de 2026 (BOE-A-2026-24668).</span>"
-   ],
-   "seo": [
-    "plaza-oficial-primera-mantenimiento-ayuntamiento-alcala",
-    "Plaza de oficial de mantenimiento en Alcalá",
-    "El Ayuntamiento de Alcalá de Guadaíra convoca una plaza fija de oficial de primera de mantenimiento por turno libre; plazo hasta el 24 de diciembre.",
-    [
-     "empleo público",
-     "oferta de empleo",
-     "Ayuntamiento de Alcalá de Guadaíra",
-     "oposiciones",
-     "BOE"
-    ]
-   ],
-   "iso": "2026-11-25",
-   "hora": "22:09",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "nacimientos-defunciones-alcala-2025-ine",
-   "sec": "alcala",
-   "kicker": "Datos",
-   "iso": "2026-11-25",
-   "hora": "07:53",
-   "src": "Instituto Nacional de Estadística",
-   "fuente_url": "https://www.ine.es/dyngs/Prensa/es/MNP2025.htm",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá registra 503 nacimientos y 580 defunciones en 2025 y suma cinco años con más muertes que nacimientos",
-   "sub": "Los nacimientos han caído un 55,8 % desde 2009, más que en Dos Hermanas, Utrera y el conjunto de la provincia de Sevilla, según los datos definitivos del INE",
-   "caption": "Gráfico con los nacimientos y las defunciones de vecinos de Alcalá de Guadaíra entre 2009 y 2025, según el INE.",
-   "foto": "nacimientos-defunciones-alcala-2025-ine-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "Alcalá de Guadaíra registró 503 nacimientos y 580 defunciones de vecinos en 2025, con un saldo vegetativo de 77 personas negativo, según el INE.",
-    "Es el quinto año seguido con más defunciones que nacimientos: el saldo es negativo desde 2021.",
-    "Los nacimientos han bajado un 55,8 % desde 2009, cuando hubo 1.139, frente al 33,7 % de Dos Hermanas, el 29,6 % de Utrera y el 40,3 % de la provincia.",
-    "Alcalá tuvo en 2025 una tasa de 6,5 nacimientos por cada 1.000 habitantes, por debajo de Dos Hermanas (8,0) y Utrera (8,2)."
-   ],
-   "body": [
-    "Alcalá de Guadaíra registró en 2025 un total de 503 nacimientos y 580 defunciones de vecinos empadronados en el municipio, según los datos definitivos del Movimiento Natural de la Población que el Instituto Nacional de Estadística (INE) publicó el 18 de noviembre de 2026. El saldo vegetativo, la diferencia entre ambos, fue negativo en 77 personas.",
-    "Es el quinto año seguido en que en Alcalá mueren más vecinos de los que nacen. El saldo pasó a negativo en 2021, con 84 personas, y siguió así en 2022 (88), 2023 (135), 2024 (53) y 2025 (77). En 2009, el primer año de la serie municipal del INE, nacieron 647 vecinos más de los que fallecieron.",
-    "Los 503 nacimientos de 2025 son seis menos que en 2024, un 1,2 % menos, y la segunda cifra más baja de la serie, solo por encima de los 472 de 2023. En 2009 nacieron 1.139 niños de madres residentes en Alcalá: la caída desde entonces es del 55,8 %. Desde 2015, cuando hubo 797, el descenso es del 36,9 %.",
-    "Las defunciones fueron 580, 18 más que en 2024. Son un 17,9 % más que las 492 de 2009. El año con más fallecimientos de la serie fue 2021, con 625.",
-    "## Nacimientos en Alcalá, Dos Hermanas y Utrera",
-    "La caída de la natalidad en Alcalá es mayor que en los municipios de su entorno. Dos Hermanas registró 1.133 nacimientos en 2025, un 33,7 % menos que en 2009, y 924 defunciones, con lo que mantiene un saldo positivo de 209 personas. Utrera tuvo 433 nacimientos, un 29,6 % menos que en 2009, y 422 defunciones: un saldo positivo de 11.",
-    "En el conjunto de la provincia de Sevilla nacieron 14.204 niños en 2025, un 40,3 % menos que en 2009, y murieron 16.895 personas. El saldo provincial fue negativo en 2.691 personas y lleva así desde 2020: es el sexto año consecutivo.",
-    "Para comparar municipios de distinto tamaño, El Panadero ha calculado las tasas con la población del padrón a 1 de enero de 2025 que recoge el Instituto de Estadística y Cartografía de Andalucía (IECA): 77.718 habitantes en Alcalá, 142.463 en Dos Hermanas y 52.489 en Utrera. Alcalá tuvo 6,5 nacimientos por cada 1.000 habitantes, por debajo de Dos Hermanas (8,0) y Utrera (8,2). Su tasa de mortalidad fue de 7,5 por 1.000, frente a 6,5 en Dos Hermanas y 8,0 en Utrera.",
-    "## Qué mide el saldo vegetativo",
-    "La estadística cuenta los nacimientos según el municipio de residencia de la madre y las defunciones según el de residencia del fallecido, aunque el parto o la muerte ocurran en otra localidad, como un hospital de Sevilla. El saldo vegetativo no mide la evolución de la población, porque deja fuera las mudanzas: en 2024, según el IECA, llegaron a vivir a Alcalá 2.519 personas y se marcharon 1.892.",
-    "<span class='howto'><b>De dónde salen los datos.</b> Instituto Nacional de Estadística, Movimiento Natural de la Población, datos definitivos de 2025 publicados el 18 de noviembre de 2026 (tablas de nacimientos y defunciones de capitales y principales municipios). La serie municipal empieza en 2009. La población de 2025 y las migraciones de 2024 proceden del IECA. El INE publica cada año los datos definitivos del año anterior.</span>"
-   ],
-   "seo": [
-    "nacimientos-defunciones-alcala-2025-saldo-vegetativo",
-    "Nacimientos en Alcalá: 503 en 2025 y 580 defunciones",
-    "Alcalá de Guadaíra sumó en 2025 su quinto año con más defunciones que nacimientos: 503 bebés y 580 fallecidos, según el INE. Caída del 55,8 % desde 2009.",
-    [
-     "natalidad",
-     "saldo vegetativo",
-     "INE",
-     "Movimiento Natural de la Población",
-     "Dos Hermanas",
-     "Utrera",
-     "demografía"
-    ]
-   ]
   }
  ]
 };
