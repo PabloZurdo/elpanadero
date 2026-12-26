@@ -156,9 +156,9 @@ window.EP = {
   },
   {
    "cuando": "30 dic",
-   "que": "Comienza el LXXV aniversario del Dulce Nombre con la presentación del cartel",
+   "que": "Presentación del cartel del 75.º aniversario del Dulce Nombre, de José Cabrera Lasso de la Vega, tras la misa de réquiem por Manuel Pineda Calderón",
    "donde": "Parroquia de San Sebastián",
-   "noticia": "dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion",
+   "noticia": "jovenes-hermandades-oracion-san-juan-evangelista-santiago-26-diciembre",
    "hasta": "2026-12-30"
   },
   {
@@ -239,7 +239,7 @@ window.EP = {
   },
   {
    "cuando": "Dom 27 dic, 12.00-20.00",
-   "que": "«La ciudad de los cuentos de Navidad»: cuatro obras infantiles (12.30, 14.00, 16.00 y 17.30), talleres y concurso de postales",
+   "que": "«La ciudad de los cuentos de Navidad»: cuatro obras infantiles (12.30, 14.00, 16.00 y 17.30), talleres, luces y nevada al caer la tarde",
    "donde": "Exterior de la Harinera del Guadaíra",
    "noticia": "ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil",
    "hasta": "2026-12-27"
@@ -472,8 +472,15 @@ window.EP = {
    "cuando": "Vie 29 ene, 20.00",
    "que": "Misa de la Hermandad del Cautivo (aplazada del 25 de diciembre)",
    "donde": "Parroquia de San Sebastián",
-   "noticia": null,
+   "noticia": "jovenes-hermandades-oracion-san-juan-evangelista-santiago-26-diciembre",
    "hasta": "2027-01-29"
+  },
+  {
+   "cuando": "Lun 4 ene, desde las 16.00",
+   "que": "Chocolatada de Navidad del Santo Entierro, con buñuelos",
+   "donde": "La Plazuela, local junto a la farmacia",
+   "noticia": "jovenes-hermandades-oracion-san-juan-evangelista-santiago-26-diciembre",
+   "hasta": "2027-01-04"
   }
  ],
  "noticias": [
@@ -524,6 +531,188 @@ window.EP = {
      "deuda municipal",
      "gasto de personal",
      "Ayuntamiento de Alcalá de Guadaíra"
+    ]
+   ]
+  },
+  {
+   "id": "mascarillas-centros-sanitarios-orden-junta-boja-26-diciembre",
+   "sec": "alcala",
+   "kicker": "Sanidad",
+   "iso": "2026-12-26",
+   "hora": "22:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Junta de Andalucía (BOJA)",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/246/2.html",
+   "title": "La Junta fija cuándo habrá que llevar mascarilla en los centros de salud y residencias este invierno",
+   "sub": "La orden vale para toda la temporada y afecta también a los centros de Alcalá; con los datos del 23 de diciembre, Andalucía estaba por debajo del umbral epidémico",
+   "caption": "Mascarilla quirúrgica, el tipo mínimo que exige la orden de la Junta de Andalucía.",
+   "foto": "mascarilla-quirurgica-orden-junta-2026.jpg",
+   "fotocredito": "AlexChirkin / Wikimedia Commons (CC0)",
+   "claves": [
+    "Una orden de la Junta de Andalucía publicada el 23 de diciembre de 2026 regula el uso de mascarillas en centros sanitarios y sociosanitarios, públicos y privados.",
+    "La mascarilla será obligatoria en todos los centros si Andalucía llega al nivel epidémico alto de infecciones respiratorias.",
+    "En un brote, será obligatoria en la unidad o el centro afectado cuando enferme al menos el 20 % de los pacientes o residentes expuestos.",
+    "Las personas con síntomas respiratorios tienen recomendada la mascarilla en cualquier momento al entrar en estos centros."
+   ],
+   "body": [
+    "La Junta de Andalucía ha publicado en su boletín oficial (BOJA) del 23 de diciembre de 2026 una orden que establece cuándo se recomienda y cuándo se obliga a llevar mascarilla en los centros sanitarios y sociosanitarios, públicos y privados. Se aplica también en los centros de salud, clínicas y residencias de Alcalá de Guadaíra.",
+    "La norma no impone una obligación general desde el primer día. Fija unos niveles y las medidas se activan o se retiran según evolucionen los contagios. La Consejería de Presidencia, Sanidad y Emergencias explica que así no tendrá que aprobar una orden nueva cada vez.",
+    "## La situación actual",
+    "La nota de la Consejería, del mismo día 23, sitúa la tasa de infecciones respiratorias agudas en Andalucía en 350,5 casos por cada 100.000 habitantes. El umbral epidémico está en 388. La de síndrome gripal es de 9,7 casos, frente a un umbral de 18,32. La Junta prevé que la circulación de virus aumente próximamente, como cada invierno. No da datos por municipios.",
+    "## Cuándo se recomienda",
+    "Se recomendará a todas las personas que entren en estos centros, trabajadores incluidos, cuando Andalucía alcance al menos el nivel epidémico bajo. También cuando la incidencia en la atención primaria del distrito sanitario supere el doble de su tasa basal, o cuando se detecten brotes en los centros. A quien tenga síntomas de infección respiratoria se le recomienda siempre.",
+    "## Cuándo será obligatoria",
+    "Será obligatoria en todos los centros de Andalucía con el nivel epidémico alto o superior. Con el nivel medio, la Secretaría General de Salud Pública podrá decidirlo. Además, se exigirá en los centros concretos del Servicio Andaluz de Salud que lleven al menos tres de los últimos siete días en las fases II o III del plan de alta frecuentación, si la incidencia de su distrito supera el triple de la basal. Para los privados se aplican niveles equivalentes.",
+    "En los brotes, la obligación afecta a la unidad o el centro donde haya enfermado al menos el 20 % de los pacientes o residentes expuestos. Hasta ahora el límite era el 30 %. La temporada pasada se notificaron 229 brotes en residencias de mayores andaluzas, y 56 superaron ese 20 %.",
+    "## Qué mascarilla sirve y quién queda exento",
+    "Tiene que ser quirúrgica o de más protección. No valen las higiénicas ni las que llevan válvula de exhalación. Los centros deben anunciar en la entrada las medidas en vigor y dar una mascarilla quirúrgica a quien llegue sin ella.",
+    "Están exentos los menores de seis años, las personas con determinadas condiciones clínicas, discapacidad o dependencia, y los pacientes y residentes mientras estén en su habitación. Las medidas se mantienen dos semanas más después de que desaparezca la causa; en los brotes, hasta que se cierran.",
+    "La Consejería recuerda que la vacunación es una herramienta fundamental para evitar los casos graves. La Junta programó en Alcalá <a href='#supersabado-vacunacion-gripe-covid-centro-comercial-los-alcores-12-diciembre'>una jornada de vacunación sin cita</a> el 12 de diciembre.",
+    "<span class='howto'><b>Lo práctico.</b> Con síntomas respiratorios, la mascarilla está recomendada siempre en centros sanitarios y residencias. Tipo válido: quirúrgica o superior, sin válvula. Si no se lleva, la facilita el centro. Vigencia de la orden: hasta el 24 de mayo de 2027. Texto completo: <a href='https://www.juntadeandalucia.es/boja/2026/246/2.html'>BOJA número 246</a>.</span>"
+   ],
+   "seo": [
+    "mascarillas-centros-sanitarios-alcala-orden-junta",
+    "Mascarillas en centros de salud: cuándo serán obligatorias",
+    "Una orden de la Junta fija cuándo se recomienda o se obliga a llevar mascarilla en centros de salud, hospitales y residencias, también en Alcalá.",
+    [
+     "mascarillas",
+     "centros de salud",
+     "residencias de mayores",
+     "infecciones respiratorias",
+     "Junta de Andalucía",
+     "BOJA"
+    ]
+   ]
+  },
+  {
+   "id": "cd-mosquito-juvenil-division-honor-pedro-rivera-sustituye-perotti",
+   "sec": "deportes",
+   "kicker": "Fútbol",
+   "iso": "2026-12-26",
+   "hora": "22:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Banquillo",
+   "fuente_url": "https://elbanquilloweb.com/2026/12/26/relevo-en-el-banquillo-del-juvenil-de-division-de-honor-del-mosquito/",
+   "title": "El Mosquito cambia de entrenador en su juvenil de División de Honor: Pedro Rivera releva a Javier Perotti",
+   "sub": "El equipo de Alcalá lleva siete jornadas sin ganar y cierra la primera vuelta un punto por encima del descenso",
+   "caption": "Dos técnicos en un campo de fútbol, en la imagen con la que El Banquillo informa del relevo en el CD Mosquito.",
+   "foto": "mosquito-juvenil-relevo-banquillo-diciembre-2026.jpg",
+   "fotocredito": "El Banquillo",
+   "claves": [
+    "Pedro Rivera, procedente de la cantera de la AD Nervión, es el nuevo entrenador del juvenil de División de Honor del CD Mosquito.",
+    "Javier Perotti se despidió de la plantilla el lunes 21 de diciembre de 2026, un día después de perder 2-0 en Granada.",
+    "El equipo suma cinco derrotas y dos empates en las últimas siete jornadas y no gana desde el 8 de noviembre.",
+    "La liga vuelve el 10 de enero de 2027, con la primera jornada de la segunda vuelta."
+   ],
+   "body": [
+    "El CD Mosquito, de Alcalá de Guadaíra, ha cambiado de entrenador en su equipo juvenil de División de Honor. Pedro Rivera, que llega de la cantera de la AD Nervión, sustituye a Javier Perotti, que se despidió de los jugadores el lunes 21 de diciembre de 2026, según informa El Banquillo.",
+    "La decisión la tomó la coordinación de cantera del club después de la derrota del domingo 20 en Granada, por 2-0. El parón de Navidad deja al nuevo técnico unos días para trabajar con la plantilla antes de volver a competir.",
+    "## Sin ganar desde el 8 de noviembre",
+    "El motivo son los resultados del último tramo. El juvenil alcalareño ha perdido cinco partidos y empatado dos en las últimas siete jornadas, y su última victoria fue el 8 de noviembre. Pese a esa racha, El Banquillo destaca que no ha estado en puestos de descenso en ninguna jornada de la primera vuelta. Llega a la mitad del campeonato con un punto de margen sobre esa zona.",
+    "Perotti había cogido el equipo en mayo. Relevó a Jaime Rodríguez, el técnico que llevó al equipo desde la Segunda Andaluza hasta la División de Honor en temporadas consecutivas y lo clasificó para la Copa del Rey de su categoría. Rodríguez se marchó entonces al CD Alcalá.",
+    "## El objetivo, seguir en la máxima categoría",
+    "La División de Honor es la primera categoría nacional del fútbol juvenil y el Mosquito juega en ella su segunda temporada. El objetivo para la segunda vuelta es la permanencia.",
+    "En el mismo grupo están los juveniles del Sevilla FC y del Real Betis. El Sevilla visitó Alcalá esta temporada con otra de sus categorías y <a href='#sevilla-fc-gana-alcala-cup-2026-almeria-penaltis-final'>ganó la Alcalá Cup</a>.",
+    "La competición se reanuda el 10 de enero de 2027, con el comienzo de la segunda vuelta. Ese será el primer partido de Liga de Rivera en el banquillo del Mosquito."
+   ],
+   "seo": [
+    "cd-mosquito-juvenil-pedro-rivera-entrenador",
+    "CD Mosquito: Pedro Rivera, nuevo técnico del juvenil",
+    "Pedro Rivera sustituye a Javier Perotti en el juvenil de División de Honor del CD Mosquito de Alcalá, que no gana desde el 8 de noviembre de 2026.",
+    [
+     "CD Mosquito",
+     "Pedro Rivera",
+     "Javier Perotti",
+     "División de Honor juvenil",
+     "fútbol base",
+     "Alcalá de Guadaíra"
+    ]
+   ]
+  },
+  {
+   "id": "jovenes-hermandades-oracion-san-juan-evangelista-santiago-26-diciembre",
+   "sec": "hermandades",
+   "kicker": "Hermandades",
+   "iso": "2026-12-26",
+   "hora": "22:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad del Cautivo (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1204202778922270",
+   "title": "Los jóvenes de las hermandades de Alcalá se reúnen en su oración a San Juan Evangelista",
+   "sub": "Ángela Vilches, de la Hermandad del Cautivo, dio la charla del encuentro, que organizan el Consejo y la Hermandad de Jesús",
+   "caption": "Asistentes a la oración de los jóvenes a San Juan Evangelista, el 26 de diciembre de 2026 en Alcalá de Guadaíra.",
+   "foto": "oracion-jovenes-hermandades-san-juan-26-diciembre-2026.jpg",
+   "fotocredito": "Facebook de la Hermandad del Cautivo",
+   "claves": [
+    "Los jóvenes de las hermandades de Alcalá de Guadaíra celebraron el sábado 26 de diciembre de 2026 su oración a San Juan Evangelista.",
+    "La organizan el Consejo General de Hermandades y Cofradías y la Hermandad de Jesús, con convocatoria en la parroquia de Santiago el Mayor.",
+    "El Santo Entierro celebra el lunes 4 de enero, desde las 16.00, una chocolatada en La Plazuela.",
+    "La Hermandad del Cautivo ha aplazado al viernes 29 de enero, a las 20.00, su misa de hermandad."
+   ],
+   "body": [
+    "Los jóvenes de las hermandades de Alcalá de Guadaíra se reunieron el sábado 26 de diciembre de 2026 en la oración a San Juan Evangelista que organizan el Consejo General de Hermandades y Cofradías y la Hermandad de Jesús. La Hermandad del Cautivo ha contado el encuentro y ha publicado las fotos en su perfil de Facebook.",
+    "La cita estaba convocada a las 13.00 en la parroquia de Santiago el Mayor. <a href='https://www.consejohermandadesalcala.es/2026/12/20/oracion-juvenil-a-san-juan-6/'>El programa del Consejo</a> incluía una charla sobre San Juan, una celebración de la Palabra ante la imagen que Antonio Illanes talló en 1942 y un rato de convivencia.",
+    "Ángela Vilches García, hermana del Cautivo, dio la charla, sobre la vida de San Juan y su relación con la juventud, según la publicación. El presidente del Consejo, Enrique Ruiz, animó a los jóvenes a seguir participando en sus hermandades.",
+    "## Misas de San Juan este domingo",
+    "La festividad de San Juan Evangelista es el 27 de diciembre. Este domingo, la Hermandad del Perdón celebra su misa a las 12.00 en la parroquia de la Inmaculada Concepción, y la del Santo Entierro, a las 19.00 en su capilla. Los demás cultos están en <a href='#cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro'>la agenda de misas de Navidad</a>.",
+    "## Cartel del Dulce Nombre y chocolatada en La Plazuela",
+    "El miércoles 30 de diciembre, la Hermandad del Dulce Nombre presenta en la parroquia de San Sebastián el cartel de su 75.º aniversario. Es obra de José Cabrera Lasso de la Vega y se descubrirá al terminar la misa de réquiem por Manuel Pineda Calderón, según ha publicado la hermandad en Facebook.",
+    "El lunes 4 de enero de 2027, el Santo Entierro organiza una chocolatada de Navidad en La Plazuela, desde las 16.00, en el local que está junto a la farmacia. Habrá chocolate y buñuelos, y el grupo joven venderá pulseras y broches.",
+    "La Hermandad del Cautivo, por su parte, ha aplazado la misa de hermandad que tenía prevista para el 25 de diciembre. Será el viernes 29 de enero de 2027, a las 20.00, en la parroquia de San Sebastián.",
+    "<span class='howto'><b>Próximas citas.</b> Domingo 27 de diciembre: misas de San Juan, 12.00, Inmaculada Concepción (Perdón), y 19.00, capilla del Santo Entierro. Miércoles 30: cartel del 75.º aniversario del Dulce Nombre, San Sebastián. Lunes 4 de enero: chocolatada del Santo Entierro, desde las 16.00, La Plazuela. Viernes 29 de enero: misa del Cautivo, 20.00, San Sebastián.</span>"
+   ],
+   "seo": [
+    "jovenes-hermandades-alcala-oracion-san-juan",
+    "Jóvenes cofrades de Alcalá, en la oración a San Juan",
+    "Los jóvenes de las hermandades de Alcalá de Guadaíra celebran la oración a San Juan Evangelista el 26 de diciembre. Estas son las próximas citas cofrades.",
+    [
+     "San Juan Evangelista",
+     "Consejo de Hermandades de Alcalá",
+     "Hermandad de Jesús",
+     "Hermandad del Cautivo",
+     "Santo Entierro",
+     "Dulce Nombre"
+    ]
+   ]
+  },
+  {
+   "id": "zambomba-flamenca-asociacion-vecinos-los-lirios-rocio-serrano",
+   "sec": "alcala",
+   "kicker": "Barrios",
+   "iso": "2026-12-26",
+   "hora": "22:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1651570737015266",
+   "title": "Rocío Serrano y su familia llevan la zambomba flamenca a los vecinos de Los Lirios, en Alcalá",
+   "sub": "La asociación vecinal reunió a los vecinos en la tarde del sábado 26 de diciembre",
+   "caption": "Asistentes a la zambomba de la Asociación de Vecinos Los Lirios, con la delegada de Igualdad, Abril Castillo.",
+   "foto": "zambomba-los-lirios-26-diciembre-2026.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La Asociación de Vecinos Los Lirios, de Alcalá de Guadaíra, celebró el sábado 26 de diciembre de 2026 una zambomba flamenca.",
+    "La actuación corrió a cargo de Rocío Serrano y su familia."
+   ],
+   "body": [
+    "La Asociación de Vecinos Los Lirios, de Alcalá de Guadaíra, celebró en la tarde del sábado 26 de diciembre de 2026 una zambomba flamenca a cargo de Rocío Serrano y su familia. Lo ha publicado el Ayuntamiento en su perfil de Facebook, con varias fotos de la reunión.",
+    "A la zambomba asistió la delegada municipal de Igualdad, Abril Castillo Sarmiento. Las imágenes muestran a los músicos sobre un pequeño escenario y a los vecinos sentados en las mesas del local de la asociación, cubierto con un toldo y adornado con espumillón.",
+    "Los villancicos flamencos han pasado este mes por varios barrios y hermandades. San Mateo reunió a sus vecinos el día 12 en <a href='#san-mateo-v-zambomba-vecinos-cartero-real-balance'>su V Zambomba</a>, y el Dulce Nombre celebró el 20 en el Cortijo Pallarés <a href='#dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion'>la primera de la hermandad</a>. Para este mismo sábado también había una prevista en los Salesianos, después del <a href='#rocio-iii-concierto-villancicos-coro-salesianos-26-diciembre'>concierto de villancicos del coro del Rocío</a>.",
+    "El jueves 31 de diciembre habrá música en la calle. <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a>, el programa de la Asociación de Hosteleros, empieza a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro. El 6 de enero habrá otra sesión, a las 18.00, en la plaza del Cabildo."
+   ],
+   "seo": [
+    "zambomba-flamenca-los-lirios-alcala",
+    "Zambomba flamenca en Los Lirios, en Alcalá de Guadaíra",
+    "La Asociación de Vecinos Los Lirios de Alcalá de Guadaíra celebró el 26 de diciembre de 2026 una zambomba flamenca con Rocío Serrano y su familia.",
+    [
+     "Los Lirios",
+     "zambomba flamenca",
+     "Rocío Serrano",
+     "Navidad 2026",
+     "asociaciones de vecinos"
     ]
    ]
   },
@@ -1999,28 +2188,31 @@ window.EP = {
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10102/alcala-celebra-este-domingo-la-ciudad-de-los-cuentos-de-navidad-con-espectaculos-talleres-y-actividades-infantiles-en-la-harinera",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10108/la-harinera-del-guadaira-sera-este-domingo-la-ciudad-de-los-cuentos-de-navidad-con-espectaculos-talleres-y-actividades-para-toda-la-familia",
    "title": "«La ciudad de los cuentos de Navidad» llena la Harinera el domingo 27 con cuatro obras infantiles y talleres",
    "sub": "Las representaciones empiezan a las 12.30 y los talleres, el pasaporte de pruebas y el concurso de postales cierran a las 18.30",
-   "caption": "Cartel de «La ciudad de los cuentos de Navidad», en el exterior de la Harinera del Guadaíra el 27 de diciembre.",
-   "foto": "ciudad-cuentos-navidad-aplazada-27-diciembre-cartel-of.jpg",
+   "caption": "Imagen municipal de «La ciudad de los cuentos de Navidad», que se celebra el 27 de diciembre en la Harinera del Guadaíra.",
+   "foto": "ciudad-cuentos-navidad-harinera-27-diciembre-2026.jpg",
    "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
    "encuadre": "contain",
    "claves": [
     "«La ciudad de los cuentos de Navidad» se celebra el domingo 27 de diciembre de 2026, de 12.00 a 20.00, en el exterior de la Harinera del Guadaíra, en Alcalá de Guadaíra.",
     "Habrá cuatro representaciones infantiles: a las 12.30, a las 14.00, a las 16.00 y a las 17.30.",
     "Los talleres, el pintacaras, la globoflexia y el concurso de postales funcionan de 12.00 a 18.30.",
+    "El Ayuntamiento confirma un espectáculo de luces, una nevada al caer la tarde, proyecciones y una zona de comida.",
     "La organizan las delegaciones municipales de Cultura, Patrimonio y Museos y de Turismo."
    ],
    "body": [
     "El Ayuntamiento de Alcalá de Guadaíra ha publicado el programa completo de «La ciudad de los cuentos de Navidad», que se celebra el domingo 27 de diciembre de 2026, de 12.00 a 20.00, en el exterior de la Harinera del Guadaíra. La jornada incluye cuatro representaciones inspiradas en cuentos y una franja de talleres continuos para niños.",
-    "La cita estaba prevista para el domingo 20, pero el Ayuntamiento <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>la aplazó una semana por la previsión de lluvia</a>. Para el domingo 27, la Agencia Estatal de Meteorología (AEMET) prevé en Alcalá cielo poco nuboso, una máxima de 19 grados y un 0 % de probabilidad de lluvia, según su predicción de la noche del lunes 21.",
+    "La cita estaba prevista para el domingo 20, pero el Ayuntamiento <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>la aplazó una semana por la previsión de lluvia</a>. Para el domingo 27, la Agencia Estatal de Meteorología (AEMET) prevé en Alcalá una máxima de 19 grados, una mínima de cuatro y un 0 % de probabilidad de lluvia, según su predicción de la noche del sábado 26.",
     "## Cuatro obras a lo largo del día",
     "Las representaciones empiezan a las 12.30 con «La Navidad de Ernesto y Celestina». A las 14.00 llega «Una Navidad con Pippi»; a las 16.00, «Anoche», y a las 17.30, «Un copo de nieve en el bolsillo». El Ayuntamiento no ha detallado qué compañías las interpretan.",
-    "Entre las 12.00 y las 18.30 habrá actividades continuas: talleres creativos, pintacaras, globoflexia, creación de máscaras de fantasía y un taller para rellenar un miniroscón de Reyes. A ello se suman un castillo hinchable, el concurso de postales navideñas y un pasaporte de pruebas que se entrega a las 12.00 y sirve para recorrer las actividades.",
-    "El delegado de Cultura, Patrimonio y Museos, Christopher Rivas (Andalucía Por Sí), defiende en la nota municipal que «los cuentos tienen la capacidad de despertar la imaginación y reunir a distintas generaciones». La jornada la organizan su delegación y la de Turismo. En el primer anuncio, el Ayuntamiento citó también un espectáculo de luces y una nevada al final de la tarde.",
+    "Entre las 12.00 y las 18.30 habrá actividades continuas: talleres creativos, pintacaras, globoflexia, creación de máscaras de fantasía y un taller para rellenar un miniroscón de Reyes, que cada participante se lleva a casa junto con un delantal. A ello se suman un castillo hinchable, el concurso de postales navideñas y un pasaporte de pruebas que se entrega a las 12.00 y sirve para recorrer las actividades.",
+    "## Luces, nevada y puestos de comida",
+    "En una segunda nota, publicada el sábado 26, el Ayuntamiento confirma que habrá proyecciones, un espectáculo de luces y una nevada. El programa sitúa las luces y la nevada «al caer la tarde», sin una hora exacta. También anuncia una zona de restauración, con un «food truck» (furgoneta de comida) y un puesto de buñuelos.",
+    "El delegado de Cultura, Patrimonio y Museos, Christopher Rivas (Andalucía Por Sí), defiende en la nota municipal que «los cuentos tienen la capacidad de despertar la imaginación y reunir a distintas generaciones». La jornada la organizan su delegación y la de Turismo.",
     "Ese mismo domingo coinciden en Alcalá <a href='#i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda'>la I San Silvestre Solidaria</a>, por la mañana desde el Club de Tenis Oromana, y otras citas que recoge <a href='#semana-navidad-alcala-21-27-diciembre-agenda-pleno-pregon-harinera'>la agenda de la semana de Navidad</a>.",
-    "<span class='howto'><b>Lo práctico.</b> Domingo 27 de diciembre, de 12.00 a 20.00, exterior de la Harinera del Guadaíra. Entrega de pasaportes, 12.00. Obras: 12.30, 14.00, 16.00 y 17.30. Talleres y concurso de postales, hasta las 18.30. La nota municipal no indica que haga falta inscripción.</span>"
+    "<span class='howto'><b>Lo práctico.</b> Domingo 27 de diciembre, de 12.00 a 20.00, exterior de la Harinera del Guadaíra. Entrega de pasaportes, 12.00. Obras: 12.30, 14.00, 16.00 y 17.30. Talleres y concurso de postales, hasta las 18.30. Luces y nevada, al caer la tarde. Comida: furgoneta y puesto de buñuelos. La nota municipal no indica que haga falta inscripción.</span>"
    ],
    "seo": [
     "ciudad-cuentos-navidad-alcala-programa-harinera",
@@ -2034,7 +2226,8 @@ window.EP = {
      "Christopher Rivas",
      "agenda de Alcalá"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-26T22:16"
   },
   {
    "id": "aira-cinco-recolectores-renting-1577336-euros-materia-organica",
