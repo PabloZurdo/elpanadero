@@ -528,6 +528,61 @@ window.EP = {
    ]
   },
   {
+   "id": "presupuesto-2027-alcala-analisis-expediente-deuda-ingresos-personal-consolidacion",
+   "sec": "politica",
+   "kicker": "Presupuesto 2027",
+   "iso": "2026-12-26",
+   "hora": "17:31",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://ciudadalcala.sedelectronica.es/preview-document/c95f8129-dc1e-414e-bcd2-87de53fb054b",
+   "title": "El presupuesto de Alcalá para 2027 da dos cifras de deuda y suma mal un porcentaje",
+   "sub": "El expediente sí explica los 15 millones de diferencia en las cuentas consolidadas; Intervención informa a favor, con reservas sobre los ingresos y la plantilla",
+   "caption": "Total de seis ingresos municipales que analiza la Intervención: liquidaciones de 2024 y 2025, avance de 2026, con el año sin cerrar, y previsión de 2027.",
+   "foto": "presupuesto-2027-alcala-analisis-expediente-deuda-ingresos-personal-consolidacion-gfx.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "claves": [
+    "El presupuesto de 2027 de Alcalá de Guadaíra recoge dos cifras de deuda para el cierre de ese año: 62,8 y 61,3 millones de euros.",
+    "La tabla de la deuda da un 75,988 %, pero sus filas suman un 85,473 %. El cálculo que se compara con el límite legal es otro y da un 61,2 %.",
+    "Los 15 millones de diferencia en las cuentas consolidadas son operaciones entre el Ayuntamiento y sus empresas, y el expediente los descuenta.",
+    "La Intervención ve sin justificación técnica individualizada parte de los ingresos previstos, aunque informa a favor del presupuesto."
+   ],
+   "body": [
+    "El presupuesto de 2027 de Alcalá de Guadaíra recoge dos cifras distintas de deuda para el cierre de ese año y un porcentaje mal sumado, según ha comprobado El Panadero en <a href='https://ciudadalcala.sedelectronica.es/preview-document/c95f8129-dc1e-414e-bcd2-87de53fb054b'>el expediente 10239/2026</a>. En cambio, los 15 millones de euros de diferencia en las cuentas consolidadas están explicados en el propio documento.",
+    "El expediente, de 1.808 páginas, está expuesto al público tras <a href='#presupuesto-2027-aprobado-pleno-oposicion-abandona-salon'>la aprobación inicial del 22 de diciembre</a>. Este análisis coteja sus tablas e informes con los puntos que planteó Izquierda Alcalareña en <a href='#presupuesto-2027-izquierda-alcalarena-reclamacion-deuda-personal-exposicion-publica'>su reclamación</a>.",
+    "## La deuda: dos totales y una suma incompleta",
+    "La tabla anual sitúa la deuda en 62.816.762,84 euros al terminar 2027. La mensual, en 61.286.070,85. La primera cuenta entero un préstamo de 11,13 millones para la empresa municipal VIVE; la segunda, solo los 9,54 millones que se habrían dispuesto hasta diciembre. Esa brecha sería de 1.589.714,28 euros, pero el total mensual no descuenta una cuota de 59.022,29 que sí resta en su fila. Por eso la diferencia queda en 1.530.691,99 euros.",
+    "La tabla anual fija la deuda viva en el 75,988 %, pero sus filas suman un 85,473 %. Los 9,49 puntos que faltan coinciden con el préstamo de Caja Rural del Sur. La tabla no indica sobre qué ingresos calcula ese porcentaje.",
+    "El error no afecta al control del límite legal, que va en otro documento. Ahí la deuda, con la cifra más alta, equivale al 61,2 % de los ingresos corrientes del ejercicio anterior. El expediente sitúa en el 75 % el tope general para endeudarse sin autorización del órgano de tutela. La deuda crece un 10,3 % sobre los 56,9 millones previstos al cierre de 2026.",
+    "## Los 15 millones del consolidado",
+    "Los 198,8 millones de gasto son la suma del Ayuntamiento, Aira y VIVE. De ahí se descuentan 15.034.810,37 euros que el Ayuntamiento transfiere a sus empresas, para no contarlos dos veces. Tras el ajuste, gastos e ingresos coinciden: 183.761.996,12 euros.",
+    "## Ingresos: 28,2 millones en seis conceptos",
+    "La Intervención municipal se detiene en seis ingresos, entre ellos la plusvalía, el impuesto de construcciones (ICIO) y las licencias urbanísticas. Sumaron 14,7 millones en 2024 y 11,2 en 2025. Para 2026 se presupuestaron unos 21,8 y el avance da 13,5, con el año sin cerrar. Para 2027 se prevén 28,2. El ICIO pasa de los 4,4 millones de ese avance a 10,2.",
+    "El informe económico del Ayuntamiento atribuye 4,24 millones del ICIO a plantas fotovoltaicas y prevé otros 4,96 por la prestación que pagan los proyectos de energía en suelo rústico. La Intervención considera que las subidas ligadas a esos proyectos carecen de «justificación técnica individualizada». Advierte de que, si no llegan, el ahorro neto podría ser negativo.",
+    "La Intervención calcula una capacidad de financiación consolidada de 3,35 millones y concluye que el proyecto cumple el objetivo de estabilidad. El resultado depende de que no se ejecuten 54,08 millones del gasto municipal, según lo ocurrido en 2025. Precisa que una mejora por no ejecutar gasto no equivale a una mejor situación económica. El Ayuntamiento tiene además un plan económico-financiero para 2026 y 2027 por incumplir en 2025 la estabilidad y la regla de gasto. El informe de la Intervención sobre el presupuesto es favorable, con salvedades sobre esos ingresos y la plantilla.",
+    "## Personal: siete millones más, sin desglose por causas",
+    "El gasto de personal sube de 35,75 a 42,80 millones, un 19,7 %. La Intervención lo atribuye a las subidas salariales de 2025, 2026 y 2027, a vacantes que no tenían dotación y a cambios en la plantilla, pero no detalla cuánto supone cada causa. Según un cálculo de El Panadero, aplicar las subidas salariales a todo el capítulo explicaría unos 3,3 de los 7,04 millones, incluido un 0,5 % de 2026 que depende del IPC.",
+    "No se puede comprobar el aumento de 2,86 millones que Izquierda Alcalareña atribuye al informe de Recursos Humanos. Ese informe, la memoria de cambios y las plantillas se citan en el expediente, pero ninguna página publicada lleva sus códigos de validación. La Intervención señala también que no consta una memoria económica de las plazas que se crean y se amortizan.",
+    "<span class='howto'><b>Qué viene ahora.</b> El plazo para consultar el expediente y presentar reclamaciones es de 15 días hábiles desde el 24 de diciembre de 2026. Las resuelve el Pleno. El gobierno municipal prevé la aprobación definitiva en enero de 2027.</span>"
+   ],
+   "seo": [
+    "presupuesto-2027-alcala-analisis-deuda-ingresos-personal",
+    "Presupuesto 2027 de Alcalá: análisis de deuda e ingresos",
+    "El expediente del presupuesto 2027 de Alcalá de Guadaíra da dos cifras de deuda, suma mal un porcentaje y sí explica los 15 millones del consolidado.",
+    [
+     "presupuesto municipal 2027",
+     "deuda municipal",
+     "Intervención municipal",
+     "ICIO",
+     "gasto de personal",
+     "VIVE Alcalá",
+     "Aira",
+     "Ayuntamiento de Alcalá de Guadaíra"
+    ]
+   ]
+  },
+  {
    "id": "rocio-iii-concierto-villancicos-coro-salesianos-26-diciembre",
    "sec": "hermandades",
    "kicker": "Hermandad del Rocío",
