@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-26",
+  "actualizado": "2026-12-27",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "centro-civico-medina-de-haro-inaugurado-distrito-este-juegos-tradicionales",
-    "fecha": "2026-12-12"
-   },
    {
     "id": "priscila-moreno-aira-devuelve-1200-euros-cartilla-pablo-vi",
     "fecha": "2026-12-13"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "afar-navidad-mayores-soledad-desayuno-christmas-personas-sin-hogar",
     "fecha": "2026-12-26"
+   },
+   {
+    "id": "zambomba-flamenca-asociacion-vecinos-los-lirios-rocio-serrano",
+    "fecha": "2026-12-27"
    }
   ]
  },
@@ -149,16 +149,10 @@ window.EP = {
    "hasta": "2027-01-16"
   },
   {
-   "cuando": "27 dic, 10.00",
-   "que": "I San Silvestre Solidaria de Alcalá (5 km)",
-   "donde": "Club de Tenis Oromana",
-   "hasta": "2026-12-27"
-  },
-  {
-   "cuando": "30 dic",
+   "cuando": "Mié 30 dic, 20.30",
    "que": "Presentación del cartel del 75.º aniversario del Dulce Nombre, de José Cabrera Lasso de la Vega, tras la misa de réquiem por Manuel Pineda Calderón",
    "donde": "Parroquia de San Sebastián",
-   "noticia": "jovenes-hermandades-oracion-san-juan-evangelista-santiago-26-diciembre",
+   "noticia": "dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027",
    "hasta": "2026-12-30"
   },
   {
@@ -176,9 +170,9 @@ window.EP = {
    "hasta": "2026-12-31"
   },
   {
-   "cuando": "Sáb 2 ene",
+   "cuando": "Sáb 2 ene, 17.00",
    "que": "Procesión del Niño Dios de la Hermandad de la Amargura",
-   "donde": "Calles de la feligresía",
+   "donde": "Salida: parroquia de San Sebastián",
    "noticia": "amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades",
    "hasta": "2027-01-02"
   },
@@ -193,7 +187,7 @@ window.EP = {
    "cuando": "Lun 28 dic, 9.00",
    "que": "Actividades Multideportivas de Navidad (también 29 y 30 dic y 4, 7 y 8 ene)",
    "donde": "Complejos deportivos Malasmañanas y Distrito Sur",
-   "noticia": "campus-navidad-multideportivas-malasmananas-distrito-sur",
+   "noticia": null,
    "hasta": "2027-01-08"
   },
   {
@@ -231,25 +225,11 @@ window.EP = {
    "hasta": "2027-01-05"
   },
   {
-   "cuando": "Sáb 26 dic, 16.30",
-   "que": "Rosco de Reyes Solidario de la Hermandad de la Tercera Palabra (aplazado del día 19 por la lluvia)",
-   "donde": "La Plazuela",
-   "noticia": "rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra",
-   "hasta": "2026-12-26"
-  },
-  {
    "cuando": "Dom 27 dic, 12.00-20.00",
    "que": "«La ciudad de los cuentos de Navidad»: cuatro obras infantiles (12.30, 14.00, 16.00 y 17.30), talleres, luces y nevada al caer la tarde",
    "donde": "Exterior de la Harinera del Guadaíra",
    "noticia": "ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil",
    "hasta": "2026-12-27"
-  },
-  {
-   "cuando": "Desde el vie 11 dic",
-   "que": "Nacimiento del Consejo de Hermandades (11.30-13.30 y 18.00-20.00; consulta los días de cierre)",
-   "donde": "Calle Nuestra Señora del Águila, 30",
-   "noticia": "nacimiento-consejo-hermandades-sede-calle-aguila-horario",
-   "hasta": "2027-01-05"
   },
   {
    "cuando": "Hasta el 10 ene, 11.00-14.00 y 18.00-21.00",
@@ -371,20 +351,6 @@ window.EP = {
    "hasta": "2027-01-06"
   },
   {
-   "cuando": "Sáb 26 dic, 12.00",
-   "que": "Misa de San Juan Evangelista de la Hermandad de Jesús y oración de los jóvenes",
-   "donde": "Hermandad de Jesús (sede: parroquia de Santiago el Mayor)",
-   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
-   "hasta": "2026-12-26"
-  },
-  {
-   "cuando": "Sáb 26 dic, 16.30-19.00",
-   "que": "Cartero Real de la Divina Pastora",
-   "donde": "Patio de la parroquia de San Agustín",
-   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
-   "hasta": "2026-12-26"
-  },
-  {
    "cuando": "Dom 27 dic, 19.00",
    "que": "Misa de San Juan Evangelista del Santo Entierro",
    "donde": "Capilla del Santo Entierro",
@@ -392,15 +358,15 @@ window.EP = {
    "hasta": "2026-12-27"
   },
   {
-   "cuando": "Lun 28 dic",
+   "cuando": "Lun 28 dic, 10.30",
    "que": "Torneo infantil de ajedrez",
    "donde": "Biblioteca Editor José Manuel Lara",
    "noticia": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
    "hasta": "2026-12-28"
   },
   {
-   "cuando": "Mié 30 dic",
-   "que": "Talleres navideños infantiles",
+   "cuando": "Mié 30 dic, 10.30-13.30",
+   "que": "Talleres de cuentos navideños con Diego Magdaleno",
    "donde": "Biblioteca Editor José Manuel Lara",
    "noticia": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
    "hasta": "2026-12-30"
@@ -455,13 +421,6 @@ window.EP = {
    "hasta": "2027-01-06"
   },
   {
-   "cuando": "Sáb 26 dic, 18.30",
-   "que": "III Concierto de Villancicos del Coro del Rocío (chocolate con churros desde las 16.30)",
-   "donde": "Capilla de los Salesianos",
-   "noticia": "rocio-iii-concierto-villancicos-coro-salesianos-26-diciembre",
-   "hasta": "2026-12-26"
-  },
-  {
    "cuando": "Mié 6 ene, 13.00",
    "que": "Concurso de balcones y fachadas de ReyeSilos (decoración puesta antes de esa hora)",
    "donde": "Recorrido de la Cabalgata ReyeSilos",
@@ -481,9 +440,197 @@ window.EP = {
    "donde": "La Plazuela, local junto a la farmacia",
    "noticia": "jovenes-hermandades-oracion-san-juan-evangelista-santiago-26-diciembre",
    "hasta": "2027-01-04"
+  },
+  {
+   "cuando": "Dom 27 dic, 13.00",
+   "que": "«Ecos de Navidad», concierto de la Orquesta de Cámara Ciudad de Alcalá y la Coral Polifónica (gratis)",
+   "donde": "Capilla de los Salesianos",
+   "noticia": "fin-de-semana-26-27-diciembre-planes-alcala-rosco-san-silvestre-belenes",
+   "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "Dom 27 dic, 16.00-21.00",
+   "que": "Belén viviente del Arrabal (entrada libre)",
+   "donde": "Arco del Arrabal",
+   "noticia": "fin-de-semana-26-27-diciembre-planes-alcala-rosco-san-silvestre-belenes",
+   "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "Dom 27 dic, 18.00",
+   "que": "Monólogo de Manolo Morera (con entrada)",
+   "donde": "Auditorio Riberas del Guadaíra",
+   "noticia": "fin-de-semana-26-27-diciembre-planes-alcala-rosco-san-silvestre-belenes",
+   "hasta": "2026-12-27"
+  },
+  {
+   "cuando": "Dom 3 ene, 12.30",
+   "que": "«Sones de la Cabalgata», concierto de la Banda Académica (gratis)",
+   "donde": "La Plazuela",
+   "noticia": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
+   "hasta": "2027-01-03"
+  },
+  {
+   "cuando": "Dom 3 ene",
+   "que": "Procesión infantil del Dulce Nombre de Jesús y función navideña",
+   "donde": "Parroquia de San Sebastián",
+   "noticia": "dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027",
+   "hasta": "2027-01-03"
+  },
+  {
+   "cuando": "Hasta el 10 ene",
+   "que": "«Una mirada diminuta», fotografías de Roberto Rogelio Andrade",
+   "donde": "Club social de El Eucaliptal",
+   "noticia": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
+   "hasta": "2027-01-10"
+  },
+  {
+   "cuando": "Hasta el 17 ene",
+   "que": "«El paisaje en los viajes de Ramón Gaya», exposición",
+   "donde": "Museo de Alcalá",
+   "noticia": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
+   "hasta": "2027-01-17"
   }
  ],
  "noticias": [
+  {
+   "id": "dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027",
+   "sec": "hermandades",
+   "kicker": "Hermandad del Dulce Nombre",
+   "iso": "2026-12-27",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad del Dulce Nombre (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo?fbid=1483746300512507",
+   "title": "El Dulce Nombre abre el miércoles su 75.º aniversario con el cartel de José Cabrera Lasso de la Vega",
+   "sub": "La presentación será el 30 de diciembre a las 20.30, al terminar la misa de réquiem por Manuel Pineda Calderón, el escultor de la Virgen",
+   "caption": "La Virgen del Dulce Nombre de Alcalá de Guadaíra con el Niño, en una imagen difundida por su hermandad.",
+   "foto": "dulce-nombre-virgen-75-aniversario-2026.jpg",
+   "fotocredito": "Facebook de la Hermandad del Dulce Nombre",
+   "claves": [
+    "La Hermandad del Dulce Nombre presenta el cartel de su 75.º aniversario el miércoles 30 de diciembre de 2026, a las 20.30, en la parroquia de San Sebastián de Alcalá de Guadaíra.",
+    "El cartel es obra del pintor sevillano José Cabrera Lasso de la Vega, autor también del de la Semana Santa de Alcalá de 2022.",
+    "El programa incluye una procesión extraordinaria hasta el Ayuntamiento el sábado 11 de septiembre de 2027 y una misa presidida por el arzobispo de Sevilla el día 12.",
+    "Los actos se cierran el 30 de diciembre de 2027."
+   ],
+   "body": [
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra presenta el miércoles 30 de diciembre de 2026, a las 20.30, el cartel de su 75.º aniversario. El acto será en la parroquia de San Sebastián, al terminar la misa anual de réquiem por el escultor Manuel Pineda Calderón, según ha publicado la hermandad en su perfil de Facebook. Con él empieza un año de actos.",
+    "El cartel lo firma José Cabrera Lasso de la Vega. El pintor sevillano ya hizo el de la Semana Santa de Alcalá de 2022, dedicado a María Santísima de la Caridad, de la Hermandad del Soberano Poder.",
+    "La fecha recuerda la muerte de Pineda Calderón, el 30 de diciembre de 1974. Nacido en Alcalá en 1906, talló la imagen de la Virgen y fue uno de los fundadores de la hermandad. Sus restos descansan desde 1981 en la capilla de la titular, <a href='https://dulcenombrealcala.org/historia/'>según la historia que publica la corporación</a>.",
+    "## De Virgen del Águila a Dulce Nombre",
+    "La talla nació con otra advocación. La encargó la familia Beca Gutiérrez después de la destrucción de imágenes de 1936 y se bendijo el 15 de junio de 1937 como Virgen del Águila, en casa del escultor. En abril de 1940 pasó a la parroquia de San Sebastián.",
+    "Tomó el nombre de Dulce Nombre el 15 de abril de 1951 y en mayo de ese año hizo su primera procesión con él. La hermandad se fundó en 1952. Su lema es «La Caridad de Cristo nos impulsa». El logotipo del aniversario, un 75 con un corazón en llamas, es de Antonio Jaén Sánchez.",
+    "## Qué actos habrá en 2027",
+    "Según el programa que la hermandad presentó en septiembre, el primero del año será el domingo 3 de enero, con la procesión infantil del Dulce Nombre de Jesús y la función navideña. En febrero habrá un rosario de la Candelaria hasta la plaza de la Almazara. La Semana de la Caridad será del 5 al 11 de abril, con un festival benéfico el sábado 10 y una misa con la Virgen en La Plazuela el domingo 11.",
+    "En mayo, el obispo auxiliar de Sevilla Teodoro León Muñoz presidirá la función principal, y la procesión anual está fijada para el sábado 15. Ángel Gutiérrez Oliveros pronunciará el pregón del aniversario el domingo 5 de septiembre.",
+    "Los días centrales llegan en septiembre. Tras un triduo del 9 al 11, la Virgen saldrá el sábado 11 en procesión extraordinaria hasta el Ayuntamiento. El domingo 12, el arzobispo de Sevilla, José Ángel Saiz Meneses, presidirá la misa estacional. El programa sigue con una exposición en Sevilla en octubre y otra en Alcalá en noviembre, y termina el 30 de diciembre de 2027.",
+    "## Las citas de esta Navidad",
+    "Hasta el martes 29 se puede pedir <a href='#dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion'>la visita del Niño Jesús a los enfermos</a>, que será el 2 y el 3 de enero. La <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>Cabalgata de Reyes del día 5</a> dedica su carroza del Nacimiento al Dulce Nombre.",
+    "<span class='howto'><b>Presentación del cartel.</b> Miércoles 30 de diciembre de 2026, 20.30, parroquia de San Sebastián, al acabar la misa de réquiem. <b>Belén de la hermandad.</b> En la casa hermandad, hasta el 4 de enero: de lunes a viernes, de 18.30 a 20.30; sábados y domingos, de 11.30 a 13.30. Cierra el 1 y el 2 de enero.</span>"
+   ],
+   "seo": [
+    "dulce-nombre-alcala-75-aniversario-cartel",
+    "Dulce Nombre de Alcalá: cartel y actos del 75 aniversario",
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra presenta el 30 de diciembre el cartel de su 75.º aniversario. Fechas de los actos previstos en 2027.",
+    [
+     "Hermandad del Dulce Nombre",
+     "75 aniversario Dulce Nombre",
+     "José Cabrera Lasso de la Vega",
+     "Manuel Pineda Calderón",
+     "parroquia de San Sebastián",
+     "José Ángel Saiz Meneses"
+    ]
+   ]
+  },
+  {
+   "id": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
+   "sec": "cultura",
+   "kicker": "Agenda",
+   "iso": "2026-12-27",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "La semana en Alcalá, día a día: sorteo de las 107 viviendas, Precampanadas y procesión del Niño Dios",
+   "sub": "El ajedrez y los talleres infantiles de la biblioteca empiezan a las 10.30 y la Amargura sale el sábado 2 de enero a las 17.00",
+   "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra iluminada, en la plaza del Duque, en una imagen difundida en la Navidad de 2026.",
+   "foto": "ayuntamiento-alcala-plaza-duque-navidad-2026-fb.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El sorteo de las 107 viviendas protegidas de Mar Mediterráneo es el martes 29 de diciembre de 2026, a las 17.00, en el Auditorio Riberas del Guadaíra.",
+    "Las Precampanadas se celebran el miércoles 30 en la plaza del Duque, y la música de Nochevieja, el jueves 31 desde las 16.30.",
+    "La procesión del Niño Dios de la Hermandad de la Amargura sale el sábado 2 de enero de 2027, a las 17.00.",
+    "Hasta el 1 de enero, la AEMET solo da probabilidad de lluvia el miércoles 30, con un 10 %."
+   ],
+   "body": [
+    "Alcalá de Guadaíra cierra 2026 con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo, el martes 29 de diciembre; las Precampanadas de la plaza del Duque, el miércoles 30, y música en la calle la tarde de Nochevieja. El año nuevo empieza con dos procesiones del Niño Jesús y un concierto en La Plazuela, los días 2 y 3 de enero de 2027.",
+    "La predicción de la Agencia Estatal de Meteorología (AEMET) de la noche del sábado 26 da un 0 % de probabilidad de lluvia todos los días hasta el 1 de enero, salvo el miércoles 30, con un 10 %. Las máximas bajan de 19 grados el lunes a 15 el viernes, con una mínima de tres.",
+    "## Lunes 28 y martes 29",
+    "El lunes, las trabajadoras de la ayuda a domicilio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>se manifiestan convocadas por CCOO</a>. Salen a las 10.00 de Servicios Sociales y prevén llegar a las 11.50 al Ayuntamiento. A las 10.30 empieza en la Biblioteca Editor José Manuel Lara el torneo infantil de ajedrez, que dura hasta las 13.00 según <a href='https://www.turismoalcaladeguadaira.es/agenda/'>la agenda municipal de turismo</a>.",
+    "El martes, a las 17.00, <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>el sorteo de las 107 viviendas</a> se celebra ante notario en el Auditorio Riberas del Guadaíra. Es un acto público.",
+    "## Miércoles 30: cuentos, cartel y Precampanadas",
+    "El narrador Diego Magdaleno dirige los talleres de cuentos navideños de la biblioteca, de 10.30 a 13.30. A las 20.30, la Hermandad del Dulce Nombre presenta en San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
+    "La plaza del Duque acoge ese día la fiesta de las Precampanadas. La asociación Al-Guadaíra Diversa ha convocado allí a las 19.00 su tercera quedada para el colectivo LGTBIQA+ y quien quiera sumarse, junto al banco arcoíris.",
+    "## Jueves 31: música y último día del Zacatín",
+    "La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, según el cartel de los hosteleros. La agenda de turismo sitúa a las 17.00 la actuación de Parque Centro, con el grupo Singa & Olé y DJ Yanyo. Ese jueves acaba también el plazo para optar a las 84 viviendas de alquiler del Zacatín.",
+    "## Fin de semana del 2 y 3 de enero",
+    "La <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>procesión del Niño Dios de la Amargura</a> sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También el sábado está convocado el Cartero Real del Soberano Poder.",
+    "El domingo, a las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de la Cabalgata». Es además el día de la procesión infantil del Dulce Nombre de Jesús. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
+    "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): días 28, 29 y 30 y 4 de enero, 17.00-19.00. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero.</span>"
+   ],
+   "seo": [
+    "agenda-alcala-guadaira-28-diciembre-3-enero",
+    "Agenda de Alcalá del 28 de diciembre al 3 de enero",
+    "Qué hacer en Alcalá de Guadaíra del 28 de diciembre al 3 de enero: sorteo de viviendas, Precampanadas, música de Nochevieja, procesiones y belenes.",
+    [
+     "agenda de Alcalá",
+     "Navidad 2026",
+     "Precampanadas",
+     "Nochevieja 2026",
+     "Hermandad de la Amargura",
+     "Diego Magdaleno"
+    ]
+   ]
+  },
+  {
+   "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
+   "sec": "sucesos",
+   "kicker": "Tráfico",
+   "iso": "2026-12-27",
+   "hora": "07:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Diez heridos leves al volcar dos coches en la A-92, la autovía que une Alcalá y Sevilla",
+   "sub": "El accidente ocurrió el sábado 26 de diciembre a las 7.04 en el kilómetro 3, ya en el término de Sevilla capital",
+   "caption": "Imagen genérica de la sección de Sucesos.",
+   "foto": "generica-sucesos.jpg",
+   "claves": [
+    "Diez personas resultaron heridas leves el sábado 26 de diciembre de 2026 al volcar dos turismos en el kilómetro 3 de la A-92, en Sevilla capital.",
+    "El 112 recibió el aviso a las 7.04 y movilizó a bomberos, sanitarios y Guardia Civil."
+   ],
+   "body": [
+    "Diez personas resultaron heridas leves el sábado 26 de diciembre de 2026 en un accidente con dos turismos volcados en el kilómetro 3 de la A-92, en el término municipal de Sevilla. La autovía es la vía directa entre Alcalá de Guadaíra y la capital. El aviso llegó a las 7.04, según el servicio de emergencias 112 de Andalucía.",
+    "Los dos coches volcaron después de golpear un bloque de hormigón de la mediana, a la altura de una tienda de muebles. Las causas del accidente no han trascendido.",
+    "Los heridos son cinco hombres, de entre 27 y 55 años, y cinco mujeres, de entre 31 y 51. Todos los datos difundidos coinciden en que las lesiones son leves.",
+    "El 112 movilizó a los bomberos, a los servicios sanitarios y a la Guardia Civil.",
+    "## Otro accidente en diciembre",
+    "Es el segundo accidente en la A-92 del que informa El Panadero este mes. En la madrugada del jueves 17, <a href='#camion-accidente-a92-alcala-lluvia-17-diciembre-bomberos'>un camión articulado se accidentó en el tramo de Alcalá</a> y ocupó parte del carril derecho en sentido Málaga. El conductor no necesitó asistencia sanitaria.",
+    "<span class='howto'>En caso de emergencia, el teléfono es el 112. El estado de las carreteras se puede consultar en la web de la Dirección General de Tráfico (DGT) y en el 011.</span>"
+   ],
+   "seo": [
+    "accidente-a92-diez-heridos-sevilla-alcala",
+    "Diez heridos leves en un accidente en la A-92",
+    "Dos coches vuelcan en el kilómetro 3 de la A-92, entre Sevilla y Alcalá de Guadaíra, y dejan diez heridos leves el sábado 26 de diciembre de 2026.",
+    [
+     "A-92",
+     "accidente de tráfico",
+     "emergencias 112",
+     "Guardia Civil",
+     "Sevilla"
+    ]
+   ]
+  },
   {
    "id": "presupuesto-2027-izquierda-alcalarena-reclamacion-deuda-personal-exposicion-publica",
    "sec": "politica",
@@ -648,21 +795,21 @@ window.EP = {
    "fotocredito": "Facebook de la Hermandad del Cautivo",
    "claves": [
     "Los jóvenes de las hermandades de Alcalá de Guadaíra celebraron el sábado 26 de diciembre de 2026 su oración a San Juan Evangelista.",
-    "La organizan el Consejo General de Hermandades y Cofradías y la Hermandad de Jesús, con convocatoria en la parroquia de Santiago el Mayor.",
+    "La organizan el Consejo General de Hermandades y Cofradías y la Hermandad de Jesús, y fue en la parroquia de Santiago el Mayor.",
     "El Santo Entierro celebra el lunes 4 de enero, desde las 16.00, una chocolatada en La Plazuela.",
     "La Hermandad del Cautivo ha aplazado al viernes 29 de enero, a las 20.00, su misa de hermandad."
    ],
    "body": [
     "Los jóvenes de las hermandades de Alcalá de Guadaíra se reunieron el sábado 26 de diciembre de 2026 en la oración a San Juan Evangelista que organizan el Consejo General de Hermandades y Cofradías y la Hermandad de Jesús. La Hermandad del Cautivo ha contado el encuentro y ha publicado las fotos en su perfil de Facebook.",
-    "La cita estaba convocada a las 13.00 en la parroquia de Santiago el Mayor. <a href='https://www.consejohermandadesalcala.es/2026/12/20/oracion-juvenil-a-san-juan-6/'>El programa del Consejo</a> incluía una charla sobre San Juan, una celebración de la Palabra ante la imagen que Antonio Illanes talló en 1942 y un rato de convivencia.",
+    "El encuentro fue en la parroquia de Santiago el Mayor, según ha contado la Hermandad del Soberano Poder en su perfil de Facebook. La Hermandad de Jesús lo había anunciado para el término de su misa de San Juan. <a href='https://www.consejohermandadesalcala.es/2026/12/20/oracion-juvenil-a-san-juan-6/'>El programa del Consejo</a> incluía una charla sobre San Juan, una celebración de la Palabra ante la imagen que Antonio Illanes talló en 1942 y un rato de convivencia.",
     "Ángela Vilches García, hermana del Cautivo, dio la charla, sobre la vida de San Juan y su relación con la juventud, según la publicación. El presidente del Consejo, Enrique Ruiz, animó a los jóvenes a seguir participando en sus hermandades.",
     "## Misas de San Juan este domingo",
     "La festividad de San Juan Evangelista es el 27 de diciembre. Este domingo, la Hermandad del Perdón celebra su misa a las 12.00 en la parroquia de la Inmaculada Concepción, y la del Santo Entierro, a las 19.00 en su capilla. Los demás cultos están en <a href='#cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro'>la agenda de misas de Navidad</a>.",
     "## Cartel del Dulce Nombre y chocolatada en La Plazuela",
-    "El miércoles 30 de diciembre, la Hermandad del Dulce Nombre presenta en la parroquia de San Sebastián el cartel de su 75.º aniversario. Es obra de José Cabrera Lasso de la Vega y se descubrirá al terminar la misa de réquiem por Manuel Pineda Calderón, según ha publicado la hermandad en Facebook.",
+    "El miércoles 30 de diciembre, a las 20.30, la Hermandad del Dulce Nombre presenta en la parroquia de San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>. Es obra de José Cabrera Lasso de la Vega y se descubrirá al terminar la misa de réquiem por Manuel Pineda Calderón, según ha publicado la hermandad en Facebook.",
     "El lunes 4 de enero de 2027, el Santo Entierro organiza una chocolatada de Navidad en La Plazuela, desde las 16.00, en el local que está junto a la farmacia. Habrá chocolate y buñuelos, y el grupo joven venderá pulseras y broches.",
     "La Hermandad del Cautivo, por su parte, ha aplazado la misa de hermandad que tenía prevista para el 25 de diciembre. Será el viernes 29 de enero de 2027, a las 20.00, en la parroquia de San Sebastián.",
-    "<span class='howto'><b>Próximas citas.</b> Domingo 27 de diciembre: misas de San Juan, 12.00, Inmaculada Concepción (Perdón), y 19.00, capilla del Santo Entierro. Miércoles 30: cartel del 75.º aniversario del Dulce Nombre, San Sebastián. Lunes 4 de enero: chocolatada del Santo Entierro, desde las 16.00, La Plazuela. Viernes 29 de enero: misa del Cautivo, 20.00, San Sebastián.</span>"
+    "<span class='howto'><b>Próximas citas.</b> Domingo 27 de diciembre: misas de San Juan, 12.00, Inmaculada Concepción (Perdón), y 19.00, capilla del Santo Entierro. Miércoles 30: cartel del 75.º aniversario del Dulce Nombre, 20.30, San Sebastián. Lunes 4 de enero: chocolatada del Santo Entierro, desde las 16.00, La Plazuela. Viernes 29 de enero: misa del Cautivo, 20.00, San Sebastián.</span>"
    ],
    "seo": [
     "jovenes-hermandades-alcala-oracion-san-juan",
@@ -676,7 +823,8 @@ window.EP = {
      "Santo Entierro",
      "Dulce Nombre"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-27T07:16"
   },
   {
    "id": "zambomba-flamenca-asociacion-vecinos-los-lirios-rocio-serrano",
@@ -714,7 +862,8 @@ window.EP = {
      "Navidad 2026",
      "asociaciones de vecinos"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "rocio-iii-concierto-villancicos-coro-salesianos-26-diciembre",
@@ -815,26 +964,28 @@ window.EP = {
    "foto": "belen-playmobil-alcala-navidad-2026-fb.jpg",
    "fotocredito": "Facebook de Ana Isabel Jiménez Contreras",
    "claves": [
-    "El sábado 26 de diciembre de 2026, a las 16.30, coinciden en Alcalá de Guadaíra el Rosco de Reyes Solidario de La Plazuela, el Cartero Real de San Agustín y el chocolate previo al concierto del coro del Rocío.",
+    "El sábado 26 de diciembre de 2026, a las 16.30, estaban previstos en Alcalá de Guadaíra el Rosco de Reyes Solidario de La Plazuela, el Cartero Real de San Agustín y el chocolate previo al concierto del coro del Rocío.",
     "El domingo 27, la I San Silvestre Solidaria sale a las 10.00 del Club de Tenis Oromana y la marcha, a las 11.00.",
     "«La ciudad de los cuentos de Navidad» ocupa el exterior de la Harinera el domingo, de 12.00 a 20.00.",
-    "La AEMET prevé un 0 % de probabilidad de lluvia el sábado y el domingo."
+    "La orquesta de cámara y la Coral Polifónica tocan gratis el domingo a las 13.00 en los Salesianos, y el belén viviente del Arrabal abre de 16.00 a 21.00."
    ],
    "body": [
     "Alcalá de Guadaíra reúne el sábado 26 y el domingo 27 de diciembre de 2026 una decena de citas navideñas, entre ellas el Rosco de Reyes Solidario de La Plazuela, la I San Silvestre Solidaria y «La ciudad de los cuentos de Navidad» en la Harinera. Las dos últimas coinciden el domingo, con salida de la carrera a las 10.00.",
-    "La Agencia Estatal de Meteorología (AEMET) no prevé lluvia. En su predicción de la noche del viernes 25 da para el sábado una máxima de 20 grados y una mínima de cinco, con cielo poco nuboso. El domingo serán 19 y cinco grados, con nubes altas. Para el lunes 28, la probabilidad de lluvia es del 5 %.",
+    "La Agencia Estatal de Meteorología (AEMET) no prevé lluvia. En su predicción de la noche del sábado 26 da para el domingo una máxima de 19 grados y una mínima de cuatro, con cielo poco nuboso. Para el lunes 28, la probabilidad de lluvia es también del 0 %.",
     "## Sábado 26: Cartero Real y rosco en La Plazuela",
-    "La jornada empieza a las 12.00 con la misa de San Juan Evangelista de la Hermandad de Jesús, que tiene su sede en la parroquia de Santiago el Mayor. Después será la oración de los jóvenes que organiza el Consejo de Hermandades.",
-    "Por la tarde hay tres planes a la misma hora. La Hermandad de la Tercera Palabra reparte desde las 16.30 <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>su Rosco de Reyes Solidario en La Plazuela</a>, aplazado una semana por la lluvia. La porción, con café o chocolate, cuesta tres euros y la recaudación es para Cáritas. De 16.30 a 19.00, el Cartero Real recoge las cartas de los niños en el patio de la parroquia de San Agustín, con juegos y pintacaras de la Divina Pastora.",
-    "El tercero es de la Hermandad del Rocío, en los Salesianos: chocolate con churros en el patio a las 16.30 y, a las 18.30, <a href='#rocio-iii-concierto-villancicos-coro-salesianos-26-diciembre'>el III Concierto de Villancicos de su coro</a> en la capilla, con zambomba al terminar.",
+    "La jornada empezó a las 12.00 con la misa de San Juan Evangelista de la Hermandad de Jesús, con sede en la parroquia de Santiago el Mayor. Después fue la oración de los jóvenes que organiza el Consejo de Hermandades.",
+    "Por la tarde había previstos tres planes a la misma hora. La Hermandad de la Tercera Palabra repartía desde las 16.30 <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>su Rosco de Reyes Solidario en La Plazuela</a>, aplazado una semana por la lluvia. La porción, con café o chocolate, costaba tres euros y la recaudación era para Cáritas. De 16.30 a 19.00, el Cartero Real recogía las cartas de los niños en el patio de la parroquia de San Agustín, con juegos y pintacaras de la Divina Pastora.",
+    "El tercero era de la Hermandad del Rocío, en los Salesianos: chocolate con churros en el patio a las 16.30 y, a las 18.30, <a href='#rocio-iii-concierto-villancicos-coro-salesianos-26-diciembre'>el III Concierto de Villancicos de su coro</a> en la capilla, con zambomba al terminar.",
     "## Domingo 27: carrera, cuentos y teatro",
     "La <a href='#i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda'>I San Silvestre Solidaria</a> sale a las 10.00 del Club de Tenis Oromana y la marcha, a las 11.00. Son cinco kilómetros y la inscripción cuesta cinco euros, que irán a una escuela de Mundo Orenda en Angola.",
     "De 12.00 a 20.00, el exterior de la Harinera del Guadaíra acoge <a href='#ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil'>«La ciudad de los cuentos de Navidad»</a>, con obras a las 12.30, 14.00, 16.00 y 17.30 y talleres hasta las 18.30. También a las 12.30 empieza en el Auditorio Riberas del Guadaíra el musical «El libro de la selva», con entradas en giglon.com.",
-    "La agenda municipal anuncia además para el domingo un concierto de la Asociación Musical Nuestra Señora del Águila, sin hora ni lugar en la ficha publicada. Las hermandades del Perdón y del Santo Entierro celebran <a href='#cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro'>sus misas de San Juan</a> a las 12.00 y a las 19.00.",
+    "La Orquesta de Cámara Ciudad de Alcalá y la Coral Polifónica ofrecen a las 13.00 un concierto de Navidad gratuito, «Ecos de Navidad», en la capilla de Nuestra Señora del Carmen, en los Salesianos. Los dirigen Antonio Suárez-Delgado y Luis González, <a href='https://www.turismoalcaladeguadaira.es/eventos/ecos-de-navidad/'>según la agenda municipal de turismo</a>.",
+    "De 16.00 a 21.00, los vecinos del Arrabal abren por segundo y último día su belén viviente, organizado por la Asociación Cultural Qalat Yabir. La entrada es libre y el punto de encuentro, la plazoleta del Arco del Arrabal. A las 18.00, el humorista gaditano Manolo Morera actúa en el Auditorio Riberas del Guadaíra, con entrada de pago.",
+    "Las hermandades del Perdón y del Santo Entierro celebran <a href='#cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro'>sus misas de San Juan</a> a las 12.00 y a las 19.00.",
     "## Belenes abiertos",
-    "El del Consejo de Hermandades, en la calle Nuestra Señora del Águila, 30, abre el sábado de 11.30 a 13.30 y de 18.00 a 20.00, y el domingo solo por la mañana. El de la comunidad cristiana Emanuel, en la avenida Antonio Mairena, 60, se visita los dos días de 17.00 a 20.00.",
+    "El del Consejo de Hermandades, en la calle Nuestra Señora del Águila, 30, abre el domingo solo por la mañana, de 11.30 a 13.30. El de la comunidad cristiana Emanuel, en la avenida Antonio Mairena, 60, se visita también el domingo de 17.00 a 20.00.",
     "La Cabalgata de Reyes tiene otros dos en la calle Mairena: el tradicional, en el número 27, y uno de Playmobil, en el 36. El del Ayuntamiento cierra el fin de semana y vuelve a abrir el lunes, de 10.00 a 14.00.",
-    "<span class='howto'><b>Sábado 26.</b> Misa de San Juan, 12.00, Hermandad de Jesús. Rosco solidario, 16.30, La Plazuela. Cartero Real, 16.30-19.00, San Agustín. Concierto de villancicos del Rocío, 18.30, Salesianos. <b>Domingo 27.</b> San Silvestre, 10.00 (carrera) y 11.00 (marcha), Club de Tenis Oromana. Cuentos de Navidad, 12.00-20.00, Harinera. «El libro de la selva», 12.30, Auditorio, con entrada. Misas de San Juan: 12.00, Inmaculada Concepción; 19.00, capilla del Santo Entierro.</span>"
+    "<span class='howto'><b>Sábado 26.</b> Misa de San Juan, 12.00, Hermandad de Jesús. Rosco solidario, 16.30, La Plazuela. Cartero Real, 16.30-19.00, San Agustín. Concierto de villancicos del Rocío, 18.30, Salesianos. <b>Domingo 27.</b> San Silvestre, 10.00 (carrera) y 11.00 (marcha), Club de Tenis Oromana. Cuentos de Navidad, 12.00-20.00, Harinera. «El libro de la selva», 12.30, Auditorio, con entrada. «Ecos de Navidad», 13.00, Salesianos. Belén viviente, 16.00-21.00, Arco del Arrabal. Manolo Morera, 18.00, Auditorio, con entrada. Misas de San Juan: 12.00, Inmaculada Concepción; 19.00, capilla del Santo Entierro.</span>"
    ],
    "seo": [
     "que-hacer-alcala-guadaira-26-27-diciembre-2026",
@@ -849,7 +1000,7 @@ window.EP = {
      "belenes"
     ]
    ],
-   "actualizada": "2026-12-26T07:20"
+   "actualizada": "2026-12-27T07:16"
   },
   {
    "id": "vox-exige-disculpas-hotel-oromana-multa-1500-euros-navarro",
@@ -989,8 +1140,7 @@ window.EP = {
      "personas sin hogar",
      "Navidad 2026"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion",
@@ -1633,7 +1783,7 @@ window.EP = {
     "La Biblioteca Municipal Editor José Manuel Lara acoge un torneo infantil de ajedrez el lunes 28 de diciembre y talleres navideños el miércoles 30. El lunes 4 de enero, de 10:30 a 12:00, será el turno de «Pequeños Cuentistas», un taller para niños de 6 a 11 años.",
     "## Teatro y musical el domingo 27",
     "El domingo 27 de diciembre coinciden dos propuestas. La Harinera del Guadaíra abre de 12:00 a 20:00 <a href='#ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil'>«La ciudad de los cuentos de Navidad»</a>, con cuatro obras, talleres y un concurso de postales. A las 12:30, el Auditorio Riberas del Guadaíra programa «El libro de la selva, el musical de la jungla», con entradas en Giglon.",
-    "Para quien necesite varios días seguidos están las <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>Actividades Multideportivas de Navidad</a>, el 28, 29 y 30 de diciembre y el 4, 7 y 8 de enero, en los complejos de Malasmañanas y Distrito Sur. El Aula Concilia, el servicio municipal gratuito para niños de 3 a 12 años en el Centro de la Igualdad, cerró la inscripción el 22 de diciembre.",
+    "Para quien necesite varios días seguidos están las Actividades Multideportivas de Navidad, el 28, 29 y 30 de diciembre y el 4, 7 y 8 de enero, en los complejos de Malasmañanas y Distrito Sur. El Aula Concilia, el servicio municipal gratuito para niños de 3 a 12 años en el Centro de la Igualdad, cerró la inscripción el 22 de diciembre.",
     "## Los Reyes, del 4 al 6 de enero",
     "Los Heraldos Reales salen a caballo el lunes 4 de enero a las 18:30 desde la plaza del Derribo. La Cabalgata de Reyes Magos parte el martes 5 a las 17:00 de la calle Escultor Duque Cornejo. El miércoles 6 hay otras dos: la del Campo de las Beatas, a las 11:30, y ReyeSilos, a las 17:00. Los <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>recorridos completos</a> ya son públicos.",
     "El belén del Ayuntamiento se puede visitar gratis <a href='#belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata'>hasta el 5 de enero</a>, de lunes a viernes de 10:00 a 14:00.",
@@ -5252,7 +5402,7 @@ window.EP = {
     "La flota será de seis trenes. Los dos primeros se usaron en las pruebas dinámicas de la primavera pasada. La Junta destinó además 4,3 millones de euros a reparar los daños causados por expolios, robos y actos vandálicos.",
     "## Permisos y presupuesto",
     "En noviembre, la Junta de Gobierno Local de Alcalá <a href='#junta-gobierno-tranvia-linea-alta-tension-procesadora-carnaval'>autorizó a la Junta a llevar por terrenos municipales la línea de alta tensión</a> que necesita el tranvía, una de las obras eléctricas pendientes. El proyecto de presupuesto autonómico para 2027 reserva 25,9 millones de euros a la infraestructura.",
-    "El retraso ha sido motivo de debate político en la ciudad. El portavoz del PP de Alcalá, Esaú Pérez, <a href='#pp-tribuna-tranvia-vive-bomberos-apagones-san-rafael'>lo atribuyó en noviembre a la complejidad técnica</a> de la segunda fase, la de sistemas y seguridad. Adelante Andalucía criticó durante la campaña que se hablara de inauguraciones de un tranvía que los vecinos todavía no pueden usar.",
+    "El retraso ha sido motivo de debate político en la ciudad. El portavoz del PP de Alcalá, Esaú Pérez, lo atribuyó en noviembre a la complejidad técnica de la segunda fase, la de sistemas y seguridad. Adelante Andalucía criticó durante la campaña que se hablara de inauguraciones de un tranvía que los vecinos todavía no pueden usar.",
     "Cuando funcione, el tranvía unirá Alcalá con la Línea 1 del Metro de Sevilla."
    ],
    "seo": [
@@ -5300,7 +5450,7 @@ window.EP = {
     "## Qué harán los niños",
     "La programación incluye talleres de cocina navideña, manualidades, regalos hechos a mano, juegos cooperativos, cuentos y la elaboración de postales para personas mayores. Terminará con una fiesta final llamada «La Gran Hogaza».",
     "El Plan Corresponsables lo impulsa el Ministerio de Igualdad y en Alcalá participan también la Junta de Andalucía y el Ayuntamiento, a través de la Delegación de Igualdad. El servicio ya se ofreció en la Navidad de 2024, con el nombre de «Días sin clases», y se ha repetido en otras fechas no lectivas, como la Semana Santa y el puente de mayo de 2025 o el jueves de la Feria de este año.",
-    "Las familias tienen otra opción municipal para esas mañanas, las <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>Actividades Multideportivas de Navidad</a>, para niños de 4 a 14 años en los complejos de Malasmañanas y Distrito Sur. Coinciden en seis de los siete días: el campus deportivo no abre el 5 de enero.",
+    "Las familias tienen otra opción municipal para esas mañanas, las Actividades Multideportivas de Navidad, para niños de 4 a 14 años en los complejos de Malasmañanas y Distrito Sur. Coinciden en seis de los siete días: el campus deportivo no abre el 5 de enero.",
     "<span class='howto'><b>Aula Concilia en Navidad.</b> Para niños de 3 a 12 años. Días: 28, 29 y 30 de diciembre y 4, 5, 7 y 8 de enero. Horario: de 8.00 a 15.00, completo o por turnos (8.00-12.00 y 12.00-15.00). Lugar: Centro de la Igualdad, calle Antonio Guerra Ojeda, 2. Precio: gratuito. Inscripción: hasta el martes 22 de diciembre a las 12.00, en el <a href='https://docs.google.com/forms/d/e/1FAIpQLSeGIsPwMEaywrVq48C4_C5_M-FgMviinJQyA9y_cg_Zu5wFHA/viewform'>formulario en línea del Ayuntamiento</a>. Información: sevilla@somosfika.com.</span>"
    ],
    "seo": [
@@ -5677,7 +5827,7 @@ window.EP = {
     "La igualá es la reunión en la que los capataces miden a los costaleros y los reparten por altura bajo las trabajaderas del paso. De ella sale la cuadrilla que después participa en los ensayos.",
     "## El Cautivo, en la calle San Sebastián",
     "La Hermandad Servita de Jesús Cautivo iguala primero el paso de Nuestra Señora de la Esperanza, el miércoles 13 de enero a las 20.30. El del Cautivo será el domingo 17 a las 11.00. Los ensayos del Cristo son los viernes 22 y 29 de enero y 12, 19 y 26 de febrero, a las 21.00, con las cuadrillas alta y baja por turnos. Los de la Virgen, los miércoles 27 de enero, 10 y 24 de febrero y, como fecha de reserva, 3 de marzo, a las 20.30.",
-    "Las mudás de los dos pasos serán el miércoles 17 de marzo y las desarmás, el lunes 29. La hermandad hace estación de penitencia el Miércoles Santo, 24 de marzo. El calzado de salida es obligatorio: negro para la cuadrilla del Cautivo y blanco para la de la Esperanza. El capataz del paso del Cautivo es José Luis Jiménez Díaz, <a href='#cautivo-vestidor-david-del-toro-nombramientos-capataces'>nombrado en noviembre</a>.",
+    "Las mudás de los dos pasos serán el miércoles 17 de marzo y las desarmás, el lunes 29. La hermandad hace estación de penitencia el Miércoles Santo, 24 de marzo. El calzado de salida es obligatorio: negro para la cuadrilla del Cautivo y blanco para la de la Esperanza. El capataz del paso del Cautivo es José Luis Jiménez Díaz, nombrado en noviembre.",
     "## El Soberano Poder, en San Mateo",
     "La Hermandad del Soberano Poder iguala el paso de Nuestro Padre Jesús del Soberano Poder el miércoles 13 de enero y el de María Santísima de la Caridad, el jueves 14, ambos a las 20.30 en la parroquia de San Mateo. Los aspirantes tienen que acudir a la igualá del paso en el que quieran entrar, ser hermanos, mayores de edad y llevar el calzado blanco de salida.",
     "Los ensayos del Señor serán los miércoles 3 y 17 de febrero y 3 de marzo, a las 20.30. Los de la Caridad coinciden el 3 de febrero y el 3 de marzo. El cartel incluye otro ensayo de la Virgen el «domingo 27 de febrero» a las 9.30, pero ese día es sábado, así que habrá que esperar a que la hermandad aclare la fecha.",
@@ -6999,7 +7149,7 @@ window.EP = {
     "Para Vox, el anuncio pone de manifiesto la falta de mantenimiento y de atención municipal que, a su juicio, sufren las zonas industriales de la ciudad. El portavoz criticó también los planes que el gobierno local anunció en su día para atajar los cortes de suministro eléctrico que afectan a vecinos y empresas.",
     "Navarro afirma que las reuniones y los planes municipales no se han traducido en soluciones suficientes y acusa a la alcaldesa de haber generado expectativas que, según su valoración, no se han cumplido.",
     "La formación reclama al Ayuntamiento una mayor implicación en el mantenimiento y la seguridad de los polígonos industriales y medidas para mejorar sus infraestructuras.",
-    "Los cortes de luz han sido un asunto recurrente en el debate municipal este otoño. El PP también llevó a finales de noviembre <a href='#pp-tribuna-tranvia-vive-bomberos-apagones-san-rafael'>los apagones en San Rafael</a> entre sus críticas al gobierno local."
+    "Los cortes de luz han sido un asunto recurrente en el debate municipal este otoño. El PP también llevó a finales de noviembre los apagones en San Rafael entre sus críticas al gobierno local."
    ],
    "seo": [
     "vox-poligono-la-red-endesa-red-electrica",
@@ -10217,7 +10367,7 @@ window.EP = {
     "El complejo alberga también una Unidad Activa de Ejercicio Físico (UAEF), que funciona en colaboración con los centros de salud de Alcalá para promover la actividad física como forma de mejorar la calidad de vida.",
     "Gracia sostiene que la instalación da servicio a toda la ciudad, pero en especial a los vecinos de su entorno, una zona que, según el delegado, está creciendo con la construcción de cientos de viviendas en las proximidades del complejo. «Es una pieza fundamental para dar servicio de proximidad a todas las personas que las habitarán», afirmó.",
     "## Sede de campus y competiciones",
-    "El Distrito Sur es una de las dos sedes, junto al complejo de Malasmañanas, del <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>campus deportivo de Navidad que organiza el Ayuntamiento</a> para niños de 4 a 14 años, y su pabellón acoge los partidos del CB Alcalá, que ganó allí 76-70 al CB San Fernando. La ciudad tiene en obras otra gran instalación, el Centro Deportivo Los Cercadillos, que alcanzó el 50 % de ejecución en noviembre.",
+    "El Distrito Sur es una de las dos sedes, junto al complejo de Malasmañanas, del campus deportivo de Navidad que organiza el Ayuntamiento para niños de 4 a 14 años, y su pabellón acoge los partidos del CB Alcalá, que ganó allí 76-70 al CB San Fernando. La ciudad tiene en obras otra gran instalación, el Centro Deportivo Los Cercadillos, que alcanzó el 50 % de ejecución en noviembre.",
     "<span class='howto'><b>Complejo Deportivo Urbano Distrito Sur.</b> Gestión: Delegación de Deportes del Ayuntamiento de Alcalá de Guadaíra. Servicios adjudicados: mantenimiento, socorrismo, monitores, control de acceso y servicios auxiliares, por 888.870 euros al año. Instalaciones: piscinas cubiertas, pabellón, campo de fútbol, pádel, vóley playa y salas de entrenamiento. Abierto todo el año.</span>"
    ],
    "seo": [
@@ -10501,7 +10651,7 @@ window.EP = {
     "El cambio se concentra en las ciudades medias. De los 20 municipios con 15.000 electores o más, el PSOE fue primero en 13 en 2023 y conserva ese puesto en seis: Morón de la Frontera, Coria del Río, San Juan de Aznalfarache, Arahal, Camas y La Rinconada. En los otros siete pasa a ser primero el PP: Alcalá, Dos Hermanas, Carmona, Lebrija, Utrera, El Viso del Alcor y Marchena. El PP es ahora la lista más votada en 14 de los 20, el doble que en 2023.",
     "El porcentaje del PSOE en Alcalá, del 25,92 %, es el 14.º de esos 20 municipios. El de ADELANTE ANDALUCÍA, del 16,95 %, es el tercero más alto, por detrás de La Rinconada y Mairena del Aljarafe. VOX logra en Alcalá el 18,84 %, 3,36 puntos más que en 2023.",
     "## Participación",
-    "En Alcalá han votado 48.723 de los 62.454 electores, el 78,01 %, 12 puntos más que en 2023. Entre los municipios grandes, solo Coria del Río, Dos Hermanas y El Viso del Alcor tienen una subida mayor. La distancia con la media provincial, del 80,79 % con el 99,96 % de las mesas escrutadas, baja de 4,16 puntos en 2023 a 2,78. Alcalá ha votado por debajo de la provincia en las cinco generales desde 2016, como contó El Panadero en <a href='#participacion-alcala-generales-secciones-guia-29n'>su análisis por secciones previo a la jornada</a>.",
+    "En Alcalá han votado 48.723 de los 62.454 electores, el 78,01 %, 12 puntos más que en 2023. Entre los municipios grandes, solo Coria del Río, Dos Hermanas y El Viso del Alcor tienen una subida mayor. La distancia con la media provincial, del 80,79 % con el 99,96 % de las mesas escrutadas, baja de 4,16 puntos en 2023 a 2,78. Alcalá ha votado por debajo de la provincia en las cinco generales desde 2016, como contó El Panadero en su análisis por secciones previo a la jornada.",
     "Interior todavía no ha publicado los resultados de 2026 por sección censal, por lo que aún no se puede saber en qué barrios de Alcalá ha cambiado más el voto.",
     "<span class='howto'><b>De dónde salen los datos.</b> Escrutinio provisional del Congreso del Ministerio del Interior (resultados.29neleccionesgenerales.es), consultado el 30 de noviembre a las 4.20 para los 106 municipios de la provincia, con la comparación con julio de 2023 que publica la misma web. Todos están escrutados al 100 %, salvo Sevilla capital (99,89 %). «Lista más votada» se refiere al número de votos en cada municipio; los escaños se reparten en el conjunto de la provincia, como recoge <a href='#29n-resultados-provincia-sevilla'>la pieza de resultados provinciales</a>. Los datos por mesa llegarán a la web Infoelectoral de Interior.</span>"
    ],
@@ -10765,7 +10915,7 @@ window.EP = {
     "El 67,12 % de los electores de Alcalá de Guadaíra había votado a las 18.00 de este domingo 29 de noviembre en las elecciones generales, según el segundo avance de participación del Ministerio del Interior. Son 41.921 votantes de un censo de 62.454 y 15,54 puntos más que a la misma hora de las generales del 23 de julio de 2023, cuando la participación era del 51,58 %.",
     "En el primer avance, a las 14.00, había votado en Alcalá el 44,81 % del censo, 27.986 personas, frente al 42,26 % de la misma hora de 2023. Entre las 14.00 y las 18.00 votaron en el municipio 13.935 electores más. Los dos avances recogen las 107 mesas de Alcalá.",
     "## Alcalá, por debajo de la provincia",
-    "En la provincia de Sevilla votaba a las 18.00 el 69,18 % del censo, 1.081.562 electores, frente al 53,33 % de la misma hora de 2023, ya con las 2.625 mesas contabilizadas. Alcalá queda 2,06 puntos por debajo de la media provincial. El municipio también votó menos que la provincia en <a href='#participacion-alcala-generales-secciones-guia-29n'>las cuatro generales celebradas entre 2016 y 2023</a>.",
+    "En la provincia de Sevilla votaba a las 18.00 el 69,18 % del censo, 1.081.562 electores, frente al 53,33 % de la misma hora de 2023, ya con las 2.625 mesas contabilizadas. Alcalá queda 2,06 puntos por debajo de la media provincial. El municipio también votó menos que la provincia en las cuatro generales celebradas entre 2016 y 2023.",
     "Entre los municipios cercanos de tamaño similar, Dos Hermanas alcanzaba a las 18.00 el 68,88 %, 16,2 puntos más que en 2023, y Utrera, el 67,32 %, 15,34 puntos más.",
     "En Andalucía la participación a las 18.00 era del 66,82 %, 4.365.775 votantes, frente al 53,18 % de 2023, y en el conjunto de España, del 68,15 %, frente al 53,13 %, con 24.503.423 votantes. Ambos datos recogen ya el 100 % de las mesas. A las 14.00 había votado el 45,12 % en la provincia (42,77 % en 2023), el 44,09 % en Andalucía (42,05 %) y el 45,73 % en España (40,48 %).",
     "Los datos de esta noche no incluyen el voto de los residentes en el extranjero, que se suma en el escrutinio general. El reparto de votos está en <a href='#29n-resultados-alcala'>los resultados de Alcalá</a> y en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
@@ -11278,7 +11428,7 @@ window.EP = {
     "La tarde arrancará a las 16.30 con talleres infantiles de globoflexia y pintacaras. A las 17.30 actuará el grupo Hits Kids. Después del pasacalles y del encendido, el Grupo R que R ofrecerá un concierto a partir de las 19.30.",
     "Según el cartel, durante la tarde se sortearán una bicicleta y un patinete. La alcaldesa habla en su publicación de «sorteos de bicicletas y patinetes». Ninguno de los dos textos explica cómo se participa en el sorteo ni a qué hora se hará.",
     "El cartel lleva el escudo del Ayuntamiento de Alcalá de Guadaíra, que organiza el acto. El Ayuntamiento no ha publicado todavía en su web una nota sobre el alumbrado ni el resto de su programa de Navidad.",
-    "El encendido llega mientras la ciudad prepara otras citas navideñas. Las cabalgatas de Reyes de los barrios ya preparan la próxima edición, con <a href='#cabalgata-campo-beatas-coronacion-zambra-reyesilos-papeletas-beduinos'>coronaciones y reparto de papeletas de sitio</a>, y el Ayuntamiento tiene abierta la inscripción del <a href='#campus-navidad-multideportivas-malasmananas-distrito-sur'>campus deportivo de Navidad</a> para niños de 4 a 14 años.",
+    "El encendido llega mientras la ciudad prepara otras citas navideñas. Las cabalgatas de Reyes de los barrios ya preparan la próxima edición, con <a href='#cabalgata-campo-beatas-coronacion-zambra-reyesilos-papeletas-beduinos'>coronaciones y reparto de papeletas de sitio</a>, y el Ayuntamiento tiene abierta la inscripción del campus deportivo de Navidad para niños de 4 a 14 años.",
     "<span class='howto'><b>Alumbrado de Navidad.</b> Viernes 4 de diciembre de 2026, Plaza de La Almazara. 16.30: talleres infantiles (globoflexia y pintacaras). 17.30: Hits Kids. 18.00: pasacalles de la Banda del Cristo de la Bondad. 19.00: encendido de las luces. 19.30: concierto del Grupo R que R. Sorteos de bicicleta y patinete. Organiza: Ayuntamiento de Alcalá de Guadaíra.</span>"
    ],
    "seo": [
@@ -11687,7 +11837,7 @@ window.EP = {
     "## Palio, cultos y aniversarios",
     "Para Nuestra Señora de la Esperanza, la nueva junta estrenará el próximo Miércoles Santo el techo de palio presentado recientemente, un proyecto de la junta anterior. También mantiene el proyecto de un manto y una saya bordados, que se harán con un traje de luces donado por un hermano.",
     "Los priostes ya preparan el altar de los cultos de la Esperanza, cuyo día es el 18 de diciembre, con su función y su besamanos. El mandato coincidirá con dos aniversarios: en 2028 se cumplen 50 años de la fusión de la Hermandad Servita con la del Cautivo, y en 2030, 75 años de la hechura y bendición del Cautivo.",
-    "Cobos, con 25 años como hermano, fue diputado de cultos y de formación. La entrevista se grabó antes del cabildo de oficiales que nombró <a href='#cautivo-vestidor-david-del-toro-nombramientos-capataces'>al nuevo vestidor y a los capataces</a>. Su candidatura se impuso en las elecciones de octubre.",
+    "Cobos, con 25 años como hermano, fue diputado de cultos y de formación. La entrevista se grabó antes del cabildo de oficiales que nombró al nuevo vestidor y a los capataces. Su candidatura se impuso en las elecciones de octubre.",
     "<span class='howto'><b>Próximos cultos del Cautivo.</b> Misa de hermandad el último viernes de cada mes, a las 20.00, en la parroquia de San Sebastián. Cultos de Nuestra Señora de la Esperanza: en torno al 18 de diciembre, con función y besamanos; la hermandad publicará el horario.</span>"
    ],
    "seo": [
@@ -11733,7 +11883,7 @@ window.EP = {
     "## Un pozo para un colegio",
     "La recaudación se destinará a los proyectos pendientes de la ONG. El que tienen más avanzado, posiblemente en Guinea Ecuatorial, es la construcción de un pozo para un colegio de 800 alumnos que no tiene agua suficiente y que daría servicio también a una barriada cercana.",
     "Bulanda trabaja desde 2019 en la República Democrática del Congo, donde ha construido pozos en comunidades rurales y ha rehabilitado centros de salud y orfanatos, además de apoyar proyectos de agricultura y ganadería, según la organización.",
-    "El Gutiérrez de Alba tiene este fin de semana doble cita: el viernes 27 acogió <a href='#hamlet-guayomini-teatro-gutierrez-de-alba-27-noviembre'>un «Hamlet» con humor y música en directo</a>, y el domingo la música se traslada al Auditorio Riberas del Guadaíra con el concierto de Santa Cecilia.",
+    "El Gutiérrez de Alba tiene este fin de semana doble cita: el viernes 27 acogió un «Hamlet» con humor y música en directo, y el domingo la música se traslada al Auditorio Riberas del Guadaíra con el concierto de Santa Cecilia.",
     "<span class='howto'><b>«Voces invisibles».</b> Domingo 29 de noviembre de 2026, a las 12.00. Teatro Gutiérrez de Alba. Entrada: 7 euros, a beneficio de los proyectos de la ONG Bulanda. Venta anticipada en línea, a través de las redes de la ONG, y en taquilla desde media hora antes. Coloquio con el público al final.</span>"
    ],
    "seo": [
@@ -11798,381 +11948,6 @@ window.EP = {
    "hora": "22:35",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia"
-  },
-  {
-   "id": "comercios-emblematicos-ferreteria-mora-pedro-rusillo",
-   "sec": "economia",
-   "kicker": "Comercio",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=PLwjQl8HJbk&t=422s",
-   "title": "Ferretería Mora y Pedro Rusillo, distinguidos como comercios emblemáticos de la provincia de Sevilla",
-   "sub": "La Cámara de Comercio de Sevilla reconoce a los dos establecimientos de Alcalá por llevar más de 40 años abiertos",
-   "caption": "Representantes de Ferretería Mora y de Pedro Rusillo, con sus distintivos, junto a la alcaldesa, Ana Isabel Jiménez, y la delegada de Comercio, Paula Fuster, en la Cámara de Comercio de Sevilla.",
-   "foto": "comercios-emblematicos-mora-rusillo-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "La Cámara de Comercio de Sevilla ha reconocido a Ferretería Mora y a Pedro Rusillo, de Alcalá de Guadaíra, como Comercios Emblemáticos de la Provincia, un distintivo que este año reciben 15 negocios de 10 municipios.",
-    "El distintivo se concede a comercios con más de 40 años de trayectoria y forma parte del programa de apoyo al comercio minorista de la Cámara.",
-    "Ferretería Mora abrió en 1928 como ferretería de barrio y hoy tiene una nave de exposición de más de 650 metros cuadrados y un almacén de 900.",
-    "La alcaldesa, Ana Isabel Jiménez, y la delegada de Comercio, Paula Fuster, asistieron a la entrega el jueves 26 de noviembre."
-   ],
-   "body": [
-    "Dos negocios de Alcalá de Guadaíra, Ferretería Mora y Pedro Rusillo, han recibido este jueves 26 de noviembre el distintivo de Comercios Emblemáticos de la Provincia que concede la Cámara de Comercio de Sevilla a los establecimientos con más de 40 años de actividad, según el Ayuntamiento y la información recogida por El Panadero.",
-    "A la entrega asistieron la alcaldesa, Ana Isabel Jiménez, y la delegada municipal de Comercio, Paula Fuster. La foto difundida por el Ayuntamiento muestra a representantes de los dos negocios con sus diplomas en la escalera de la sede de la Cámara, en Sevilla.",
-    "## Qué reconoce el distintivo",
-    "La Cámara otorga este reconocimiento junto a los ayuntamientos y las asociaciones empresariales de la provincia. Está reservado a comercios con más de cuatro décadas de trayectoria y se enmarca en su programa de apoyo al comercio minorista, que incluye acciones de promoción, digitalización y campañas para impulsar el consumo responsable, según la nota municipal.",
-    "Según el Ayuntamiento, el distintivo busca también apoyar la consolidación de estos negocios y su continuidad entre generaciones, además de su promoción y modernización.",
-    "La alcaldesa presentó a los dos negocios como un ejemplo del carácter emprendedor de Alcalá y de la perseverancia de los comerciantes frente a las crisis, y destacó, según la nota, su «cercanía y calidad de servicio a la ciudadanía». En su perfil de Facebook, Jiménez añadió que ambos están «muy presentes en la memoria de los alcalareños».",
-    "La Federación de Industriales y Comerciantes de Alcalá (FICA) también ha felicitado a las dos empresas en sus redes sociales por el reconocimiento a «su trayectoria, esfuerzo y compromiso con el comercio local». La federación lleva esta semana una campaña para animar a comprar en las tiendas de la ciudad, como contó El Panadero en su llamamiento por el Black Friday.",
-    "La Cámara ha concedido este año el distintivo a 15 negocios de 10 municipios de la provincia, entre ellos los dos de Alcalá, dentro del Plan de Comercio Minorista 2026. La historia de Ferretería Mora arranca en 1928 como una pequeña ferretería de barrio en el centro de Alcalá; hoy está especializada en suministro industrial y cuenta con una nave de exposición de más de 650 metros cuadrados y un almacén de 900. Pedro Rusillo es otro nombre ligado durante décadas al comercio tradicional de la ciudad.",
-    "<span class='howto'><b>Comercios Emblemáticos de la Provincia.</b> Lo concede la Cámara de Comercio de Sevilla con ayuntamientos y asociaciones empresariales. Requisito: más de 40 años de trayectoria. Distinguidos este año: 15 negocios de 10 municipios; en Alcalá, Ferretería Mora y Pedro Rusillo (26 de noviembre de 2026).</span>"
-   ],
-   "seo": [
-    "comercios-emblematicos-ferreteria-mora-pedro-rusillo-alcala",
-    "Ferretería Mora y Pedro Rusillo, comercios emblemáticos",
-    "La Cámara de Comercio de Sevilla distingue a Ferretería Mora y Pedro Rusillo, de Alcalá de Guadaíra, como comercios emblemáticos con más de 40 años.",
-    [
-     "Ferretería Mora",
-     "Pedro Rusillo",
-     "Cámara de Comercio de Sevilla",
-     "comercio local",
-     "FICA",
-     "Paula Fuster"
-    ]
-   ],
-   "iso": "2026-11-26",
-   "hora": "22:20",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "actualizada": "2026-11-27T22:35"
-  },
-  {
-   "id": "ayuda-17-millones-economia-circular-film-plastico-alcala",
-   "sec": "economia",
-   "kicker": "Industria",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=4wuOMIPhO1I&t=535s",
-   "title": "Transición Ecológica propone 1,7 millones para un proyecto de Alcalá que reducirá el plástico virgen",
-   "sub": "La inversión total es de 4,5 millones y busca reducir un 40 % el consumo de plástico virgen",
-   "caption": "Bolsas de plástico en una línea de envasado. Imagen de recurso.",
-   "foto": "ayuda-plastico-economia-circular-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Ministerio para la Transición Ecológica ha incluido un proyecto ubicado en Alcalá de Guadaíra entre los beneficiarios de sus ayudas a la economía circular del plástico, con una propuesta de 1,7 millones de euros.",
-    "El proyecto, de 4,5 millones de inversión total, incorpora equipos para reducir un 40 % el consumo de materia prima virgen en la fabricación de film plástico.",
-    "Con esta segunda resolución, la convocatoria suma 117 proyectos en 14 comunidades autónomas y 153 millones de euros en ayudas."
-   ],
-   "body": [
-    "Un proyecto industrial ubicado en Alcalá de Guadaíra figura entre los nuevos beneficiarios de las ayudas del Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO) para impulsar la economía circular en el sector del plástico, con una propuesta de ayuda de 1,7 millones de euros para mejorar la sostenibilidad en la fabricación de film plástico.",
-    "La iniciativa supone una inversión total de 4,5 millones de euros. Prevé incorporar nuevos equipos con los que reducir un 40 % el consumo de materia prima virgen, manteniendo las propiedades mecánicas y la calidad del producto final.",
-    "## Dos proyectos nuevos",
-    "La ayuda llega en una segunda resolución de la convocatoria, que incorpora dos proyectos: el de Alcalá y otro en Sant Boi de Llobregat (Barcelona). Entre los dos recibirán 3,3 millones de euros.",
-    "Con estas incorporaciones, el programa alcanza los 117 proyectos beneficiarios en 14 comunidades autónomas, con 153 millones de euros en ayudas públicas y una inversión pública y privada que puede llegar a los 482 millones.",
-    "En marzo, el Ministerio había anunciado la primera resolución de esta línea, con unos 150 millones para 115 proyectos, según <a href='https://www.miteco.gob.es/es/prensa/ultimas-noticias/2026/marzo/el-miteco-impulsa-la-circularidad-en-el-sector-del-plastico-con-.html'>su nota de prensa</a>.",
-    "## Fondos europeos",
-    "Las ayudas forman parte del Proyecto Estratégico para la Recuperación y Transformación Económica (PERTE) de Economía Circular, financiado con fondos europeos Next Generation EU. Su objetivo es reducir residuos y avanzar hacia procesos industriales más sostenibles, en este caso con menos plástico nuevo en los envases y embalajes.",
-    "La información difundida sobre esta segunda resolución no identifica a la empresa que desarrollará el proyecto de Alcalá ni el polígono en el que se ubica.",
-    "<span class='howto'><b>Ayudas a la economía circular del plástico.</b> Convoca: Ministerio para la Transición Ecológica (PERTE de Economía Circular, fondos Next Generation EU). Proyecto de Alcalá: 1,7 millones de ayuda propuesta sobre una inversión de 4,5 millones. Total de la convocatoria: 117 proyectos y 153 millones en ayudas.</span>"
-   ],
-   "seo": [
-    "ayuda-economia-circular-plastico-alcala-film",
-    "Alcalá: 1,7 millones para un proyecto de film plástico",
-    "Transición Ecológica propone 1,7 millones de ayuda a un proyecto de Alcalá de Guadaíra que reducirá un 40 % el plástico virgen en la fabricación de film.",
-    [
-     "economía circular",
-     "plástico",
-     "Ministerio para la Transición Ecológica",
-     "PERTE",
-     "Next Generation EU",
-     "industria"
-    ]
-   ],
-   "iso": "2026-11-26",
-   "hora": "22:20",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "hamlet-guayomini-teatro-gutierrez-de-alba-27-noviembre",
-   "sec": "cultura",
-   "kicker": "Teatro",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10037/la-obra-hamlet-de-shakespeare-llega-este-viernes-al-teatro-gutierrez-de-alba",
-   "title": "El Gutiérrez de Alba acoge el viernes 27 un «Hamlet» con humor, música en directo y participación del público",
-   "sub": "La compañía Guayominí, premiada en el Certamen Barroco Infantil del Festival de Almagro, actúa a las 20.30",
-   "caption": "Público en el patio de butacas del Teatro Gutiérrez de Alba, en una imagen de archivo.",
-   "foto": "hamlet-gutierrez-de-alba-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Teatro Gutiérrez de Alba de Alcalá de Guadaíra representa el viernes 27 de noviembre, a las 20.30, una versión de «Hamlet» de Guayominí Producciones.",
-    "El montaje cuenta la historia de tres actores que discuten cómo interpretar la tragedia de Shakespeare, con canciones en directo y participación del público.",
-    "Las entradas están a la venta en la web municipal entradas.alcaladeguadaira.es."
-   ],
-   "body": [
-    "El Teatro Gutiérrez de Alba de Alcalá de Guadaíra programa el viernes 27 de noviembre, a las 20.30, «Hamlet», un montaje de la compañía Guayominí Producciones que revisa la tragedia de William Shakespeare con humor, canciones en directo y participación del público, según ha informado el Ayuntamiento.",
-    "La obra, estrenada en 2024, parte de un juego teatral: tres actores con ideas muy distintas sobre cómo debe representarse «Hamlet» se proponen dar al público exactamente lo que quiere y se interrumpen una y otra vez. El cartel de la producción firma la dirección de Patricia Rodríguez y lleva en el reparto a Arantxa Ramos, Hugo Manso y la propia Patricia Rodríguez.",
-    "La pregunta de fondo, según la presentación del montaje, es si los tres intérpretes lograrán terminar la función sin perderse en monólogos interminables y si averiguarán qué espera de un clásico el público del siglo XXI. La compañía lo plantea como una comedia de ritmo rápido sobre el propio oficio teatral.",
-    "## Premiada en Almagro",
-    "Según la nota municipal, la propuesta mezcla locura, tragedia y comedia con momentos de improvisación. El cartel la presenta como ganadora del 14.º Certamen Barroco Infantil del Festival Internacional de Teatro Clásico de Almagro.",
-    "El delegado de Cultura, Christopher Rivas, ha animado a los vecinos a acudir a esta versión «renovada y trepidante» de un clásico, en la que los tres intérpretes defienden maneras opuestas de abordar el texto, según recoge la nota del Ayuntamiento.",
-    "La función se suma a la agenda cultural de noviembre en Alcalá. La nota municipal no detalla el precio de las entradas, que se consulta en la web de venta.",
-    "<span class='howto'><b>«Hamlet», de Guayominí Producciones.</b> Cuándo: viernes 27 de noviembre de 2026, 20.30. Dónde: Teatro Gutiérrez de Alba, Alcalá de Guadaíra. Entradas: entradas.alcaladeguadaira.es.</span>"
-   ],
-   "seo": [
-    "hamlet-teatro-gutierrez-de-alba-alcala-guayomini",
-    "«Hamlet» en el Teatro Gutiérrez de Alba de Alcalá",
-    "El Teatro Gutiérrez de Alba de Alcalá de Guadaíra acoge el viernes 27 a las 20.30 un «Hamlet» de Guayominí con humor, música en directo y público activo.",
-    [
-     "Teatro Gutiérrez de Alba",
-     "Hamlet",
-     "Guayominí Producciones",
-     "Christopher Rivas",
-     "teatro",
-     "Festival de Almagro"
-    ]
-   ],
-   "iso": "2026-11-26",
-   "hora": "22:20",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "cautivo-vestidor-david-del-toro-nombramientos-capataces",
-   "sec": "hermandades",
-   "kicker": "Hermandades",
-   "src": "Hermandad Servita de Jesús Cautivo (Facebook)",
-   "fuente_url": "https://www.facebook.com/1160162549992960/posts/1170997605576121",
-   "title": "La Hermandad del Cautivo nombra a David del Toro vestidor de sus dolorosas tras renovar sus cargos",
-   "sub": "Las hermandades de Alcalá anuncian también nuevos capataces y el pregonero de la meditación ante el Cristo del Amor",
-   "caption": "David del Toro Ríos, nuevo vestidor de María Santísima de los Dolores y Nuestra Señora de la Esperanza.",
-   "foto": "cautivo-vestidor-david-del-toro-of.jpg",
-   "fotocredito": "Facebook de la Hermandad Servita de Jesús Cautivo",
-   "claves": [
-    "La Hermandad Servita de Jesús Cautivo de Alcalá de Guadaíra ha designado a David del Toro Ríos vestidor de María Santísima de los Dolores y Nuestra Señora de la Esperanza.",
-    "Su Junta de Gobierno acordó nuevos nombramientos en el Cabildo de Oficiales del miércoles 25 de noviembre.",
-    "José Luis Jiménez Díaz ha sido nombrado capataz del paso de Nuestro Padre Jesús Cautivo y Rescatado."
-   ],
-   "body": [
-    "La Hermandad Servita de Jesús Cautivo de Alcalá de Guadaíra ha designado a David del Toro Ríos vestidor de sus dos titulares marianas, María Santísima de los Dolores y Nuestra Señora de la Esperanza, según ha publicado la propia hermandad en su perfil de Facebook este jueves 26 de noviembre.",
-    "Del Toro es natural de Morón de la Frontera y tiene trayectoria en el mundo cofrade y en la decoración floral para Semana Santa y eventos. Ha sido prioste segundo de la Hermandad de la Redención de Sevilla. Según la hermandad, viste ya a 12 imágenes, entre ellas María Santísima del Rocío Coronada, de Sevilla, y el Dulce Nombre de Bellavista, además de varias dolorosas de Morón, Bollullos Par del Condado, Ronda, Tocina y La Rinconada.",
-    "## Nuevos cargos",
-    "El nombramiento llega un día después de que la Junta de Gobierno, reunida en Cabildo de Oficiales el miércoles 25, acordara los nuevos cargos para esta etapa, según ha comunicado la hermandad. La hermandad eligió en octubre como hermano mayor a José David Cobos, como contó El Panadero en la información sobre sus elecciones.",
-    "Uno de esos relevos se ha conocido por otra hermandad: la Asociación Parroquial de la Divina Pastora ha felicitado en Facebook a su hermano José Luis Jiménez Díaz, miembro de la cuadrilla de capataces de la Virgen, por su nombramiento como capataz del paso de Nuestro Padre Jesús Cautivo y Rescatado.",
-    "La Hermandad de Jesús, por su parte, ha felicitado en sus redes a su hermano Enrique Pavón Arroyo por su designación como capataz de la Virgen de la Esperanza.",
-    "## Meditación y Adviento",
-    "La Hermandad de la Amargura ha anunciado que la Meditación ante el Santísimo Cristo del Amor del sábado 20 de febrero correrá a cargo de su hermano Roberto Portillo Hartillo, auxiliar de la Junta de Gobierno y miembro del equipo de capataces.",
-    "La Hermandad del Soberano Poder ha presentado a María Santísima de la Caridad ataviada para el Adviento, con saya de brocado azul y manto malva. La dolorosa estrena una mantilla de tul bordado donada por un hermano.",
-    "<span class='howto'><b>Hermandad Servita de Jesús Cautivo.</b> Casa hermandad: calle San Sebastián, 25. Atención a los hermanos: miércoles, de 19.30 a 21.00. Meditación ante el Cristo del Amor (Amargura): sábado 20 de febrero de 2027.</span>"
-   ],
-   "seo": [
-    "cautivo-vestidor-david-del-toro-capataces-alcala",
-    "El Cautivo nombra vestidor a David del Toro en Alcalá",
-    "La Hermandad del Cautivo de Alcalá de Guadaíra nombra a David del Toro Ríos vestidor de sus dolorosas y José Luis Jiménez, capataz del paso del Señor.",
-    [
-     "Hermandad del Cautivo",
-     "David del Toro Ríos",
-     "vestidor",
-     "capataces",
-     "Hermandad de la Amargura",
-     "Soberano Poder"
-    ]
-   ],
-   "iso": "2026-11-26",
-   "hora": "22:20",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "coste-crianza-andalucia-828-euros-save-the-children",
-   "sec": "economia",
-   "kicker": "Familias",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=4wuOMIPhO1I&t=432s",
-   "title": "Criar a un hijo en Andalucía cuesta de media 828 euros al mes, un 3 % más que hace dos años",
-   "sub": "El gasto llega a 930 euros en la adolescencia; más de 194.000 hogares andaluces con hijos no llegan a cubrirlo",
-   "caption": "Un niño juega en casa. Imagen de recurso.",
-   "foto": "coste-crianza-andalucia-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Criar a un hijo en Andalucía cuesta una media de 828 euros al mes, un 3 % más que hace dos años, según el último informe de Save the Children.",
-    "La alimentación es el principal gasto, con 249 euros al mes, y la vivienda ha pasado de 98 a 119 euros por hijo en dos años.",
-    "Más de 194.000 hogares andaluces con hijos no tienen ingresos suficientes para cubrir el coste de la crianza."
-   ],
-   "body": [
-    "Criar a un hijo en Andalucía, y por tanto también en Alcalá de Guadaíra, cuesta una media de 828 euros al mes, un 3 % más que hace dos años, según el último informe de Save the Children sobre el coste de la crianza. La organización advierte de que miles de familias andaluzas no llegan a cubrir esos gastos básicos.",
-    "El informe calcula lo necesario para garantizar el bienestar de niños y adolescentes. La alimentación es la partida principal, con unos 249 euros al mes por hijo.",
-    "## La vivienda pesa más",
-    "La vivienda gana peso: el gasto atribuible a cada hijo ha pasado de 98 a 119 euros mensuales en dos años y puede llegar a 146 euros si se suman los suministros y otros gastos del hogar.",
-    "El coste crece con la edad. En los tres primeros años de vida ronda los 600 euros al mes y en la adolescencia alcanza los 930 euros.",
-    "Según Save the Children, más de 194.000 hogares andaluces con hijos no tienen ingresos suficientes para cubrir el coste de la crianza aunque dedicaran a ello toda su renta disponible, y cerca de la mitad de las familias destina al menos la mitad de sus ingresos a estos gastos.",
-    "La organización pide reforzar las políticas públicas de apoyo a las familias, adaptar las ayudas al coste real de criar a un hijo y facilitar el acceso a una vivienda adecuada. El informe ofrece datos para el conjunto de Andalucía, sin desglose por municipios.",
-    "<span class='howto'><b>Coste de la crianza en Andalucía (Save the Children).</b> Media: 828 euros al mes por hijo. De 0 a 3 años: unos 600 euros. Adolescencia: 930 euros. Alimentación: 249 euros. Vivienda: 119 euros (146 con suministros).</span>"
-   ],
-   "seo": [
-    "coste-criar-hijo-andalucia-save-the-children",
-    "Criar a un hijo en Andalucía cuesta 828 euros al mes",
-    "Criar a un hijo en Andalucía cuesta 828 euros al mes de media, un 3 % más en dos años, y 930 en la adolescencia, según el informe de Save the Children.",
-    [
-     "Save the Children",
-     "crianza",
-     "familias",
-     "pobreza infantil",
-     "vivienda",
-     "Andalucía"
-    ]
-   ],
-   "iso": "2026-11-26",
-   "hora": "22:20",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "pp-tribuna-tranvia-vive-bomberos-apagones-san-rafael",
-   "sec": "politica",
-   "kicker": "La Tribuna",
-   "iso": "2026-11-26",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=7I9r5MzRdAE&t=0s",
-   "title": "El PP de Alcalá propone generadores para los cortes de luz y atribuye el retraso del tranvía a su complejidad",
-   "sub": "Su portavoz, Esaú Pérez, reclama más medios para los bomberos y critica que VIVE Alcalá dependa de los préstamos del Ayuntamiento",
-   "caption": "Esaú Pérez, portavoz del grupo municipal del PP, en el plató del programa La Tribuna.",
-   "foto": "pp-la-tribuna-25-noviembre-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El portavoz del PP en Alcalá de Guadaíra, Esaú Pérez, defendió el miércoles 25 de noviembre que el retraso del tranvía hasta 2027 se debe a la complejidad técnica de la puesta en servicio.",
-    "Pérez propuso que el Ayuntamiento disponga de entre 25 y 30 generadores para atender a vecinos que dependen de aparatos eléctricos durante los cortes de luz, con un coste que cifró en menos de 20.000 euros.",
-    "El PP reclamó más personal y medios para los bomberos y sostuvo que la sociedad municipal VIVE Alcalá incumple su objetivo de limitar la responsabilidad económica del Ayuntamiento.",
-    "Sobre las 84 viviendas de alquiler del Zacatín, cuyas obras ya han empezado, el portavoz dijo que el PP no celebrará nada hasta que estén entregadas y habitadas."
-   ],
-   "body": [
-    "El portavoz del grupo municipal del PP en Alcalá de Guadaíra, Esaú Pérez, propuso el miércoles 25 de noviembre que el Ayuntamiento compre generadores para atender a los vecinos que dependen de aparatos eléctricos durante los cortes de luz, reclamó más medios para los bomberos y defendió el nuevo retraso del tranvía. Lo hizo en el programa La Tribuna.",
-    "Sobre el tranvía, Pérez se refirió al mitin de Juanma Moreno en Alcalá, en el que el presidente de la Junta situó en 2027 la puesta en servicio. Hasta ahora la fecha anunciada era el último trimestre de 2026. El portavoz atribuyó el cambio a la complejidad de la segunda fase, la de sistemas, comunicaciones y seguridad, y sostuvo que es preferible esperar unos meses a poner en marcha una instalación que luego dé problemas. Recordó que los seis trenes ya están en las cocheras.",
-    "## Generadores y bomberos",
-    "Pérez aseguró que en las últimas semanas se repiten los cortes de luz en distintos barrios, según las quejas de los vecinos en redes sociales. Admitió que el suministro no depende del Ayuntamiento, pero propuso que el municipio disponga de entre 25 y 30 generadores para atender a personas conectadas a respiradores o que usan sillas de ruedas eléctricas. Según sus cálculos, costarían menos de 20.000 euros. El PP ya lo planteó, dijo, tras el apagón general.",
-    "En cuanto a los bomberos, el portavoz consideró prioritario atender la petición de más personal y medios que hicieron públicas los representantes del colectivo. Según esa denuncia, el servicio llega en unos cinco minutos a cualquier emergencia de la ciudad, pero si hace falta el camión de altura la respuesta sube a 15. Pérez recordó que los propietarios de viviendas pagan una tasa municipal para sostener el servicio de extinción de incendios.",
-    "## Vivienda y VIVE Alcalá",
-    "Sobre las 84 viviendas de alquiler del Zacatín, cuyas obras ya han empezado, el portavoz dijo que el PP no celebrará nada hasta que estén entregadas y habitadas, y atribuyó el calendario a la cercanía de las elecciones municipales de 2027. Criticó además los nuevos préstamos a la sociedad municipal VIVE Alcalá aprobados en el Pleno de noviembre: a su juicio, la empresa se creó para limitar la responsabilidad económica del Ayuntamiento y ese objetivo no se cumple si el Consistorio la financia. El gobierno municipal ha defendido en el Pleno que el préstamo de las 107 viviendas de VIVE se trasladará a los compradores.",
-    "Pérez se refirió también al protocolo para reparar el entorno de las grandes obras, aprobado por unanimidad a propuesta del PP, y puso como ejemplo el deterioro del acerado y los alcorques de la calle San Francisco tras las obras de la plaza del Duque. Pidió además que los delegados del gobierno expliquen sus propuestas en el primer turno de los debates del Pleno.",
-    "## San Rafael y preguntas",
-    "El portavoz reclamó para la barriada de San Rafael los mismos servicios que el resto de la ciudad, en limpieza, recogida de basura y atención a las quejas vecinales. A la pregunta de la portavoz del PSOE, Mª Ángeles Ballesteros, sobre la división interna de su partido, respondió que el trabajo de los seis concejales populares no se ve afectado.",
-    "El PP dejó sus preguntas para los demás grupos, que responderán en las próximas semanas. Al PSOE le pregunta qué hará para buscar consenso en los presupuestos de 2027, que aún no se han presentado.",
-    "<span class='howto'><b>La Tribuna.</b> Programa semanal de debate con los grupos municipales de Alcalá de Guadaíra, los miércoles por la noche. La próxima semana participa el PSOE.</span>"
-   ],
-   "seo": [
-    "pp-alcala-generadores-apagones-bomberos-tranvia",
-    "PP de Alcalá: generadores para apagones y tranvía en 2027",
-    "El portavoz del PP de Alcalá, Esaú Pérez, propone generadores para los cortes de luz, pide más medios para bomberos y defiende el retraso del tranvía.",
-    [
-     "PP de Alcalá",
-     "Esaú Pérez",
-     "La Tribuna",
-     "tranvía de Alcalá",
-     "VIVE Alcalá",
-     "bomberos",
-     "cortes de luz",
-     "San Rafael"
-    ]
-   ],
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "hora": "07:54"
-  },
-  {
-   "id": "participacion-alcala-generales-secciones-guia-29n",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-26",
-   "hora": "07:55",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://infoelectoral.interior.gob.es/es/elecciones-celebradas/area-de-descargas/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá votó menos que la provincia en las cuatro últimas generales y 11 secciones bajaron del 60 % en 2023",
-   "sub": "En julio de 2023 participó el 66,0 % del censo, frente al 70,2 % provincial; el domingo 29 se vota de 9.00 a 20.00 y sirve el DNI digital",
-   "caption": "Participación en Alcalá de Guadaíra y en la provincia de Sevilla en las elecciones generales de 2016, abril de 2019, noviembre de 2019 y julio de 2023.",
-   "foto": "participacion-alcala-generales-secciones-guia-29n-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "Alcalá de Guadaíra tuvo una participación inferior a la de la provincia de Sevilla en las generales de 2016, abril de 2019, noviembre de 2019 y julio de 2023, según el Ministerio del Interior.",
-    "En julio de 2023 votó en Alcalá el 66,0 % del censo de residentes, frente al 70,2 % del conjunto de la provincia.",
-    "Once de las 49 secciones censales de Alcalá quedaron por debajo del 60 % de participación en 2023, con 12.849 electores; en abril de 2019 fueron cuatro.",
-    "Las elecciones generales se celebran el domingo 29 de noviembre de 2026, de 9.00 a 20.00, y la Junta Electoral Central ha autorizado identificarse con el DNI digital."
-   ],
-   "body": [
-    "Alcalá de Guadaíra votó menos que el conjunto de la provincia de Sevilla en las cuatro elecciones generales celebradas entre 2016 y 2023. En julio de 2023 participó el 66,0 % de su censo, frente al 70,2 % provincial, y 11 de sus 49 secciones censales quedaron por debajo del 60 %, según los datos del Ministerio del Interior.",
-    "El análisis de El Panadero llega a tres días de las generales del domingo 29 de noviembre y completa el mapa del voto por secciones publicado el 23 de noviembre. Una sección censal agrupa a los electores de unas calles concretas, que votan en una o varias mesas.",
-    "## Unos cuatro puntos por debajo de la provincia",
-    "La distancia con la provincia apenas ha variado. En junio de 2016 votó en Alcalá el 65,5 % del censo, frente al 69,4 % provincial. En abril de 2019 fue el 71,4 %, frente al 75,2 %. En noviembre de 2019, el 66,9 %, frente al 70,6 %. En julio de 2023, el 66,0 %, frente al 70,2 %.",
-    "Entre los municipios cercanos de tamaño similar, Dos Hermanas superó a Alcalá en 2023, con el 68,7 %, y Utrera se quedó en el 65,9 %. De los 59.569 electores residentes de Alcalá, 20.246 no votaron en las últimas generales.",
-    "## Del 45 % al 82 % según la sección",
-    "En 2023, las 11 secciones de Alcalá con una participación inferior al 60 % sumaban 12.849 electores, el 21,6 % del censo municipal. En abril de 2019, la cita con más participación de las cuatro, solo cuatro secciones bajaron de ese umbral.",
-    "Las diferencias se repiten de una elección a otra. La sección de las calles Pino Blanco, Pino Real y Pino Piñonero fue la de mayor participación en las tres últimas generales, siempre por encima del 77 %, y en 2023 llegó al 81,9 %. La de la avenida de Salud Gutiérrez y las calles Pintor Luna Rubio y Maestro José Gandulfo no pasó del 52 % en ninguna y en 2023 se quedó en el 45,4 %.",
-    "De las 40 secciones que han conservado un tamaño parecido en las cuatro citas, 39 votaron menos en 2023 que en abril de 2019 y 24 votaron menos que en 2016.",
-    "El domingo, el Ministerio del Interior ofrecerá dos avances de participación, a las 14.00 y a las 18.00. En julio de 2023 había votado en Alcalá el 42,3 % del censo a las 14.00 y el 51,6 % a las 18.00.",
-    "Las cifras se calculan sobre el censo de residentes en España y no incluyen el voto de los alcalareños que viven en el extranjero. El dato municipal de 2016 (65,5 %) procede del fichero de resultados por municipio de Interior; la suma de las secciones de la pieza del 23 de noviembre, que no recoge una parte del censo de aquel año, daba un 66,2 %.",
-    "<span class='howto'><b>Para votar el domingo 29 de noviembre.</b> Horario: de 9.00 a 20.00; quien esté a esa hora en el colegio o en su acceso todavía puede votar. Identificación: DNI físico o digital (aplicación MiDNI), pasaporte o permiso de conducir, originales y con fotografía; el pasaporte y el permiso de conducir valen aunque estén caducados. No sirven las fotocopias ni el resguardo del DNI en trámite. Dónde votar: lo indica la tarjeta censal, que se envía desde el 2 de noviembre; también se consulta en la sede electrónica del INE con Cl@ve y en el teléfono de la Oficina del Censo Electoral, 900 343 232. Quien trabaje el domingo tiene derecho a hasta cuatro horas retribuidas para votar. Quien pidió el voto por correo debe entregarlo en Correos dentro del plazo fijado por la Junta Electoral Central (plazo de entrega en Alcalá). Fuentes: Ministerio del Interior y Junta Electoral Central. Datos de participación: Infoelectoral, resultados por municipio y por mesa de 2016 a 2023. Próxima actualización: el lunes 30 de noviembre, con los resultados del 29N en Alcalá.</span>"
-   ],
-   "seo": [
-    "participacion-alcala-generales-secciones-29n",
-    "Participación en Alcalá: generales de 2016 a 2023 y guía 29N",
-    "Alcalá de Guadaíra votó menos que la provincia en las generales de 2016 a 2023 y 11 secciones bajaron del 60 % en 2023. Cómo votar el domingo 29N.",
-    [
-     "participación electoral",
-     "elecciones generales 29N",
-     "secciones censales",
-     "Ministerio del Interior",
-     "DNI digital",
-     "cómo votar"
-    ]
-   ]
-  },
-  {
-   "id": "campus-navidad-multideportivas-malasmananas-distrito-sur",
-   "sec": "deportes",
-   "kicker": "Deporte base",
-   "iso": "2026-11-26",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/agenda/2026/december/2163/actividades-multideportivas-de-navidad",
-   "title": "Alcalá abre la inscripción del campus deportivo de Navidad para 100 niños de 4 a 14 años",
-   "sub": "Las Actividades Multideportivas se celebran seis días entre el 28 de diciembre y el 8 de enero en los complejos de Malasmañanas y Distrito Sur",
-   "caption": "Cartel del Campus de Navidad de la Delegación de Deportes de Alcalá de Guadaíra.",
-   "foto": "campus-navidad-multideportivas-cartel-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "encuadre": "contain",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra tiene abierta la inscripción de las Actividades Multideportivas de Navidad, para niños y niñas de entre 4 y 14 años.",
-    "El campus se celebra los días 28, 29 y 30 de diciembre y 4, 7 y 8 de enero en los complejos deportivos Malasmañanas y Distrito Sur, con 50 plazas en cada uno.",
-    "El horario es de 9.00 a 14.00, con aula matinal de 8.00 a 9.00 y aula de recogida de 14.00 a 15.00."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha abierto la inscripción de las Actividades Multideportivas de Navidad, un campus para niños y niñas de entre 4 y 14 años que se celebrará seis días de las vacaciones escolares en los complejos deportivos Malasmañanas y Distrito Sur, con 50 plazas en cada instalación.",
-    "El programa lo organiza la Delegación de Deportes, que dirige Pedro Gracia, y ocupa los días 28, 29 y 30 de diciembre y 4, 7 y 8 de enero. Son días laborables de las vacaciones escolares de Navidad. En total, el Ayuntamiento ofrece 100 plazas entre las dos sedes.",
-    "## Qué incluye",
-    "Según la información municipal, la programación combina talleres, manualidades, juegos tradicionales y distintas disciplinas deportivas. El Ayuntamiento la presenta como una alternativa educativa y de ocio para el periodo navideño.",
-    "Cada jornada va de 9.00 a 14.00. Las familias pueden usar además un aula matinal de 8.00 a 9.00 y un aula lúdica o de recogida de 14.00 a 15.00, de modo que la actividad puede cubrir de 8.00 a 15.00.",
-    "La información municipal no detalla el precio de la inscripción, si las aulas matinal y de recogida tienen un coste aparte ni la fecha en que se cierra el plazo. Todo ello debe consultarse en el formulario de inscripción en línea.",
-    "## Las dos sedes",
-    "El complejo de Malasmañanas acoge también la piscina cubierta Los Alcores, que el Ayuntamiento reabrió tras una puesta a punto en agosto. El Distrito Sur reunió el 20 de noviembre a cientos de escolares en la XII Jornada por la Infancia.",
-    "El campus se suma a las Escuelas Deportivas Alcalareñas, que este curso ofrecen 19 disciplinas para unos 4.000 menores con la colaboración de 21 clubes y entidades de la ciudad, según el Ayuntamiento.",
-    "<span class='howto'><b>Actividades Multideportivas de Navidad.</b> Para niños y niñas de 4 a 14 años. Días: 28, 29 y 30 de diciembre y 4, 7 y 8 de enero. Sedes: complejos deportivos Malasmañanas y Distrito Sur (50 plazas en cada uno). Horario: 9.00 a 14.00; aula matinal de 8.00 a 9.00 y aula de recogida de 14.00 a 15.00. Inscripción en línea: alcalaguadaira.procesasistemas.com/cgi-bin/inFini. Organiza: Delegación de Deportes del Ayuntamiento de Alcalá de Guadaíra.</span>"
-   ],
-   "seo": [
-    "campus-navidad-actividades-multideportivas-alcala",
-    "Campus de Navidad en Alcalá: inscripción para 4 a 14 años",
-    "Alcalá de Guadaíra abre la inscripción de sus Actividades Multideportivas de Navidad: 100 plazas para niños de 4 a 14 años en Malasmañanas y Distrito Sur.",
-    [
-     "Actividades Multideportivas de Navidad",
-     "campus de Navidad",
-     "Delegación de Deportes",
-     "Malasmañanas",
-     "Distrito Sur",
-     "deporte base"
-    ]
-   ],
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "hora": "07:54"
   }
  ]
 };
