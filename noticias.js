@@ -470,8 +470,8 @@ window.EP = {
    "hasta": "2027-01-03"
   },
   {
-   "cuando": "Dom 3 ene",
-   "que": "Procesión infantil del Dulce Nombre de Jesús y función navideña",
+   "cuando": "Dom 3 ene, 18.30",
+   "que": "Procesión infantil extraordinaria del Dulce Nombre de Jesús, con el coro de la hermandad",
    "donde": "Parroquia de San Sebastián",
    "noticia": "dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027",
    "hasta": "2027-01-03"
@@ -492,6 +492,220 @@ window.EP = {
   }
  ],
  "noticias": [
+  {
+   "id": "ciudad-cuentos-navidad-cronica-harinera-nevada-luces-27-diciembre",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-27",
+   "hora": "22:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Christopher Rivas, delegado de Cultura (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1044326315414740",
+   "title": "«La ciudad de los cuentos de Navidad» llena la Harinera de Alcalá con talleres, luces y una nevada artificial",
+   "sub": "La fachada se iluminó de colores al anochecer ante una explanada llena de familias, según las fotos difundidas por el delegado de Cultura",
+   "caption": "La Harinera del Guadaíra, iluminada al anochecer durante «La ciudad de los cuentos de Navidad», el 27 de diciembre de 2026.",
+   "foto": "ciudad-cuentos-navidad-harinera-noche-27-diciembre-2026.jpg",
+   "fotocredito": "Facebook de Christopher Rivas",
+   "claves": [
+    "«La ciudad de los cuentos de Navidad» se celebró el domingo 27 de diciembre de 2026 en el exterior de la Harinera del Guadaíra, en Alcalá de Guadaíra.",
+    "La jornada, aplazada una semana por la previsión de lluvia, tuvo espectáculos, talleres, juegos, luces y una nevada artificial.",
+    "El delegado de Cultura, Christopher Rivas, no ha dado una cifra de asistentes."
+   ],
+   "body": [
+    "La explanada de la Harinera del Guadaíra, en Alcalá de Guadaíra, se llenó de familias este domingo 27 de diciembre de 2026 con «La ciudad de los cuentos de Navidad», una jornada de talleres, espectáculos, luces y una nevada artificial. El delegado de Cultura, Patrimonio y Museos, Christopher Rivas (Andalucía Por Sí), ha publicado las primeras fotos en su perfil de Facebook.",
+    "«¡Hoy ha nevado en la Harinera del Guadaíra!», escribe Rivas, que habla de «gran acogida» y agradece el trabajo de quienes han montado la jornada. No da una cifra de asistentes. Las imágenes muestran al público ante la fachada del edificio, iluminada de rojo al anochecer, y a los niños con los globos y el pintacaras.",
+    "## Talleres, cuentos y figuras gigantes",
+    "En las fotos se ven también un escenario con pantalla delante de la Harinera, carpas para los talleres y grandes figuras hinchables: un Papá Noel, un árbol de Navidad, setas y soldados de juguete.",
+    "El <a href='#ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil'>programa del Ayuntamiento</a> anunciaba cuatro representaciones infantiles, la primera a las 12.30 y la última a las 17.30, talleres continuos hasta las 18.30 y un pasaporte de pruebas para recorrer las actividades. La cita, de 12.00 a 20.00, la organizaban las delegaciones de Cultura y de Turismo.",
+    "La jornada estaba prevista para el domingo 20, pero el Ayuntamiento <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>la aplazó una semana por la previsión de lluvia</a>.",
+    "## Lo que queda de Navidad para los niños",
+    "Las actividades infantiles siguen esta semana en la Biblioteca Editor José Manuel Lara. El lunes 28 empieza a las 10.30 un torneo de ajedrez y el miércoles 30, de 10.30 a 13.30, el narrador Diego Magdaleno dirige unos talleres de cuentos navideños. Las demás citas están en <a href='#semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios'>la agenda de la semana</a>.",
+    "<span class='howto'><b>Próximas citas para niños.</b> Lunes 28 de diciembre: torneo infantil de ajedrez, 10.30, Biblioteca Editor José Manuel Lara. Miércoles 30: talleres de cuentos navideños con Diego Magdaleno, de 10.30 a 13.30, en la misma biblioteca. Martes 5 de enero: Cabalgata de Reyes Magos, 17.00, desde la calle Escultor Duque Cornejo.</span>"
+   ],
+   "seo": [
+    "ciudad-cuentos-navidad-alcala-cronica-nevada-harinera",
+    "Ciudad de los cuentos de Navidad en Alcalá: así fue",
+    "Familias, talleres, luces y una nevada artificial en la Harinera del Guadaíra: así fue «La ciudad de los cuentos de Navidad» en Alcalá de Guadaíra.",
+    [
+     "La ciudad de los cuentos de Navidad",
+     "Harinera del Guadaíra",
+     "Christopher Rivas",
+     "Navidad 2026",
+     "actividades infantiles"
+    ]
+   ]
+  },
+  {
+   "id": "i-san-silvestre-solidaria-alcala-cronica-oromana-27-diciembre-2026",
+   "sec": "deportes",
+   "kicker": "Carreras populares",
+   "iso": "2026-12-27",
+   "hora": "22:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8473/la-i-san-silvestre-solidaria-de-alcala-de-guadaira-en-imagenes-amplio-reportaje-fotografico",
+   "title": "Alcalá estrena su San Silvestre Solidaria con una carrera y una marcha de cinco kilómetros por Oromana",
+   "sub": "La prueba de Mundo Orenda y el Club de Tenis Oromana recauda fondos para una escuela de alfabetización en Angola",
+   "caption": "Salida de la carrera de la I San Silvestre Solidaria de Alcalá de Guadaíra, el 27 de diciembre de 2026.",
+   "foto": "san-silvestre-solidaria-alcala-salida-27-diciembre-2026.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "La I San Silvestre Solidaria de Alcalá de Guadaíra se celebró el domingo 27 de diciembre de 2026, con salida desde el Club de Tenis Oromana.",
+    "Hubo una carrera, a las 10.00, y una marcha, a las 11.00, sobre un recorrido de cinco kilómetros.",
+    "La recaudación es para la Escuelita de Alfabetización Soñando Alto, de la ONG Mundo Orenda, en Angola."
+   ],
+   "body": [
+    "Alcalá de Guadaíra celebró el domingo 27 de diciembre de 2026 su I San Silvestre Solidaria, una carrera y una marcha de cinco kilómetros por el entorno de Oromana. La organizaron la ONG Mundo Orenda y el Club de Tenis Oromana, con la participación de la Delegación municipal de Deportes, según informa el portal Alcalá+Deporte.",
+    "Los corredores tenían la salida a las 10.00 y los participantes en la marcha, a las 11.00, desde las instalaciones del club. El recorrido pasó por la Hacienda La Perdida, la zona de los Toboganes, los caminos junto al río Guadaíra, la Casa del Guarda, la subida a San Roque y el entorno del Hotel Oromana.",
+    "## Trofeos y cheques regalo",
+    "Después hubo entrega de premios en el club, con trofeos y cheques regalo, según las fotos que ha publicado Alcalá+Deporte. El portal, que depende del Ayuntamiento, no ha difundido la clasificación ni el número de participantes. Tampoco consta todavía cuánto dinero se ha recaudado.",
+    "La <a href='#i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda'>inscripción costaba cinco euros</a> y había un dorsal solidario, sin camiseta ni bolsa, para quien quisiera colaborar sin correr. El dinero es para la Escuelita de Alfabetización Soñando Alto, el proyecto que Mundo Orenda impulsa en Angola. La ONG contaba antes de la prueba que tiene cinco profesores y 184 alumnos inscritos.",
+    "«Gracias a todos los que habéis venido, a quienes habéis participado, colaborado y aportado vuestro granito de arena», ha escrito la organización en el perfil de Facebook de la prueba.",
+    "## Quién ha colaborado",
+    "El Club Atletismo Alcalá de Guadaíra, Oposport Sevilla y Riverízate colaboraron en la carrera, cuyo lema era «Corre, comparte, transforma». También la patrocinaron varias empresas.",
+    "Es la segunda cita deportiva y solidaria que se estrena esta Navidad en la ciudad. El domingo 20 se celebró la <a href='#i-marcha-papa-noel-el-naranjo-20-diciembre-nocla'>I Marcha Papá Noel</a>, del Grupo Cultural Deportivo El Naranjo."
+   ],
+   "seo": [
+    "san-silvestre-solidaria-alcala-cronica-oromana",
+    "San Silvestre Solidaria de Alcalá: así fue la primera",
+    "Alcalá de Guadaíra celebra su I San Silvestre Solidaria, con carrera y marcha de cinco kilómetros por Oromana a beneficio de una escuela en Angola.",
+    [
+     "San Silvestre Solidaria",
+     "Mundo Orenda",
+     "Club de Tenis Oromana",
+     "Oromana",
+     "carreras populares",
+     "Club Atletismo Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "operacion-grecia-detenido-siete-alunizajes-alcala-mairena-sevilla",
+   "sec": "sucesos",
+   "kicker": "Policía Nacional",
+   "iso": "2026-12-27",
+   "hora": "22:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Detenido un joven por siete presuntos robos con alunizaje en Alcalá, Mairena del Alcor y Sevilla",
+   "sub": "La Policía Nacional sitúa en Alcalá buena parte de los asaltos, cometidos con coches robados que después aparecían quemados",
+   "caption": "Imagen genérica de la sección de Sucesos.",
+   "foto": "generica-sucesos.jpg",
+   "claves": [
+    "La Policía Nacional ha detenido a un joven como presunto autor de siete robos con fuerza en comercios de Alcalá de Guadaíra, Mairena del Alcor y Sevilla.",
+    "La investigación, llamada Operación Grecia, ha contado con la Policía Local de Alcalá.",
+    "Los agentes lo localizaron la madrugada del 16 de noviembre de 2026 en Alcalá, pero escapó y fue detenido días después."
+   ],
+   "body": [
+    "La Policía Nacional ha detenido a un joven por su presunta implicación en siete robos con fuerza en comercios de Alcalá de Guadaíra, Mairena del Alcor y Sevilla capital mediante alunizajes, es decir, usando un coche para romper la entrada. La detención se ha dado a conocer este domingo 27 de diciembre de 2026.",
+    "También se le atribuyen delitos de sustracción de vehículos y de daños. La investigación, bautizada como Operación Grecia, se centró sobre todo en Alcalá, donde se había registrado buena parte de los asaltos. La Policía Local alcalareña colaboró en la identificación del sospechoso y en el dispositivo para localizarlo.",
+    "## Escapó la madrugada del 16 de noviembre",
+    "Los agentes lo localizaron en Alcalá la madrugada del 16 de noviembre, cuando supuestamente intentaba entrar en un establecimiento de hostelería. Consiguió huir y la Policía Nacional lo detuvo días después. No han trascendido la fecha exacta del arresto, la edad del detenido ni los nombres de los comercios.",
+    "Según la investigación, los asaltos seguían un mismo método. Los coches se robaban antes, se usaban para entrar por la fuerza en los locales y después se quemaban. El detenido llegó a actuar a cara descubierta y forzaba las persianas metálicas de los comercios, de acuerdo con la información policial. Según la Policía, también se grababa con los vehículos robados y difundía los vídeos en redes sociales.",
+    "Los siete robos se reparten entre los tres municipios, sin que se haya detallado cuántos corresponden a cada uno ni a cuánto ascienden los daños. Tampoco se ha informado de si el joven ha ingresado en prisión. Es presunto autor de los hechos mientras no haya una sentencia."
+   ],
+   "seo": [
+    "detenido-alunizajes-alcala-mairena-operacion-grecia",
+    "Detenido por siete alunizajes en Alcalá, Mairena y Sevilla",
+    "La Policía Nacional detiene a un joven por siete presuntos alunizajes en comercios de Alcalá de Guadaíra, Mairena del Alcor y Sevilla con coches robados.",
+    [
+     "Operación Grecia",
+     "Policía Nacional",
+     "Policía Local de Alcalá",
+     "alunizajes",
+     "robos en comercios",
+     "Mairena del Alcor"
+    ]
+   ]
+  },
+  {
+   "id": "rosco-reyes-solidario-2026-cronica-porciones-agotadas-tercera-palabra-caritas",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Tercera Palabra",
+   "iso": "2026-12-27",
+   "hora": "22:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Tercera Palabra (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1175029695143570",
+   "title": "El Rosco de Reyes Solidario de la Tercera Palabra agota sus porciones en una hora y 35 minutos en Alcalá",
+   "sub": "La hermandad dice que es un récord de la cita, que celebró su séptima edición en La Plazuela a beneficio de Cáritas",
+   "caption": "Una de las mesas de reparto del Rosco de Reyes Solidario en La Plazuela, el 26 de diciembre de 2026.",
+   "foto": "rosco-reyes-solidario-plazuela-reparto-26-diciembre-2026.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El Rosco de Reyes Solidario de la Hermandad de la Tercera Palabra se celebró el sábado 26 de diciembre de 2026 en La Plazuela de Alcalá de Guadaíra.",
+    "Todas las porciones se vendieron en una hora y 35 minutos, según la hermandad.",
+    "La recaudación es para Cáritas; la hermandad no ha publicado todavía la cantidad."
+   ],
+   "body": [
+    "La Hermandad de la Tercera Palabra de Alcalá de Guadaíra vendió en una hora y 35 minutos todas las porciones de su Rosco de Reyes Solidario, que repartió el sábado 26 de diciembre de 2026 en La Plazuela. Así lo ha contado este domingo en su perfil de Facebook, donde habla de «un récord impensable».",
+    "Era la séptima edición y, según la hermandad, «superó todas nuestras expectativas». Cada porción, con café o chocolate, costaba tres euros. El Ayuntamiento había anunciado que el 100 % de la recaudación sería para Cáritas. La hermandad no ha publicado aún cuánto se ha recaudado ni cuántas porciones se vendieron.",
+    "## Una semana después de lo previsto",
+    "El reparto estaba fijado para el sábado 19, pero la Tercera Palabra <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>lo aplazó por la amenaza de lluvia</a>. En los días previos, el diputado de caridad, Marcos Bermúdez, calculó en declaraciones a El Panadero que el rosco, elaborado por la panadería Nueva Florida, rondaría los 300 metros. También dijo que la edición anterior había dejado más de 5.000 euros para la Cáritas de la parroquia de Santa María y San Miguel.",
+    "La alcaldesa, Ana Isabel Jiménez, participó en el corte del rosco, según las fotos municipales. En su perfil de Facebook dio la enhorabuena a la hermandad por la iniciativa. La tarde tuvo también actuaciones musicales en el escenario de La Plazuela.",
+    "La hermandad ha dado las gracias a los patrocinadores, colaboradores, artistas y voluntarios. La Plazuela vuelve a tener música el jueves 31 de diciembre, desde las 16.30, con <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>la tarde de Nochevieja de los hosteleros</a>."
+   ],
+   "seo": [
+    "rosco-reyes-solidario-alcala-2026-porciones-agotadas",
+    "Rosco de Reyes Solidario de Alcalá: agotado en 95 minutos",
+    "La Hermandad de la Tercera Palabra vende en una hora y 35 minutos todas las porciones de su Rosco de Reyes Solidario en La Plazuela de Alcalá.",
+    [
+     "Hermandad de la Tercera Palabra",
+     "Rosco de Reyes Solidario",
+     "Cáritas",
+     "La Plazuela",
+     "Navidad 2026"
+    ]
+   ]
+  },
+  {
+   "id": "consejo-economico-social-alcala-presupuesto-2027-dudosa-viabilidad-inversiones",
+   "sec": "politica",
+   "kicker": "Presupuesto 2027",
+   "iso": "2026-12-27",
+   "hora": "22:16",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "El Consejo Económico y Social de Alcalá ve de «dudosa viabilidad» el presupuesto municipal de 2027",
+   "sub": "Su informe, obligatorio pero no vinculante, critica que las inversiones reales bajen un 4,9 % y que se cuente con ingresos que no son fijos",
+   "caption": "Imagen genérica de la sección de Política.",
+   "foto": "generica-politica.jpg",
+   "claves": [
+    "El Consejo Económico y Social (CES) de Alcalá de Guadaíra considera de «dudosa viabilidad» el presupuesto municipal de 2027.",
+    "El informe del CES es preceptivo, pero no obliga al Ayuntamiento.",
+    "El órgano rechaza que las inversiones reales bajen un 4,9 % respecto a 2026.",
+    "El presupuesto está en exposición pública desde el 24 de diciembre de 2026, durante 15 días hábiles."
+   ],
+   "body": [
+    "El Consejo Económico y Social (CES) de Alcalá de Guadaíra considera de «dudosa viabilidad» el presupuesto municipal de 2027, de 161 millones de euros. Lo dice en el informe que emitió antes del Pleno del 22 de diciembre de 2026, que <a href='#presupuesto-2027-aprobado-pleno-oposicion-abandona-salon'>aprobó las cuentas inicialmente</a>. El dictamen es preceptivo, pero no vinculante: hay que pedirlo y no obliga al Ayuntamiento.",
+    "El CES es un órgano consultivo. Su principal objeción es que las cuentas se apoyan en ingresos que no son fijos y que no dependen solo de la gestión municipal. Cita tres subidas: un 42,1 % en los impuestos indirectos, un 27,6 % en las tasas, precios públicos y otros ingresos, y un 340,5 % en las transferencias de capital, sobre todo dinero de otras administraciones para inversiones.",
+    "## Inversiones y suelo para vivienda",
+    "El informe rechaza también que las inversiones reales bajen un 4,9 % respecto al presupuesto de 2026. El gobierno municipal, de PSOE y Andalucía Por Sí, da otra lectura: al presentar el proyecto cifró las inversiones en 59,5 millones, un 11 % más, <a href='#presupuesto-municipal-2027-161-millones-junta-gobierno'>una vez sumado el remanente</a>, es decir, el dinero sobrante de ejercicios anteriores.",
+    "El CES vuelve a pedir que se estudie vender parcelas industriales y solares municipales que no tengan utilidad pública. Propone usar ese dinero en suelo para la empresa municipal de vivienda, por la falta de vivienda social en la ciudad.",
+    "## La queja de Alcalá Nos Importa por el Pleno",
+    "El portavoz de Alcalá Nos Importa, José Luis Roldán, ha criticado este fin de semana en su perfil de Facebook cómo se desarrolló el Pleno. Sostiene que la alcaldesa, Ana Isabel Jiménez (PSOE), limitó a cinco minutos la exposición de la delegada de Hacienda, Ángeles Ballesteros, para no tener que dar más tiempo a la oposición. Los grupos de la oposición abandonaron aquella sesión antes de votar.",
+    "Sobre el contenido de las cuentas, Ballesteros defendió tras el Pleno que el presupuesto cumple los compromisos del mandato y ha crecido un 45 % desde 2023. El partido Izquierda Alcalareña <a href='#presupuesto-2027-izquierda-alcalarena-reclamacion-deuda-personal-exposicion-publica'>ha presentado una reclamación</a> por las cifras de deuda.",
+    "<span class='howto'><b>Cómo consultarlo y reclamar.</b> El presupuesto está en el portal de transparencia de la sede electrónica municipal (ciudadalcala.sedelectronica.es). El plazo para reclamar ante el Pleno es de 15 días hábiles desde el 24 de diciembre de 2026. El gobierno prevé la aprobación definitiva en enero de 2027.</span>"
+   ],
+   "seo": [
+    "consejo-economico-social-alcala-presupuesto-2027",
+    "El CES de Alcalá duda del presupuesto municipal de 2027",
+    "El Consejo Económico y Social de Alcalá de Guadaíra ve de «dudosa viabilidad» el presupuesto de 2027 y critica que bajen las inversiones reales.",
+    [
+     "Consejo Económico y Social",
+     "presupuesto 2027",
+     "Ayuntamiento de Alcalá",
+     "Alcalá Nos Importa",
+     "Ángeles Ballesteros",
+     "José Luis Roldán"
+    ]
+   ]
+  },
   {
    "id": "dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027",
    "sec": "hermandades",
@@ -521,12 +735,12 @@ window.EP = {
     "La talla nació con otra advocación. La encargó la familia Beca Gutiérrez después de la destrucción de imágenes de 1936 y se bendijo el 15 de junio de 1937 como Virgen del Águila, en casa del escultor. En abril de 1940 pasó a la parroquia de San Sebastián.",
     "Tomó el nombre de Dulce Nombre el 15 de abril de 1951 y en mayo de ese año hizo su primera procesión con él. La hermandad se fundó en 1952. Su lema es «La Caridad de Cristo nos impulsa». El logotipo del aniversario, un 75 con un corazón en llamas, es de Antonio Jaén Sánchez.",
     "## Qué actos habrá en 2027",
-    "Según el programa que la hermandad presentó en septiembre, el primero del año será el domingo 3 de enero, con la procesión infantil del Dulce Nombre de Jesús y la función navideña. En febrero habrá un rosario de la Candelaria hasta la plaza de la Almazara. La Semana de la Caridad será del 5 al 11 de abril, con un festival benéfico el sábado 10 y una misa con la Virgen en La Plazuela el domingo 11.",
+    "Según el programa que la hermandad presentó en septiembre, el primero del año será el domingo 3 de enero, con la función navideña y la procesión infantil extraordinaria del Dulce Nombre de Jesús. La hermandad ha anunciado este domingo que será a las 18.30, por las calles de la feligresía y con su coro como acompañamiento musical. El itinerario se publicará en los próximos días. En febrero habrá un rosario de la Candelaria hasta la plaza de la Almazara. La Semana de la Caridad será del 5 al 11 de abril, con un festival benéfico el sábado 10 y una misa con la Virgen en La Plazuela el domingo 11.",
     "En mayo, el obispo auxiliar de Sevilla Teodoro León Muñoz presidirá la función principal, y la procesión anual está fijada para el sábado 15. Ángel Gutiérrez Oliveros pronunciará el pregón del aniversario el domingo 5 de septiembre.",
     "Los días centrales llegan en septiembre. Tras un triduo del 9 al 11, la Virgen saldrá el sábado 11 en procesión extraordinaria hasta el Ayuntamiento. El domingo 12, el arzobispo de Sevilla, José Ángel Saiz Meneses, presidirá la misa estacional. El programa sigue con una exposición en Sevilla en octubre y otra en Alcalá en noviembre, y termina el 30 de diciembre de 2027.",
     "## Las citas de esta Navidad",
     "Hasta el martes 29 se puede pedir <a href='#dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion'>la visita del Niño Jesús a los enfermos</a>, que será el 2 y el 3 de enero. La <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>Cabalgata de Reyes del día 5</a> dedica su carroza del Nacimiento al Dulce Nombre.",
-    "<span class='howto'><b>Presentación del cartel.</b> Miércoles 30 de diciembre de 2026, 20.30, parroquia de San Sebastián, al acabar la misa de réquiem. <b>Belén de la hermandad.</b> En la casa hermandad, hasta el 4 de enero: de lunes a viernes, de 18.30 a 20.30; sábados y domingos, de 11.30 a 13.30. Cierra el 1 y el 2 de enero.</span>"
+    "<span class='howto'><b>Presentación del cartel.</b> Miércoles 30 de diciembre de 2026, 20.30, parroquia de San Sebastián, al acabar la misa de réquiem. <b>Procesión infantil.</b> Domingo 3 de enero de 2027, 18.30, parroquia de San Sebastián. <b>Belén de la hermandad.</b> En la casa hermandad, hasta el 4 de enero: de lunes a viernes, de 18.30 a 20.30; sábados y domingos, de 11.30 a 13.30. Cierra el 1 y el 2 de enero.</span>"
    ],
    "seo": [
     "dulce-nombre-alcala-75-aniversario-cartel",
@@ -540,7 +754,8 @@ window.EP = {
      "parroquia de San Sebastián",
      "José Ángel Saiz Meneses"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-27T22:16"
   },
   {
    "id": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
@@ -575,7 +790,7 @@ window.EP = {
     "La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, según el cartel de los hosteleros. La agenda de turismo sitúa a las 17.00 la actuación de Parque Centro, con el grupo Singa & Olé y DJ Yanyo. Ese jueves acaba también el plazo para optar a las 84 viviendas de alquiler del Zacatín.",
     "## Fin de semana del 2 y 3 de enero",
     "La <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>procesión del Niño Dios de la Amargura</a> sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También el sábado está convocado el Cartero Real del Soberano Poder.",
-    "El domingo, a las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de la Cabalgata». Es además el día de la procesión infantil del Dulce Nombre de Jesús. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
+    "El domingo, a las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de la Cabalgata». A las 18.30 es la procesión infantil del Dulce Nombre de Jesús, desde la parroquia de San Sebastián y con el coro de la hermandad. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
     "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): días 28, 29 y 30 y 4 de enero, 17.00-19.00. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero.</span>"
    ],
    "seo": [
@@ -590,7 +805,8 @@ window.EP = {
      "Hermandad de la Amargura",
      "Diego Magdaleno"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-27T22:16"
   },
   {
    "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
