@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-28",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "priscila-moreno-aira-devuelve-1200-euros-cartilla-pablo-vi",
-    "fecha": "2026-12-13"
-   },
    {
     "id": "zambomba-flamenca-castillo-guadaira-big-band-plazuela-navidad-cultura",
     "fecha": "2026-12-14"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "zambomba-flamenca-asociacion-vecinos-los-lirios-rocio-serrano",
     "fecha": "2026-12-27"
+   },
+   {
+    "id": "rosco-reyes-solidario-2026-cronica-porciones-agotadas-tercera-palabra-caritas",
+    "fecha": "2026-12-28"
    }
   ]
  },
@@ -225,13 +225,6 @@ window.EP = {
    "hasta": "2027-01-05"
   },
   {
-   "cuando": "Dom 27 dic, 12.00-20.00",
-   "que": "«La ciudad de los cuentos de Navidad»: cuatro obras infantiles (12.30, 14.00, 16.00 y 17.30), talleres, luces y nevada al caer la tarde",
-   "donde": "Exterior de la Harinera del Guadaíra",
-   "noticia": "ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil",
-   "hasta": "2026-12-27"
-  },
-  {
    "cuando": "Hasta el 10 ene, 11.00-14.00 y 18.00-21.00",
    "que": "Exposición colectiva «Arte Ikigai», de ocho artistas (24 y 31 dic y 5 ene solo mañana; cerrada 25 dic, 1 y 6 ene)",
    "donde": "Casa de la Cultura, sala 1",
@@ -253,25 +246,11 @@ window.EP = {
    "hasta": "2027-01-06"
   },
   {
-   "cuando": "Dom 27 dic, 12.00",
-   "que": "Misa solemne de San Juan Evangelista de la Hermandad de la Borriquita",
-   "donde": "Hermandad de la Borriquita",
-   "noticia": "san-mateo-huchas-imagen-san-fernando-campana-cartero-real-rosario",
-   "hasta": "2026-12-27"
-  },
-  {
    "cuando": "Desde el vie 18 dic, 20 días",
    "que": "Reclamaciones a la revisión de las tarifas del taxi para 2027",
    "donde": "Secretaría del Ayuntamiento, plaza del Duque, 1",
    "noticia": "taxi-alcala-tarifas-2027-informacion-publica-reclamaciones",
    "hasta": "2027-01-19"
-  },
-  {
-   "cuando": "Dom 27 dic, 10.00 (carrera) y 11.00 (marcha)",
-   "que": "I San Silvestre Solidaria (5 km, 5 euros)",
-   "donde": "Club de Tenis Oromana",
-   "noticia": "i-san-silvestre-solidaria-tenis-oromana-27-diciembre-mundo-orenda",
-   "hasta": "2026-12-27"
   },
   {
    "cuando": "Hasta el dom 10 ene",
@@ -302,13 +281,6 @@ window.EP = {
    "hasta": "2026-12-29"
   },
   {
-   "cuando": "Dom 27 dic, 12.30",
-   "que": "«El libro de la selva», musical (entradas en giglon.com)",
-   "donde": "Auditorio Riberas del Guadaíra",
-   "noticia": "semana-navidad-alcala-21-27-diciembre-agenda-pleno-pregon-harinera",
-   "hasta": "2026-12-27"
-  },
-  {
    "cuando": "Hasta el 5 ene, 17.00-20.00",
    "que": "Belén de la comunidad cristiana Emanuel (gratis; cerrado 25 dic y 1 ene)",
    "donde": "Avenida Antonio Mairena, 60",
@@ -337,25 +309,11 @@ window.EP = {
    "hasta": "2026-12-29"
   },
   {
-   "cuando": "Dom 27 dic, 12:00",
-   "que": "Misa en honor de San Juan Evangelista de la Hermandad del Perdón",
-   "donde": "Parroquia de la Inmaculada Concepción",
-   "noticia": "navidad-cofrade-san-juan-evangelista-27-diciembre-nacimiento-consejo-alcala",
-   "hasta": "2026-12-27"
-  },
-  {
    "cuando": "Hasta el 6 ene, 11:30-13:30 y 18:00-20:00",
    "que": "Nacimiento del Consejo de Hermandades (cerrado el 25 y el 1 de enero)",
    "donde": "Calle Nuestra Señora del Águila, 30",
    "noticia": "navidad-cofrade-san-juan-evangelista-27-diciembre-nacimiento-consejo-alcala",
    "hasta": "2027-01-06"
-  },
-  {
-   "cuando": "Dom 27 dic, 19.00",
-   "que": "Misa de San Juan Evangelista del Santo Entierro",
-   "donde": "Capilla del Santo Entierro",
-   "noticia": "cultos-navidad-2026-misas-nochebuena-san-juan-evangelista-santo-entierro",
-   "hasta": "2026-12-27"
   },
   {
    "cuando": "Lun 28 dic, 10.30",
@@ -384,13 +342,6 @@ window.EP = {
    "donde": "Sede electrónica de la Junta de Andalucía y registros",
    "noticia": "ayudas-alquiler-vulnerables-junta-2027-plazo-25-enero-500-euros-mes",
    "hasta": "2027-02-05"
-  },
-  {
-   "cuando": "Dom 27 dic, 13.30",
-   "que": "Convivencia del Día de la Sagrada Familia (cada asistente lleva comida y bebida para compartir)",
-   "donde": "Parroquia de Santa María y San Miguel",
-   "noticia": null,
-   "hasta": "2026-12-27"
   },
   {
    "cuando": "Mié 30 dic",
@@ -442,27 +393,6 @@ window.EP = {
    "hasta": "2027-01-04"
   },
   {
-   "cuando": "Dom 27 dic, 13.00",
-   "que": "«Ecos de Navidad», concierto de la Orquesta de Cámara Ciudad de Alcalá y la Coral Polifónica (gratis)",
-   "donde": "Capilla de los Salesianos",
-   "noticia": "fin-de-semana-26-27-diciembre-planes-alcala-rosco-san-silvestre-belenes",
-   "hasta": "2026-12-27"
-  },
-  {
-   "cuando": "Dom 27 dic, 16.00-21.00",
-   "que": "Belén viviente del Arrabal (entrada libre)",
-   "donde": "Arco del Arrabal",
-   "noticia": "fin-de-semana-26-27-diciembre-planes-alcala-rosco-san-silvestre-belenes",
-   "hasta": "2026-12-27"
-  },
-  {
-   "cuando": "Dom 27 dic, 18.00",
-   "que": "Monólogo de Manolo Morera (con entrada)",
-   "donde": "Auditorio Riberas del Guadaíra",
-   "noticia": "fin-de-semana-26-27-diciembre-planes-alcala-rosco-san-silvestre-belenes",
-   "hasta": "2026-12-27"
-  },
-  {
    "cuando": "Dom 3 ene, 12.30",
    "que": "«Sones de la Cabalgata», concierto de la Banda Académica (gratis)",
    "donde": "La Plazuela",
@@ -489,9 +419,212 @@ window.EP = {
    "donde": "Museo de Alcalá",
    "noticia": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
    "hasta": "2027-01-17"
+  },
+  {
+   "cuando": "Sáb 23 ene",
+   "que": "La comparsa juvenil de Alcalá, «La última hoja», en el concurso de Cádiz (novena en el orden)",
+   "donde": "Gran Teatro Falla, Cádiz",
+   "noticia": "comparsa-juvenil-alcala-la-ultima-hoja-falla-23-enero-chirigota-infantil-trabuco",
+   "hasta": "2027-01-23"
+  },
+  {
+   "cuando": "Desde el 1 abr 2027, 9.00, un mes",
+   "que": "Plazo de las ayudas de la Junta para ascensores y accesibilidad en edificios",
+   "donde": "Sede electrónica de la Junta de Andalucía",
+   "noticia": "ayudas-ascensores-accesibilidad-junta-2027-comunidades-propietarios-sevilla-abril",
+   "hasta": "2027-04-30"
+  },
+  {
+   "cuando": "Hasta el 10 ene, 11.00-14.00 y 18.00-21.00",
+   "que": "«Pequeño formato», exposición colectiva (gratis)",
+   "donde": "Casa de la Cultura, salón Talavera",
+   "noticia": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
+   "hasta": "2027-01-10"
   }
  ],
  "noticias": [
+  {
+   "id": "comparsa-juvenil-alcala-la-ultima-hoja-falla-23-enero-chirigota-infantil-trabuco",
+   "sec": "cultura",
+   "kicker": "Carnaval",
+   "iso": "2026-12-28",
+   "hora": "07:19",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=Dhb4cT_Wk9s",
+   "title": "La comparsa juvenil de Alcalá canta el 23 de enero en el Falla y ensaya con la chirigota infantil",
+   "sub": "«La última hoja», de Víctor y Jesús García Salgado, actúa en novena posición; varios de sus componentes cumplen su último año en la cantera",
+   "caption": "Ensayo de la chirigota infantil en el bar El Trabuco de Alcalá de Guadaíra, en diciembre de 2026.",
+   "foto": "comparsa-juvenil-chirigota-infantil-ensayo-trabuco-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La comparsa juvenil de Alcalá de Guadaíra, «La última hoja», actúa el sábado 23 de enero de 2027 en el Gran Teatro Falla de Cádiz.",
+    "Es la novena de las 15 agrupaciones de esa sesión, según el orden publicado por el Ayuntamiento de Cádiz.",
+    "La agrupación ganó el tercer premio de comparsas juveniles en 2025 y en 2026.",
+    "La chirigota infantil prepara la gala infantil del Carnaval de Alcalá y ha compartido ensayo con la comparsa."
+   ],
+   "body": [
+    "La comparsa juvenil de Alcalá de Guadaíra, «La última hoja», canta el sábado 23 de enero de 2027 en el Gran Teatro Falla, dentro del concurso de agrupaciones del Carnaval de Cádiz. Actúa en novena posición entre 15 grupos, según <a href='https://transparencia.cadiz.es/wp-content/uploads/2026/11/ORDEN-DE-ACTUACION-JUVENILES-COAC-2027.pdf' target='_blank' rel='noopener'>el orden de actuación del Ayuntamiento de Cádiz</a>. A principios de diciembre compartió ensayo con la chirigota infantil en el bar El Trabuco.",
+    "La letra es de Víctor García Salgado, que firma la música con Jesús García Salgado. La agrupación llega al Falla después de dos terceros premios seguidos: en 2025, con «¡Adelante, mis valientes!», y en 2026, con «¡A toda máquina!».",
+    "## El último año en la cantera",
+    "El grupo ensaya cuatro días a la semana. Varios componentes están ante su última temporada en la categoría juvenil por edad, y algunos hablan ya de formar un grupo de adultos. «Para mí, el mejor, sin duda», contestó uno de ellos a El Panadero cuando se le preguntó por el repertorio de este año.",
+    "Víctor García explicó a El Panadero que elegir los temas de las letras es una de las partes más difíciles. Al ser un grupo de jóvenes, evitan algunos asuntos y buscan un repertorio «más blanco». El autor no ha decidido si continuará después de este Carnaval. Dijo que es «muy gratificante, pero esto es muy cansino», porque cada proyecto pide financiación, organización y diseño.",
+    "Sí quiere que los componentes tengan dónde seguir. «Que nadie que quiera seguir haciendo carnavales se quede sin eso», afirmó. García cree que el relevo juvenil puede salir de la comparsa infantil del colegio Antonio Machado, que el año pasado demostró, según él, que puede funcionar por su cuenta.",
+    "## La chirigota infantil",
+    "Los más pequeños ensayan desde julio. A principios de diciembre tenían montados la presentación, dos pasodobles y el popurrí, y les faltaban los cuplés. Su cita es la gala infantil del Carnaval de Alcalá, repartida entre el viernes 22 y el domingo 24 de enero, el mismo fin de semana en que la comparsa juvenil actúa en Cádiz.",
+    "El Panadero contó a comienzos de mes <a href='#escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo'>los ensayos de la agrupación del colegio San Mateo</a>, que este año pasa de chirigota a comparsa y tiene a la juvenil como referencia. El Carnaval de Alcalá empieza el 8 de enero con la Merienda Cantera, según <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>el calendario de la Asociación Alcalareña de Carnaval</a>.",
+    "<span class='howto'><b>Fechas.</b> Sábado 23 de enero de 2027: «La última hoja», novena actuación de la sesión juvenil en el Gran Teatro Falla. Viernes 22 de enero, desde las 16.00, y domingo 24, desde las 15.00: gala infantil del Carnaval de Alcalá de Guadaíra. Horarios pendientes de confirmar por la asociación.</span>"
+   ],
+   "seo": [
+    "comparsa-juvenil-alcala-ultima-hoja-falla-2027",
+    "La comparsa juvenil de Alcalá canta el 23 de enero en Cádiz",
+    "«La última hoja», comparsa juvenil de Alcalá de Guadaíra, actúa el 23 de enero en el Falla. Ensaya con la chirigota infantil que prepara su gala.",
+    [
+     "comparsa juvenil de Alcalá",
+     "La última hoja",
+     "Gran Teatro Falla",
+     "COAC 2027",
+     "Víctor García Salgado",
+     "chirigota infantil",
+     "Carnaval de Alcalá 2027"
+    ]
+   ]
+  },
+  {
+   "id": "ayudas-ascensores-accesibilidad-junta-2027-comunidades-propietarios-sevilla-abril",
+   "sec": "alcala",
+   "kicker": "Vivienda",
+   "iso": "2026-12-28",
+   "hora": "07:19",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Boletín Oficial de la Junta de Andalucía",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/248/2",
+   "title": "La Junta pagará hasta el 80 % de los ascensores y obras de accesibilidad en edificios de viviendas",
+   "sub": "Las comunidades de propietarios podrán pedir la ayuda durante un mes desde el 1 de abril; la provincia de Sevilla tiene reservados 3.853.200 euros",
+   "caption": "Imagen genérica de la sección de Alcalá.",
+   "foto": "generica-alcala.jpg",
+   "claves": [
+    "La Junta de Andalucía ha convocado ayudas para instalar ascensores y mejorar la accesibilidad en edificios de viviendas, abiertas a las comunidades de propietarios de Alcalá de Guadaíra.",
+    "El plazo dura un mes y empieza a las 9.00 del 1 de abril de 2027, solo por vía electrónica.",
+    "La ayuda cubre hasta el 70 % del coste y puede llegar al 80 % si vive en el edificio una persona mayor de 65 años o con discapacidad.",
+    "El presupuesto es de 16,9 millones de euros para Andalucía, con 3.853.200 euros para la provincia de Sevilla."
+   ],
+   "body": [
+    "La Junta de Andalucía ha convocado ayudas para instalar ascensores y hacer otras obras de accesibilidad en edificios de viviendas. Las comunidades de propietarios de Alcalá de Guadaíra podrán pedirlas durante un mes, desde las 9.00 del 1 de abril de 2027. La orden, de la Consejería de Vivienda, se publica este lunes 28 de diciembre de 2026 en el Boletín Oficial de la Junta de Andalucía (BOJA).",
+    "El presupuesto es de 16,9 millones de euros, con fondos del Plan Estatal de Vivienda 2026-2030, repartidos a partes iguales entre 2027 y 2028. La provincia de Sevilla recibe la mayor parte, 3.853.200 euros. La Junta puede ampliar la dotación con hasta 50 millones más.",
+    "## Cuánto se puede recibir",
+    "La ayuda cubre como máximo el 70 % del coste de la obra. Puede subir hasta el 80 % cuando en el edificio reside una persona mayor de 65 años o con una discapacidad del 33 % o más.",
+    "También hay un tope por vivienda, de 13.000 euros con carácter general. Pasa a 18.000 si reside alguien mayor de 65 años o con discapacidad desde el 33 %, a 20.500 si la discapacidad es del 65 % o más y a 22.000 si la obra consigue la accesibilidad universal completa. Los locales de la planta baja que participen en el gasto suman 145 euros por metro cuadrado.",
+    "Además de ascensores nuevos o sustituidos, entran salvaescaleras, rampas, puertas automáticas, videoporteros y señalización.",
+    "## Requisitos del edificio",
+    "Al menos la mitad de las viviendas debe tener unos ingresos inferiores a cuatro veces el Indicador Público de Renta de Efectos Múltiples (IPREM) y la mitad debe ser residencia habitual. Al menos el 70 % de la superficie construida sobre rasante ha de ser de uso residencial, sin contar la planta baja si tiene otros usos. El edificio tiene que estar terminado antes de 2006, salvo que viva en él alguien mayor de 65 años o con discapacidad.",
+    "La comunidad debe contar con un acuerdo para hacer la obra, que se acredita después de la solicitud, y no haber recibido ayudas de accesibilidad para el mismo edificio en los tres últimos años, con alguna excepción por discapacidad. Las obras empezarán después de que se conceda la ayuda; los proyectos e informes sí pueden ser anteriores.",
+    "## Cómo se reparte el dinero",
+    "Las solicitudes se ordenan por puntos, con un máximo de 100. Lo que más puntúa es poner ascensor donde no lo hay, con 30 puntos. Cambiar uno existente da 10. También suman los edificios con vecinos de menos ingresos.",
+    "La convocatoria se añade a <a href='#ayudas-alquiler-vulnerables-junta-2027-plazo-25-enero-500-euros-mes'>las ayudas al alquiler para personas vulnerables</a>, que se piden del 25 de enero al 5 de febrero.",
+    "<span class='howto'><b>Cómo pedirla.</b> Quién: comunidades de propietarios o agrupaciones de comunidades. Plazo: un mes desde las 9.00 del 1 de abril de 2027. Dónde: solo por vía electrónica, en la sede de la Junta de Andalucía. <b>Textos oficiales:</b> <a href='https://www.juntadeandalucia.es/boja/2026/248/2' target='_blank' rel='noopener'>bases y convocatoria</a> y <a href='https://www.juntadeandalucia.es/boja/2026/248/3' target='_blank' rel='noopener'>extracto</a>.</span>"
+   ],
+   "seo": [
+    "ayudas-ascensores-accesibilidad-junta-andalucia-2027",
+    "Ayudas de la Junta para ascensores en 2027: plazo y cuantía",
+    "Las comunidades de propietarios de Alcalá podrán pedir desde el 1 de abril de 2027 ayudas de la Junta para ascensores, con hasta el 80 % del coste.",
+    [
+     "ayudas para ascensores",
+     "accesibilidad",
+     "comunidades de propietarios",
+     "Junta de Andalucía",
+     "Consejería de Vivienda",
+     "BOJA",
+     "vivienda"
+    ]
+   ]
+  },
+  {
+   "id": "jurado-concurso-agrupaciones-carnaval-alcala-2027-maria-jose-blanco-raya",
+   "sec": "cultura",
+   "kicker": "Carnaval 2027",
+   "iso": "2026-12-28",
+   "hora": "07:19",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Asociación Alcalareña de Carnaval (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1658794862953727&set=a.635214978645059",
+   "title": "María José Blanco Raya presidirá el jurado del concurso de agrupaciones del Carnaval de Alcalá 2027",
+   "sub": "Ismael Rincón Zamudio será el secretario y habrá siete vocales; la inscripción sigue abierta hasta el 23 de enero",
+   "caption": "Imagen genérica de la sección de Cultura.",
+   "foto": "generica-cultura.jpg",
+   "claves": [
+    "María José Blanco Raya preside el jurado del XXXIX Concurso de Agrupaciones del Carnaval de Alcalá de Guadaíra.",
+    "Lo completan Ismael Rincón Zamudio, como secretario, y siete vocales.",
+    "El concurso se celebra del 28 de enero al 6 de febrero de 2027 y la inscripción termina el 23 de enero."
+   ],
+   "body": [
+    "María José Blanco Raya presidirá el jurado del XXXIX Concurso de Agrupaciones del Carnaval de Alcalá de Guadaíra, que se celebra del 28 de enero al 6 de febrero de 2027. La Asociación Alcalareña de Carnaval ha presentado a sus nueve miembros en su perfil de Facebook.",
+    "Ismael Rincón Zamudio será el secretario. Los vocales son Carlos García Sánchez, Arlessa García González, Jennifer Ruiz Galeano, Daniel Sánchez Mateo, Carlos García Ruiz, Jorge León García y Rebeca Castillo González.",
+    "<a href='#concurso-agrupaciones-carnaval-2027-bases-premios-inscripcion'>Las bases del concurso</a> no fijan una puntuación numérica. Cada vocal valora las actuaciones según su criterio artístico y el fallo se decide por mayoría simple en cada modalidad. Lo que ocurra en las semifinales cuenta también para la final.",
+    "El jurado repartirá primeros premios de 3.000 euros en comparsas y en chirigotas, de los que 600 dependen de actuar en la fiesta del hornazo, y de 700 en cuartetos. Hay además 200 euros para el mejor pasodoble de crítica social y otros 200 para el mejor cuplé original. A la final llegarán como máximo cuatro comparsas, cuatro chirigotas y dos cuartetos.",
+    "La asociación recuerda que la inscripción sigue abierta. El plazo acaba el sábado 23 de enero y pueden participar hasta 60 agrupaciones. El orden de actuación se sortea al día siguiente, a las 12.00.",
+    "<span class='howto'><b>Inscripción.</b> Hasta el 23 de enero de 2027, en concursoscarnaval.es o por correo postal, con una fianza de 50 euros que se devuelve tras la primera actuación. Sorteo del orden: domingo 24 de enero, 12.00, previsto en el Teatro Gutiérrez de Alba. Concurso: del 28 de enero al 6 de febrero. El resto de actos está en <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>el calendario del Carnaval 2027</a>.</span>"
+   ],
+   "seo": [
+    "jurado-concurso-carnaval-alcala-2027",
+    "Jurado del concurso del Carnaval de Alcalá 2027",
+    "María José Blanco Raya preside el jurado del concurso de agrupaciones del Carnaval de Alcalá de Guadaíra 2027. Nombres de los nueve miembros y fechas.",
+    [
+     "Carnaval de Alcalá 2027",
+     "jurado",
+     "María José Blanco Raya",
+     "Concurso de Agrupaciones",
+     "Asociación Alcalareña de Carnaval"
+    ]
+   ]
+  },
+  {
+   "id": "alerta-aesan-pimienta-multicolor-aceite-picante-nuevas-marcas-diciembre-2026",
+   "sec": "alcala",
+   "kicker": "Consumo",
+   "iso": "2026-12-28",
+   "hora": "07:19",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Agencia Española de Seguridad Alimentaria y Nutrición",
+   "fuente_url": "https://www.aesan.gob.es/alertas/2026_96",
+   "title": "La alerta por semillas tóxicas en pimienta se extiende a más marcas y a dos aceites picantes",
+   "sub": "La AESAN dice que parte de los productos ha llegado a casi todo el territorio nacional y pide no consumirlos",
+   "caption": "Semilla de «Abrus precatorius», de color rojo y con una mancha negra, en una imagen difundida por la AESAN.",
+   "foto": "alerta-semilla-abrus-precatorius-aesan-of.jpg",
+   "fotocredito": "AESAN",
+   "claves": [
+    "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) amplió entre el 22 y el 25 de diciembre de 2026 las alertas por semillas de «Abrus precatorius» en pimientas.",
+    "La lista incluye ahora pimientas de más de veinte marcas y dos aceites picantes.",
+    "La agencia pide no consumir los productos y acudir a un centro de salud si hay síntomas."
+   ],
+   "body": [
+    "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha ampliado las alertas por la posible presencia de semillas de «Abrus precatorius», muy tóxicas, en pimientas procedentes de Brasil. Entre el 22 y el 25 de diciembre de 2026 ha añadido marcas de pimienta rosa y multicolor y dos aceites picantes. Pide a quien los tenga en casa que no los consuma.",
+    "Una de las nuevas alertas, notificada por la Región de Murcia, afecta a productos distribuidos en casi todo el territorio nacional. La agencia no detalla municipios ni comercios, por lo que no consta si se han vendido en Alcalá de Guadaíra. Andalucía ya figuraba en <a href='#alerta-aesan-pimienta-rosa-semillas-toxicas-abrus-andalucia-lotes'>la alerta de pimientas del 18 de diciembre</a>.",
+    "## Marcas añadidas",
+    "En la alerta de Murcia aparecen Don Sabor, Fuensantica, DCDAB, Claramunt, Escudero, Ibifood, Kimon, La Flor de España, La Ribera, Mendiko, Saborea el Campo, Solymor, Agromart, Alesframa, Beola Etxea, La Romería, Moscari, Pasto y Bellota, Primer Prix, Santa Teresa y Bereziak. Solo están afectados algunos formatos y lotes de cada una.",
+    "La ampliación del día 22 suma pimientas de Onena, Club del Gourmet y El Corte Inglés y estuches de especias para gin-tonic de Regional Co. Los aceites picantes son el de Cap d'Urdet y el de Doña Tomasa, los dos en botella de 250 mililitros. El de Cap d'Urdet se envió en un primer momento a Baleares, Canarias, Cantabria, Cataluña, Galicia y la Comunidad Valenciana; Andalucía no figura en esa lista.",
+    "## Cómo es la semilla y qué síntomas da",
+    "La semilla es dura y brillante, de color rojo escarlata con una mancha negra, y mide entre cinco y siete milímetros. Los síntomas pueden aparecer a las seis horas, aunque lo habitual es que tarden de uno a tres días. La AESAN recomienda acudir a un centro de salud a quien haya tomado alguno de estos productos y se encuentre mal.",
+    "<span class='howto'><b>Lotes.</b> La lista completa, con fotos de los envases, está en las alertas de la AESAN: <a href='https://www.aesan.gob.es/alertas/2026_96' target='_blank' rel='noopener'>pimientas, 23 de diciembre</a>; <a href='https://www.aesan.gob.es/alertas/2026_94_amp2' target='_blank' rel='noopener'>ampliación del 22 de diciembre</a>, y <a href='https://www.aesan.gob.es/alertas/2026_97_amp' target='_blank' rel='noopener'>aceites picantes, 25 de diciembre</a>. Doña Tomasa: lotes Q0929A y Q1123A. Cap d'Urdet: Q0721A, Q0723A, Q0807A, Q0901A, Q0921A, Q0929A, Q1008A, Q1021A, Q1116A y Q1123A.</span>"
+   ],
+   "seo": [
+    "alerta-pimienta-aceite-picante-semillas-toxicas-marcas",
+    "Alerta por pimienta y aceite picante: nuevas marcas",
+    "La AESAN amplía la alerta por semillas tóxicas a más marcas de pimienta y a dos aceites picantes. Qué productos son, cómo es la semilla y qué hacer.",
+    [
+     "alerta alimentaria",
+     "AESAN",
+     "pimienta rosa",
+     "aceite picante",
+     "Abrus precatorius",
+     "consumo"
+    ]
+   ]
+  },
   {
    "id": "ciudad-cuentos-navidad-cronica-harinera-nevada-luces-27-diciembre",
    "sec": "cultura",
@@ -660,7 +793,8 @@ window.EP = {
      "La Plazuela",
      "Navidad 2026"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "consejo-economico-social-alcala-presupuesto-2027-dudosa-viabilidad-inversiones",
@@ -775,11 +909,11 @@ window.EP = {
     "El sorteo de las 107 viviendas protegidas de Mar Mediterráneo es el martes 29 de diciembre de 2026, a las 17.00, en el Auditorio Riberas del Guadaíra.",
     "Las Precampanadas se celebran el miércoles 30 en la plaza del Duque, y la música de Nochevieja, el jueves 31 desde las 16.30.",
     "La procesión del Niño Dios de la Hermandad de la Amargura sale el sábado 2 de enero de 2027, a las 17.00.",
-    "Hasta el 1 de enero, la AEMET solo da probabilidad de lluvia el miércoles 30, con un 10 %."
+    "La AEMET da un 45 % de probabilidad de lluvia para el sábado 2 de enero, día de la procesión."
    ],
    "body": [
     "Alcalá de Guadaíra cierra 2026 con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo, el martes 29 de diciembre; las Precampanadas de la plaza del Duque, el miércoles 30, y música en la calle la tarde de Nochevieja. El año nuevo empieza con dos procesiones del Niño Jesús y un concierto en La Plazuela, los días 2 y 3 de enero de 2027.",
-    "La predicción de la Agencia Estatal de Meteorología (AEMET) de la noche del sábado 26 da un 0 % de probabilidad de lluvia todos los días hasta el 1 de enero, salvo el miércoles 30, con un 10 %. Las máximas bajan de 19 grados el lunes a 15 el viernes, con una mínima de tres.",
+    "La predicción de la Agencia Estatal de Meteorología (AEMET) de la noche del domingo 27 mantiene el lunes y el martes sin lluvia. Da un 15 % de probabilidad para el miércoles 30, un 5 % para Nochevieja y un 10 % para Año Nuevo. El sábado 2 de enero sube al 45 %. Las máximas bajan de 19 grados el lunes a 15 el viernes, con una mínima de tres.",
     "## Lunes 28 y martes 29",
     "El lunes, las trabajadoras de la ayuda a domicilio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>se manifiestan convocadas por CCOO</a>. Salen a las 10.00 de Servicios Sociales y prevén llegar a las 11.50 al Ayuntamiento. A las 10.30 empieza en la Biblioteca Editor José Manuel Lara el torneo infantil de ajedrez, que dura hasta las 13.00 según <a href='https://www.turismoalcaladeguadaira.es/agenda/'>la agenda municipal de turismo</a>.",
     "El martes, a las 17.00, <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>el sorteo de las 107 viviendas</a> se celebra ante notario en el Auditorio Riberas del Guadaíra. Es un acto público.",
@@ -791,7 +925,7 @@ window.EP = {
     "## Fin de semana del 2 y 3 de enero",
     "La <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>procesión del Niño Dios de la Amargura</a> sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También el sábado está convocado el Cartero Real del Soberano Poder.",
     "El domingo, a las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de la Cabalgata». A las 18.30 es la procesión infantil del Dulce Nombre de Jesús, desde la parroquia de San Sebastián y con el coro de la hermandad. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
-    "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): días 28, 29 y 30 y 4 de enero, 17.00-19.00. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero.</span>"
+    "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): días 28, 29 y 30 y 4 de enero, 17.00-19.00. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero. «Pequeño formato», colectiva en el salón Talavera de la Casa de la Cultura, 11.00-14.00 y 18.00-21.00, hasta el 10 de enero.</span>"
    ],
    "seo": [
     "agenda-alcala-guadaira-28-diciembre-3-enero",
@@ -806,7 +940,7 @@ window.EP = {
      "Diego Magdaleno"
     ]
    ],
-   "actualizada": "2026-12-27T22:16"
+   "actualizada": "2026-12-28T07:19"
   },
   {
    "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
@@ -1078,8 +1212,7 @@ window.EP = {
      "Navidad 2026",
      "asociaciones de vecinos"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "rocio-iii-concierto-villancicos-coro-salesianos-26-diciembre",
@@ -3790,7 +3923,7 @@ window.EP = {
    "body": [
     "La Hermandad Servita de Jesús Cautivo celebra este fin de semana, 19 y 20 de diciembre de 2026, el besamanos de Nuestra Señora de la Esperanza en la parroquia de San Sebastián de Alcalá de Guadaíra. Los horarios los ha publicado la hermandad en su perfil de Facebook.",
     "El domingo 20 el besamanos es de 10.00 a 11.00 y de 19.00 a 20.30, y de 11.30 a 12.30 se presenta a los niños ante la imagen. El sábado 19 el horario anunciado era de 11.00 a 13.00 y de 19.00 a 20.00, con un turno para fotógrafos entre ambos.",
-    "La cita sigue a la función solemne del viernes 18, día de la Expectación del Parto, para la que la hermandad anunció a su director espiritual, Álvaro Montilla. Con el besamanos termina el calendario de cultos de 2026 de una hermandad que este año ha elegido junta de gobierno, con <a href='#cautivo-david-cobos-proyectos-cristo-virgen-dolores-obra-social'>David Cobos como hermano mayor</a>. La <a href='#costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero'>igualá del paso de la Virgen</a> será el 13 de enero.",
+    "La cita sigue a la función solemne del viernes 18, día de la Expectación del Parto, para la que la hermandad anunció a su director espiritual, Álvaro Montilla. Con el besamanos termina el calendario de cultos de 2026 de una hermandad que este año ha elegido junta de gobierno, con David Cobos como hermano mayor. La <a href='#costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero'>igualá del paso de la Virgen</a> será el 13 de enero.",
     "## Otras citas de las hermandades",
     "La Hermandad del Rosario anunció para el sábado la visita del Cartero Real a su casa de hermandad, y la del Rocío adelantó a ese día su misa de diciembre, que correspondía al 26. Para esa noche estaba previsto en San Sebastián <a href='#dulce-nombre-coro-recital-villancicos-pavo-turron-19-diciembre'>el recital de villancicos</a> del coro del Dulce Nombre.",
     "El domingo, San Mateo celebra misa de hermandad y una convivencia navideña a la que cada asistente puede llevar algo para compartir. El Dulce Nombre ha agotado las entradas de su primera zambomba, con Antonio Canales, prevista para ese día con un aforo de 600 personas.",
@@ -5617,7 +5750,7 @@ window.EP = {
     "En agosto, la catenaria estaba instalada casi por completo y las vías interiores de los talleres se encontraban cerca de acabarse. Los sistemas ferroviarios estaban avanzados, sin concluir, e incluyen las comunicaciones, la señalización, la información al viajero y la videovigilancia. Los accesos y acabados solo se habían completado en parte de las estaciones y paradas.",
     "La flota será de seis trenes. Los dos primeros se usaron en las pruebas dinámicas de la primavera pasada. La Junta destinó además 4,3 millones de euros a reparar los daños causados por expolios, robos y actos vandálicos.",
     "## Permisos y presupuesto",
-    "En noviembre, la Junta de Gobierno Local de Alcalá <a href='#junta-gobierno-tranvia-linea-alta-tension-procesadora-carnaval'>autorizó a la Junta a llevar por terrenos municipales la línea de alta tensión</a> que necesita el tranvía, una de las obras eléctricas pendientes. El proyecto de presupuesto autonómico para 2027 reserva 25,9 millones de euros a la infraestructura.",
+    "En noviembre, la Junta de Gobierno Local de Alcalá autorizó a la Junta a llevar por terrenos municipales la línea de alta tensión que necesita el tranvía, una de las obras eléctricas pendientes. El proyecto de presupuesto autonómico para 2027 reserva 25,9 millones de euros a la infraestructura.",
     "El retraso ha sido motivo de debate político en la ciudad. El portavoz del PP de Alcalá, Esaú Pérez, lo atribuyó en noviembre a la complejidad técnica de la segunda fase, la de sistemas y seguridad. Adelante Andalucía criticó durante la campaña que se hablara de inauguraciones de un tranvía que los vecinos todavía no pueden usar.",
     "Cuando funcione, el tranvía unirá Alcalá con la Línea 1 del Metro de Sevilla."
    ],
@@ -11317,7 +11450,7 @@ window.EP = {
    "body": [
     "La Cabalgata de Reyes Magos del Campo de las Beatas, en Alcalá de Guadaíra, coronó el domingo 29 de noviembre a quienes encarnarán a sus Reyes Magos y a su Estrella de la Ilusión en 2027. Los nombres los ha difundido la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook.",
     "La Estrella de la Ilusión será Claudia Ruiz Gómez. Francisco Aguilera Sibianes será el rey Melchor; Francisco José Chamorro Jiménez, Gaspar, y Francisco Yeray de Heras Martín, Baltasar.",
-    "La coronación estaba prevista desde el mediodía en el restaurante Zambra, como <a href='#cabalgata-campo-beatas-coronacion-zambra-reyesilos-papeletas-beduinos'>anunció la organización la semana pasada</a>. Con ella, los cuatro protagonistas reciben las coronas que llevarán en el cortejo del barrio.",
+    "La coronación estaba prevista desde el mediodía en el restaurante Zambra, como anunció la organización la semana pasada. Con ella, los cuatro protagonistas reciben las coronas que llevarán en el cortejo del barrio.",
     "En el mismo acto, celebrado en el restaurante Zambra, la asociación presentó el cartel anunciador de su cabalgata de 2027, obra del artista alcalareño Paco Peña. El primer teniente de alcaldesa, Jesús Mora, asistió a la coronación y destacó en declaraciones a El Panadero que la cabalgata del barrio «va creciendo» y «va ganando en asociados» y en popularidad.",
     "## Un costalero de la Esperanza, Baltasar",
     "La Hermandad Servita de Jesús Cautivo ha felicitado en sus redes a Francisco Yeray de Heras, al que presenta como hermano de la corporación y costalero del paso de Nuestra Señora de la Esperanza, por su designación como rey Baltasar.",
@@ -11644,7 +11777,7 @@ window.EP = {
     "La tarde arrancará a las 16.30 con talleres infantiles de globoflexia y pintacaras. A las 17.30 actuará el grupo Hits Kids. Después del pasacalles y del encendido, el Grupo R que R ofrecerá un concierto a partir de las 19.30.",
     "Según el cartel, durante la tarde se sortearán una bicicleta y un patinete. La alcaldesa habla en su publicación de «sorteos de bicicletas y patinetes». Ninguno de los dos textos explica cómo se participa en el sorteo ni a qué hora se hará.",
     "El cartel lleva el escudo del Ayuntamiento de Alcalá de Guadaíra, que organiza el acto. El Ayuntamiento no ha publicado todavía en su web una nota sobre el alumbrado ni el resto de su programa de Navidad.",
-    "El encendido llega mientras la ciudad prepara otras citas navideñas. Las cabalgatas de Reyes de los barrios ya preparan la próxima edición, con <a href='#cabalgata-campo-beatas-coronacion-zambra-reyesilos-papeletas-beduinos'>coronaciones y reparto de papeletas de sitio</a>, y el Ayuntamiento tiene abierta la inscripción del campus deportivo de Navidad para niños de 4 a 14 años.",
+    "El encendido llega mientras la ciudad prepara otras citas navideñas. Las cabalgatas de Reyes de los barrios ya preparan la próxima edición, con coronaciones y reparto de papeletas de sitio, y el Ayuntamiento tiene abierta la inscripción del campus deportivo de Navidad para niños de 4 a 14 años.",
     "<span class='howto'><b>Alumbrado de Navidad.</b> Viernes 4 de diciembre de 2026, Plaza de La Almazara. 16.30: talleres infantiles (globoflexia y pintacaras). 17.30: Hits Kids. 18.00: pasacalles de la Banda del Cristo de la Bondad. 19.00: encendido de las luces. 19.30: concierto del Grupo R que R. Sorteos de bicicleta y patinete. Organiza: Ayuntamiento de Alcalá de Guadaíra.</span>"
    ],
    "seo": [
@@ -11689,7 +11822,7 @@ window.EP = {
     "Su recorrido empezó en 1987, junto a su padre, en la agrupación «Los comecocos». Hacia 1992 comenzó a firmar sus propias agrupaciones. Entre sus agrupaciones, la asociación cita «Los que nunca ganan», «Los paísas», «Los hippies», «La alegría de vivir», «Los flamencos de Doñana», «Los pelotas» y «Los Pataítas». Y entre sus comparsas, «Noche de América», «Noches de brujas», «La Hermandad» y «El Obrador».",
     "No es su primer reconocimiento en la fiesta. En 2025 recibió la Pluma de Oro del Carnaval de Alcalá de Guadaíra, un premio que se entregaba entonces por primera vez.",
     "La alcaldesa, Ana Isabel Jiménez, también ha felicitado a García en sus redes sociales. En su mensaje destaca los 40 años de dedicación del autor a una fiesta que, según escribe, forma parte de la cultura popular de la ciudad.",
-    "La Junta de Gobierno Local aprobó en su sesión del 20 de noviembre una <a href='#junta-gobierno-tranvia-linea-alta-tension-procesadora-carnaval'>subvención a la Asociación Alcalareña de Carnaval para sus talleres</a>. La asociación no ha concretado todavía la fecha ni el lugar del acto en el que se entregará la Máscara de Oro 2027.",
+    "La Junta de Gobierno Local aprobó en su sesión del 20 de noviembre una subvención a la Asociación Alcalareña de Carnaval para sus talleres. La asociación no ha concretado todavía la fecha ni el lugar del acto en el que se entregará la Máscara de Oro 2027.",
     "<span class='howto'><b>Máscara de Oro 2027.</b> Distinción de la Asociación Alcalareña de Carnaval a Carlos Javier García, «Pichón», por sus 40 años en el Carnaval de Alcalá de Guadaíra. Fecha de entrega: pendiente de anunciar.</span>"
    ],
    "seo": [
@@ -11892,278 +12025,6 @@ window.EP = {
     ]
    ],
    "hora": "06:57"
-  },
-  {
-   "id": "junta-gobierno-tranvia-linea-alta-tension-procesadora-carnaval",
-   "sec": "alcala",
-   "kicker": "Junta de Gobierno",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=PLwjQl8HJbk&t=300s",
-   "title": "La Junta de Gobierno autoriza a la Junta a llevar por terrenos de Alcalá la línea de alta tensión del tranvía",
-   "sub": "El órgano municipal aprueba también el mantenimiento de La Procesadora, sanciones de la Policía Local y una ayuda a los talleres del Carnaval",
-   "caption": "Una sesión de la Junta de Gobierno Local en el Ayuntamiento de Alcalá de Guadaíra.",
-   "foto": "junta-gobierno-tranvia-alta-tension-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Junta de Gobierno Local de Alcalá de Guadaíra ha autorizado a la Junta de Andalucía a instalar en terrenos municipales la línea de alta tensión que necesita el tranvía.",
-    "La misma sesión aprobó los servicios de mantenimiento general y control de accesos del Complejo Ideal-La Procesadora.",
-    "También dio luz verde a sanciones de la Policía Local por ocupar la vía pública y por incumplir la ordenanza de limpieza viaria, y a una subvención a la Asociación Alcalareña de Carnaval para sus talleres."
-   ],
-   "body": [
-    "La Junta de Gobierno Local de Alcalá de Guadaíra ha autorizado a la Junta de Andalucía a instalar en terrenos municipales la línea de alta tensión que necesita el tranvía. Es una de las obras pendientes para completar las instalaciones eléctricas del futuro servicio, que la Junta construye en la ciudad.",
-    "El acuerdo forma parte de los aprobados en la última sesión del órgano de gobierno municipal, que la alcaldesa, Ana Isabel Jiménez, ha resumido en su perfil de Facebook y ha fechado el 20 de noviembre. Ni ese resumen ni la información municipal difundida hasta ahora detallan el trazado de la línea, los terrenos afectados ni el plazo de los trabajos.",
-    "## Tranvía, mantenimiento y sanciones",
-    "El tranvía de Alcalá es una infraestructura de la Junta de Andalucía. Su calendario ha estado presente en la campaña de las generales del 29 de noviembre: el presidente andaluz, Juanma Moreno, situó en 2027 su puesta en servicio en un mitin en la ciudad, y el proyecto de presupuesto autonómico para 2027 le reserva 25,9 millones de euros.",
-    "La Junta de Gobierno aprobó además los servicios de mantenimiento general y de control de accesos del Complejo Ideal-La Procesadora, con el objetivo de atender el funcionamiento y la conservación de estas instalaciones municipales. El acuerdo publicado no recoge el importe ni la duración de esos servicios.",
-    "En materia de convivencia y espacio público, el órgano dio luz verde a sanciones propuestas por la Policía Local por la ocupación indebida de la vía pública y por incumplimientos de la Ordenanza de Limpieza Viaria. No se ha informado del número de expedientes ni de la cuantía de las multas.",
-    "## Ayuda a los talleres del Carnaval",
-    "El último de los acuerdos destacados es una subvención a la Asociación Alcalareña de Carnaval para el desarrollo de sus talleres, una actividad ligada a la formación y a la continuidad de esta fiesta en la ciudad. El Ayuntamiento no ha detallado la cantidad concedida.",
-    "La Junta de Gobierno Local es el órgano que reúne a la alcaldesa y a los tenientes de alcaldesa para aprobar asuntos de gestión ordinaria, como contratos, licencias, sanciones y subvenciones, que no tienen que pasar por el Pleno.",
-    "<span class='howto'><b>Acuerdos de la Junta de Gobierno Local.</b> Autorización a la Junta de Andalucía para instalar en terrenos municipales la línea de alta tensión del tranvía; servicios de mantenimiento y control de accesos del Complejo Ideal-La Procesadora; sanciones por ocupación de la vía pública y por la ordenanza de limpieza viaria; subvención a la Asociación Alcalareña de Carnaval para sus talleres.</span>"
-   ],
-   "seo": [
-    "junta-gobierno-tranvia-linea-alta-tension-alcala",
-    "Tranvía de Alcalá: luz verde a la línea de alta tensión",
-    "La Junta de Gobierno de Alcalá de Guadaíra autoriza a la Junta a instalar la línea de alta tensión del tranvía y aprueba sanciones y ayudas al Carnaval.",
-    [
-     "tranvía de Alcalá",
-     "Junta de Gobierno Local",
-     "Junta de Andalucía",
-     "La Procesadora",
-     "Policía Local",
-     "Asociación Alcalareña de Carnaval"
-    ]
-   ],
-   "iso": "2026-11-27",
-   "hora": "22:35",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "cajas-nido-aves-insectivoras-refugios-murcielagos-diputacion",
-   "sec": "alcala",
-   "kicker": "Medio ambiente",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1617877087051298",
-   "title": "Alcalá instala 95 cajas nido para aves insectívoras y 13 refugios para murciélagos en sus zonas verdes",
-   "sub": "La actuación la han hecho la Diputación de Sevilla y Tragsatec para dar a estas especies lugares de refugio y cría",
-   "caption": "Una técnica con casco y chaleco muestra una de las cajas nido durante la instalación en una zona verde de Alcalá de Guadaíra.",
-   "foto": "cajas-nido-murcielagos-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "En distintos espacios verdes de Alcalá de Guadaíra se han colocado 95 cajas nido para aves insectívoras y 13 refugios para murciélagos.",
-    "La actuación la han realizado la Diputación de Sevilla y el equipo de Tragsatec, según el Ayuntamiento.",
-    "El objetivo es ofrecer a estas especies nuevos lugares de refugio y reproducción; el Ayuntamiento destaca su papel en el control natural de insectos."
-   ],
-   "body": [
-    "Alcalá de Guadaíra cuenta con 95 cajas nido para aves insectívoras y 13 refugios para murciélagos repartidos por distintos espacios verdes de la ciudad, según ha informado el Ayuntamiento en su perfil de Facebook. La instalación la han hecho la Diputación de Sevilla y el equipo de Tragsatec.",
-    "El objetivo, según la información municipal, es dar a estas especies nuevos lugares donde refugiarse y criar. Las cajas nido son pequeñas casetas de madera que se cuelgan de árboles o postes y sustituyen a los huecos naturales que muchas aves necesitan para anidar; los refugios para murciélagos cumplen la misma función para estos mamíferos.",
-    "## Control natural de insectos",
-    "El Ayuntamiento subraya que aves y murciélagos cumplen un papel en el equilibrio de los ecosistemas y en el control natural de los insectos, y presenta la actuación como parte del cuidado del entorno y de una ciudad más sostenible.",
-    "Las aves insectívoras, como carboneros y herrerillos, se alimentan sobre todo de insectos durante la cría, y los murciélagos cazan de noche insectos voladores. Por eso este tipo de instalaciones se usa en parques y zonas arboladas como complemento de otros métodos de control de plagas.",
-    "La publicación municipal no detalla en qué parques o zonas concretas se han colocado las cajas, cuánto ha costado la actuación ni si habrá un seguimiento de su ocupación. Tragsatec es una empresa pública del Grupo Tragsa que trabaja para las administraciones en proyectos de medio ambiente.",
-    "<span class='howto'><b>Cajas nido y refugios en Alcalá.</b> 95 cajas para aves insectívoras y 13 refugios para murciélagos en distintos espacios verdes. Ejecución: Diputación de Sevilla y Tragsatec.</span>"
-   ],
-   "seo": [
-    "cajas-nido-aves-refugios-murcielagos-alcala",
-    "Alcalá coloca 95 cajas nido y 13 refugios de murciélagos",
-    "La Diputación de Sevilla y Tragsatec han instalado 95 cajas nido para aves y 13 refugios para murciélagos en zonas verdes de Alcalá de Guadaíra.",
-    [
-     "cajas nido",
-     "murciélagos",
-     "Diputación de Sevilla",
-     "Tragsatec",
-     "zonas verdes",
-     "biodiversidad"
-    ]
-   ],
-   "iso": "2026-11-27",
-   "hora": "22:35",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "jornadas-cuando-atender-tambien-es-proteger-centro-igualdad",
-   "sec": "alcala",
-   "kicker": "Igualdad",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10041/profesionales-del-ambito-de-atencion-a-las-mujeres-victimas-de-violencia-de-genero-reflexionan-en-alcala-sobre-la-atencion-adecuada-y-coordinada-para-evitar-la-revictimizacion",
-   "title": "Policías, sanitarios y juristas se forman en Alcalá para no revictimizar a las víctimas de violencia de género",
-   "sub": "El Centro de la Igualdad acoge las jornadas «Cuando atender también es proteger», con ponentes de tres universidades y del Instituto de Emergencias",
-   "caption": "Participantes en las Jornadas Técnicas Interprofesionales «Cuando atender también es proteger», en el Centro de la Igualdad de Alcalá de Guadaíra.",
-   "foto": "jornadas-violencia-genero-centro-igualdad-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Centro de la Igualdad de Alcalá de Guadaíra ha acogido las Jornadas Técnicas Interprofesionales «Cuando atender también es proteger», dentro de la programación municipal del 25N.",
-    "Han participado profesionales de la justicia, la abogacía, las fuerzas de seguridad, la sanidad, la salud mental, los servicios sociales y la educación.",
-    "Las ponencias corrieron a cargo de especialistas de las universidades de Sevilla, Granada y Loyola y del Instituto de Emergencias y Seguridad Pública de Andalucía."
-   ],
-   "body": [
-    "El Centro de la Igualdad de Alcalá de Guadaíra ha reunido a profesionales que atienden a mujeres víctimas de violencia de género en las Jornadas Técnicas Interprofesionales «Cuando atender también es proteger», según ha informado este viernes 27 de noviembre el Ayuntamiento. El objetivo es mejorar la primera atención para evitar la revictimización.",
-    "Las jornadas forman parte de la programación municipal por el 25 de noviembre, Día Internacional de la Eliminación de la Violencia contra la Mujer. En ellas han participado la delegada municipal de Igualdad, Abril Castillo Sarmiento, y el teniente de alcaldesa Jesús Mora.",
-    "## Quién ha participado",
-    "Según el Ayuntamiento, han asistido profesionales de la justicia y la abogacía, de las fuerzas y cuerpos de seguridad, de la atención sanitaria y la salud mental, de los servicios sociales, de la coeducación y la orientación educativa, y de los servicios que acompañan y protegen a las víctimas.",
-    "Las ponencias las han impartido especialistas en derecho, psicología, neurociencia e intervención social de las universidades de Sevilla, Granada y Loyola y del Instituto de Emergencias y Seguridad Pública de Andalucía.",
-    "La delegada de Igualdad explicó, según la nota municipal, que la jornada busca crear «un espacio interprofesional de sensibilización, formación y reflexión práctica» sobre el impacto de la violencia de género. Castillo defendió que una primera respuesta «adecuada, coordinada y libre de revictimización» es clave para proteger a las mujeres, y que hay que entender sus reacciones en situaciones de crisis e identificar las necesidades de cada una.",
-    "## Programa financiado por el Pacto de Estado",
-    "Las jornadas se enmarcan en el programa municipal «Alcalá Actúa contra la Violencia de Género», financiado con fondos que transfiere el Ministerio de Igualdad a través del Pacto de Estado contra la Violencia de Género. Incluye talleres, conferencias y encuentros para centros educativos, jóvenes, asociaciones y familias.",
-    "La programación del 25N incluyó el miércoles el acto institucional en el Centro de la Igualdad, con marchas de escolares, en el que se reclamó un juzgado especializado para Alcalá.",
-    "<span class='howto'><b>Ayuda a víctimas de violencia de género.</b> Teléfono 016, gratuito y que no deja rastro en la factura; también por WhatsApp en el 600 000 016. Emergencias: 112. En Alcalá, el Centro de la Igualdad atiende a mujeres durante todo el año.</span>"
-   ],
-   "seo": [
-    "jornadas-violencia-genero-revictimizacion-centro-igualdad-alcala",
-    "Jornadas contra la revictimización en Alcalá",
-    "Profesionales de justicia, sanidad, policía y educación se forman en el Centro de la Igualdad de Alcalá para atender sin revictimizar a las mujeres.",
-    [
-     "violencia de género",
-     "Centro de la Igualdad",
-     "revictimización",
-     "Abril Castillo",
-     "Pacto de Estado",
-     "25N"
-    ]
-   ],
-   "iso": "2026-11-27",
-   "hora": "22:35",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "cautivo-david-cobos-proyectos-cristo-virgen-dolores-obra-social",
-   "sec": "hermandades",
-   "kicker": "Hermandades",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=k5pekHWeob0",
-   "title": "El nuevo hermano mayor del Cautivo quiere encargar un Cristo para el regazo de la Virgen de los Dolores",
-   "sub": "David Cobos prioriza poner en marcha una obra social con Cáritas y, tras la Semana Santa, buscar escultor para recuperar la iconografía original",
-   "caption": "José David Cobos, hermano mayor de la Hermandad Servita de Jesús Cautivo, durante una entrevista en Alcalá de Guadaíra.",
-   "foto": "cautivo-david-cobos-proyectos-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La nueva junta de la Hermandad Servita de Jesús Cautivo, presidida por José David Cobos, quiere encargar una talla de Cristo para el regazo de la Virgen de los Dolores.",
-    "Su primera prioridad es poner en marcha una obra social para hermanos necesitados en colaboración con Cáritas Parroquial.",
-    "La hermandad estrenará el techo de palio de la Esperanza el próximo Miércoles Santo y celebrará en 2028 los 50 años de la fusión Servita-Cautivo y en 2030 los 75 de la hechura del Cautivo."
-   ],
-   "body": [
-    "La Hermandad Servita de Jesús Cautivo de Alcalá de Guadaíra quiere encargar una talla de Cristo para el regazo de María Santísima de los Dolores y recuperar así la iconografía original de la imagen. Lo ha explicado a El Panadero su nuevo hermano mayor, José David Cobos, que ganó las elecciones de octubre por 83 votos.",
-    "Cobos aseguró que el proyecto es «un sueño añorado» por los hermanos. Todavía no hay escultor: la junta, que tomó posesión hace pocas semanas, dará los pasos para elegirlo próximamente. La talla, dijo, sería propia y hecha para la Virgen. Después de la Semana Santa, la hermandad se sentará a dar forma a ese proyecto.",
-    "## Primero, la obra social",
-    "La primera tarea, según el hermano mayor, es poner en marcha una obra social dirigida a los hermanos necesitados, en colaboración con Cáritas Parroquial. «Vamos a trabajar muchísimo por cumplir todos los proyectos», afirmó Cobos, que describió su equipo como una mezcla de hermanos de toda la vida y gente joven.",
-    "Sobre la Virgen de los Dolores, que protagonizó una salida extraordinaria en octubre del año pasado, Cobos dijo que la hermandad trabajará para darle «su sitio», aunque no concretó si el objetivo incluye una salida procesional propia en la Semana Santa de Alcalá.",
-    "## Palio, cultos y aniversarios",
-    "Para Nuestra Señora de la Esperanza, la nueva junta estrenará el próximo Miércoles Santo el techo de palio presentado recientemente, un proyecto de la junta anterior. También mantiene el proyecto de un manto y una saya bordados, que se harán con un traje de luces donado por un hermano.",
-    "Los priostes ya preparan el altar de los cultos de la Esperanza, cuyo día es el 18 de diciembre, con su función y su besamanos. El mandato coincidirá con dos aniversarios: en 2028 se cumplen 50 años de la fusión de la Hermandad Servita con la del Cautivo, y en 2030, 75 años de la hechura y bendición del Cautivo.",
-    "Cobos, con 25 años como hermano, fue diputado de cultos y de formación. La entrevista se grabó antes del cabildo de oficiales que nombró al nuevo vestidor y a los capataces. Su candidatura se impuso en las elecciones de octubre.",
-    "<span class='howto'><b>Próximos cultos del Cautivo.</b> Misa de hermandad el último viernes de cada mes, a las 20.00, en la parroquia de San Sebastián. Cultos de Nuestra Señora de la Esperanza: en torno al 18 de diciembre, con función y besamanos; la hermandad publicará el horario.</span>"
-   ],
-   "seo": [
-    "cautivo-david-cobos-cristo-virgen-dolores-alcala",
-    "Cautivo de Alcalá: un Cristo para la Virgen de los Dolores",
-    "José David Cobos, nuevo hermano mayor del Cautivo de Alcalá, prioriza una obra social con Cáritas y encargar un Cristo para la Virgen de los Dolores.",
-    [
-     "Hermandad del Cautivo",
-     "José David Cobos",
-     "Virgen de los Dolores",
-     "Esperanza",
-     "Cáritas",
-     "Semana Santa de Alcalá"
-    ]
-   ],
-   "iso": "2026-11-27",
-   "hora": "22:35",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "voces-invisibles-bulanda-teatro-divertido-gutierrez-de-alba-29-noviembre",
-   "sec": "cultura",
-   "kicker": "Teatro",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=PLwjQl8HJbk&t=1020s",
-   "title": "«Voces invisibles» lleva el domingo 29 al Gutiérrez de Alba una obra contra el racismo a beneficio de Bulanda",
-   "sub": "La ONG Bulanda y Teatro Divertido destinan los 7 euros de cada entrada a sus proyectos; habrá coloquio con el público al terminar",
-   "caption": "Cartel de la obra «Voces invisibles», de la ONG Bulanda y la Asociación Cultural Teatro Divertido.",
-   "foto": "voces-invisibles-bulanda-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Teatro Gutiérrez de Alba de Alcalá de Guadaíra acoge el domingo 29 de noviembre, a las 12.00, la obra «Voces invisibles», de la ONG Bulanda y la Asociación Cultural Teatro Divertido.",
-    "La obra trata de los prejuicios, la discriminación y el racismo a través de cinco personajes con nombre africano.",
-    "La entrada cuesta 7 euros y lo recaudado irá a proyectos de Bulanda, entre ellos un pozo para un colegio de 800 alumnos."
-   ],
-   "body": [
-    "El Teatro Gutiérrez de Alba de Alcalá de Guadaíra acoge el domingo 29 de noviembre, a las 12.00, «Voces invisibles», una obra sobre la discriminación y el racismo que presentan la ONG Bulanda y la Asociación Cultural Teatro Divertido. Lo recaudado con las entradas, a 7 euros, irá a los proyectos de cooperación de la ONG.",
-    "La historia parte de cinco personas convocadas a una sesión sin saber muy bien para qué. Tienen en común que todas llevan un nombre africano. A lo largo de la obra cuentan su trayectoria, los problemas que han vivido y algunas anécdotas.",
-    "## Una obra para pensar",
-    "Un responsable de Bulanda explicó a El Panadero que la obra pretende «hacer pensar» y que el público se pregunte cuál es su posición ante temas como el racismo. Aborda también las desigualdades de trato y los prejuicios sociales. Al terminar, se abrirá un espacio de diálogo para que los asistentes compartan sus impresiones.",
-    "El montaje está producido y dirigido por Teatro Divertido, con la participación de Bulanda, y cuenta con financiación de la Diputación de Sevilla, según los créditos del propio cartel.",
-    "## Un pozo para un colegio",
-    "La recaudación se destinará a los proyectos pendientes de la ONG. El que tienen más avanzado, posiblemente en Guinea Ecuatorial, es la construcción de un pozo para un colegio de 800 alumnos que no tiene agua suficiente y que daría servicio también a una barriada cercana.",
-    "Bulanda trabaja desde 2019 en la República Democrática del Congo, donde ha construido pozos en comunidades rurales y ha rehabilitado centros de salud y orfanatos, además de apoyar proyectos de agricultura y ganadería, según la organización.",
-    "El Gutiérrez de Alba tiene este fin de semana doble cita: el viernes 27 acogió un «Hamlet» con humor y música en directo, y el domingo la música se traslada al Auditorio Riberas del Guadaíra con el concierto de Santa Cecilia.",
-    "<span class='howto'><b>«Voces invisibles».</b> Domingo 29 de noviembre de 2026, a las 12.00. Teatro Gutiérrez de Alba. Entrada: 7 euros, a beneficio de los proyectos de la ONG Bulanda. Venta anticipada en línea, a través de las redes de la ONG, y en taquilla desde media hora antes. Coloquio con el público al final.</span>"
-   ],
-   "seo": [
-    "voces-invisibles-bulanda-teatro-gutierrez-de-alba",
-    "«Voces invisibles», teatro contra el racismo en Alcalá",
-    "El Teatro Gutiérrez de Alba de Alcalá acoge el domingo 29 la obra «Voces invisibles», de Bulanda y Teatro Divertido, a beneficio de un pozo en África.",
-    [
-     "Voces invisibles",
-     "Bulanda",
-     "Teatro Divertido",
-     "Teatro Gutiérrez de Alba",
-     "racismo",
-     "cooperación"
-    ]
-   ],
-   "iso": "2026-11-27",
-   "hora": "22:35",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
-  },
-  {
-   "id": "cabalgata-campo-beatas-coronacion-zambra-reyesilos-papeletas-beduinos",
-   "sec": "cultura",
-   "kicker": "Cabalgatas",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=PLwjQl8HJbk&t=1196s",
-   "title": "El Campo de las Beatas corona el domingo 29 a su Estrella y ReyeSilos reparte las papeletas de beduino",
-   "sub": "Claudia Ruiz será la Estrella de la Ilusión del barrio; ReyeSilos atiende el sábado 28 de 11.00 a 13.00 en su sede",
-   "caption": "Una carroza de la Cabalgata de Reyes del Campo de las Beatas recorre el barrio en una edición anterior.",
-   "foto": "cabalgatas-beatas-reyesilos-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Cabalgata de Reyes Magos del Campo de las Beatas celebra el domingo 29 de noviembre, a partir del mediodía, su acto de coronación en el restaurante Zambra.",
-    "Claudia Ruiz será la Estrella de la Ilusión; entre los Reyes Magos de esta edición figuran Francisco Aguilera y Francisco José Chamorro.",
-    "La Cabalgata ReyeSilos reparte papeletas de sitio para beduinos el viernes 27, de 17.00 a 20.00, y el sábado 28, de 11.00 a 13.00, en su sede; la edad mínima es 11 años."
-   ],
-   "body": [
-    "La Cabalgata de Reyes Magos del Campo de las Beatas, en Alcalá de Guadaíra, celebra el domingo 29 de noviembre su acto de coronación, en el que presenta a quienes protagonizarán el cortejo del próximo 5 de enero. Será a partir del mediodía en el restaurante Zambra, con los miembros de la organización y las personas vinculadas a la cabalgata.",
-    "La Estrella de la Ilusión de esta edición será Claudia Ruiz. Entre los Reyes Magos que recorrerán el barrio figuran Francisco Aguilera y Francisco José Chamorro.",
-    "La asociación del Campo de las Beatas ya repartió la semana pasada las papeletas de sitio para sus beduinos, con un precio de 30 euros más otros 30 de fianza.",
-    "## Papeletas de ReyeSilos",
-    "La Cabalgata ReyeSilos, la del barrio de Silos, reparte este fin de semana las papeletas de sitio para los beduinos que quieran acompañar a sus Reyes en 2027, según ha anunciado en sus redes sociales. La primera convocatoria fue el viernes 27, de 17.00 a 20.00, y la segunda es el sábado 28, de 11.00 a 13.00. Las dos se atienden en la sede de la cabalgata.",
-    "La organización fija una edad mínima de 11 años, cumplidos, y no pone límite de edad máxima. En el caso de los menores, la papeleta tiene que tramitarla su padre o su madre. ReyeSilos no ha detallado el precio de la papeleta en la información difundida.",
-    "ReyeSilos coronó el 21 de noviembre a sus Reyes y su Estrella y ya tiene cartel para 2027. La cabalgata colabora además con Cáritas Parroquial de la Inmaculada junto a las hermandades del Perdón y San Mateo.",
-    "Las cabalgatas de barrio completan en Alcalá el desfile principal de la tarde del 5 de enero, que organiza la Asociación de la Cabalgata de Reyes, cuyo taller construye más de una docena de carrozas nuevas.",
-    "<span class='howto'><b>Coronación del Campo de las Beatas.</b> Domingo 29 de noviembre, desde el mediodía, restaurante Zambra. <b>Papeletas de beduino de ReyeSilos.</b> Sábado 28 de noviembre, de 11.00 a 13.00, en la sede de la cabalgata. Edad mínima: 11 años; los menores, con su padre o su madre.</span>"
-   ],
-   "seo": [
-    "cabalgata-campo-beatas-coronacion-reyesilos-papeletas",
-    "Cabalgatas de Alcalá: coronación y papeletas de beduino",
-    "La Cabalgata del Campo de las Beatas corona el domingo 29 a su Estrella de la Ilusión y ReyeSilos reparte el sábado 28 las papeletas de beduino.",
-    [
-     "Cabalgata del Campo de las Beatas",
-     "ReyeSilos",
-     "Reyes Magos 2027",
-     "beduinos",
-     "Silos",
-     "cabalgatas de barrio"
-    ]
-   ],
-   "iso": "2026-11-27",
-   "hora": "22:35",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia"
   }
  ]
 };
