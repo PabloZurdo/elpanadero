@@ -305,7 +305,7 @@ window.EP = {
    "cuando": "Mar 29 dic, 17:00",
    "que": "Sorteo de las 107 viviendas protegidas de Mar Mediterráneo",
    "donde": "Auditorio Riberas del Guadaíra",
-   "noticia": "sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario",
+   "noticia": "sorteo-107-viviendas-mar-mediterraneo-como-funciona-bombo-suplentes-1907-aspirantes",
    "hasta": "2026-12-29"
   },
   {
@@ -440,9 +440,286 @@ window.EP = {
    "donde": "Casa de la Cultura, salón Talavera",
    "noticia": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
    "hasta": "2027-01-10"
+  },
+  {
+   "cuando": "Mar 29 y mié 30 dic, 17.00-20.30",
+   "que": "Recogida de trajes para la Cabalgata de Reyes Magos",
+   "donde": "Calle Manuel de Falla, 9",
+   "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
+   "hasta": "2026-12-30"
   }
  ],
  "noticias": [
+  {
+   "id": "sorteo-107-viviendas-mar-mediterraneo-como-funciona-bombo-suplentes-1907-aspirantes",
+   "sec": "alcala",
+   "kicker": "Vivienda",
+   "iso": "2026-12-28",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10111/alcala-celebrara-este-martes-29-de-diciembre-el-sorteo-de-las-107-viviendas-protegidas-de-avenida-mar-mediterraneo",
+   "title": "Así será el sorteo de las 107 viviendas protegidas de Alcalá: 1.907 aspirantes para 103 pisos y 19 para cuatro",
+   "sub": "El bombo asignará los pisos uno a uno este martes a las 17.00 en el Auditorio; después saldrán 206 suplentes y un número que fijará el orden de reserva",
+   "caption": "El Teatro Auditorio Riberas del Guadaíra, donde se celebra el sorteo de las 107 viviendas, con el castillo de Alcalá al fondo.",
+   "foto": "auditorio-riberas-guadaira-sorteo-107-viviendas-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo es el martes 29 de diciembre de 2026, a las 17.00, en el Auditorio Riberas del Guadaíra.",
+    "En el cupo general hay 1.907 personas para 103 viviendas; en el de movilidad reducida, 19 personas o unidades familiares para cuatro.",
+    "Del bombo saldrán también 206 suplentes del cupo general, dos por vivienda.",
+    "La asistencia es pública y no hace falta ir para participar."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra sortea este martes 29 de diciembre de 2026 las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo. En el cupo general hay 1.907 personas para 103 pisos y en el de movilidad reducida, 19 personas o unidades familiares para cuatro. El acto empieza a las 17.00 en el Auditorio Riberas del Guadaíra, ante notario.",
+    "Salen a algo más de 18 aspirantes por vivienda en el cupo general y a casi cinco en el reservado. Son las cifras que ha dado el Ayuntamiento este lunes y corresponden a los empadronados. <a href='#listas-definitivas-107-viviendas-mar-mediterraneo-vive-sorteo'>Las listas definitivas</a> sumaban 2.181 inscripciones, según el recuento de El Panadero, porque incluían también a no empadronados: 253 en el cupo general y dos en el de movilidad reducida. La nota municipal no los menciona.",
+    "## El bombo, paso a paso",
+    "Habrá dos sorteos, uno por cupo, y cada uno tendrá tres partes. En la primera, una pantalla mostrará las viviendas con su número de referencia, desde la cuarta planta hasta la planta baja. Para cada una se sacará una bola del bombo. El número que salga corresponde al que tiene cada aspirante en la lista, ordenada alfabéticamente.",
+    "En la segunda parte se extraerán los suplentes: 206 en el cupo general, dos por vivienda. No se les asigna un piso concreto. Pasarán a ser titulares si algún adjudicatario renuncia o no cumple los requisitos.",
+    "En la tercera se sacará un número al azar, a partir del cual se fijará un orden correlativo de reserva. El mismo procedimiento se repetirá con las cuatro viviendas adaptadas, que están en la planta baja.",
+    "## Hay que volver a mirar el número",
+    "VIVE Alcalá, la empresa municipal de vivienda, pide a los participantes que consulten otra vez las listas definitivas. Se han renumerado tras las últimas correcciones y el número de cada persona puede ser distinto del que tenía. La empresa ya hizo ese aviso cuando <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>anunció la fecha del sorteo</a>.",
+    "El resultado será provisional. Los adjudicatarios serán citados uno a uno para conocer su vivienda y las condiciones económicas, y VIVE Alcalá comprobará entonces que cumplen los requisitos. Entre ellos están llevar más de tres años empadronado en Alcalá, figurar en el registro municipal de demandantes de vivienda y no tener otra en propiedad, según ha explicado el delegado de Urbanismo, Jesús Mora, en declaraciones a El Panadero.",
+    "## 130.000 euros con garaje y trastero",
+    "Los pisos tienen dos dormitorios y cuestan 115.000 euros, más 15.000 por el garaje y el trastero, que van vinculados a cada vivienda. Mora sostiene que el precio es hasta un 20 % inferior al de mercado y hasta un 30 % más bajo que el módulo autonómico de vivienda protegida. Añade que el Ayuntamiento ha aportado el suelo y hasta tres millones de euros para abaratar la construcción.",
+    "El delegado define el sorteo en la nota municipal como «el primer paso de una planificación con nuevos procesos de adjudicación de viviendas protegidas en Alcalá». Las siguientes son las 84 de alquiler asequible de la Cornisa del Zacatín, y el Ayuntamiento prevé trabajar en 2027 en otras promociones en Los Cercadillos y Montecarmelo.",
+    "<span class='howto'><b>Cuándo y dónde.</b> Martes 29 de diciembre de 2026, 17.00, Auditorio Riberas del Guadaíra. <b>¿Hay que ir?</b> No. El acto es público, pero la asistencia no es obligatoria para participar. <b>Listas.</b> En la sede electrónica de VIVE Alcalá (vivealcaladeguadaira.sedelectronica.es). <b>Dudas.</b> Teléfono 854 52 62 32 y correo contacto@vivealcaladeguadaira.es.</span>"
+   ],
+   "seo": [
+    "sorteo-107-viviendas-protegidas-alcala-como-funciona",
+    "Sorteo de las 107 VPO de Alcalá: cómo funciona el bombo",
+    "El sorteo de las 107 viviendas protegidas de Alcalá de Guadaíra es el 29 de diciembre a las 17.00: 1.907 aspirantes, dos cupos y 206 suplentes.",
+    [
+     "VIVE Alcalá",
+     "viviendas protegidas",
+     "Mar Mediterráneo",
+     "sorteo de vivienda",
+     "Jesús Mora",
+     "Auditorio Riberas del Guadaíra"
+    ]
+   ]
+  },
+  {
+   "id": "tranvia-alcala-tsja-junta-indemnizacion-1-2-millones-ute-excluida-electrificacion",
+   "sec": "alcala",
+   "kicker": "Tranvía",
+   "iso": "2026-12-28",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=mXLzIVlgaZc&t=690s",
+   "title": "El TSJA condena a la Junta a pagar 1,2 millones a unas empresas excluidas del contrato del tranvía de Alcalá",
+   "sub": "El tribunal concluye que su oferta para la electrificación era la mejor y que su plan de igualdad, motivo de la exclusión, sí estaba inscrito",
+   "caption": "Catenaria instalada en la plataforma del tranvía a su paso por Alcalá de Guadaíra.",
+   "foto": "tranvia-alcala-catenaria-plataforma-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El Tribunal Superior de Justicia de Andalucía reconoce una indemnización de 1,2 millones de euros a una unión de empresas excluida de las obras del tranvía de Alcalá de Guadaíra.",
+    "La exclusión se basó en que no acreditaba un plan de igualdad inscrito, pero la justicia ya había reconocido que lo estaba desde enero de 2022.",
+    "Las obras se adjudicaron en mayo de 2024 y están casi terminadas, por lo que el contrato no puede pasar a estas empresas."
+   ],
+   "body": [
+    "El Tribunal Superior de Justicia de Andalucía (TSJA) ha reconocido a una unión temporal de empresas el derecho a cobrar 1,2 millones de euros de la Junta de Andalucía por su exclusión de un contrato del tranvía de Alcalá de Guadaíra. La sentencia concluye que quedó fuera por una causa que no existía y que había presentado la mejor oferta.",
+    "El contrato era el primer lote de las obras de electrificación de la plataforma del tranvía, que promueve la Consejería de Fomento. A él optaba una unión temporal de tres empresas de instalaciones eléctricas.",
+    "## Un plan de igualdad que sí estaba inscrito",
+    "El Tribunal Administrativo de Recursos Contractuales entendió que las empresas no habían acreditado un plan de igualdad debidamente inscrito, y quedaron excluidas. Los tribunales, sin embargo, han reconocido que el plan constaba inscrito desde enero de 2022.",
+    "La Administración llevó ese asunto al Tribunal Supremo, que desestimó su recurso en noviembre de 2024 y confirmó la validez de la inscripción. El TSJA considera ahora que a las empresas no se les pueden atribuir las consecuencias de un pleito que promovió la propia Administración. También señala que no había ningún otro impedimento legal para darles el contrato.",
+    "## Dinero en lugar de la obra",
+    "Las obras se adjudicaron en mayo de 2024 y están prácticamente acabadas. Por eso el tribunal descarta que la unión de empresas pueda ejecutarlas y lo sustituye por la indemnización, que tendrá que abonar la Junta.",
+    "La electrificación es una de las partes de la obra que permiten que circulen los trenes. En agosto de 2026, según el último balance oficial, la catenaria estaba instalada casi por completo y el conjunto del proyecto iba por el 75 %, con una inversión de 178 millones de euros. La Junta <a href='#tranvia-alcala-2027-plan-transporte-metropolitano-sevilla-munoz-atanet'>mantiene 2027 como fecha para ponerlo en servicio</a>, sin precisar el mes.",
+    "El tranvía unirá Alcalá con la Línea 1 del Metro de Sevilla."
+   ],
+   "seo": [
+    "tranvia-alcala-tsja-indemnizacion-junta-ute-excluida",
+    "Tranvía de Alcalá: la Junta, condenada a pagar 1,2 millones",
+    "El TSJA reconoce 1,2 millones de euros a unas empresas excluidas de la electrificación del tranvía de Alcalá de Guadaíra. Los pagará la Junta.",
+    [
+     "tranvía de Alcalá",
+     "TSJA",
+     "Junta de Andalucía",
+     "contratación pública",
+     "plan de igualdad",
+     "Consejería de Fomento"
+    ]
+   ]
+  },
+  {
+   "id": "fica-juzgados-alcala-refuerzo-medios-quinta-plaza-judicial-2027",
+   "sec": "economia",
+   "kicker": "Justicia",
+   "iso": "2026-12-28",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Los empresarios de Alcalá piden más personal en los juzgados por los retrasos en los pleitos y las sentencias",
+   "sub": "FICA avisa a la Junta de que la quinta plaza judicial, prevista para 2027, no bastará si llega sin plantilla ni medios",
+   "caption": "Sede de los juzgados de Alcalá de Guadaíra, en una imagen de archivo de 2022.",
+   "foto": "juzgados-alcala-guadaira-fachada-cc.jpg",
+   "fotocredito": "Zarateman / Wikimedia Commons (CC0)",
+   "claves": [
+    "La Federación de Industriales y Comerciantes de Alcalá de Guadaíra (FICA) ha pedido a la Junta de Andalucía más personal y medios para el Tribunal de Instancia de la ciudad.",
+    "La petición está en un escrito del 22 de diciembre de 2026 firmado por su presidente, Carlos García Gandul.",
+    "FICA pide que los medios se calculen contando también con los 21 polígonos industriales y las cerca de 6.000 empresas del municipio."
+   ],
+   "body": [
+    "La Federación de Industriales y Comerciantes de Alcalá de Guadaíra (FICA) ha pedido a la Junta de Andalucía más personal y medios materiales para el Tribunal de Instancia de la ciudad. Lo hace en un escrito del 22 de diciembre de 2026, en el que su presidente, Carlos García Gandul, traslada las quejas de los empresarios por los retrasos judiciales.",
+    "Los asociados se quejan de lo que tardan en tramitarse y resolverse los asuntos que llegan a los juzgados alcalareños. La demora continúa después de la sentencia, porque su ejecución también se alarga, según la federación.",
+    "## La quinta plaza, prevista para 2027",
+    "Alcalá tiene prevista para 2027 una quinta plaza judicial. FICA la considera imprescindible, pero advierte de que no será suficiente si no llega con el personal de apoyo y los recursos necesarios para funcionar. Su objetivo es que se note en los plazos, tanto en la tramitación de los asuntos como en el cumplimiento de las sentencias.",
+    "La federación cuestiona también cómo se calcula lo que necesita la ciudad. Pide que no se mire solo el número de habitantes y que cuente el peso de la actividad económica. El escrito recuerda que Alcalá suma 21 polígonos industriales y cerca de 6.000 empresas censadas, que generan un volumen importante de procedimientos.",
+    "## A quién le corresponde",
+    "La petición va dirigida a la Consejería de Turismo, Justicia, Desregulación y Administración Local, que se ocupa del personal de apoyo y de los medios materiales de los juzgados andaluces. El nombramiento de los jueces depende del Consejo General del Poder Judicial.",
+    "El Tribunal de Instancia es el nombre que reciben ahora los antiguos juzgados de primera instancia e instrucción. La Ley Orgánica 1/2025, de eficiencia del servicio público de Justicia, sustituyó los juzgados de un solo juez por un tribunal único en cada partido judicial, dividido en secciones y plazas. Por eso se habla de una quinta plaza y no de un quinto juzgado."
+   ],
+   "seo": [
+    "fica-juzgados-alcala-mas-personal-quinta-plaza-judicial",
+    "Juzgados de Alcalá: FICA pide más personal a la Junta",
+    "FICA pide a la Junta más personal y medios para los juzgados de Alcalá de Guadaíra por los retrasos y avisa sobre la quinta plaza judicial de 2027.",
+    [
+     "FICA",
+     "juzgados de Alcalá",
+     "Tribunal de Instancia",
+     "Carlos García Gandul",
+     "Junta de Andalucía",
+     "empresas de Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "terracota-solar-ii-alegaciones-alwadi-ira-linea-220-kv-cordel-gallego-alcala",
+   "sec": "economia",
+   "kicker": "Energía",
+   "iso": "2026-12-28",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Alwadi-ira pide archivar una planta solar en Utrera cuya línea de alta tensión llegaría hasta Alcalá",
+   "sub": "Los ecologistas alegan que Terracota Solar II se tramita separada de otra planta vecina y que el tendido cruzaría el Cordel del Gallego",
+   "caption": "Paneles de una planta fotovoltaica en Guadix (Granada), en una imagen de archivo.",
+   "foto": "planta-fotovoltaica-paneles-archivo-cc.jpg",
+   "fotocredito": "Roquex / Wikimedia Commons (CC0)",
+   "claves": [
+    "Alwadi-ira – Ecologistas en Acción ha presentado alegaciones contra la planta fotovoltaica Terracota Solar II, proyectada en 75,19 hectáreas de Utrera.",
+    "La electricidad saldría por una línea aérea de 220 kilovoltios y 3,27 kilómetros hasta el término de Alcalá de Guadaíra.",
+    "La asociación pide una evaluación ambiental ordinaria que estudie juntas Terracota Solar I y II."
+   ],
+   "body": [
+    "La Sociedad Ecologista Alwadi-ira, integrada en Ecologistas en Acción, ha pedido a la Junta de Andalucía que archive el expediente ambiental de Terracota Solar II, una planta fotovoltaica proyectada en Utrera. La electricidad saldría por una línea aérea de alta tensión que llega al término de Alcalá de Guadaíra y que, según las alegaciones, cruzaría una vía pecuaria del municipio.",
+    "El proyecto es de Terracota Solar S.L., del Grupo Ignis. Ocuparía 75,19 hectáreas de suelo agrícola en el paraje de Cantarranas y el entorno de la Hacienda de Santa Lucía. Tendría 35,56 megavatios pico y una potencia instalada de 30, con conexión a la red en la subestación Don Rodrigo, según <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Autorizacion-administrativa-previa-de-la-instalacion-electrica-Terracota-Solar-II-Expte-296470---REG-6842/' target='_blank' rel='noopener'>el anuncio publicado en el Boletín Oficial de la Provincia</a> el 13 de febrero de 2026.",
+    "## Qué le afecta a Alcalá",
+    "La línea de evacuación es de 220 kilovoltios y mide 3,27 kilómetros. En Alcalá, su trazado supone el cruce y la ocupación de 1.578 metros cuadrados del Cordel del Gallego, una vía pecuaria deslindada. Los ecologistas recuerdan que esos caminos son de dominio público y creen que el tendido puede vulnerar la Ley de Vías Pecuarias.",
+    "Las alegaciones añaden que el tendido atraviesa una zona que el Ministerio para la Transición Ecológica clasifica como de sensibilidad ambiental máxima. Casi todo el resto del proyecto está en suelo de sensibilidad alta, según la asociación.",
+    "## Dos plantas y un mismo tendido",
+    "El reproche principal es que la planta se tramite aparte de Terracota Solar I, con la que comparte las instalaciones para sacar la electricidad. Alwadi-ira sostiene que esa división impide medir el impacto conjunto y puede servir para evitar una evaluación ambiental ordinaria, más exigente que el procedimiento simplificado que se sigue ahora.",
+    "La asociación cita otros efectos: la erosión y el riesgo de inundación junto al arroyo del Puerco, y la cercanía del Pinar de Doña, a unos 500 metros, y del Alcornocal de Don Ismael, a 1,3 kilómetros. A menos de cinco kilómetros están los espacios protegidos del Bajo Guadalquivir y del Brazo del Este. Entre las aves que podrían verse afectadas menciona la avutarda, el aguilucho cenizo y el milano real.",
+    "## Lo que piden",
+    "Alwadi-ira reclama que las dos plantas y sus líneas pasen juntas por una evaluación ordinaria, con un estudio de los efectos acumulados de los proyectos solares en Utrera, Alcalá y Los Alcores. La entidad defiende las energías renovables, pero pide dar prioridad al autoconsumo y a las instalaciones en suelo urbano e industrial.",
+    "La Junta tiene que resolver todavía. No es el único proyecto de este tipo en la zona: el 17 de diciembre se publicó <a href='#lineas-66-kv-solar-quintos-los-canos-autorizacion-junta-alcala'>la autorización de dos líneas eléctricas</a>, de 16 kilómetros en total, para dar salida a la energía solar desde Alcalá."
+   ],
+   "seo": [
+    "terracota-solar-ii-alegaciones-alwadi-ira-utrera-alcala",
+    "Terracota Solar II: alegaciones por la línea a Alcalá",
+    "Alwadi-ira pide archivar la planta solar Terracota Solar II, en Utrera, cuya línea de 220 kV llegaría a Alcalá de Guadaíra y cruzaría una vía pecuaria.",
+    [
+     "Alwadi-ira",
+     "Terracota Solar II",
+     "energía solar",
+     "Ecologistas en Acción",
+     "Cordel del Gallego",
+     "Grupo Ignis",
+     "Utrera"
+    ]
+   ]
+  },
+  {
+   "id": "gripe-aviar-alcala-zona-especial-riesgo-gallinas-aire-libre-normas-boe",
+   "sec": "alcala",
+   "kicker": "Sanidad animal",
+   "iso": "2026-12-28",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "BOE",
+   "fuente_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13654",
+   "title": "Alcalá, en la lista de municipios de especial riesgo por gripe aviar: qué normas hay para gallinas y patos",
+   "sub": "La orden estatal prohíbe criar aves de corral al aire libre sin autorización, también a quien las tiene para consumo propio",
+   "caption": "Un ave de corral en una finca, en una imagen de archivo.",
+   "foto": "ave-corral-finca-archivo-cc.jpg",
+   "fotocredito": "Wilfredo Rodríguez / Wikimedia Commons (CC0)",
+   "claves": [
+    "Alcalá de Guadaíra es uno de los 47 municipios sevillanos incluidos en las zonas de especial riesgo por gripe aviar.",
+    "En esos municipios está prohibido criar aves de corral al aire libre, salvo autorización.",
+    "Las normas se aplican también a quien cría aves para consumo propio."
+   ],
+   "body": [
+    "Alcalá de Guadaíra figura en la lista estatal de municipios de especial riesgo por gripe aviar, en la que está prohibido criar gallinas y otras aves de corral al aire libre salvo autorización. La norma, la Orden APA/2442/2006, se actualizó por última vez el 21 de diciembre de 2026 en el Boletín Oficial del Estado (BOE).",
+    "El último cambio afecta a municipios de otras comunidades. Alcalá aparece en el anexo II, el de las zonas de especial riesgo, junto a otros 46 municipios de la provincia de Sevilla. Estar en la lista no significa que haya casos: se elabora con criterios como la concentración de aves silvestres o la cercanía de humedales y explotaciones.",
+    "## Lo que no se puede hacer",
+    "La cría al aire libre está prohibida con carácter general. Si no hay otra posibilidad, la autoridad de sanidad animal puede autorizarla con telas pajareras u otro sistema que impida la entrada de aves silvestres. La comida y el agua tienen que estar siempre en el interior o en un refugio.",
+    "Tampoco se pueden criar patos y gansos junto a otras especies de corral, ni dar a las aves agua de depósitos a los que lleguen aves silvestres, salvo que esté tratada. Está prohibido usar como señuelo aves del grupo de los patos y los gansos o del de las gaviotas.",
+    "La presencia de aves de corral y de otras aves cautivas en ferias, muestras y concentraciones está vetada. La comunidad autónoma puede autorizar esos actos si la evaluación del riesgo es favorable.",
+    "## También en los corrales domésticos",
+    "La orden incluye las explotaciones no comerciales, que son las de quienes tienen aves para consumo personal, para uso propio o como animales de compañía. En estos municipios la Administración debe llevar un registro con el propietario, la dirección, el número y la especie de las aves y el sistema de cría. Se exceptúan las que solo tienen aves ornamentales domésticas. Los incumplimientos se sancionan según la Ley de Sanidad Animal.",
+    "<span class='howto'><b>Si tienes gallinas en Alcalá.</b> Mantenlas a cubierto, en el interior. Pon la comida y el agua a resguardo de las aves silvestres. No las juntes con patos ni gansos. Para tenerlas al aire libre, aunque sea en un recinto con malla, hace falta autorización. <b>Dónde consultar la norma.</b> Orden APA/2442/2006, artículo 5 y anexo II, en boe.es.</span>"
+   ],
+   "seo": [
+    "gripe-aviar-alcala-guadaira-especial-riesgo-gallinas",
+    "Gripe aviar en Alcalá: normas para gallinas y patos",
+    "Alcalá de Guadaíra está entre los municipios de especial riesgo por gripe aviar: qué está prohibido con gallinas, patos y otras aves de corral.",
+    [
+     "gripe aviar",
+     "influenza aviar",
+     "aves de corral",
+     "sanidad animal",
+     "BOE",
+     "gallinas"
+    ]
+   ]
+  },
+  {
+   "id": "concentracion-ayuntamiento-alcala-cuba-ataque-estados-unidos-alwadi-ira",
+   "sec": "alcala",
+   "kicker": "Concentración",
+   "iso": "2026-12-28",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Izquierda Alcalareña (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1623221439833423&set=pcb.1622981803190720",
+   "title": "Una concentración ante el Ayuntamiento de Alcalá rechaza el ataque de Estados Unidos a Cuba",
+   "sub": "La convocó Alwadi-ira – Ecologistas en Acción con el apoyo de Izquierda Alcalareña, el mismo día del bombardeo",
+   "caption": "Asistentes a la concentración ante el Ayuntamiento de Alcalá de Guadaíra, la tarde del lunes 28 de diciembre de 2026.",
+   "foto": "concentracion-cuba-ayuntamiento-alcala-28-diciembre-fb.jpg",
+   "fotocredito": "Facebook de Izquierda Alcalareña",
+   "claves": [
+    "La concentración se convocó para las 19.00 del lunes 28 de diciembre de 2026 ante el Ayuntamiento de Alcalá de Guadaíra.",
+    "La organizó la Sociedad Ecologista Alwadi-ira y la apoyó Izquierda Alcalareña.",
+    "Ese mismo día hubo convocatorias parecidas en varias capitales andaluzas."
+   ],
+   "body": [
+    "Un grupo de vecinos se ha concentrado este lunes 28 de diciembre de 2026 ante el Ayuntamiento de Alcalá de Guadaíra para rechazar el ataque de Estados Unidos a Cuba. La convocatoria, para las 19.00, era de la Sociedad Ecologista Alwadi-ira – Ecologistas en Acción. Izquierda Alcalareña, que la apoyó, ha publicado las fotos en su perfil de Facebook, sin dar una cifra de asistentes.",
+    "El ejército estadounidense bombardeó este lunes una instalación en el puerto de La Habana. El presidente Donald Trump lo presentó como un ataque de precisión contra el programa de drones y misiles de la isla. El Gobierno cubano lo considera una agresión injustificada.",
+    "En el texto de la convocatoria, Alwadi-ira denuncia una escalada bélica al margen del derecho internacional, después de más de 60 años de bloqueo a la isla. La asociación sostiene que el corte del suministro de petróleo deja a la población sin electricidad, agua potable ni transporte. Dice defender «la paz, la solidaridad entre los pueblos y el derecho de Cuba a su soberanía e independencia».",
+    "La de Alcalá coincidió con otras protestas convocadas para la misma tarde en varias capitales andaluzas, entre ellas Sevilla, Córdoba, Málaga y Cádiz. Alwadi-ira ha sido noticia también este lunes por <a href='#terracota-solar-ii-alegaciones-alwadi-ira-linea-220-kv-cordel-gallego-alcala'>sus alegaciones contra una planta solar entre Utrera y Alcalá</a>."
+   ],
+   "seo": [
+    "concentracion-alcala-guadaira-cuba-ataque-estados-unidos",
+    "Concentración en Alcalá contra el ataque a Cuba",
+    "Vecinos de Alcalá de Guadaíra se concentran ante el Ayuntamiento contra el ataque de Estados Unidos a Cuba, convocados por Alwadi-ira el 28 de diciembre.",
+    [
+     "Cuba",
+     "Alwadi-ira",
+     "Izquierda Alcalareña",
+     "Ecologistas en Acción",
+     "concentración",
+     "plaza del Duque"
+    ]
+   ]
+  },
   {
    "id": "comparsa-juvenil-alcala-la-ultima-hoja-falla-23-enero-chirigota-infantil-trabuco",
    "sec": "cultura",
@@ -633,33 +910,33 @@ window.EP = {
    "hora": "22:16",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
-   "src": "Christopher Rivas, delegado de Cultura (Facebook)",
-   "fuente_url": "https://www.facebook.com/photo/?fbid=1044326315414740",
-   "title": "«La ciudad de los cuentos de Navidad» llena la Harinera de Alcalá con talleres, luces y una nevada artificial",
-   "sub": "La fachada se iluminó de colores al anochecer ante una explanada llena de familias, según las fotos difundidas por el delegado de Cultura",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10110/la-ciudad-de-los-cuentos-de-navidad-reune-a-mas-de-1800-personas-en-una-jornada-de-ocio-y-cultura-familiar-en-la-harinera",
+   "title": "«La ciudad de los cuentos de Navidad» reúne a más de 1.800 personas en la Harinera de Alcalá",
+   "sub": "La jornada del domingo 27 tuvo cuatro obras infantiles, talleres, luces y una nevada artificial, según el Ayuntamiento",
    "caption": "La Harinera del Guadaíra, iluminada al anochecer durante «La ciudad de los cuentos de Navidad», el 27 de diciembre de 2026.",
    "foto": "ciudad-cuentos-navidad-harinera-noche-27-diciembre-2026.jpg",
    "fotocredito": "Facebook de Christopher Rivas",
    "claves": [
     "«La ciudad de los cuentos de Navidad» se celebró el domingo 27 de diciembre de 2026 en el exterior de la Harinera del Guadaíra, en Alcalá de Guadaíra.",
     "La jornada, aplazada una semana por la previsión de lluvia, tuvo espectáculos, talleres, juegos, luces y una nevada artificial.",
-    "El delegado de Cultura, Christopher Rivas, no ha dado una cifra de asistentes."
+    "El Ayuntamiento cifra la asistencia en más de 1.800 personas."
    ],
    "body": [
-    "La explanada de la Harinera del Guadaíra, en Alcalá de Guadaíra, se llenó de familias este domingo 27 de diciembre de 2026 con «La ciudad de los cuentos de Navidad», una jornada de talleres, espectáculos, luces y una nevada artificial. El delegado de Cultura, Patrimonio y Museos, Christopher Rivas (Andalucía Por Sí), ha publicado las primeras fotos en su perfil de Facebook.",
-    "«¡Hoy ha nevado en la Harinera del Guadaíra!», escribe Rivas, que habla de «gran acogida» y agradece el trabajo de quienes han montado la jornada. No da una cifra de asistentes. Las imágenes muestran al público ante la fachada del edificio, iluminada de rojo al anochecer, y a los niños con los globos y el pintacaras.",
+    "Más de 1.800 personas pasaron el domingo 27 de diciembre de 2026 por la Harinera del Guadaíra, en Alcalá de Guadaíra, en «La ciudad de los cuentos de Navidad». Es la cifra que ha dado el Ayuntamiento este lunes sobre la jornada de cuentos, talleres, luces y nieve artificial, que se celebró de 12.00 a 20.00 en la explanada del edificio.",
+    "El delegado de Cultura, Patrimonio y Museos, Christopher Rivas (Andalucía Por Sí), publicó las primeras fotos la misma noche en su perfil de Facebook, con el mensaje «¡Hoy ha nevado en la Harinera del Guadaíra!». En la nota municipal defiende que «los cuentos tienen la capacidad de despertar la imaginación y reunir a distintas generaciones». Las imágenes muestran al público ante la fachada, iluminada de rojo al anochecer, y a los niños con los globos y el pintacaras.",
     "## Talleres, cuentos y figuras gigantes",
     "En las fotos se ven también un escenario con pantalla delante de la Harinera, carpas para los talleres y grandes figuras hinchables: un Papá Noel, un árbol de Navidad, setas y soldados de juguete.",
-    "El <a href='#ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil'>programa del Ayuntamiento</a> anunciaba cuatro representaciones infantiles, la primera a las 12.30 y la última a las 17.30, talleres continuos hasta las 18.30 y un pasaporte de pruebas para recorrer las actividades. La cita, de 12.00 a 20.00, la organizaban las delegaciones de Cultura y de Turismo.",
+    "Hubo cuatro representaciones infantiles, como anunciaba <a href='#ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil'>el programa</a>: «La Navidad de Ernesto y Celestina», «Una Navidad con Pippi», «Anoche» y «Un copo de nieve en el bolsillo». La jornada incluyó además un taller para rellenar mini roscones de Reyes, un concurso de postales, un castillo hinchable, un pasaporte de pruebas y puestos de comida. La organizó el Área de Identidad con las delegaciones de Cultura y de Turismo.",
     "La jornada estaba prevista para el domingo 20, pero el Ayuntamiento <a href='#ciudad-cuentos-navidad-aplazada-27-diciembre-harinera-lluvia'>la aplazó una semana por la previsión de lluvia</a>.",
     "## Lo que queda de Navidad para los niños",
-    "Las actividades infantiles siguen esta semana en la Biblioteca Editor José Manuel Lara. El lunes 28 empieza a las 10.30 un torneo de ajedrez y el miércoles 30, de 10.30 a 13.30, el narrador Diego Magdaleno dirige unos talleres de cuentos navideños. Las demás citas están en <a href='#semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios'>la agenda de la semana</a>.",
-    "<span class='howto'><b>Próximas citas para niños.</b> Lunes 28 de diciembre: torneo infantil de ajedrez, 10.30, Biblioteca Editor José Manuel Lara. Miércoles 30: talleres de cuentos navideños con Diego Magdaleno, de 10.30 a 13.30, en la misma biblioteca. Martes 5 de enero: Cabalgata de Reyes Magos, 17.00, desde la calle Escultor Duque Cornejo.</span>"
+    "Las actividades infantiles siguen esta semana en la Biblioteca Editor José Manuel Lara. El miércoles 30, de 10.30 a 13.30, el narrador Diego Magdaleno dirige unos talleres de cuentos navideños. Las demás citas están en <a href='#semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios'>la agenda de la semana</a>.",
+    "<span class='howto'><b>Próximas citas para niños.</b> Miércoles 30 de diciembre: talleres de cuentos navideños con Diego Magdaleno, de 10.30 a 13.30, en la Biblioteca Editor José Manuel Lara. Martes 5 de enero: Cabalgata de Reyes Magos, 17.00, desde la calle Escultor Duque Cornejo.</span>"
    ],
    "seo": [
     "ciudad-cuentos-navidad-alcala-cronica-nevada-harinera",
     "Ciudad de los cuentos de Navidad en Alcalá: así fue",
-    "Familias, talleres, luces y una nevada artificial en la Harinera del Guadaíra: así fue «La ciudad de los cuentos de Navidad» en Alcalá de Guadaíra.",
+    "Más de 1.800 personas pasaron por la Harinera del Guadaíra en «La ciudad de los cuentos de Navidad» de Alcalá, con obras, talleres y nieve artificial.",
     [
      "La ciudad de los cuentos de Navidad",
      "Harinera del Guadaíra",
@@ -667,7 +944,8 @@ window.EP = {
      "Navidad 2026",
      "actividades infantiles"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-28T22:18"
   },
   {
    "id": "i-san-silvestre-solidaria-alcala-cronica-oromana-27-diciembre-2026",
@@ -722,11 +1000,11 @@ window.EP = {
    "hora": "22:16",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
-   "src": "El Panadero",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
    "title": "Detenido un joven por siete presuntos robos con alunizaje en Alcalá, Mairena del Alcor y Sevilla",
    "sub": "La Policía Nacional sitúa en Alcalá buena parte de los asaltos, cometidos con coches robados que después aparecían quemados",
-   "caption": "Imagen genérica de la sección de Sucesos.",
-   "foto": "generica-sucesos.jpg",
+   "caption": "Coche de la Policía Local de Alcalá de Guadaíra, en una imagen de archivo.",
+   "foto": "policia-local-alcala-coche-operacion-grecia-of.jpg",
    "claves": [
     "La Policía Nacional ha detenido a un joven como presunto autor de siete robos con fuerza en comercios de Alcalá de Guadaíra, Mairena del Alcor y Sevilla.",
     "La investigación, llamada Operación Grecia, ha contado con la Policía Local de Alcalá.",
@@ -734,7 +1012,8 @@ window.EP = {
    ],
    "body": [
     "La Policía Nacional ha detenido a un joven por su presunta implicación en siete robos con fuerza en comercios de Alcalá de Guadaíra, Mairena del Alcor y Sevilla capital mediante alunizajes, es decir, usando un coche para romper la entrada. La detención se ha dado a conocer este domingo 27 de diciembre de 2026.",
-    "También se le atribuyen delitos de sustracción de vehículos y de daños. La investigación, bautizada como Operación Grecia, se centró sobre todo en Alcalá, donde se había registrado buena parte de los asaltos. La Policía Local alcalareña colaboró en la identificación del sospechoso y en el dispositivo para localizarlo.",
+    "También se le atribuyen delitos de sustracción de vehículos y de daños. La investigación, bautizada como Operación Grecia, se centró sobre todo en Alcalá, donde se había registrado buena parte de los asaltos. La Policía Local alcalareña colaboró en la identificación del sospechoso y en el dispositivo para localizarlo, según ha confirmado el Ayuntamiento este lunes 28.",
+    "El delegado de Gobernación, Pedro Gracia (PSOE), sostiene en la nota municipal que en Alcalá el trabajo conjunto de los dos cuerpos «es fundamental para la seguridad ciudadana» y felicita a los agentes que han participado.",
     "## Escapó la madrugada del 16 de noviembre",
     "Los agentes lo localizaron en Alcalá la madrugada del 16 de noviembre, cuando supuestamente intentaba entrar en un establecimiento de hostelería. Consiguió huir y la Policía Nacional lo detuvo días después. No han trascendido la fecha exacta del arresto, la edad del detenido ni los nombres de los comercios.",
     "Según la investigación, los asaltos seguían un mismo método. Los coches se robaban antes, se usaban para entrar por la fuerza en los locales y después se quemaban. El detenido llegó a actuar a cara descubierta y forzaba las persianas metálicas de los comercios, de acuerdo con la información policial. Según la Policía, también se grababa con los vehículos robados y difundía los vídeos en redes sociales.",
@@ -752,7 +1031,10 @@ window.EP = {
      "robos en comercios",
      "Mairena del Alcor"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-28T22:18",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10109/la-policia-local-participa-en-la-%E2%80%98operacion-grecia%E2%80%99-que-logra-detener-al-autor-de-7-alunizajes-en-alcala-mairena-y-sevilla-capital",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra"
   },
   {
    "id": "rosco-reyes-solidario-2026-cronica-porciones-agotadas-tercera-palabra-caritas",
@@ -916,7 +1198,7 @@ window.EP = {
     "La predicción de la Agencia Estatal de Meteorología (AEMET) de la noche del domingo 27 mantiene el lunes y el martes sin lluvia. Da un 15 % de probabilidad para el miércoles 30, un 5 % para Nochevieja y un 10 % para Año Nuevo. El sábado 2 de enero sube al 45 %. Las máximas bajan de 19 grados el lunes a 15 el viernes, con una mínima de tres.",
     "## Lunes 28 y martes 29",
     "El lunes, las trabajadoras de la ayuda a domicilio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>se manifiestan convocadas por CCOO</a>. Salen a las 10.00 de Servicios Sociales y prevén llegar a las 11.50 al Ayuntamiento. A las 10.30 empieza en la Biblioteca Editor José Manuel Lara el torneo infantil de ajedrez, que dura hasta las 13.00 según <a href='https://www.turismoalcaladeguadaira.es/agenda/'>la agenda municipal de turismo</a>.",
-    "El martes, a las 17.00, <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>el sorteo de las 107 viviendas</a> se celebra ante notario en el Auditorio Riberas del Guadaíra. Es un acto público.",
+    "El martes, a las 17.00, <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>el sorteo de las 107 viviendas</a> se celebra ante notario en el Auditorio Riberas del Guadaíra. Es un acto público y no hace falta asistir para participar: <a href='#sorteo-107-viviendas-mar-mediterraneo-como-funciona-bombo-suplentes-1907-aspirantes'>así funcionará el bombo</a>. También el martes, y el miércoles 30, la Cabalgata de Reyes Magos entrega los trajes en la calle Manuel de Falla, 9, de 17.00 a 20.30, según ha publicado en su Facebook.",
     "## Miércoles 30: cuentos, cartel y Precampanadas",
     "El narrador Diego Magdaleno dirige los talleres de cuentos navideños de la biblioteca, de 10.30 a 13.30. A las 20.30, la Hermandad del Dulce Nombre presenta en San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
     "La plaza del Duque acoge ese día la fiesta de las Precampanadas. La asociación Al-Guadaíra Diversa ha convocado allí a las 19.00 su tercera quedada para el colectivo LGTBIQA+ y quien quiera sumarse, junto al banco arcoíris.",
@@ -940,7 +1222,7 @@ window.EP = {
      "Diego Magdaleno"
     ]
    ],
-   "actualizada": "2026-12-28T07:19"
+   "actualizada": "2026-12-28T22:18"
   },
   {
    "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
