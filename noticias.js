@@ -150,7 +150,7 @@ window.EP = {
   },
   {
    "cuando": "Hasta 31 dic",
-   "que": "Plazo para entregar la documentación y optar a las 84 viviendas de alquiler del Zacatín",
+   "que": "Plazo garantizado para pedir la inscripción en el registro de demandantes y optar a las 84 viviendas de alquiler del Zacatín",
    "donde": "VIVE Alcalá y sede electrónica",
    "noticia": null,
    "hasta": "2026-12-31"
@@ -267,13 +267,6 @@ window.EP = {
    "hasta": "2027-01-08"
   },
   {
-   "cuando": "Hasta el mar 29 dic",
-   "que": "Peticiones para la visita del Dulce Nombre de Jesús a enfermos (2 y 3 ene)",
-   "donde": "Formulario en el Facebook de la hermandad",
-   "noticia": "dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion",
-   "hasta": "2026-12-29"
-  },
-  {
    "cuando": "Hasta el 5 ene, 17.00-20.00",
    "que": "Belén de la comunidad cristiana Emanuel (gratis; cerrado 25 dic y 1 ene)",
    "donde": "Avenida Antonio Mairena, 60",
@@ -293,13 +286,6 @@ window.EP = {
    "donde": "Lugar por confirmar",
    "noticia": "amargura-igualas-costaleros-2027-21-22-enero-ensayos-mudas",
    "hasta": "2027-01-22"
-  },
-  {
-   "cuando": "Mar 29 dic, 17:00",
-   "que": "Sorteo de las 107 viviendas protegidas de Mar Mediterráneo",
-   "donde": "Auditorio Riberas del Guadaíra",
-   "noticia": "sorteo-107-viviendas-mar-mediterraneo-como-funciona-bombo-suplentes-1907-aspirantes",
-   "hasta": "2026-12-29"
   },
   {
    "cuando": "Hasta el 6 ene, 11:30-13:30 y 18:00-20:00",
@@ -381,7 +367,7 @@ window.EP = {
   {
    "cuando": "Dom 3 ene, 18.30",
    "que": "Procesión infantil extraordinaria del Dulce Nombre de Jesús, con el coro de la hermandad",
-   "donde": "Parroquia de San Sebastián",
+   "donde": "Salida: parroquia de San Sebastián. Entrada, 19.45",
    "noticia": "dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027",
    "hasta": "2027-01-03"
   },
@@ -454,9 +440,342 @@ window.EP = {
    "donde": "A domicilio",
    "noticia": "navidad-cofrade-san-juan-evangelista-27-diciembre-nacimiento-consejo-alcala",
    "hasta": "2027-01-05"
+  },
+  {
+   "cuando": "Sáb 30 ene",
+   "que": "Presentación del cartel de la Semana Santa 2027, de Rafael Muñoz Granados",
+   "donde": "Hora y lugar por confirmar",
+   "noticia": "cartel-semana-santa-2027-alcala-rafael-munoz-granados-entrega-consejo-30-enero",
+   "hasta": "2027-01-30"
+  },
+  {
+   "cuando": "Dom 24 ene, 11.00",
+   "que": "Igualá de María Santísima del Rosario (ensayos: 5 y 12 feb y 4 mar, 20.30)",
+   "donde": "Hermandad del Rosario, lugar por confirmar",
+   "noticia": null,
+   "hasta": "2027-01-24"
+  },
+  {
+   "cuando": "Estos días de Navidad",
+   "que": "Exposición y pintura en directo de Paco Peña",
+   "donde": "Centro comercial Los Alcores",
+   "noticia": "paco-pena-exposicion-pintura-centro-comercial-los-alcores-alcala-navidad-2026",
+   "hasta": "2027-01-05"
   }
  ],
  "noticias": [
+  {
+   "id": "sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala",
+   "sec": "alcala",
+   "kicker": "Vivienda",
+   "iso": "2026-12-29",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Vive Alcalá (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=122218311422828977&set=pcb.122218311998828977",
+   "title": "Las 107 viviendas de Mar Mediterráneo ya tienen adjudicatarios provisionales tras el sorteo en Alcalá",
+   "sub": "VIVE Alcalá avisará en los próximos días a las personas elegidas y comprobará que cumplen los requisitos antes de la adjudicación definitiva",
+   "caption": "Las bolas numeradas del sorteo, sobre el escenario del Auditorio Riberas del Guadaíra, con el público al fondo.",
+   "foto": "sorteo-107-viviendas-bolas-auditorio-29-diciembre-2026-fb.jpg",
+   "fotocredito": "Facebook de Vive Alcalá",
+   "claves": [
+    "Las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo se sortearon ante notario el martes 29 de diciembre de 2026 en el Auditorio Riberas del Guadaíra.",
+    "Optaban 1.907 personas a 103 pisos y 19 a los cuatro reservados para movilidad reducida, según las cifras municipales.",
+    "La adjudicación es provisional: VIVE Alcalá avisará a los elegidos y revisará que cumplen los requisitos.",
+    "Vox calificó el sorteo de «última jugada electoralista de 2026»."
+   ],
+   "body": [
+    "Las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo, en Alcalá de Guadaíra, ya tienen adjudicatarios provisionales. Salieron del sorteo público que se celebró ante notario la tarde del martes 29 de diciembre de 2026 en el Auditorio Riberas del Guadaíra. Lo ha anunciado VIVE Alcalá, la empresa municipal de vivienda, en su perfil de Facebook.",
+    "La empresa avisará directamente a esas personas «en los próximos días» para informarles del procedimiento y de los pasos siguientes. El mensaje lo comparten VIVE Alcalá y la alcaldesa, Ana Isabel Jiménez (PSOE), y no incluye los números que salieron del bombo. Agradece la asistencia a quienes fueron al Auditorio y a quienes lo siguieron por la retransmisión en directo.",
+    "## 1.926 solicitantes para 107 pisos",
+    "El Ayuntamiento contaba 1.926 aspirantes empadronados en Alcalá. En el cupo general había 1.907 personas para 103 viviendas, algo más de 18 por cada una. En el de movilidad reducida, 19 personas o unidades familiares optaban a cuatro. <a href='#sorteo-107-viviendas-mar-mediterraneo-como-funciona-bombo-suplentes-1907-aspirantes'>El procedimiento anunciado</a> consistía en sacar una bola por cada piso y extraer después 206 suplentes del cupo general, dos por vivienda.",
+    "El resultado no es todavía definitivo. VIVE Alcalá tiene que comprobar que cada persona elegida cumple las condiciones. Entre ellas están llevar más de tres años empadronada en Alcalá, figurar en el registro municipal de demandantes de vivienda y no tener otra en propiedad, según explicó el delegado de Urbanismo, Jesús Mora. Si alguien renuncia o no las cumple, el piso pasa a un suplente.",
+    "Las viviendas, cuya construcción empezará en 2027 según las previsiones municipales, tienen dos dormitorios y cuestan 115.000 euros, más 15.000 por el garaje y el trastero, que van vinculados. Parte de la obra se paga con <a href='#diputacion-anticipo-cinco-millones-107-vpo-mar-mediterraneo-fear-vivienda'>un anticipo de cinco millones de euros de la Diputación de Sevilla</a>, que el Ayuntamiento devolverá sin intereses. La última Junta de Gobierno Local aprobó transferir ese dinero a VIVE Alcalá, según la portavoz municipal, Ángeles Ballesteros.",
+    "## La crítica de Vox",
+    "Antes del acto, el portavoz de Vox, Pedro Navarro, calificó el sorteo de «otro engaño más y la última jugada electoralista de 2026» de la alcaldesa. En una nota de prensa sostenía que la promoción «no soluciona el grave problema de la vivienda en Alcalá», que deja fuera a más de 1.800 familias y jóvenes, y criticaba que las casas sean «semiprefabricadas». También reprocha a Jiménez que termine «tras nueve años en el cargo entregando cero viviendas protegidas».",
+    "Mora había defendido el sorteo como «el primer paso de una planificación con nuevos procesos de adjudicación de viviendas protegidas». La siguiente promoción es la de 84 pisos de alquiler asequible en la Cornisa del Zacatín, para la que hay que pedir la inscripción en el registro municipal de demandantes de vivienda. El plazo garantizado para hacerlo termina este jueves, 31 de diciembre.",
+    "<span class='howto'><b>¿Y ahora qué?</b> VIVE Alcalá avisará a los adjudicatarios provisionales. <b>Dudas.</b> Teléfono 854 52 62 32 y correo contacto@vivealcaladeguadaira.es. <b>Listas y anuncios.</b> Sede electrónica de la empresa: vivealcaladeguadaira.sedelectronica.es.</span>"
+   ],
+   "seo": [
+    "sorteo-107-viviendas-mar-mediterraneo-resultado",
+    "Sorteo de 107 viviendas en Alcalá: qué pasa ahora",
+    "Las 107 viviendas protegidas de Mar Mediterráneo, en Alcalá de Guadaíra, tienen adjudicatarios provisionales. VIVE Alcalá los avisará en los próximos días.",
+    [
+     "vivienda protegida",
+     "VIVE Alcalá",
+     "avenida Mar Mediterráneo",
+     "Ana Isabel Jiménez",
+     "Vox Alcalá",
+     "Auditorio Riberas del Guadaíra"
+    ]
+   ]
+  },
+  {
+   "id": "ayuda-a-domicilio-alcala-nuevo-contrato-15-millones-subida-precio-hora-400-trabajadoras",
+   "sec": "alcala",
+   "kicker": "Servicios sociales",
+   "iso": "2026-12-29",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10113/el-ayuntamiento-de-alcala-mejora-en-el-nuevo-contrato-las-condiciones-de-las-trabajadoras-de-ayuda-a-domicilio",
+   "title": "El nuevo contrato de ayuda a domicilio de Alcalá subirá el precio de la hora a sus 400 trabajadoras",
+   "sub": "El Ayuntamiento anuncia la mejora un día después de la fecha fijada por CCOO para la manifestación de la plantilla, pero no detalla la cuantía",
+   "caption": "La delegada de Servicios Sociales, Rocío Bastida, en la sede de los servicios sociales municipales, en una imagen de archivo.",
+   "foto": "rocio-bastida-servicios-sociales-ayuda-domicilio-2026-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "El nuevo contrato del Servicio de Ayuda a Domicilio de Alcalá de Guadaíra vale 15 millones de euros para dos años.",
+    "Mantiene los contratos de las 400 personas que prestan el servicio y sube lo que se paga por hora, según el Ayuntamiento.",
+    "La nota municipal no dice cuánto aumentará el precio de la hora.",
+    "El servicio atiende a más de un millar de personas mayores o dependientes."
+   ],
+   "body": [
+    "El nuevo contrato del Servicio de Ayuda a Domicilio de Alcalá de Guadaíra incluirá una subida del precio de la hora trabajada para las 400 personas que lo prestan. Lo ha anunciado el Ayuntamiento este martes 29 de diciembre de 2026, después de una reunión de la delegada de Servicios Sociales, Rocío Bastida, con representantes de la plantilla.",
+    "El contrato, aprobado por la Junta de Gobierno Local, es de 15 millones de euros para los dos próximos años. Garantiza la atención a más de un millar de usuarios, personas mayores o con dependencia que reciben ayuda en su casa.",
+    "## Qué cambia para la plantilla",
+    "La empresa que se haga cargo del servicio tendrá que asumir los contratos de las 400 personas que trabajan ahora en él. El Ayuntamiento añade dos mejoras: el aumento del precio por hora y un reparto por zonas de la ciudad que, según explica, facilitará el trabajo. La nota no precisa de cuánto será la subida ni desde qué fecha se aplicará.",
+    "Bastida sostiene que esas condiciones superan las del convenio en vigor. «Reconocemos y valoramos la labor que desempeñan estas profesionales con nuestros mayores y es justo reconocerlo en su percepción salarial y en sus condiciones de trabajo», afirma la delegada en la nota.",
+    "El convenio colectivo se negocia aparte, entre los sindicatos y la patronal. Según el Ayuntamiento, las conversaciones están en espera porque la patronal no atiende, por ahora, la petición de subir el precio de la hora.",
+    "## Lo que pedía CCOO",
+    "Comisiones Obreras (CCOO) había convocado <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>una manifestación de las trabajadoras para el lunes 28 de diciembre</a>, desde la sede de Servicios Sociales hasta el Ayuntamiento. El sindicato denunciaba descansos, vacaciones, horas complementarias y atrasos salariales sin regularizar tras el último cambio de empresa. Afirmaba también que el sector sufre una parcialidad alta y que muchos sueldos quedan por debajo del salario mínimo interprofesional.",
+    "CCOO reclamaba además que el Ayuntamiento gestione el servicio de forma directa. La nota municipal no se refiere a esa petición ni a los atrasos: el servicio lo seguirá prestando una empresa contratada.",
+    "El reparto de comidas a los usuarios va en otro contrato, adjudicado hace unas semanas por unos dos millones de euros y con duración hasta 2030. Los menús se adaptan a la edad y a las prescripciones médicas de cada persona."
+   ],
+   "seo": [
+    "ayuda-a-domicilio-alcala-nuevo-contrato-subida-hora",
+    "Ayuda a domicilio en Alcalá: sube el precio de la hora",
+    "El nuevo contrato de ayuda a domicilio de Alcalá de Guadaíra, de 15 millones para dos años, sube el precio de la hora y mantiene a las 400 trabajadoras.",
+    [
+     "ayuda a domicilio",
+     "Rocío Bastida",
+     "servicios sociales",
+     "CCOO",
+     "dependencia",
+     "contratos municipales"
+    ]
+   ]
+  },
+  {
+   "id": "estacion-intermodal-montecarmelo-alcala-licitacion-obras-nueve-meses-junta-gobierno-30-diciembre",
+   "sec": "alcala",
+   "kicker": "Movilidad",
+   "iso": "2026-12-29",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=YyhuXYsgDNg&t=586s",
+   "title": "Alcalá llevará este miércoles a Junta de Gobierno la licitación de las obras de la estación intermodal",
+   "sub": "Los trabajos tienen un plazo previsto de nueve meses; el proyecto encargado en 2025 la sitúa en Montecarmelo, junto a la última parada del tranvía",
+   "caption": "La portavoz del gobierno municipal, Ángeles Ballesteros, durante su comparecencia.",
+   "foto": "angeles-ballesteros-portavoz-intermodal-29-diciembre-2026-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "La Junta de Gobierno Local de Alcalá de Guadaíra tiene previsto aprobar el miércoles 30 de diciembre de 2026 la licitación de las obras de la intermodal.",
+    "El plazo de ejecución previsto es de nueve meses.",
+    "La estación se proyectó en una parcela municipal de 4.000 metros cuadrados, junto a la parada final del tranvía en Montecarmelo."
+   ],
+   "body": [
+    "El gobierno municipal de Alcalá de Guadaíra llevará a la Junta de Gobierno Local del miércoles 30 de diciembre de 2026 la licitación de las obras de la estación intermodal de transportes. El plazo de ejecución previsto es de nueve meses. Lo ha adelantado la portavoz, Ángeles Ballesteros, en declaraciones a El Panadero.",
+    "No se ha precisado el importe de la obra ni la fecha de comienzo. El presupuesto municipal de 2027 ya incluye <a href='#presupuesto-municipal-2027-161-millones-junta-gobierno'>el intercambiador de transporte entre sus inversiones</a>, también sin detallar la cantidad.",
+    "## Autobuses junto al tranvía",
+    "La Junta de Gobierno encargó la redacción del proyecto en junio de 2025. Según explicó entonces el Ayuntamiento, la estación irá en Montecarmelo, junto a la parada final del tranvía, en una parcela municipal de 4.000 metros cuadrados.",
+    "La idea es juntar en ese punto las paradas de los autobuses urbanos e interurbanos, los taxis, las bicicletas y los vehículos de movilidad personal. Habrá también lanzaderas para que los vecinos de otros municipios lleguen al tranvía. El delegado de Urbanismo, Jesús Mora, defendió en aquel momento que reduciría los tiempos y los costes de los viajes. En la misma zona, el Ayuntamiento construía un aparcamiento disuasorio de más de 300 plazas.",
+    "La utilidad de la estación depende del tranvía, que todavía no funciona. La Junta de Andalucía mantiene <a href='#tranvia-alcala-2027-plan-transporte-metropolitano-sevilla-munoz-atanet'>su puesta en servicio para 2027</a>. Alcalá Nos Importa ha propuesto otro lugar para enlazar los transportes: <a href='#alcala-nos-importa-intercambiador-puerta-sevilla-autobuses-tranvia-lanzaderas'>una parcela a la entrada de la ciudad, entre las vías y la A-92</a>.",
+    "## Los demás asuntos",
+    "La Junta de Gobierno del miércoles verá también el expediente para licitar los toldos de la plaza situada frente al Centro Cívico Medina de Haro y el inicio de la licitación de una furgoneta para los bomberos. Además, prevé conceder ayudas a entidades que colaboren en el mantenimiento del monumento natural y del medio ambiente.",
+    "En su última reunión, el gobierno local aprobó 13 nuevos itinerarios de formación del programa de empleo Relanza-T. Con ellos se completan los 60 previstos en esta convocatoria, a la que se han presentado casi 800 personas y que tiene una inversión de 5,7 millones de euros, según Ballesteros. También dio el visto bueno a la lista definitiva de ayudas a deportistas y a subvenciones para asociaciones de salud y entidades sociales."
+   ],
+   "seo": [
+    "estacion-intermodal-montecarmelo-alcala-licitacion-obras",
+    "Estación intermodal de Alcalá: salen a licitación las obras",
+    "Alcalá de Guadaíra lleva a Junta de Gobierno la licitación de la estación intermodal de Montecarmelo, junto al tranvía, con nueve meses de obra.",
+    [
+     "estación intermodal",
+     "Montecarmelo",
+     "tranvía de Alcalá",
+     "Ángeles Ballesteros",
+     "Junta de Gobierno Local",
+     "autobuses"
+    ]
+   ]
+  },
+  {
+   "id": "axsi-acusa-vox-oposicion-ciudad-turismo-cultura-118000-butacas-navarro-responde",
+   "sec": "politica",
+   "kicker": "Política local",
+   "iso": "2026-12-29",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=YyhuXYsgDNg&t=745s",
+   "title": "AxSí acusa a Vox de hacer oposición «a la propia ciudad» y Navarro dice a Rivas que «no es Alcalá»",
+   "sub": "Los andalucistas defienden su gestión del turismo y la cultura con cifras de público; el portavoz de Vox pregunta cuánto dinero deja en los negocios locales",
+   "caption": "Una sala del Museo de Alcalá de Guadaíra, uno de los proyectos por los que discuten los dos partidos.",
+   "foto": "museo-alcala-sala-axsi-vox-diciembre-2026-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Andalucía Por Sí, socio del PSOE en el gobierno de Alcalá de Guadaíra, acusa a Vox de recurrir a descalificaciones personales y acusaciones sin fundamento.",
+    "El partido cita 118.000 butacas ocupadas en la temporada cultural 2025-2026 y subidas de entre el 17,5 % y el 42 % en las visitas turísticas.",
+    "El portavoz de Vox, Pedro Navarro, sostiene que las cifras de asistencia no aclaran qué beneficio queda en bares, hoteles y comercios."
+   ],
+   "body": [
+    "Andalucía Por Sí (AxSí) ha acusado a Vox de hacer oposición «a la propia ciudad» en lugar de al gobierno municipal de Alcalá de Guadaíra. El partido, socio del PSOE en el Ayuntamiento, responde así, en un comunicado de esta última semana de diciembre de 2026, a las críticas de Vox sobre turismo, cultura y patrimonio. También ha publicado un resumen en su perfil de Facebook.",
+    "Los andalucistas reprochan al partido de Pedro Navarro que use descalificaciones personales y «acusaciones sin fundamento». Piden una oposición «rigurosa, que aporte propuestas y soluciones». Las áreas que critica Vox las lleva Christopher Rivas, delegado de Turismo, Cultura y Patrimonio y candidato de AxSí a la Alcaldía.",
+    "## Las cifras que da AxSí",
+    "El partido cita 118.000 butacas ocupadas en los espacios culturales durante la temporada 2025-2026 y la participación en Noctaíra y en el Mes del Pan. Asegura también que las visitas turísticas y patrimoniales crecieron entre un 17,5 % y un 42 % en el primer semestre del año.",
+    "A favor de su gestión añade la subvención de medio millón de euros para el futuro parque multiaventura de Oromana, el plan estratégico de turismo sostenible y <a href='#hacienda-la-boticaria-reabre-17-marzo-2027-azz-hoteles'>la reapertura de la Hacienda La Boticaria</a>, prevista para marzo de 2027.",
+    "## El hotel, el Museo y los molinos",
+    "Sobre el Hotel Oromana, AxSí recuerda que el tribunal de contratos de la Junta <a href='#hotel-oromana-tribunal-inadmite-tercer-recurso-multa-1500-euros'>rechazó el tercer recurso y multó con 1.500 euros a la empresa que lo presentó</a>. Los dos primeros recursos sí obligaron al Ayuntamiento a cambiar las condiciones. Del Museo y de los molinos, el partido dice que los procedimientos siguen abiertos.",
+    "Vox lleva todo diciembre criticando esos expedientes. El día de Navidad <a href='#vox-exige-disculpas-hotel-oromana-multa-1500-euros-navarro'>exigió disculpas al gobierno por la gestión del hotel</a>.",
+    "## Navarro: «Usted no es Alcalá»",
+    "El portavoz de Vox ha publicado un artículo de opinión, que su partido ha compartido en Facebook, titulado «Cuando el cargo se confunde con el pueblo, Christopher Rivas, usted no es Alcalá». Navarro sostiene que un dirigente que responde a las críticas insinuando que se ataca a su ciudad «no está defendiendo a los ciudadanos, está blindando su despacho».",
+    "También pone en duda el valor de los datos de público, porque se refieren a «conciertos gratuitos o eventos financiados con dinero público». En su opinión, falta saber cuánto dinero queda en bares, restaurantes, hoteles, comercios y taxis una vez descontado el coste. Sobre los contratos, alude al reproche de que los pliegos más sensibles «acumulan tropiezos, anulaciones y demoras»."
+   ],
+   "seo": [
+    "axsi-vox-oposicion-ciudad-turismo-cultura-alcala",
+    "AxSí y Vox chocan por el turismo y la cultura en Alcalá",
+    "Andalucía Por Sí acusa a Vox de hacer oposición a la propia ciudad de Alcalá de Guadaíra. Pedro Navarro dice que Christopher Rivas «no es Alcalá».",
+    [
+     "Andalucía Por Sí",
+     "Vox Alcalá",
+     "Christopher Rivas",
+     "Pedro Navarro",
+     "turismo",
+     "Hotel Oromana"
+    ]
+   ]
+  },
+  {
+   "id": "cartel-semana-santa-2027-alcala-rafael-munoz-granados-entrega-consejo-30-enero",
+   "sec": "hermandades",
+   "kicker": "Semana Santa",
+   "iso": "2026-12-29",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Consejo de Hermandades y Cofradías de Alcalá de Guadaíra",
+   "fuente_url": "https://www.consejohermandadesalcala.es/2026/12/29/rafael-munoz-entrega-el-cartel-de-semana-santa/",
+   "title": "Rafael Muñoz Granados entrega el cartel de la Semana Santa de Alcalá, que se presentará el 30 de enero",
+   "sub": "La pintura está dedicada a la Hermandad de Jesús Nazareno, que protagoniza el cartel por tercera vez",
+   "caption": "El pintor Rafael Muñoz Granados, autor del cartel de la Semana Santa de Alcalá de Guadaíra de 2027.",
+   "foto": "rafael-munoz-granados-cartelista-semana-santa-2027-of.jpg",
+   "fotocredito": "Consejo de Hermandades y Cofradías de Alcalá de Guadaíra",
+   "claves": [
+    "El pintor Rafael Muñoz Granados ha entregado al Consejo de Hermandades el cartel de la Semana Santa de Alcalá de Guadaíra de 2027.",
+    "La obra está dedicada a la Hermandad de Jesús Nazareno.",
+    "Se presentará el sábado 30 de enero de 2027."
+   ],
+   "body": [
+    "El pintor Rafael Muñoz Granados ha entregado al Consejo de Hermandades y Cofradías de Alcalá de Guadaíra la pintura del cartel de la Semana Santa de 2027. La obra, dedicada a la Hermandad de Jesús Nazareno, pasa ahora a enmarcarse y a imprenta. El Consejo la presentará el sábado 30 de enero de 2027, según ha informado este martes en su web.",
+    "El Consejo no ha mostrado la obra: ha acompañado el anuncio con un retrato del autor. Tampoco ha dado todavía la hora ni el lugar del acto.",
+    "Es la tercera vez que la Hermandad de Jesús protagoniza el cartel, después de los de 2009 y 2017. Las hermandades se turnan desde hace más de dos décadas. Al pintor lo eligió una comisión con miembros del Consejo y de la propia corporación, y su nombre se hizo público el 16 de junio de 2026.",
+    "## Quién es el autor",
+    "Muñoz Granados nació en 2002 en Campillos (Málaga) y se graduó en Bellas Artes en la Universidad de Sevilla. Recibió las primeras clases en su pueblo, con la profesora Gemma Morillo. Combina acuarela, acrílico, lápices de color y grafito sobre papel o tabla, según la biografía que difundió el Consejo. Sus composiciones mezclan figuras con tintas planas y motivos textiles y vegetales.",
+    "La Hermandad de Jesús destaca entre sus trabajos el cartel de las Glorias de Sevilla de 2026 y los de la Semana Santa de Almería, ese mismo año, y de Alicante, en 2025. Añade que en Alcalá ya había ilustrado la salida procesional del Dulce Nombre de 2024.",
+    "La Semana Santa de 2027 tiene también <a href='#pregonero-juvenil-semana-santa-2027-adrian-garcia-perez'>pregonero juvenil, Adrián García Pérez</a>."
+   ],
+   "seo": [
+    "cartel-semana-santa-2027-alcala-rafael-munoz-granados",
+    "Cartel de la Semana Santa de Alcalá 2027: fecha y autor",
+    "Rafael Muñoz Granados entrega el cartel de la Semana Santa 2027 de Alcalá de Guadaíra, dedicado a la Hermandad de Jesús. Se presenta el 30 de enero.",
+    [
+     "Semana Santa 2027",
+     "Rafael Muñoz Granados",
+     "Hermandad de Jesús",
+     "Consejo de Hermandades",
+     "cartel"
+    ]
+   ]
+  },
+  {
+   "id": "paco-pena-exposicion-pintura-centro-comercial-los-alcores-alcala-navidad-2026",
+   "sec": "cultura",
+   "kicker": "Pintura",
+   "iso": "2026-12-29",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=YyhuXYsgDNg&t=1099s",
+   "title": "Paco Peña expone y pinta en directo en el centro comercial Los Alcores de Alcalá durante estos días",
+   "sub": "El artista alcalareño muestra paisajes, escenas taurinas e imágenes de la Semana Santa, todas a la venta",
+   "caption": "El pintor alcalareño Paco Peña, entre sus cuadros en el centro comercial Los Alcores.",
+   "foto": "paco-pena-pintor-exposicion-los-alcores-diciembre-2026-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El pintor alcalareño Paco Peña expone su obra en el centro comercial Los Alcores, en Alcalá de Guadaíra.",
+    "El público puede verlo pintar y hablar con él.",
+    "Todos los cuadros están a la venta y también acepta encargos."
+   ],
+   "body": [
+    "El pintor alcalareño Paco Peña expone estos días de Navidad una selección de su obra en el centro comercial Los Alcores, en Alcalá de Guadaíra. Trabaja allí mismo, a la vista del público, y todos los cuadros están a la venta.",
+    "Quien pasa por el centro comercial se detiene a mirar. «Se asoman, te ven pintando, entran, hablan contigo», cuenta el artista en declaraciones a El Panadero. Peña tiene el estudio en su casa y dice que en Los Alcores pinta sobre todo lo que le gusta, al margen de lo que le pidan.",
+    "## Toros, paisajes y Semana Santa",
+    "La muestra reúne paisajes, escenas de tauromaquia y pintura cofrade. Algunas imágenes de Cristo parecen dibujos, pero son óleos en tres colores, explica Peña: negro, rojo para la sangre y dorado para las potencias y los cordones.",
+    "Los más demandados son los titulares de Sevilla. Peña cita El Silencio, El Cachorro, el Gran Poder, San Gonzalo y las Tres Caídas. También ha pintado los de las hermandades alcalareñas y ya ha vendido el de la Bondad.",
+    "Los encargos han cambiado con los años. «Ahora todo el mundo quiere pintar perros», comenta el artista, que muestra el retrato de uno que está pendiente de que lo recoja su dueña.",
+    "Vender no es fácil, admite. Peña cree que mucha gente prefiere ahora los cuadros abstractos y baratos de las grandes superficies. «Esto a veces te cuesta dinero», resume.",
+    "<span class='howto'><b>Dónde.</b> Centro comercial Los Alcores, Alcalá de Guadaíra. <b>Cuándo.</b> Estos días de Navidad. No se ha comunicado la fecha de cierre. <b>Venta.</b> Las obras expuestas se pueden comprar y el autor acepta encargos.</span>"
+   ],
+   "seo": [
+    "paco-pena-exposicion-los-alcores-alcala",
+    "Paco Peña expone en el centro comercial Los Alcores",
+    "El pintor alcalareño Paco Peña expone y pinta en directo en el centro comercial Los Alcores, en Alcalá de Guadaíra, con paisajes, toros y Semana Santa.",
+    [
+     "Paco Peña",
+     "pintura",
+     "centro comercial Los Alcores",
+     "exposiciones",
+     "Semana Santa"
+    ]
+   ]
+  },
+  {
+   "id": "axsi-limitar-petardos-cohetes-fiestas-alcala-actos-municipales-sin-detonaciones",
+   "sec": "politica",
+   "kicker": "Fiestas",
+   "iso": "2026-12-29",
+   "hora": "22:18",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Andalucía Por Sí de Alcalá (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1518903753670099&set=a.266954225531731",
+   "title": "AxSí pide limitar los petardos en Alcalá y que los actos municipales se hagan sin detonaciones",
+   "sub": "El partido, que gobierna con el PSOE, reclama más control por el miedo que causan en animales y personas sensibles al ruido",
+   "caption": "Una ristra de petardos, en una imagen de archivo.",
+   "foto": "petardos-ristra-archivo-commons.jpg",
+   "fotocredito": "Tom Harpel / Wikimedia Commons (CC BY 2.0)",
+   "claves": [
+    "Andalucía Por Sí reclama limitar la pirotecnia ruidosa durante las fiestas en Alcalá de Guadaíra y reforzar el control de su uso.",
+    "El partido quiere que los actos municipales prescindan de las detonaciones.",
+    "La norma estatal prohíbe la venta y el uso de petardos a menores de 12, 16 o 18 años, según la categoría."
+   ],
+   "body": [
+    "Andalucía Por Sí (AxSí) ha pedido limitar los petardos y los cohetes durante las fiestas en Alcalá de Guadaíra y reforzar el control de su uso. El partido, que gobierna en el Ayuntamiento con el PSOE, lo ha publicado este martes 29 de diciembre de 2026 en su perfil de Facebook, a dos días de Nochevieja.",
+    "Los andalucistas señalan que las explosiones provocan miedo y estrés en muchos animales y alteran a la fauna silvestre. Afectan también, según el partido, a las personas con trastorno del espectro autista (TEA), a las mayores y a las que tienen hipersensibilidad a los sonidos.",
+    "AxSí defiende que los actos que organiza el Ayuntamiento se hagan sin detonaciones y con alternativas «que permitan disfrutar sin causar sufrimiento». La publicación no concreta qué medidas propone ni si las llevará al gobierno municipal, del que forma parte.",
+    "## Qué dice la norma",
+    "La venta y el uso de petardos se rigen por <a href='https://www.boe.es/buscar/act.php?id=BOE-A-2015-12054'>el reglamento estatal de artículos pirotécnicos</a>. Los de la categoría F1, los de menor peligro, están prohibidos a menores de 12 años; los F2, a menores de 16, y los F3, a menores de 18. En Alcalá se aplica además la ordenanza municipal, como recordó el Ayuntamiento <a href='https://www.alcaladeguadaira.es/noticias/6672/el-ayuntamiento-pone-en-marcha-una-campana-contra-la-venta-ilegal-y-el-uso-abusivo-de-productos-pirotecnicos'>en una campaña de la Policía Local en diciembre de 2021</a>. Entonces pidió evitar accidentes y molestias en las calles y los espacios públicos, y advirtió de que no se pueden vender petardos sin autorización.",
+    "La próxima fiesta en la calle son <a href='#precampanadas-2027-alcala-30-diciembre-plaza-duque-horario-uvas-20-30'>las Precampanadas</a>, el miércoles 30 en la plaza del Duque."
+   ],
+   "seo": [
+    "axsi-limitar-petardos-fiestas-alcala",
+    "Petardos en Alcalá: AxSí pide fiestas sin detonaciones",
+    "Andalucía Por Sí reclama limitar petardos y cohetes en las fiestas de Alcalá de Guadaíra y que los actos municipales prescindan de las detonaciones.",
+    [
+     "petardos",
+     "Andalucía Por Sí",
+     "Nochevieja",
+     "pirotecnia",
+     "bienestar animal"
+    ]
+   ]
+  },
   {
    "id": "activa-t-joven-2027-ayuntamiento-alcala-11-contratos-jovenes-junta-plazo-15-febrero",
    "sec": "economia",
@@ -693,36 +1012,36 @@ window.EP = {
    "elaboracion": "ia",
    "src": "Ayuntamiento de Alcalá de Guadaíra",
    "fuente_url": "https://www.alcaladeguadaira.es/noticias/10111/alcala-celebrara-este-martes-29-de-diciembre-el-sorteo-de-las-107-viviendas-protegidas-de-avenida-mar-mediterraneo",
-   "title": "Así será el sorteo de las 107 viviendas protegidas de Alcalá: 1.907 aspirantes para 103 pisos y 19 para cuatro",
-   "sub": "El bombo asignará los pisos uno a uno este martes a las 17.00 en el Auditorio; después saldrán 206 suplentes y un número que fijará el orden de reserva",
-   "caption": "El Teatro Auditorio Riberas del Guadaíra, donde se celebra el sorteo de las 107 viviendas, con el castillo de Alcalá al fondo.",
+   "title": "Así se organizó el sorteo de las 107 viviendas protegidas de Alcalá: 1.907 aspirantes para 103 pisos",
+   "sub": "El procedimiento anunciado preveía asignar los pisos uno a uno, sacar 206 suplentes y fijar después un orden de reserva",
+   "caption": "El Teatro Auditorio Riberas del Guadaíra, donde se celebró el sorteo de las 107 viviendas, con el castillo de Alcalá al fondo.",
    "foto": "auditorio-riberas-guadaira-sorteo-107-viviendas-of.jpg",
    "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
    "claves": [
-    "El sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo es el martes 29 de diciembre de 2026, a las 17.00, en el Auditorio Riberas del Guadaíra.",
-    "En el cupo general hay 1.907 personas para 103 viviendas; en el de movilidad reducida, 19 personas o unidades familiares para cuatro.",
-    "Del bombo saldrán también 206 suplentes del cupo general, dos por vivienda.",
-    "La asistencia es pública y no hace falta ir para participar."
+    "El sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo se celebró el martes 29 de diciembre de 2026 en el Auditorio Riberas del Guadaíra.",
+    "En el cupo general había 1.907 personas para 103 viviendas; en el de movilidad reducida, 19 personas o unidades familiares para cuatro.",
+    "El procedimiento preveía sacar también 206 suplentes del cupo general, dos por vivienda.",
+    "El resultado es provisional hasta que VIVE Alcalá compruebe los requisitos."
    ],
    "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra sortea este martes 29 de diciembre de 2026 las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo. En el cupo general hay 1.907 personas para 103 pisos y en el de movilidad reducida, 19 personas o unidades familiares para cuatro. El acto empieza a las 17.00 en el Auditorio Riberas del Guadaíra, ante notario.",
-    "Salen a algo más de 18 aspirantes por vivienda en el cupo general y a casi cinco en el reservado. Son las cifras que ha dado el Ayuntamiento este lunes y corresponden a los empadronados. <a href='#listas-definitivas-107-viviendas-mar-mediterraneo-vive-sorteo'>Las listas definitivas</a> sumaban 2.181 inscripciones, según el recuento de El Panadero, porque incluían también a no empadronados: 253 en el cupo general y dos en el de movilidad reducida. La nota municipal no los menciona.",
+    "Las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo, en Alcalá de Guadaíra, se sortearon este martes 29 de diciembre de 2026 ante notario, en el Auditorio Riberas del Guadaíra. <a href='#sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala'>Ya hay adjudicatarios provisionales</a>. En el cupo general optaban 1.907 personas a 103 pisos y en el de movilidad reducida, 19 personas o unidades familiares a cuatro.",
+    "Salen a algo más de 18 aspirantes por vivienda en el cupo general y a casi cinco en el reservado. Son las cifras que dio el Ayuntamiento el lunes 28 y corresponden a los empadronados. <a href='#listas-definitivas-107-viviendas-mar-mediterraneo-vive-sorteo'>Las listas definitivas</a> sumaban 2.181 inscripciones, según el recuento de El Panadero, porque incluían también a no empadronados: 253 en el cupo general y dos en el de movilidad reducida. La nota municipal no los menciona.",
     "## El bombo, paso a paso",
-    "Habrá dos sorteos, uno por cupo, y cada uno tendrá tres partes. En la primera, una pantalla mostrará las viviendas con su número de referencia, desde la cuarta planta hasta la planta baja. Para cada una se sacará una bola del bombo. El número que salga corresponde al que tiene cada aspirante en la lista, ordenada alfabéticamente.",
-    "En la segunda parte se extraerán los suplentes: 206 en el cupo general, dos por vivienda. No se les asigna un piso concreto. Pasarán a ser titulares si algún adjudicatario renuncia o no cumple los requisitos.",
-    "En la tercera se sacará un número al azar, a partir del cual se fijará un orden correlativo de reserva. El mismo procedimiento se repetirá con las cuatro viviendas adaptadas, que están en la planta baja.",
-    "## Hay que volver a mirar el número",
-    "VIVE Alcalá, la empresa municipal de vivienda, pide a los participantes que consulten otra vez las listas definitivas. Se han renumerado tras las últimas correcciones y el número de cada persona puede ser distinto del que tenía. La empresa ya hizo ese aviso cuando <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>anunció la fecha del sorteo</a>.",
-    "El resultado será provisional. Los adjudicatarios serán citados uno a uno para conocer su vivienda y las condiciones económicas, y VIVE Alcalá comprobará entonces que cumplen los requisitos. Entre ellos están llevar más de tres años empadronado en Alcalá, figurar en el registro municipal de demandantes de vivienda y no tener otra en propiedad, según ha explicado el delegado de Urbanismo, Jesús Mora, en declaraciones a El Panadero.",
+    "El procedimiento que anunció el Ayuntamiento constaba de dos sorteos, uno por cupo, y cada uno tenía tres partes. En la primera, una pantalla mostraría las viviendas con su número de referencia, desde la cuarta planta hasta la planta baja. Para cada una se sacaría una bola del bombo. El número que saliera correspondería al que tiene cada aspirante en la lista, ordenada alfabéticamente.",
+    "En la segunda parte se extraerían los suplentes: 206 en el cupo general, dos por vivienda. No se les asigna un piso concreto. Pasan a ser titulares si algún adjudicatario renuncia o no cumple los requisitos.",
+    "En la tercera se sacaría un número al azar, a partir del cual se fijaría un orden correlativo de reserva. El mismo procedimiento se repetiría con las cuatro viviendas adaptadas, que están en la planta baja.",
+    "## Los números de las listas",
+    "VIVE Alcalá, la empresa municipal de vivienda, pidió a los participantes que consultaran otra vez las listas definitivas. Se renumeraron tras las últimas correcciones y el número de cada persona puede ser distinto del que tenía. La empresa ya hizo ese aviso cuando <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>anunció la fecha del sorteo</a>.",
+    "El resultado es provisional. Los adjudicatarios serán citados uno a uno para conocer su vivienda y las condiciones económicas, y VIVE Alcalá comprobará entonces que cumplen los requisitos. Entre ellos están llevar más de tres años empadronado en Alcalá, figurar en el registro municipal de demandantes de vivienda y no tener otra en propiedad, según ha explicado el delegado de Urbanismo, Jesús Mora, en declaraciones a El Panadero.",
     "## 130.000 euros con garaje y trastero",
     "Los pisos tienen dos dormitorios y cuestan 115.000 euros, más 15.000 por el garaje y el trastero, que van vinculados a cada vivienda. Mora sostiene que el precio es hasta un 20 % inferior al de mercado y hasta un 30 % más bajo que el módulo autonómico de vivienda protegida. Añade que el Ayuntamiento ha aportado el suelo y hasta tres millones de euros para abaratar la construcción.",
     "El delegado define el sorteo en la nota municipal como «el primer paso de una planificación con nuevos procesos de adjudicación de viviendas protegidas en Alcalá». Las siguientes son las 84 de alquiler asequible de la Cornisa del Zacatín, y el Ayuntamiento prevé trabajar en 2027 en otras promociones en Los Cercadillos y Montecarmelo.",
-    "<span class='howto'><b>Cuándo y dónde.</b> Martes 29 de diciembre de 2026, 17.00, Auditorio Riberas del Guadaíra. <b>¿Hay que ir?</b> No. El acto es público, pero la asistencia no es obligatoria para participar. <b>Listas.</b> En la sede electrónica de VIVE Alcalá (vivealcaladeguadaira.sedelectronica.es). <b>Dudas.</b> Teléfono 854 52 62 32 y correo contacto@vivealcaladeguadaira.es.</span>"
+    "<span class='howto'><b>Listas.</b> En la sede electrónica de VIVE Alcalá (vivealcaladeguadaira.sedelectronica.es). <b>Dudas.</b> Teléfono 854 52 62 32 y correo contacto@vivealcaladeguadaira.es.</span>"
    ],
    "seo": [
     "sorteo-107-viviendas-protegidas-alcala-como-funciona",
     "Sorteo de las 107 VPO de Alcalá: cómo funciona el bombo",
-    "El sorteo de las 107 viviendas protegidas de Alcalá de Guadaíra es el 29 de diciembre a las 17.00: 1.907 aspirantes, dos cupos y 206 suplentes.",
+    "Cómo se organizó el sorteo de las 107 viviendas protegidas de Alcalá de Guadaíra, el 29 de diciembre: 1.907 aspirantes, dos cupos y 206 suplentes.",
     [
      "VIVE Alcalá",
      "viviendas protegidas",
@@ -731,7 +1050,8 @@ window.EP = {
      "Jesús Mora",
      "Auditorio Riberas del Guadaíra"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-29T22:18"
   },
   {
    "id": "tranvia-alcala-tsja-junta-indemnizacion-1-2-millones-ute-excluida-electrificacion",
@@ -800,12 +1120,14 @@ window.EP = {
    "body": [
     "La Federación de Industriales y Comerciantes de Alcalá de Guadaíra (FICA) ha pedido a la Junta de Andalucía más personal y medios materiales para el Tribunal de Instancia de la ciudad. Lo hace en un escrito del 22 de diciembre de 2026, en el que su presidente, Carlos García Gandul, traslada las quejas de los empresarios por los retrasos judiciales.",
     "Los asociados se quejan de lo que tardan en tramitarse y resolverse los asuntos que llegan a los juzgados alcalareños. La demora continúa después de la sentencia, porque su ejecución también se alarga, según la federación.",
+    "FICA pone un ejemplo en declaraciones a El Panadero: una empresa a la que deben 100.000 euros puede ganar el pleito y seguir sin cobrar, porque en algunos casos el personal que tramita las ejecuciones es escaso.",
     "## La quinta plaza, prevista para 2027",
     "Alcalá tiene prevista para 2027 una quinta plaza judicial. FICA la considera imprescindible, pero advierte de que no será suficiente si no llega con el personal de apoyo y los recursos necesarios para funcionar. Su objetivo es que se note en los plazos, tanto en la tramitación de los asuntos como en el cumplimiento de las sentencias.",
-    "La federación cuestiona también cómo se calcula lo que necesita la ciudad. Pide que no se mire solo el número de habitantes y que cuente el peso de la actividad económica. El escrito recuerda que Alcalá suma 21 polígonos industriales y cerca de 6.000 empresas censadas, que generan un volumen importante de procedimientos.",
+    "La federación cuestiona también cómo se calcula lo que necesita la ciudad. Pide que no se mire solo el número de habitantes y que cuente el peso de la actividad económica. Compara además la ciudad con Dos Hermanas, que según la federación tiene ocho plazas judiciales, el doble que las cuatro de Alcalá. Aunque reconoce que tiene más habitantes, sostiene que no la supera en tejido empresarial. El escrito recuerda que Alcalá suma 21 polígonos industriales y cerca de 6.000 empresas censadas, que generan un volumen importante de procedimientos.",
     "## A quién le corresponde",
     "La petición va dirigida a la Consejería de Turismo, Justicia, Desregulación y Administración Local, que se ocupa del personal de apoyo y de los medios materiales de los juzgados andaluces. El nombramiento de los jueces depende del Consejo General del Poder Judicial.",
-    "El Tribunal de Instancia es el nombre que reciben ahora los antiguos juzgados de primera instancia e instrucción. La Ley Orgánica 1/2025, de eficiencia del servicio público de Justicia, sustituyó los juzgados de un solo juez por un tribunal único en cada partido judicial, dividido en secciones y plazas. Por eso se habla de una quinta plaza y no de un quinto juzgado."
+    "El Tribunal de Instancia es el nombre que reciben ahora los antiguos juzgados de primera instancia e instrucción. La Ley Orgánica 1/2025, de eficiencia del servicio público de Justicia, sustituyó los juzgados de un solo juez por un tribunal único en cada partido judicial, dividido en secciones y plazas. Por eso se habla de una quinta plaza y no de un quinto juzgado.",
+    "FICA pide a los partidos, los sindicatos y la federación de asociaciones de vecinos que se sumen a la petición, porque los retrasos, sostiene, afectan «a los ciudadanos en general»."
    ],
    "seo": [
     "fica-juzgados-alcala-mas-personal-quinta-plaza-judicial",
@@ -819,7 +1141,8 @@ window.EP = {
      "Junta de Andalucía",
      "empresas de Alcalá"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-29T22:18"
   },
   {
    "id": "terracota-solar-ii-alegaciones-alwadi-ira-linea-220-kv-cordel-gallego-alcala",
@@ -930,13 +1253,14 @@ window.EP = {
    "fotocredito": "Facebook de Izquierda Alcalareña",
    "claves": [
     "La concentración se convocó para las 19.00 del lunes 28 de diciembre de 2026 ante el Ayuntamiento de Alcalá de Guadaíra.",
-    "La organizó la Sociedad Ecologista Alwadi-ira y la apoyó Izquierda Alcalareña.",
+    "La convocó la Sociedad Ecologista Alwadi-ira y la apoyó Izquierda Alcalareña.",
     "Ese mismo día hubo convocatorias parecidas en varias capitales andaluzas."
    ],
    "body": [
     "Un grupo de vecinos se ha concentrado este lunes 28 de diciembre de 2026 ante el Ayuntamiento de Alcalá de Guadaíra para rechazar el ataque de Estados Unidos a Cuba. La convocatoria, para las 19.00, era de la Sociedad Ecologista Alwadi-ira – Ecologistas en Acción. Izquierda Alcalareña, que la apoyó, ha publicado las fotos en su perfil de Facebook, sin dar una cifra de asistentes.",
     "El ejército estadounidense bombardeó este lunes una instalación en el puerto de La Habana. El presidente Donald Trump lo presentó como un ataque de precisión contra el programa de drones y misiles de la isla. El Gobierno cubano lo considera una agresión injustificada.",
     "En el texto de la convocatoria, Alwadi-ira denuncia una escalada bélica al margen del derecho internacional, después de más de 60 años de bloqueo a la isla. La asociación sostiene que el corte del suministro de petróleo deja a la población sin electricidad, agua potable ni transporte. Dice defender «la paz, la solidaridad entre los pueblos y el derecho de Cuba a su soberanía e independencia».",
+    "En la plaza del Duque se leyó un documento con una lista de asociaciones de amistad con Cuba de varias comunidades y las vías para enviarles dinero, con la referencia «Energía Cuba» en el concepto del ingreso. Andalucía Por Sí se sumó a la convocatoria y expresó su rechazo al bloqueo. Los asistentes corearon «Cuba sí, bloqueo no».",
     "La de Alcalá coincidió con otras protestas convocadas para la misma tarde en varias capitales andaluzas, entre ellas Sevilla, Córdoba, Málaga y Cádiz. Alwadi-ira ha sido noticia también este lunes por <a href='#terracota-solar-ii-alegaciones-alwadi-ira-linea-220-kv-cordel-gallego-alcala'>sus alegaciones contra una planta solar entre Utrera y Alcalá</a>."
    ],
    "seo": [
@@ -951,7 +1275,8 @@ window.EP = {
      "concentración",
      "plaza del Duque"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-29T22:18"
   },
   {
    "id": "comparsa-juvenil-alcala-la-ultima-hoja-falla-23-enero-chirigota-infantil-trabuco",
@@ -1384,12 +1709,12 @@ window.EP = {
     "La talla nació con otra advocación. La encargó la familia Beca Gutiérrez después de la destrucción de imágenes de 1936 y se bendijo el 15 de junio de 1937 como Virgen del Águila, en casa del escultor. En abril de 1940 pasó a la parroquia de San Sebastián.",
     "Tomó el nombre de Dulce Nombre el 15 de abril de 1951 y en mayo de ese año hizo su primera procesión con él. La hermandad se fundó en 1952. Su lema es «La Caridad de Cristo nos impulsa». El logotipo del aniversario, un 75 con un corazón en llamas, es de Antonio Jaén Sánchez.",
     "## Qué actos habrá en 2027",
-    "Según el programa que la hermandad presentó en septiembre, el primero del año será el domingo 3 de enero, con la función navideña y la procesión infantil extraordinaria del Dulce Nombre de Jesús. La hermandad ha anunciado este domingo que será a las 18.30, por las calles de la feligresía y con su coro como acompañamiento musical. El itinerario se publicará en los próximos días. En febrero habrá un rosario de la Candelaria hasta la plaza de la Almazara. La Semana de la Caridad será del 5 al 11 de abril, con un festival benéfico el sábado 10 y una misa con la Virgen en La Plazuela el domingo 11.",
+    "Según el programa que la hermandad presentó en septiembre, el primero del año será el domingo 3 de enero, con la función navideña y la procesión infantil extraordinaria del Dulce Nombre de Jesús. La hermandad ha anunciado este domingo que será a las 18.30, por las calles de la feligresía y con su coro como acompañamiento musical. Pasará por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba, con entrada prevista a las 19.45. Después se celebrará la función navideña. En febrero habrá un rosario de la Candelaria hasta la plaza de la Almazara. La Semana de la Caridad será del 5 al 11 de abril, con un festival benéfico el sábado 10 y una misa con la Virgen en La Plazuela el domingo 11.",
     "En mayo, el obispo auxiliar de Sevilla Teodoro León Muñoz presidirá la función principal, y la procesión anual está fijada para el sábado 15. Ángel Gutiérrez Oliveros pronunciará el pregón del aniversario el domingo 5 de septiembre.",
     "Los días centrales llegan en septiembre. Tras un triduo del 9 al 11, la Virgen saldrá el sábado 11 en procesión extraordinaria hasta el Ayuntamiento. El domingo 12, el arzobispo de Sevilla, José Ángel Saiz Meneses, presidirá la misa estacional. El programa sigue con una exposición en Sevilla en octubre y otra en Alcalá en noviembre, y termina el 30 de diciembre de 2027.",
     "## Las citas de esta Navidad",
-    "Hasta el martes 29 se puede pedir <a href='#dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion'>la visita del Niño Jesús a los enfermos</a>, que será el 2 y el 3 de enero. La <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>Cabalgata de Reyes del día 5</a> dedica su carroza del Nacimiento al Dulce Nombre.",
-    "<span class='howto'><b>Presentación del cartel.</b> Miércoles 30 de diciembre de 2026, 20.30, parroquia de San Sebastián, al acabar la misa de réquiem. <b>Procesión infantil.</b> Domingo 3 de enero de 2027, 18.30, parroquia de San Sebastián. <b>Belén de la hermandad.</b> En la casa hermandad, hasta el 4 de enero: de lunes a viernes, de 18.30 a 20.30; sábados y domingos, de 11.30 a 13.30. Cierra el 1 y el 2 de enero.</span>"
+    "El martes 29 terminaba el plazo para pedir <a href='#dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion'>la visita del Niño Jesús a los enfermos</a>, que será el 2 y el 3 de enero. La <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>Cabalgata de Reyes del día 5</a> dedica su carroza del Nacimiento al Dulce Nombre.",
+    "<span class='howto'><b>Presentación del cartel.</b> Miércoles 30 de diciembre de 2026, 20.30, parroquia de San Sebastián, al acabar la misa de réquiem. <b>Procesión infantil.</b> Domingo 3 de enero de 2027. Salida, 18.30, de la parroquia de San Sebastián, por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba. Entrada, 19.45. <b>Belén de la hermandad.</b> En la casa hermandad, hasta el 4 de enero: de lunes a viernes, de 18.30 a 20.30; sábados y domingos, de 11.30 a 13.30. Cierra el 1 y el 2 de enero.</span>"
    ],
    "seo": [
     "dulce-nombre-alcala-75-aniversario-cartel",
@@ -1404,7 +1729,7 @@ window.EP = {
      "José Ángel Saiz Meneses"
     ]
    ],
-   "actualizada": "2026-12-27T22:16"
+   "actualizada": "2026-12-29T22:18"
   },
   {
    "id": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
