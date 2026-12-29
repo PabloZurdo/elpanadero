@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-28",
+  "actualizado": "2026-12-29",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "zambomba-flamenca-castillo-guadaira-big-band-plazuela-navidad-cultura",
-    "fecha": "2026-12-14"
-   },
    {
     "id": "banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio",
     "fecha": "2026-12-15"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "rosco-reyes-solidario-2026-cronica-porciones-agotadas-tercera-palabra-caritas",
     "fecha": "2026-12-28"
+   },
+   {
+    "id": "comparsa-juvenil-alcala-la-ultima-hoja-falla-23-enero-chirigota-infantil-trabuco",
+    "fecha": "2026-12-29"
    }
   ]
  },
@@ -70,13 +70,6 @@ window.EP = {
    "donde": "Recorrido por confirmar",
    "noticia": "soberano-poder-xxx-recogida-alimentos-pablo-vi-caritas-cartero-real",
    "hasta": "2027-01-02"
-  },
-  {
-   "cuando": "Lun 28 dic, 10.00",
-   "que": "Manifestación de las trabajadoras de la ayuda a domicilio, convocada por CCOO",
-   "donde": "Salida: sede de Servicios Sociales; final: Ayuntamiento",
-   "noticia": "ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala",
-   "hasta": "2026-12-28"
   },
   {
    "cuando": "Lun 4 ene, 18.30",
@@ -316,13 +309,6 @@ window.EP = {
    "hasta": "2027-01-06"
   },
   {
-   "cuando": "Lun 28 dic, 10.30",
-   "que": "Torneo infantil de ajedrez",
-   "donde": "Biblioteca Editor José Manuel Lara",
-   "noticia": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
-   "hasta": "2026-12-28"
-  },
-  {
    "cuando": "Mié 30 dic, 10.30-13.30",
    "que": "Talleres de cuentos navideños con Diego Magdaleno",
    "donde": "Biblioteca Editor José Manuel Lara",
@@ -342,13 +328,6 @@ window.EP = {
    "donde": "Sede electrónica de la Junta de Andalucía y registros",
    "noticia": "ayudas-alquiler-vulnerables-junta-2027-plazo-25-enero-500-euros-mes",
    "hasta": "2027-02-05"
-  },
-  {
-   "cuando": "Mié 30 dic",
-   "que": "Fiesta de las Precampanadas",
-   "donde": "Plaza del Duque",
-   "noticia": "musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas",
-   "hasta": "2026-12-30"
   },
   {
    "cuando": "Jue 31 dic, 16.30",
@@ -447,9 +426,263 @@ window.EP = {
    "donde": "Calle Manuel de Falla, 9",
    "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
    "hasta": "2026-12-30"
+  },
+  {
+   "cuando": "Mié 30 dic, 18.00",
+   "que": "Precampanadas 2027: música y ensayo de las doce campanadas (20.30)",
+   "donde": "Plaza del Duque",
+   "noticia": "precampanadas-2027-alcala-30-diciembre-plaza-duque-horario-uvas-20-30",
+   "hasta": "2026-12-30"
+  },
+  {
+   "cuando": "Del 7 al 27 ene",
+   "que": "Plazo de las ayudas de la Junta para música y flamenco",
+   "donde": "Catálogo de procedimientos de la Junta de Andalucía",
+   "noticia": "ayudas-junta-2027-musica-teatro-danza-circo-flamenco-plazos-enero",
+   "hasta": "2027-01-27"
+  },
+  {
+   "cuando": "Del 15 ene al 4 feb",
+   "que": "Plazo de las ayudas de la Junta para teatro, danza y circo",
+   "donde": "Catálogo de procedimientos de la Junta de Andalucía",
+   "noticia": "ayudas-junta-2027-musica-teatro-danza-circo-flamenco-plazos-enero",
+   "hasta": "2027-02-04"
+  },
+  {
+   "cuando": "Mar 5 ene, noche",
+   "que": "Visita de los Reyes Magos a las casas, del grupo joven del Perdón (reserva: 619 33 21 47 y 667 89 17 07; donativo, 15 euros)",
+   "donde": "A domicilio",
+   "noticia": "navidad-cofrade-san-juan-evangelista-27-diciembre-nacimiento-consejo-alcala",
+   "hasta": "2027-01-05"
   }
  ],
  "noticias": [
+  {
+   "id": "activa-t-joven-2027-ayuntamiento-alcala-11-contratos-jovenes-junta-plazo-15-febrero",
+   "sec": "economia",
+   "kicker": "Empleo joven",
+   "iso": "2026-12-29",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Junta de Andalucía (BOJA)",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/249/1",
+   "title": "La Junta reserva a Alcalá 11 contratos de seis meses para jóvenes en paro si el Ayuntamiento los pide",
+   "sub": "El plazo del programa Activa-T Joven va del 30 de diciembre al 15 de febrero; la ayuda parte de 11.800 euros por contrato",
+   "caption": "Mesa redonda de una jornada de empleo del programa municipal Relanza-T, el 20 de noviembre de 2026 en el Auditorio Riberas del Guadaíra.",
+   "foto": "relanza-t-jornada-empleo-noviembre-2026-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La convocatoria de 2027 del programa Activa-T Joven garantiza 11 contratos a Alcalá de Guadaíra si el Ayuntamiento presenta la solicitud.",
+    "Son para jóvenes en paro de 18 a 29 años, a jornada completa y durante seis meses.",
+    "El Ayuntamiento puede pedir la ayuda del 30 de diciembre de 2026 al 15 de febrero de 2027."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra puede contratar durante seis meses a 11 jóvenes en paro con dinero de la Junta de Andalucía si solicita el programa Activa-T Joven de 2027. El Boletín Oficial de la Junta de Andalucía (BOJA) publica la convocatoria este martes 29 de diciembre de 2026. El plazo empieza el miércoles 30 y termina el 15 de febrero.",
+    "La Junta reparte los contratos según la población joven de cada municipio. Alcalá está en el grupo más alto, al que corresponden 11. Si después sobra dinero en la provincia, habrá contratos adicionales por orden de presentación de las solicitudes.",
+    "## Quién puede optar a los contratos",
+    "Los candidatos deben tener entre 18 y 29 años, estar inscritos en el Servicio Andaluz de Empleo (SAE) como demandantes no ocupados y ser beneficiarios de la Garantía Juvenil. Los jóvenes no presentan ahora ninguna solicitud. Si el Ayuntamiento recibe la ayuda, la selección se hará con ofertas de empleo a través del SAE.",
+    "Los contratos son a jornada completa, dentro de proyectos de interés general, y no pueden servir para cubrir puestos estructurales de la plantilla. El proyecto debe empezar, con al menos un contrato firmado, en los dos meses siguientes a la notificación de la ayuda. La Junta tiene hasta seis meses para resolver.",
+    "## Cuánto paga la Junta",
+    "La subvención depende del grupo de cotización. Son 17.300 euros por persona en el grupo 1, 15.200 en el 2, 13.000 en el 3 y 11.800 en los grupos del 4 al 10. Se añaden 1.000 euros si el empleo es digital o verde. Con esas cuantías, 11 contratos del tramo más bajo suman 129.800 euros. La ayuda se cobra por adelantado.",
+    "El programa dispone de un máximo de 89.999.400 euros en Andalucía, de los que 16.378.500 corresponden a la provincia de Sevilla en el reparto estimado. Todo queda condicionado a que haya crédito en el presupuesto autonómico de 2027.",
+    "## La convocatoria anterior",
+    "En febrero de 2026, el PP de Alcalá denunció que el gobierno municipal no había pedido esta ayuda en la edición anterior. La presidenta local del partido, Sandra González, cifró la pérdida en 12 contratos y más de 192.000 euros. El Ayuntamiento defendió entonces sus propios programas de formación y empleo, como Relanza-T.",
+    "Relanza-T ofrece cursos gratuitos y abrió en octubre <a href='https://relanza-t.alcaladeguadaira.es/noticias/abierto-del-19-al-30-de-octubre-el-plazo-de-solicitudes-de-la-tercera-convocatoria-de-relanza-t/'>su tercera convocatoria, con 21 itinerarios</a>, cuyo plazo de solicitud ya ha terminado. El Ayuntamiento tiene además <a href='#ayudas-carne-conducir-615-reserva-segunda-convocatoria-2027'>ayudas para el carné de conducir</a>.",
+    "<span class='howto'><b>Si te interesa.</b> Comprueba que estás inscrito en el SAE como demandante no ocupado y en la Garantía Juvenil. <b>Plazo para el Ayuntamiento:</b> del 30 de diciembre de 2026 al 15 de febrero de 2027. <b>Texto oficial:</b> <a href='https://www.juntadeandalucia.es/boja/2026/249/2'>extracto de la convocatoria en el BOJA</a>.</span>"
+   ],
+   "seo": [
+    "activa-t-joven-2027-alcala-guadaira-contratos",
+    "Activa-T Joven 2027: 11 contratos para Alcalá",
+    "La Junta reserva a Alcalá de Guadaíra 11 contratos de seis meses para parados de 18 a 29 años si el Ayuntamiento los pide antes del 15 de febrero.",
+    [
+     "Activa-T Joven",
+     "empleo juvenil",
+     "Junta de Andalucía",
+     "Garantía Juvenil",
+     "Relanza-T",
+     "Sandra González"
+    ]
+   ]
+  },
+  {
+   "id": "precampanadas-2027-alcala-30-diciembre-plaza-duque-horario-uvas-20-30",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-29",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ana Isabel Jiménez (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1642878367861070",
+   "title": "Las Precampanadas de Alcalá empiezan este miércoles a las 18.00, con las uvas de prueba a las 20.30",
+   "sub": "La plaza del Duque tendrá pantalla gigante, reparto de chucherías y las actuaciones de Yanyo, SHDW, Adolf López y Alex Atienza",
+   "caption": "Cartel de las Precampanadas 2027 de Alcalá de Guadaíra.",
+   "foto": "precampanadas-2027-alcala-cartel-fb.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "encuadre": "contain",
+   "claves": [
+    "Las Precampanadas de Alcalá de Guadaíra son el miércoles 30 de diciembre de 2026, desde las 18.00, en la plaza del Duque.",
+    "El ensayo de las doce campanadas es a las 20.30, con chucherías en lugar de uvas.",
+    "El cartel anuncia a Yanyo, SHDW, Adolf López, Alex Atienza e invitados sorpresa."
+   ],
+   "body": [
+    "Alcalá de Guadaíra celebra las Precampanadas este miércoles 30 de diciembre de 2026 en la plaza del Duque, desde las 18.00 aproximadamente. El ensayo de las doce campanadas será a las 20.30. La alcaldesa, Ana Isabel Jiménez, ha publicado el cartel y los horarios en su perfil de Facebook.",
+    "Habrá una pantalla gigante y 30.000 vatios de sonido, según el cartel. En lugar de uvas se regalarán chucherías para acompañar las campanadas.",
+    "En el cartel figuran Yanyo, SHDW, Adolf López y Alex Atienza, además de invitados sorpresa que no se han desvelado. Como organizadores y colaboradores aparecen el Ayuntamiento y Party Revive. La fiesta forma parte del <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa municipal de Navidad</a>, con más de 50 actividades gratuitas.",
+    "La Agencia Estatal de Meteorología (AEMET) da para el miércoles una máxima de 17 grados, una mínima de cinco y un 10 % de probabilidad de lluvia.",
+    "## Otras citas del miércoles",
+    "La asociación Al-Guadaíra Diversa ha convocado a las 19.00, en la misma plaza y junto al banco arcoíris, su tercera quedada para el colectivo LGTBIQA+ y quien quiera sumarse. A las 20.30, la misma hora de las campanadas, la Hermandad del Dulce Nombre presenta en la parroquia de San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
+    "El jueves 31 la música vuelve a la calle desde las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, con <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>el programa de los hosteleros para la tarde de Nochevieja</a>.",
+    "<span class='howto'><b>Precampanadas 2027.</b> Miércoles 30 de diciembre, plaza del Duque. Desde las 18.00, música en directo. A las 20.30, ensayo de las doce campanadas. El resto de actos está en <a href='#semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios'>la agenda de la semana</a>.</span>"
+   ],
+   "seo": [
+    "precampanadas-2027-alcala-plaza-duque-horario",
+    "Precampanadas de Alcalá 2027: horario y actuaciones",
+    "Las Precampanadas de Alcalá de Guadaíra son el miércoles 30 de diciembre en la plaza del Duque: música desde las 18.00 y campanadas a las 20.30.",
+    [
+     "Precampanadas",
+     "plaza del Duque",
+     "Navidad 2026",
+     "Yanyo",
+     "Adolf López",
+     "Ana Isabel Jiménez"
+    ]
+   ]
+  },
+  {
+   "id": "calendario-laboral-metal-sevilla-2027-1759-horas-festivos-alcala",
+   "sec": "economia",
+   "kicker": "Calendario laboral",
+   "iso": "2026-12-29",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Boletín Oficial de la Provincia de Sevilla",
+   "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Acuerdo-de-la-Comision-Paritaria-del-Convenio-Colectivo-del-sector-de-industrias-siderometalurgicas-de-Sevilla-aprobando-el-calendario-laboral-para-el-2027/",
+   "title": "El metal de Sevilla fija su calendario de 2027: 1.759 horas y 228 días de trabajo de lunes a viernes",
+   "sub": "Las empresas de Alcalá deben adaptar el modelo a sus festivos locales, el 4 de junio y el 21 de septiembre",
+   "caption": "Imagen genérica de la sección de Economía.",
+   "foto": "generica-economia.jpg",
+   "claves": [
+    "La jornada anual del metal de la provincia de Sevilla será de 1.759 horas en 2027.",
+    "El calendario modelo de lunes a viernes tiene 228 días de trabajo y 21 de vacaciones; el de lunes a sábado, 274 y 25.",
+    "Los festivos locales de Alcalá de Guadaíra en 2027 son el viernes 4 de junio y el martes 21 de septiembre."
+   ],
+   "body": [
+    "Las empresas del metal de la provincia de Sevilla, también las de Alcalá de Guadaíra, ya tienen el calendario laboral modelo de 2027, con una jornada anual de 1.759 horas. El Boletín Oficial de la Provincia (BOP) lo publica este martes 29 de diciembre de 2026.",
+    "Lo aprobó el 19 de noviembre la comisión paritaria del convenio de las industrias siderometalúrgicas, el órgano que interpreta y vigila su aplicación. En ella están la patronal Fedeme y los sindicatos CCOO y UGT-FICA.",
+    "## Dos modelos, según la semana",
+    "Quien trabaja de lunes a viernes tendrá 228 días laborables, 21 de vacaciones y 14 festivos. Los otros 102 días del año son sábados y domingos. Si la semana va de lunes a sábado, los días laborables suben a 274 y los de vacaciones, a 25.",
+    "La comisión recomienda que las horas que sobren al ajustar la jornada anual se disfruten como días completos de descanso.",
+    "## Los festivos en Alcalá",
+    "Cada municipio debe sustituir los dos festivos locales del modelo por los suyos. En Alcalá son el viernes 4 de junio y el martes 21 de septiembre, según <a href='https://www.juntadeandalucia.es/boja/2026/210/25'>la relación de fiestas locales que publicó la Junta en octubre</a>.",
+    "El Día de Andalucía cae en domingo y pasa al lunes 1 de marzo. La fiesta del 15 de agosto, también domingo, se traslada al lunes 16. El 1 de mayo y el 25 de diciembre son sábado.",
+    "El convenio provincial del metal rige desde el 1 de enero de 2024 y su vigencia termina el 31 de diciembre de 2026.",
+    "<span class='howto'><b>Festivos de 2027 en Alcalá.</b> 1 y 6 de enero, 1 de marzo, 25 y 26 de marzo (Jueves y Viernes Santo), 1 de mayo, 4 de junio (local), 16 de agosto, 21 de septiembre (local), 12 de octubre, 1 de noviembre, y 6, 8 y 25 de diciembre.</span>"
+   ],
+   "seo": [
+    "calendario-laboral-metal-sevilla-2027-alcala",
+    "Calendario laboral del metal de Sevilla 2027",
+    "El metal de Sevilla tendrá 1.759 horas anuales y 228 días de trabajo de lunes a viernes en 2027. Festivos locales de Alcalá: 4 de junio y 21 de septiembre.",
+    [
+     "calendario laboral 2027",
+     "convenio del metal",
+     "Fedeme",
+     "CCOO",
+     "UGT-FICA",
+     "festivos 2027"
+    ]
+   ]
+  },
+  {
+   "id": "ayudas-junta-2027-musica-teatro-danza-circo-flamenco-plazos-enero",
+   "sec": "cultura",
+   "kicker": "Ayudas a la cultura",
+   "iso": "2026-12-29",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Junta de Andalucía (BOJA)",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/249/6",
+   "title": "La Junta convoca 2,75 millones para música, teatro, danza, circo y flamenco, con plazos desde el 7 de enero",
+   "sub": "Pueden pedir las ayudas artistas, compañías y salas privadas de Alcalá; los ayuntamientos quedan fuera",
+   "caption": "Actuación en un tablao flamenco, en una imagen de archivo tomada en Madrid.",
+   "foto": "flamenco-tablao-archivo-commons.jpg",
+   "fotocredito": "Gerda Arendt / Wikimedia Commons (CC0)",
+   "claves": [
+    "La Junta de Andalucía convoca para 2027 ayudas de 1.550.000 euros para teatro, danza y circo, 950.000 para música y 250.000 para flamenco.",
+    "El plazo para música y flamenco va del 7 al 27 de enero de 2027, y el de teatro, danza y circo, del 15 de enero al 4 de febrero.",
+    "Pueden pedirlas profesionales y entidades privadas; las asociaciones sin ánimo de lucro no pueden optar a las de flamenco."
+   ],
+   "body": [
+    "Los artistas, compañías y salas privadas de Alcalá de Guadaíra pueden optar en enero de 2027 a las ayudas de la Junta de Andalucía para música, flamenco, teatro, danza y circo. Las tres convocatorias suman 2.750.000 euros para toda la comunidad y se publican este martes 29 de diciembre en el Boletín Oficial de la Junta (BOJA).",
+    "Las concede la Agencia Andaluza de Instituciones Culturales en concurrencia competitiva, es decir, tras comparar los proyectos. En música y en artes escénicas pueden presentarse personas, empresas y asociaciones. Las entidades de derecho público, como los ayuntamientos, están excluidas.",
+    "## Flamenco: 250.000 euros",
+    "<a href='https://www.juntadeandalucia.es/boja/2026/249/6'>Las ayudas al flamenco</a> reservan 210.000 euros para crear espectáculos y 40.000 para acudir a festivales. Cubren hasta el 75 % del gasto, con un máximo de 50.000 euros por producción y de 30.000 por asistencia a festivales. Las asociaciones y demás entidades sin ánimo de lucro no pueden pedirlas.",
+    "## Música: 950.000 euros",
+    "<a href='https://www.juntadeandalucia.es/boja/2026/249/7'>La convocatoria de música</a> incluye grabaciones, con hasta 10.000 euros; conciertos y espectáculos, con hasta 40.000; y giras, con hasta 25.000. También hay ayudas para festivales y para salas privadas con al menos 50 conciertos de pago al año, que pueden recibir hasta 75.000 euros.",
+    "## Teatro, danza y circo: 1.550.000 euros",
+    "<a href='https://www.juntadeandalucia.es/boja/2026/249/8'>La partida mayor</a> es para las artes escénicas. Las producciones anuales pueden recibir hasta 50.000 euros y las bienales, hasta 125.000. Las giras tienen un tope de 25.000 euros, y las salas privadas con al menos 50 representaciones al año, de 75.000.",
+    "Los proyectos basados sobre todo en espectáculos de flamenco no entran en las convocatorias de música ni de artes escénicas.",
+    "<span class='howto'><b>Plazos.</b> Flamenco y música: del 7 al 27 de enero de 2027. Teatro, danza y circo: del 15 de enero al 4 de febrero. <b>Dónde.</b> Los formularios están en el catálogo de procedimientos de la Junta de Andalucía.</span>"
+   ],
+   "seo": [
+    "ayudas-junta-2027-musica-teatro-flamenco",
+    "Ayudas 2027 a la música, el teatro y el flamenco",
+    "La Junta convoca 2,75 millones para música, teatro, danza, circo y flamenco. Plazos para artistas, compañías y salas de Alcalá: desde el 7 de enero.",
+    [
+     "ayudas a la cultura",
+     "Junta de Andalucía",
+     "flamenco",
+     "música",
+     "teatro",
+     "Agencia Andaluza de Instituciones Culturales"
+    ]
+   ]
+  },
+  {
+   "id": "vox-plaza-cabildo-suciedad-losetas-desperfectos-28-diciembre",
+   "sec": "politica",
+   "kicker": "Plaza del Cabildo",
+   "iso": "2026-12-29",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Vox de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/VOXAlcalaGuadaira/posts/pfbid02P5BX7zxtXLb7iUMcMJwkmJgx1iWNAnU7L6JJs66gf7qEs545J8AZYjt1fXVuhoQal",
+   "title": "Vox denuncia suciedad y losetas dañadas en la Plaza del Cabildo días después de abrir por Navidad",
+   "sub": "El partido pide al gobierno municipal que limpie a fondo la plaza, cuyas obras deben seguir después de Reyes",
+   "caption": "La Plaza del Cabildo en octubre de 2022, antes de las obras de remodelación.",
+   "foto": "plaza-cabildo-alcala-2022-commons.jpg",
+   "fotocredito": "Zarateman / Wikimedia Commons (CC0)",
+   "claves": [
+    "Vox de Alcalá de Guadaíra denunció el 28 de diciembre de 2026 suciedad y losetas con desperfectos en la Plaza del Cabildo.",
+    "El partido atribuye la suciedad a que no se limpió bien tras Nochebuena.",
+    "La plaza se abrió de forma provisional para Navidad y el Ayuntamiento prevé acabar las obras en febrero de 2027."
+   ],
+   "body": [
+    "Vox de Alcalá de Guadaíra ha denunciado que la Plaza del Cabildo seguía sucia el lunes 28 de diciembre de 2026, cuatro días después de Nochebuena, y que varias losetas del nuevo pavimento ya tienen desperfectos. Lo ha publicado en su perfil de Facebook y en una nota, con imágenes que, según el partido, le han enviado vecinos.",
+    "Vox sostiene que la plaza no se limpió en condiciones tras la jornada del 24 y que quedaron sucias las entradas de los comercios y los accesos a los bloques de viviendas. Pide al gobierno de Ana Isabel Jiménez (PSOE) una limpieza a fondo y la reparación de los daños. Llama a la apertura «inauguración fake».",
+    "## Una apertura provisional",
+    "La plaza y la calle La Mina <a href='#la-mina-abierta-navidad-alcaldesa-pp-garantias-seguridad'>se abrieron para las fiestas con las obras sin terminar</a>. Los trabajos deben seguir después de Reyes y el Ayuntamiento prevé acabarlos en febrero de 2027.",
+    "Faltan por colocar <a href='#cabildo-la-mina-uso-peatonal-navidad-23-diciembre'>las luminarias definitivas, las cámaras, el mobiliario, la fuente y las esculturas</a>, además del elevador de la plaza.",
+    "Vox ya <a href='#vox-critica-apertura-cabildo-la-mina-obras-sin-terminar'>criticó el 14 de diciembre</a> que se abriera antes de acabar. El PSOE respondió que <a href='#psoe-vox-apertura-la-mina-cabildo-navidad-comerciantes'>lo habían pedido los comerciantes</a>.",
+    "La plaza acoge música en la calle la tarde de Nochevieja, desde las 16.30, y el día de Reyes, a las 18.00."
+   ],
+   "seo": [
+    "vox-plaza-cabildo-alcala-suciedad-losetas",
+    "Vox denuncia suciedad en la Plaza del Cabildo de Alcalá",
+    "Vox de Alcalá de Guadaíra denuncia suciedad y losetas dañadas en la Plaza del Cabildo, abierta por Navidad con las obras pendientes hasta febrero.",
+    [
+     "Vox Alcalá",
+     "Plaza del Cabildo",
+     "obras del centro",
+     "calle La Mina",
+     "Ana Isabel Jiménez"
+    ]
+   ]
+  },
   {
    "id": "sorteo-107-viviendas-mar-mediterraneo-como-funciona-bombo-suplentes-1907-aspirantes",
    "sec": "alcala",
@@ -766,7 +999,8 @@ window.EP = {
      "chirigota infantil",
      "Carnaval de Alcalá 2027"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "ayudas-ascensores-accesibilidad-junta-2027-comunidades-propietarios-sevilla-abril",
@@ -1075,8 +1309,7 @@ window.EP = {
      "La Plazuela",
      "Navidad 2026"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "consejo-economico-social-alcala-presupuesto-2027-dudosa-viabilidad-inversiones",
@@ -1183,25 +1416,25 @@ window.EP = {
    "elaboracion": "ia",
    "src": "El Panadero",
    "title": "La semana en Alcalá, día a día: sorteo de las 107 viviendas, Precampanadas y procesión del Niño Dios",
-   "sub": "El ajedrez y los talleres infantiles de la biblioteca empiezan a las 10.30 y la Amargura sale el sábado 2 de enero a las 17.00",
+   "sub": "La Biblioteca acoge el miércoles los talleres de cuentos de Diego Magdaleno y la Amargura sale el sábado 2 de enero a las 17.00",
    "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra iluminada, en la plaza del Duque, en una imagen difundida en la Navidad de 2026.",
    "foto": "ayuntamiento-alcala-plaza-duque-navidad-2026-fb.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
    "claves": [
     "El sorteo de las 107 viviendas protegidas de Mar Mediterráneo es el martes 29 de diciembre de 2026, a las 17.00, en el Auditorio Riberas del Guadaíra.",
-    "Las Precampanadas se celebran el miércoles 30 en la plaza del Duque, y la música de Nochevieja, el jueves 31 desde las 16.30.",
+    "Las Precampanadas se celebran el miércoles 30 en la plaza del Duque, desde las 18.00, y la música de Nochevieja, el jueves 31 desde las 16.30.",
     "La procesión del Niño Dios de la Hermandad de la Amargura sale el sábado 2 de enero de 2027, a las 17.00.",
     "La AEMET da un 45 % de probabilidad de lluvia para el sábado 2 de enero, día de la procesión."
    ],
    "body": [
     "Alcalá de Guadaíra cierra 2026 con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo, el martes 29 de diciembre; las Precampanadas de la plaza del Duque, el miércoles 30, y música en la calle la tarde de Nochevieja. El año nuevo empieza con dos procesiones del Niño Jesús y un concierto en La Plazuela, los días 2 y 3 de enero de 2027.",
-    "La predicción de la Agencia Estatal de Meteorología (AEMET) de la noche del domingo 27 mantiene el lunes y el martes sin lluvia. Da un 15 % de probabilidad para el miércoles 30, un 5 % para Nochevieja y un 10 % para Año Nuevo. El sábado 2 de enero sube al 45 %. Las máximas bajan de 19 grados el lunes a 15 el viernes, con una mínima de tres.",
+    "La predicción de la Agencia Estatal de Meteorología (AEMET) de la noche del lunes 28 mantiene el martes sin lluvia. Da un 10 % de probabilidad para el miércoles 30 y un 0 % para Nochevieja y Año Nuevo. El sábado 2 de enero sube al 45 % y el domingo 3 queda en el 40 %. Las máximas bajan de 19 grados el martes a 16 el viernes, con una mínima de tres.",
     "## Lunes 28 y martes 29",
-    "El lunes, las trabajadoras de la ayuda a domicilio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>se manifiestan convocadas por CCOO</a>. Salen a las 10.00 de Servicios Sociales y prevén llegar a las 11.50 al Ayuntamiento. A las 10.30 empieza en la Biblioteca Editor José Manuel Lara el torneo infantil de ajedrez, que dura hasta las 13.00 según <a href='https://www.turismoalcaladeguadaira.es/agenda/'>la agenda municipal de turismo</a>.",
+    "El lunes, las trabajadoras de la ayuda a domicilio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>estaban llamadas por CCOO a manifestarse</a> desde Servicios Sociales hasta el Ayuntamiento. La Biblioteca Editor José Manuel Lara tenía previsto por la mañana un torneo infantil de ajedrez según <a href='https://www.turismoalcaladeguadaira.es/agenda/'>la agenda municipal de turismo</a>.",
     "El martes, a las 17.00, <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>el sorteo de las 107 viviendas</a> se celebra ante notario en el Auditorio Riberas del Guadaíra. Es un acto público y no hace falta asistir para participar: <a href='#sorteo-107-viviendas-mar-mediterraneo-como-funciona-bombo-suplentes-1907-aspirantes'>así funcionará el bombo</a>. También el martes, y el miércoles 30, la Cabalgata de Reyes Magos entrega los trajes en la calle Manuel de Falla, 9, de 17.00 a 20.30, según ha publicado en su Facebook.",
     "## Miércoles 30: cuentos, cartel y Precampanadas",
     "El narrador Diego Magdaleno dirige los talleres de cuentos navideños de la biblioteca, de 10.30 a 13.30. A las 20.30, la Hermandad del Dulce Nombre presenta en San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
-    "La plaza del Duque acoge ese día la fiesta de las Precampanadas. La asociación Al-Guadaíra Diversa ha convocado allí a las 19.00 su tercera quedada para el colectivo LGTBIQA+ y quien quiera sumarse, junto al banco arcoíris.",
+    "La plaza del Duque acoge ese día <a href='#precampanadas-2027-alcala-30-diciembre-plaza-duque-horario-uvas-20-30'>la fiesta de las Precampanadas</a>, con música desde las 18.00 y el ensayo de las doce campanadas a las 20.30. La asociación Al-Guadaíra Diversa ha convocado allí a las 19.00 su tercera quedada para el colectivo LGTBIQA+ y quien quiera sumarse, junto al banco arcoíris.",
     "## Jueves 31: música y último día del Zacatín",
     "La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, según el cartel de los hosteleros. La agenda de turismo sitúa a las 17.00 la actuación de Parque Centro, con el grupo Singa & Olé y DJ Yanyo. Ese jueves acaba también el plazo para optar a las 84 viviendas de alquiler del Zacatín.",
     "## Fin de semana del 2 y 3 de enero",
@@ -1222,7 +1455,7 @@ window.EP = {
      "Diego Magdaleno"
     ]
    ],
-   "actualizada": "2026-12-28T22:18"
+   "actualizada": "2026-12-29T07:14"
   },
   {
    "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
@@ -1504,39 +1737,40 @@ window.EP = {
    "hora": "07:20",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
-   "src": "Hermandad del Rocío de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/photo/?fbid=122225415728593541",
-   "title": "El coro del Rocío de Alcalá canta villancicos este sábado en la capilla de los Salesianos",
-   "sub": "La tarde empieza a las 16.30 con chocolate y churros en el patio, el concierto es a las 18.30 y después habrá zambomba",
-   "caption": "Coro Infantil de la Hermandad del Rocío de Alcalá de Guadaíra, que cantó en la misa de la hermandad del 19 de diciembre de 2026.",
-   "foto": "rocio-coro-infantil-navidad-2026-fb.jpg",
-   "fotocredito": "Facebook de Hermandad del Rocío de Alcalá de Guadaíra",
+   "src": "Consejo de Hermandades y Cofradías de Alcalá de Guadaíra",
+   "fuente_url": "https://www.consejohermandadesalcala.es/2026/12/28/villancicos-del-coro-de-la-hermandad-del-rocio/",
+   "title": "El coro del Rocío de Alcalá ofrece su III Concierto de Villancicos en la capilla de los Salesianos",
+   "sub": "El Consejo de Hermandades asistió a la cita del 26 de diciembre, en la que también cantó el Coro Infantil",
+   "caption": "El coro de la Hermandad del Rocío, durante el concierto del 26 de diciembre de 2026 en la capilla de los Salesianos.",
+   "foto": "rocio-concierto-villancicos-salesianos-26-diciembre-2026-of.jpg",
+   "fotocredito": "Consejo de Hermandades y Cofradías de Alcalá de Guadaíra",
    "claves": [
-    "La Hermandad del Rocío de Alcalá de Guadaíra celebra el sábado 26 de diciembre de 2026, a las 18.30, el III Concierto de Villancicos de su coro.",
-    "Es en la capilla de los Salesianos, con chocolate y churros en el patio desde las 16.30.",
-    "Participan el Coro Infantil y el tamborilero de la hermandad, Álvaro Román."
+    "El coro de la Hermandad del Rocío de Alcalá de Guadaíra ofreció el sábado 26 de diciembre de 2026 su III Concierto de Villancicos.",
+    "Se celebró en la capilla de los Salesianos, con representación del Consejo de Hermandades entre el público.",
+    "También participaron el Coro Infantil y el tamborilero de la hermandad, Álvaro Román."
    ],
    "body": [
-    "El Coro de Nuestra Señora del Rocío de Alcalá de Guadaíra ofrece este sábado 26 de diciembre de 2026, a las 18.30, su III Concierto de Villancicos en la capilla de los Salesianos. La Hermandad del Rocío lo ha recordado en su perfil de Facebook, donde ha publicado el programa de la tarde.",
-    "La cita comienza a las 16.30 en el patio de los Salesianos, con un chocolate con churros que ofrece la hermandad. Dos horas después empieza el concierto, que presenta Evaristo Téllez Roldán. Junto al coro de la hermandad cantará su Coro Infantil, y también intervendrá el tamborilero, Álvaro Román.",
-    "Al terminar, el patio seguirá abierto con una barra de montaditos y hamburguesas a precios populares y una zambomba en la que podrán participar los asistentes. La publicación no menciona entradas ni reserva previa.",
-    "El coro llega a esta actuación una semana después de participar en <a href='#banda-alcala-concierto-navidad-2026-cronica-160-anos-escuela-musica'>el Concierto de Navidad de la Banda de Música de Alcalá</a>, el sábado 19, en el Auditorio Riberas del Guadaíra. Ese mismo día, el Coro Infantil cantó en la misa mensual de la hermandad.",
-    "El concierto coincide por la tarde con el <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>Rosco de Reyes Solidario de La Plazuela</a> y con el Cartero Real de la parroquia de San Agustín, los dos desde las 16.30. El resto de actos está en <a href='#fin-de-semana-26-27-diciembre-planes-alcala-rosco-san-silvestre-belenes'>la agenda del fin de semana</a>.",
-    "<span class='howto'><b>Programa del sábado 26.</b> 16.30, chocolate con churros en el patio de los Salesianos. 18.30, III Concierto de Villancicos en la capilla. Al terminar, ambigú y zambomba en el patio.</span>"
+    "El Coro de Nuestra Señora del Rocío de Alcalá de Guadaíra ofreció el sábado 26 de diciembre de 2026 su III Concierto de Villancicos en la capilla de los Salesianos. El Consejo de Hermandades y Cofradías, que asistió invitado por la hermandad y su coro, ha publicado las imágenes en su web.",
+    "La cita estaba convocada a las 16.30 en el patio de los Salesianos, con un chocolate con churros que ofrecía la hermandad. El concierto, a las 18.30, lo presentó Evaristo Téllez Roldán. También participaron el Coro Infantil y el tamborilero, Álvaro Román, según la hermandad, que lo agradeció a todos en Facebook al día siguiente.",
+    "Las fotografías muestran al coro ante el retablo de la capilla, acompañado por guitarras, con el público en los bancos.",
+    "Para después del concierto, la hermandad había preparado un ambigú con precios populares y una zambomba en el patio, abierta a los asistentes.",
+    "El coro llegó a esta actuación una semana después de participar en <a href='#banda-alcala-concierto-navidad-2026-cronica-160-anos-escuela-musica'>el Concierto de Navidad de la Banda de Música de Alcalá</a>, el sábado 19, en el Auditorio Riberas del Guadaíra. Ese mismo día, el Coro Infantil cantó en la misa mensual de la hermandad.",
+    "Las próximas citas de las hermandades en Navidad son la <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>procesión del Niño Dios de la Amargura</a>, el sábado 2 de enero a las 17.00, y la procesión infantil del Dulce Nombre de Jesús, el domingo 3 a las 18.30."
    ],
    "seo": [
     "concierto-villancicos-coro-rocio-alcala-salesianos",
-    "Concierto de villancicos del Rocío de Alcalá en Salesianos",
-    "El Coro de la Hermandad del Rocío de Alcalá de Guadaíra canta villancicos el 26 de diciembre a las 18.30 en los Salesianos, con zambomba al final.",
+    "Villancicos del coro del Rocío de Alcalá en Salesianos",
+    "El coro de la Hermandad del Rocío de Alcalá de Guadaíra ofreció el 26 de diciembre su III Concierto de Villancicos en la capilla de los Salesianos.",
     [
      "Hermandad del Rocío",
      "concierto de villancicos",
      "Salesianos de Alcalá",
      "Navidad 2026",
-     "Álvaro Román",
-     "zambomba"
+     "Consejo de Hermandades",
+     "Álvaro Román"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-29T07:14"
   },
   {
    "id": "reyesilos-concurso-balcones-fachadas-6-enero-2027-cheque-100-euros",
@@ -3976,7 +4210,7 @@ window.EP = {
     "Hoy los enseres se reparten por varios cuartos de la parroquia, lo que complica el montaje de los cultos, según Alejandro Ojeda, otro de los miembros de la hermandad que participó en la entrevista.",
     "## Después, los pasos",
     "El orden está decidido. Cuando el paso de Cristo esté en la casa empezará el proyecto para tallarlo. El paso de palio está «muy avanzado»: su parihuela lleva casi un año terminada en el taller, a la espera de un sitio donde guardarla. La intención es que el palio salga montado desde la nueva casa el primer Lunes Santo que procesione. No hay fecha.",
-    "La hermandad hizo su primera estación de penitencia tras la pandemia, que impidió la salida prevista para el 6 de abril de 2020. El Lunes Santo de 2027 será el 22 de marzo. <a href='#tercera-palabra-fajin-estado-mayor-virgen-angeles-capataz-besamanos'>El capataz del misterio, Javier Baltasar Leiva</a>, ya está renovado. Antes tiene pendiente <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>el Rosco de Reyes Solidario, aplazado al sábado 26</a>."
+    "La hermandad hizo su primera estación de penitencia tras la pandemia, que impidió la salida prevista para el 6 de abril de 2020. El Lunes Santo de 2027 será el 22 de marzo. El capataz del misterio, Javier Baltasar Leiva, ya está renovado. Antes tiene pendiente <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>el Rosco de Reyes Solidario, aplazado al sábado 26</a>."
    ],
    "seo": [
     "tercera-palabra-casa-hermandad-campoalegre-alcala",
@@ -4527,7 +4761,7 @@ window.EP = {
     "A esa última fase pasarán como máximo cuatro comparsas, cuatro chirigotas y dos cuartetos, con pasodobles y cuplés inéditos. Cada actuación puede durar hasta 30 minutos.",
     "## Sorteo y calendario",
     "El orden de actuación se sorteará el domingo 24 de enero a las 12.00 en el Teatro Gutiérrez de Alba, aunque las bases señalan el lugar como previsión. Habrá al menos una agrupación local en cada sesión de semifinales.",
-    "El concurso forma parte del <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>calendario del Carnaval 2027</a>, que empieza el 8 de enero e incluye el día 16 el pregón de Juan Manuel Moreno Gandul y la entrega de la <a href='#mascara-oro-carnaval-2027-carlos-javier-garcia-pichon'>Máscara de Oro a Carlos García, «Pichón»</a>.",
+    "El concurso forma parte del <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>calendario del Carnaval 2027</a>, que empieza el 8 de enero e incluye el día 16 el pregón de Juan Manuel Moreno Gandul y la entrega de la Máscara de Oro a Carlos García, «Pichón».",
     "<span class='howto'><b>Cómo inscribirse.</b> Hasta el 23 de enero de 2027, en concursoscarnaval.es o por correo a la calle Conde de Guadalhorce, 41 (41500 Alcalá de Guadaíra). Hace falta el boletín firmado, copia del DNI del director y del representante y el justificante de la fianza de 50 euros. <a href='https://drive.google.com/drive/folders/1nmnFO0CymbQ_f_ysrbfgiHLqwhZb9lme'>Bases y boletín</a>. Información: info@carnavaldealcala.es.</span>"
    ],
    "seo": [
@@ -5471,7 +5705,7 @@ window.EP = {
     "El texto habla de «la próxima venida» de la imagen, sin fecha. Tampoco indica quién es el autor, cuánto cuesta ni dónde se recogen las huchas.",
     "## Por qué San Fernando",
     "La hermandad vincula la devoción con el origen del patronazgo: recuerda que San Mateo es patrón de Alcalá desde 1246 gracias a San Fernando. Las tropas de Fernando III tomaron la ciudad el 21 de septiembre de ese año, día de San Mateo, según <a href='https://www.alcaladeguadaira.es/contenidos/web/0/233-las-caras-del-castillo-.pdf'>la documentación municipal sobre el Castillo</a>. La fecha se celebra cada año como fiesta local.",
-    "El proyecto ya había dado un paso en noviembre, cuando la cofradía <a href='#soberano-poder-antonio-leon-hermano-mayor-via-crucis-consejo-reglas'>se reunió con el delegado diocesano de Hermandades</a>, Marcelino Manzano, para tratar la incorporación de la imagen.",
+    "El proyecto ya había dado un paso en noviembre, cuando la cofradía se reunió con el delegado diocesano de Hermandades, Marcelino Manzano, para tratar la incorporación de la imagen.",
     "## Próximas citas de las hermandades",
     "San Mateo, que el sábado 12 reunió al barrio en <a href='#san-mateo-v-zambomba-vecinos-cartero-real-balance'>su V Zambomba Navideña</a>, celebra este domingo 20 una misa de hermandad seguida de convivencia. No ha publicado la hora.",
     "La Hermandad del Rosario recibe el sábado 19 al Cartero Real en su casa de hermandad, de 11.30 a 13.00. Los niños podrán entregar sus cartas a los Reyes Magos y participar en un taller de tarjetas de Navidad, según ha publicado en Facebook.",
@@ -9692,7 +9926,7 @@ window.EP = {
     "La alcaldesa, Ana Isabel Jiménez, presentó el programa este jueves 3 de diciembre. Según explicó, el encendido coincide con la semana del Día Internacional de las Personas con Discapacidad y por eso los usuarios de la Asociación Prolaya serán los protagonistas del acto.",
     "## El encendido del viernes",
     "La fiesta de la Almazara empieza a las 16.30 con talleres familiares, música de animación y un pasacalles de la Banda del Cristo de la Bondad. A las 19.00 se encenderá el árbol, de 16 metros de altura y 40.000 lámparas, y después habrá actuaciones en directo y sorteos.",
-    "Según los datos municipales, el alumbrado de este año reparte 900.000 lámparas de tecnología led por más de 30 calles, con 345 motivos ornamentales y 194 árboles iluminados. El Ayuntamiento ya había avanzado <a href='#alumbrado-navidad-4-diciembre-plaza-almazara-r-que-r'>la fecha del encendido</a> a finales de noviembre.",
+    "Según los datos municipales, el alumbrado de este año reparte 900.000 lámparas de tecnología led por más de 30 calles, con 345 motivos ornamentales y 194 árboles iluminados. El Ayuntamiento ya había avanzado la fecha del encendido a finales de noviembre.",
     "## Las citas del mes",
     "La delegada de Fiestas Mayores, Rocío Bastida, destacó entre las citas la fiesta de las Precampanadas del 30 de diciembre en la plaza del Duque y el Concierto de Navidad del 18 de diciembre en el Auditorio Riberas del Guadaíra, este año con Cantores de Híspalis. Las invitaciones para el concierto se podrán recoger en los próximos días, según el Ayuntamiento, que no ha dado aún la fecha.",
     "El programa incluye también conciertos en la Casa de la Juventud y en la calle, el Roscón de Reyes Solidario en la Plazuela, el recital de villancicos «Pavo, turrón y a cantar», el Belén Viviente del Santuario del Águila, los conciertos de la Banda de Música y las zambombas y fiestas infantiles de asociaciones, cabalgatas y hermandades.",
@@ -10211,7 +10445,7 @@ window.EP = {
     "El concurso audiovisual invita a los jóvenes de la provincia a contar con vídeos creativos cómo ven las violencias machistas y cómo se pueden combatir. Está dirigido al alumnado de Educación Secundaria de la provincia de Sevilla y a los estudiantes de la Universidad de Sevilla y de la Universidad Pablo de Olavide.",
     "Según el Ayuntamiento, la iniciativa busca que los participantes reflexionen sobre las distintas formas de violencia contra las mujeres: en la pareja, sexual, económica, la trata con fines de explotación sexual y la violencia vicaria.",
     "La publicación municipal no detalla los títulos de los trabajos del Hienipa ni si alguno de ellos ha obtenido premio. La foto difundida muestra a los finalistas con sus diplomas.",
-    "El IES Hienipa es uno de los institutos públicos de Alcalá. La Junta adjudicó a finales de noviembre <a href='#ies-hienipa-bioclimatizacion-fotovoltaica-adjudicacion-392341-euros'>la refrigeración y la ampliación solar del centro</a> por 392.341 euros.",
+    "El IES Hienipa es uno de los institutos públicos de Alcalá. La Junta adjudicó a finales de noviembre la refrigeración y la ampliación solar del centro por 392.341 euros.",
     "<span class='howto'>Concurso «Y tú, ¿cómo lo ves?»: tercera edición, organizada por la Subdelegación del Gobierno en Sevilla. Participantes: alumnado de Secundaria de la provincia y estudiantes de las universidades de Sevilla y Pablo de Olavide. Finalistas: 12 trabajos, seis de ellos del IES Hienipa de Alcalá de Guadaíra.</span>"
    ],
    "seo": [
@@ -10578,7 +10812,7 @@ window.EP = {
     "Según el texto con el que el Ayuntamiento acompaña el cartel, comprar en los establecimientos de Alcalá ayuda a generar empleo, a mantener vivas las calles y a sostener la economía de la ciudad. La campaña se difunde con el lema «Esta Navidad, compra en Alcalá».",
     "La campaña llega días después de la que FICA lanzó para el Black Friday, con la que la federación pidió comprar en las tiendas de Alcalá durante las semanas de descuentos. El Ayuntamiento no ha detallado si la campaña de Navidad incluye sorteos, descuentos u otras acciones además del cartel.",
     "## El alumbrado, el viernes 4",
-    "La temporada de compras navideñas arranca oficialmente en Alcalá con el <a href='#alumbrado-navidad-4-diciembre-plaza-almazara-r-que-r'>encendido del alumbrado del viernes 4 de diciembre</a> en la plaza de la Almazara. Según el Ayuntamiento, 900.000 lámparas led y 345 motivos navideños decorarán calles y zonas comerciales, edificios públicos y rotondas.",
+    "La temporada de compras navideñas arranca oficialmente en Alcalá con el encendido del alumbrado del viernes 4 de diciembre en la plaza de la Almazara. Según el Ayuntamiento, 900.000 lámparas led y 345 motivos navideños decorarán calles y zonas comerciales, edificios públicos y rotondas.",
     "<span class='howto'>Campaña «Esta Navidad, compra en Alcalá». Promueve: Ayuntamiento de Alcalá de Guadaíra. Cartel: Sofía Martín Bono, alumna de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván. Encendido del alumbrado: viernes 4 de diciembre, 19.00, plaza de la Almazara (fiesta desde las 16.30).</span>"
    ],
    "seo": [
@@ -10814,7 +11048,7 @@ window.EP = {
     "Ese cambio ha obligado también a los monitores a modificar la forma de ensayar y de escribir las letras. Insisten en que la mejora del grupo no viene de fichajes, sino del trabajo de los mismos componentes año tras año.",
     "## La referencia de la comparsa juvenil",
     "Los monitores ponen como modelo a la comparsa juvenil de Alcalá, que ya ha cantado en el Gran Teatro Falla de Cádiz. Reconocen que les queda mucho trabajo, pero dicen que de momento el grupo va bien. Detrás de cada actuación hay semanas para aprender letras, familiarizarse con las músicas y coordinarse en el escenario.",
-    "Las agrupaciones de la cantera tendrán su cita en la gala infantil del 22 de enero, dentro del <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>calendario del Carnaval de Alcalá 2027</a>, que arranca el 8 de enero con la merienda de la cantera. La Máscara de Oro de esta edición será para <a href='#mascara-oro-carnaval-2027-carlos-javier-garcia-pichon'>Carlos Javier García «Pichón»</a>.",
+    "Las agrupaciones de la cantera tendrán su cita en la gala infantil del 22 de enero, dentro del <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>calendario del Carnaval de Alcalá 2027</a>, que arranca el 8 de enero con la merienda de la cantera. La Máscara de Oro de esta edición será para Carlos Javier García «Pichón».",
     "<span class='howto'>Qué: ensayos de las agrupaciones infantiles de la Escuela de Carnaval de Alcalá de Guadaíra. Próximas citas de la cantera: merienda el 8 de enero y gala infantil con el concurso del cartel y el pregón infantil el 22 de enero de 2027. Información: Asociación Alcalareña de Carnaval.</span>"
    ],
    "seo": [
@@ -11782,7 +12016,7 @@ window.EP = {
     "La asociación avisa de que algunos horarios están todavía por confirmar y que los publicará más adelante.",
     "## Pregón y Máscara de Oro, el 16 de enero",
     "El primer acto es la Merienda Cantera, el viernes 8 de enero a las 16.00. El sábado 16 de enero, a las 20.00, llega uno de los días centrales: la presentación del cartel, la entrega de la Máscara de Oro a Carlos García, «Pichón», y el pregón del Carnaval 2027, a cargo de Juan Manuel Moreno Gandul.",
-    "La designación de Pichón como <a href='#mascara-oro-carnaval-2027-carlos-javier-garcia-pichon'>Máscara de Oro 2027</a> se conoció este fin de semana. La asociación le reconoce 40 años de trayectoria como autor de agrupaciones, desde que empezó en 1987 con «Los comecocos».",
+    "La designación de Pichón como Máscara de Oro 2027 se conoció este fin de semana. La asociación le reconoce 40 años de trayectoria como autor de agrupaciones, desde que empezó en 1987 con «Los comecocos».",
     "El carnaval infantil ocupa el viernes 22 de enero, desde las 16.00, y el domingo 24 de enero, desde las 15.00, con la Gala Infantil, el Concurso del Cartel infantil y el pregón infantil, que darán Pablo y Carmen Fernández Chacón.",
     "## Concurso, Hornazo y desfile",
     "El domingo 24 de enero, a las 12.00, se sortea el orden de actuación del XXXIX Concurso de Agrupaciones, que se celebrará entre el jueves 28 de enero y el sábado 6 de febrero. El calendario no detalla todavía el lugar del concurso.",
@@ -11874,7 +12108,7 @@ window.EP = {
     "El poomsae es la modalidad técnica del taekwondo: el deportista no combate con un rival, sino que ejecuta una secuencia fija de movimientos de ataque y defensa ante un panel de jueces, que puntúa la precisión, el equilibrio, la potencia y la expresión. Por eso las diferencias entre los finalistas se miden en décimas.",
     "El campeonato, que en el calendario federativo figura como el de 2027, reunía en la misma cita las pruebas de poomsae tradicional, freestyle, que añade música y acrobacias, y la modalidad adaptada para deportistas con discapacidad.",
     "La Delegación de Deportes del Ayuntamiento ha felicitado a los tres deportistas y al club por sus resultados. Alcalá+Deporte no ha detallado el número de participantes en cada categoría ni la puntuación de los alcalareños.",
-    "El bronce se suma a otros podios autonómicos de deportistas de Alcalá este otoño, como el de Álvaro Domínguez Mingorance, campeón de Andalucía de Motocross en 85 cc, o los dos <a href='#magia-ecuestre-subcampeones-copa-andalucia-doma-clasica-paraolimpica'>subcampeonatos de La Magia Ecuestre en doma clásica paralímpica</a>.",
+    "El bronce se suma a otros podios autonómicos de deportistas de Alcalá este otoño, como el de Álvaro Domínguez Mingorance, campeón de Andalucía de Motocross en 85 cc, o los dos subcampeonatos de La Magia Ecuestre en doma clásica paralímpica.",
     "<span class='howto'><b>Campeonato de Andalucía de Poomsae, Freestyle y Adaptado.</b> Sábado 28 de noviembre de 2026, Alameda (Málaga). Bronce en poomsae: Arturo Regadera Pastor e Isabel María Cubero Sánchez. Finalista júnior: Alba María Pérez Guardia. Club: Shiaolin OsBo Do Sport (Alcalá de Guadaíra).</span>"
    ],
    "seo": [
@@ -12010,7 +12244,7 @@ window.EP = {
     "El mismo Santo Entierro recuerda a sus hermanos que, para deducir en la declaración de la renta las cuotas y donativos pagados en 2026 por banco, deben comunicarlo a la mayordomía antes de que termine el año. La ley de mecenazgo permite deducir el 80 % de los primeros 250 euros y el 40 % del resto, que puede llegar al 45 % en aportaciones recurrentes. Quien ya hizo el trámite otros años no tiene que repetirlo salvo que cambien sus datos.",
     "La Hermandad de la Amargura celebró el sábado 28 de noviembre, en su casa hermandad, la igualá de la cuadrilla infantil y juvenil que portará al Niño Dios en su salida del 2 de enero por las calles de Alcalá. La convocatoria estaba abierta a menores de 18 años, con calzado blanco.",
     "## Cultos de este domingo",
-    "Este domingo 29 de noviembre, primer domingo de Adviento, la Hermandad del Águila celebra a las 11.00 en el Santuario una misa por todos los hermanos difuntos, en el último domingo del mes dedicado a los fieles difuntos. A la misma hora, la Tercera Palabra celebra en la parroquia de Santa María y San Miguel la función de Madre de Dios de los Ángeles, seguida del besamanos, como adelantó El Panadero al contar el <a href='#tercera-palabra-fajin-estado-mayor-virgen-angeles-capataz-besamanos'>fajín de Estado Mayor que ha recibido la Virgen</a>.",
+    "Este domingo 29 de noviembre, primer domingo de Adviento, la Hermandad del Águila celebra a las 11.00 en el Santuario una misa por todos los hermanos difuntos, en el último domingo del mes dedicado a los fieles difuntos. A la misma hora, la Tercera Palabra celebra en la parroquia de Santa María y San Miguel la función de Madre de Dios de los Ángeles, seguida del besamanos, como adelantó El Panadero al contar el fajín de Estado Mayor que ha recibido la Virgen.",
     "El Consejo de Hermandades mantiene abiertas las inscripciones para su Foro de Formación 2026-2027, que comienza el martes 1 de diciembre, según ha publicado en sus redes sociales.",
     "<span class='howto'><b>Próximas citas cofrades.</b> Domingo 29 de noviembre, 11.00: misa de difuntos de la Hermandad del Águila (Santuario) y función y besamanos de Madre de Dios de los Ángeles (Santa María y San Miguel). Martes 1 de diciembre: arranca el Foro de Formación del Consejo de Hermandades, con inscripción en el formulario que enlaza el Consejo en Facebook. Martes 8 de diciembre, 17.30: inauguración del Belén y exaltación de la Navidad del Dulce Nombre, a cargo de Santiago Cano González. Domingo 13 de diciembre, 12.00: igualá de costaleros de la Virgen de la Soledad, calle Nuestra Señora del Águila, 30.</span>"
    ],
@@ -12029,284 +12263,6 @@ window.EP = {
      "Adviento"
     ]
    ]
-  },
-  {
-   "id": "alumbrado-navidad-4-diciembre-plaza-almazara-r-que-r",
-   "sec": "cultura",
-   "kicker": "Navidad",
-   "iso": "2026-11-28",
-   "hora": "23:00",
-   "src": "Ana Isabel Jiménez (Facebook)",
-   "fuente_url": "https://www.facebook.com/1595493005932940/posts/1608759931272914",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá encenderá las luces de Navidad el viernes 4 de diciembre en la Plaza de La Almazara",
-   "sub": "La tarde empezará a las 16.30 con talleres infantiles y seguirá con un pasacalles de la Banda del Cristo de la Bondad, el encendido a las 19.00 y un concierto del Grupo R que R",
-   "caption": "Cartel del alumbrado de Navidad de Alcalá de Guadaíra, que se celebra el 4 de diciembre en la Plaza de La Almazara.",
-   "foto": "alumbrado-navidad-almazara-cartel-of.jpg",
-   "fotocredito": "Facebook de Ana Isabel Jiménez",
-   "encuadre": "contain",
-   "claves": [
-    "El alumbrado de Navidad de Alcalá de Guadaíra será el viernes 4 de diciembre de 2026 en la Plaza de La Almazara.",
-    "Las luces se encenderán a las 19.00, después de un pasacalles musical de la Banda del Cristo de la Bondad a las 18.00.",
-    "Habrá talleres infantiles desde las 16.30, actuación de Hits Kids a las 17.30 y concierto del Grupo R que R a las 19.30.",
-    "La programación incluye sorteos de bicicleta y de patinete."
-   ],
-   "body": [
-    "Alcalá de Guadaíra encenderá el alumbrado de Navidad el viernes 4 de diciembre en la Plaza de La Almazara, con una tarde de actividades que empezará a las 16.30 y terminará con un concierto del Grupo R que R. Así lo ha anunciado la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook, junto al cartel del acto.",
-    "El encendido de las luces está previsto a las 19.00. Media hora antes, a las 18.00, saldrá un pasacalles musical a cargo de la Banda del Cristo de la Bondad, la agrupación musical que llenó la parroquia de San Agustín con su concierto a la luz de las velas el pasado 21 de noviembre.",
-    "## Programa por horas",
-    "La tarde arrancará a las 16.30 con talleres infantiles de globoflexia y pintacaras. A las 17.30 actuará el grupo Hits Kids. Después del pasacalles y del encendido, el Grupo R que R ofrecerá un concierto a partir de las 19.30.",
-    "Según el cartel, durante la tarde se sortearán una bicicleta y un patinete. La alcaldesa habla en su publicación de «sorteos de bicicletas y patinetes». Ninguno de los dos textos explica cómo se participa en el sorteo ni a qué hora se hará.",
-    "El cartel lleva el escudo del Ayuntamiento de Alcalá de Guadaíra, que organiza el acto. El Ayuntamiento no ha publicado todavía en su web una nota sobre el alumbrado ni el resto de su programa de Navidad.",
-    "El encendido llega mientras la ciudad prepara otras citas navideñas. Las cabalgatas de Reyes de los barrios ya preparan la próxima edición, con coronaciones y reparto de papeletas de sitio, y el Ayuntamiento tiene abierta la inscripción del campus deportivo de Navidad para niños de 4 a 14 años.",
-    "<span class='howto'><b>Alumbrado de Navidad.</b> Viernes 4 de diciembre de 2026, Plaza de La Almazara. 16.30: talleres infantiles (globoflexia y pintacaras). 17.30: Hits Kids. 18.00: pasacalles de la Banda del Cristo de la Bondad. 19.00: encendido de las luces. 19.30: concierto del Grupo R que R. Sorteos de bicicleta y patinete. Organiza: Ayuntamiento de Alcalá de Guadaíra.</span>"
-   ],
-   "seo": [
-    "alumbrado-navidad-alcala-guadaira-plaza-almazara",
-    "Alumbrado de Navidad en Alcalá: 4 de diciembre, La Almazara",
-    "Alcalá de Guadaíra enciende las luces de Navidad el 4 de diciembre a las 19.00 en la Plaza de La Almazara, con talleres, pasacalles y concierto de R que R.",
-    [
-     "alumbrado de Navidad",
-     "Plaza de La Almazara",
-     "Banda del Cristo de la Bondad",
-     "Grupo R que R",
-     "Navidad en Alcalá",
-     "Ana Isabel Jiménez"
-    ]
-   ]
-  },
-  {
-   "id": "mascara-oro-carnaval-2027-carlos-javier-garcia-pichon",
-   "sec": "cultura",
-   "kicker": "Carnaval",
-   "iso": "2026-11-28",
-   "hora": "23:00",
-   "src": "Asociación Alcalareña de Carnaval (Facebook)",
-   "fuente_url": "https://www.facebook.com/1611768100989737/posts/1625626069603940",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Carlos Javier García «Pichón», Máscara de Oro del Carnaval de Alcalá 2027 tras 40 años de coplas",
-   "sub": "La Asociación Alcalareña de Carnaval reconoce a un autor que empezó en 1987 con su padre en «Los comecocos» y que ya recibió la primera Pluma de Oro en 2025",
-   "caption": "Imagen publicada por la Asociación Alcalareña de Carnaval con el anuncio de la Máscara de Oro 2027.",
-   "foto": "mascara-oro-2027-pichon-of.jpg",
-   "fotocredito": "Facebook de la Asociación Alcalareña de Carnaval",
-   "claves": [
-    "Carlos Javier García, «Pichón», es la Máscara de Oro del Carnaval de Alcalá de Guadaíra 2027.",
-    "Lo ha anunciado la Asociación Alcalareña de Carnaval, que celebrará con él sus 40 años en la fiesta.",
-    "Empezó en 1987 con su padre en «Los comecocos» y firma agrupaciones propias desde 1992.",
-    "En 2025 recibió la primera Pluma de Oro del Carnaval de Alcalá."
-   ],
-   "body": [
-    "El autor carnavalesco Carlos Javier García, conocido como «Pichón», será la Máscara de Oro del Carnaval de Alcalá de Guadaíra 2027. Lo ha anunciado este sábado 28 de noviembre la Asociación Alcalareña de Carnaval en su perfil de Facebook, que vincula el reconocimiento a los 40 años que cumple en la fiesta.",
-    "La asociación lo presenta como uno de los autores que más ha escrito sobre Alcalá. Según su publicación, García lleva toda la vida dedicado a la música y llevó esa formación al carnaval.",
-    "## De «Los comecocos» a «El Obrador»",
-    "Su recorrido empezó en 1987, junto a su padre, en la agrupación «Los comecocos». Hacia 1992 comenzó a firmar sus propias agrupaciones. Entre sus agrupaciones, la asociación cita «Los que nunca ganan», «Los paísas», «Los hippies», «La alegría de vivir», «Los flamencos de Doñana», «Los pelotas» y «Los Pataítas». Y entre sus comparsas, «Noche de América», «Noches de brujas», «La Hermandad» y «El Obrador».",
-    "No es su primer reconocimiento en la fiesta. En 2025 recibió la Pluma de Oro del Carnaval de Alcalá de Guadaíra, un premio que se entregaba entonces por primera vez.",
-    "La alcaldesa, Ana Isabel Jiménez, también ha felicitado a García en sus redes sociales. En su mensaje destaca los 40 años de dedicación del autor a una fiesta que, según escribe, forma parte de la cultura popular de la ciudad.",
-    "La Junta de Gobierno Local aprobó en su sesión del 20 de noviembre una subvención a la Asociación Alcalareña de Carnaval para sus talleres. La asociación no ha concretado todavía la fecha ni el lugar del acto en el que se entregará la Máscara de Oro 2027.",
-    "<span class='howto'><b>Máscara de Oro 2027.</b> Distinción de la Asociación Alcalareña de Carnaval a Carlos Javier García, «Pichón», por sus 40 años en el Carnaval de Alcalá de Guadaíra. Fecha de entrega: pendiente de anunciar.</span>"
-   ],
-   "seo": [
-    "mascara-oro-carnaval-alcala-2027-pichon",
-    "Máscara de Oro del Carnaval de Alcalá 2027 para «Pichón»",
-    "Carlos Javier García «Pichón», autor de agrupaciones y comparsas desde 1987, recibe la Máscara de Oro del Carnaval de Alcalá de Guadaíra 2027 por 40 años.",
-    [
-     "Carnaval de Alcalá",
-     "Máscara de Oro",
-     "Carlos Javier García Pichón",
-     "Asociación Alcalareña de Carnaval",
-     "Pluma de Oro",
-     "comparsas"
-    ]
-   ]
-  },
-  {
-   "id": "magia-ecuestre-subcampeones-copa-andalucia-doma-clasica-paraolimpica",
-   "sec": "deportes",
-   "kicker": "Hípica",
-   "iso": "2026-11-28",
-   "hora": "23:00",
-   "src": "Ana Isabel Jiménez (Facebook)",
-   "fuente_url": "https://www.facebook.com/1595493005932940/posts/1608970994585141",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Dos jinetes de La Magia Ecuestre, subcampeones en la XII Copa de Andalucía de Doma Clásica Paraolímpica",
-   "sub": "Jesús y Raúl, de la asociación alcalareña de terapias con caballos, logran dos segundos puestos en la final del campeonato",
-   "caption": "Los dos jinetes de La Magia Ecuestre con sus trofeos en la final de la XII Copa de Andalucía de Doma Clásica Paraolímpica.",
-   "foto": "magia-ecuestre-doma-paraolimpica-of.jpg",
-   "fotocredito": "Facebook de Ana Isabel Jiménez",
-   "claves": [
-    "Dos jinetes de la Asociación Alcalareña de Terapias La Magia Ecuestre han sido subcampeones en la final de la XII Copa de Andalucía de Doma Clásica Paraolímpica.",
-    "Los deportistas son Jesús y Raúl; la publicación no da sus apellidos ni las categorías en las que compitieron.",
-    "La alcaldesa, Ana Isabel Jiménez, ha felicitado a los jinetes y al equipo de la asociación en sus redes sociales."
-   ],
-   "body": [
-    "Dos jinetes de la Asociación Alcalareña de Terapias La Magia Ecuestre, Jesús y Raúl, han conseguido sendos subcampeonatos en la final de la XII Copa de Andalucía de Doma Clásica Paraolímpica. Lo ha dado a conocer este sábado 28 de noviembre la alcaldesa de Alcalá de Guadaíra, Ana Isabel Jiménez, en su perfil de Facebook.",
-    "La publicación muestra a los dos deportistas con sus trofeos en una pista cubierta, con público en las gradas. El mensaje no detalla dónde ni cuándo se disputó la final, en qué categorías compitieron ni cuántos jinetes tomaron parte en ellas.",
-    "La doma clásica es la disciplina de la hípica en la que jinete y caballo ejecutan una serie de ejercicios que puntúan los jueces. Su versión adaptada, la paradoma, es la modalidad ecuestre del programa paralímpico.",
-    "## Una asociación de terapias con caballos",
-    "La Magia Ecuestre es una asociación alcalareña que trabaja con terapias asistidas con caballos. En su mensaje, la alcaldesa reconoce el trabajo de su equipo y defiende el deporte como «una herramienta de inclusión, crecimiento y oportunidades». También dedica una mención especial a Marisma, por su papel en el camino de los dos jinetes.",
-    "Jiménez describe los dos subcampeonatos como el reflejo del «esfuerzo, constancia, talento y afán de superación» de Jesús y Raúl, y termina su felicitación con un «¡Qué orgullo para Alcalá contar con personas y entidades como vosotros!».",
-    "El resultado se suma a otros logros recientes de deportistas alcalareños en campeonatos andaluces, como el de Álvaro Domínguez Mingorance, campeón de Andalucía de motocross en 85 cc.",
-    "<span class='howto'><b>Copa de Andalucía de Doma Clásica Paraolímpica.</b> XII edición. Resultado de La Magia Ecuestre: dos subcampeonatos (Jesús y Raúl). Fuente: perfil de Facebook de la alcaldesa de Alcalá de Guadaíra, 28 de noviembre de 2026.</span>"
-   ],
-   "seo": [
-    "magia-ecuestre-subcampeones-doma-clasica-paraolimpica",
-    "La Magia Ecuestre, subcampeona de doma paraolímpica",
-    "Dos jinetes de la asociación alcalareña La Magia Ecuestre logran dos subcampeonatos en la XII Copa de Andalucía de Doma Clásica Paraolímpica en noviembre.",
-    [
-     "La Magia Ecuestre",
-     "doma clásica",
-     "deporte adaptado",
-     "Copa de Andalucía",
-     "hípica",
-     "Alcalá de Guadaíra"
-    ]
-   ]
-  },
-  {
-   "id": "tercera-palabra-fajin-estado-mayor-virgen-angeles-capataz-besamanos",
-   "sec": "hermandades",
-   "kicker": "Tercera Palabra",
-   "iso": "2026-11-28",
-   "hora": "23:00",
-   "src": "Hermandad de la Tercera Palabra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1131681099478430/posts/1144150101564863",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La Virgen de los Ángeles de la Tercera Palabra recibe un fajín de Estado Mayor antes de su besamanos",
-   "sub": "Un joven hermano regala la pieza celeste de la Escuela de Guerra durante el triduo; la hermandad renueva además a Javier Baltasar Leiva como capataz del misterio",
-   "caption": "Madre de Dios de los Ángeles, con el fajín celeste de Estado Mayor, junto al hermano que lo ha regalado.",
-   "foto": "tercera-palabra-fajin-estado-mayor-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Tercera Palabra",
-   "claves": [
-    "Madre de Dios de los Ángeles, de la Hermandad de la Tercera Palabra, ha recibido un fajín celeste de Estado Mayor de la Escuela de Guerra de Madrid.",
-    "Lo ha regalado Roberto Encabo Roldán, del grupo joven, durante el triduo de la Virgen.",
-    "La hermandad ha renovado a Javier Baltasar Leiva como capataz del paso de misterio para el Lunes Santo.",
-    "El domingo 29 de noviembre hay función solemne a las 11.00 y después besamanos de la Virgen."
-   ],
-   "body": [
-    "La Hermandad de la Tercera Palabra de Alcalá de Guadaíra ha incorporado al ajuar de Madre de Dios de los Ángeles un fajín celeste de Estado Mayor de la Escuela de Guerra de Madrid. Lo ha regalado durante el triduo el hermano Roberto Encabo Roldán, del grupo joven, según ha informado la hermandad en su perfil de Facebook.",
-    "La hermandad explica que la pieza está confeccionada según los pliegos técnicos que publica el Ejército de Tierra. Se entregó en su estuche original, decorado con el escudo del Estado Mayor serigrafiado en dorado. El fajín se suma al fajín rojo de general de división que otro hermano, Ramón, regaló a la Virgen hace dos años.",
-    "## Renovado el capataz del misterio",
-    "La hermandad también ha comunicado que su hermano Javier Baltasar Leiva recibió el viernes 27 de noviembre el acta de renovación de su nombramiento como capataz del paso de misterio para el próximo Lunes Santo. El acto se celebró con su familia y con su equipo de capataces, al que la hermandad ha extendido su felicitación.",
-    "Con su felicitación, la hermandad recuerda que el trabajo de ese equipo es el que permite que cada Lunes Santo el Señor de San Miguel recorra las calles de Alcalá.",
-    "## Función y besamanos",
-    "Los cultos a Madre de Dios de los Ángeles terminan este domingo 29 de noviembre, primer domingo de Adviento. A las 11.00 se celebrará la función solemne en la parroquia de Santa María y San Miguel y, al terminar, la Virgen quedará expuesta en besamanos. Durante el triduo, la imagen ha estado vestida por José Antonio Grande de León.",
-    "La hermandad ya había anunciado estos cultos en la agenda cofrade de la semana, junto a la zambomba del Rosario y el foro de formación del Consejo de Hermandades.",
-    "<span class='howto'><b>Función y besamanos.</b> Domingo 29 de noviembre de 2026, 11.00, parroquia de Santa María y San Miguel. Al terminar la función, besamanos de Madre de Dios de los Ángeles.</span>"
-   ],
-   "seo": [
-    "tercera-palabra-fajin-estado-mayor-virgen-angeles",
-    "Fajín de Estado Mayor para la Virgen de los Ángeles",
-    "La Virgen de los Ángeles de la Tercera Palabra de Alcalá recibe un fajín celeste de Estado Mayor; el domingo 29 hay función a las 11.00 y besamanos.",
-    [
-     "Hermandad de la Tercera Palabra",
-     "Madre de Dios de los Ángeles",
-     "besamanos",
-     "Lunes Santo",
-     "Javier Baltasar Leiva",
-     "San Miguel"
-    ]
-   ]
-  },
-  {
-   "id": "ies-hienipa-bioclimatizacion-fotovoltaica-adjudicacion-392341-euros",
-   "sec": "alcala",
-   "kicker": "Educación",
-   "iso": "2026-11-28",
-   "src": "Junta de Andalucía",
-   "fuente_url": "https://www.juntadeandalucia.es/organismos/educacion/servicios/actualidad/noticias/detalle/698326.html",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La Junta adjudica por 392.341 euros la refrigeración y la ampliación solar del IES Hienipa de Alcalá",
-   "sub": "Las obras, de cuatro meses, enfriarán 42 dependencias del instituto y elevarán su instalación fotovoltaica de 60 a 100 kilovatios",
-   "caption": "Alumnado del IES Hienipa de Alcalá de Guadaíra durante una clase, en una imagen de archivo.",
-   "foto": "hienipa-construccion-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "La Agencia Pública Andaluza de Educación ha adjudicado a Vivendio Sostenibilidad Energética S.L. las obras de bioclimatización del IES Hienipa por 392.341,21 euros.",
-    "El plazo de ejecución es de cuatro meses y la actuación refrigerará 3.363,69 metros cuadrados repartidos en 42 dependencias que hoy no tienen climatización.",
-    "La instalación fotovoltaica del centro pasará de 60 a 100 kilovatios y producirá unos 164.000 kWh al año para autoconsumo.",
-    "La obra forma parte de la segunda fase del programa andaluz de Bioclimatización y Energías Renovables, cofinanciado con fondos FEDER 2021-2027."
-   ],
-   "body": [
-    "La Consejería de Educación ha adjudicado por 392.341,21 euros las obras para instalar refrigeración y ampliar las placas solares del IES Hienipa de Alcalá de Guadaíra. La empresa Vivendio Sostenibilidad Energética S.L. tendrá cuatro meses para ejecutarlas, según la nota publicada el viernes 27 de noviembre por la Junta de Andalucía.",
-    "La adjudicación la ha hecho pública la Agencia Pública Andaluza de Educación, que es el organismo que contrata y ejecuta las obras en los centros educativos públicos, en el <a href='https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/perfiles-licitaciones/detalle-licitacion?idExpediente=1013860'>Perfil del Contratante</a> de la Junta.",
-    "## Refrigeración en 42 dependencias",
-    "La obra instalará refrigeración adiabática en los espacios del instituto que hoy no tienen climatización. Este sistema enfría el aire mediante la evaporación de agua. En total, la actuación alcanzará 3.363,69 metros cuadrados repartidos en 42 dependencias, entre ellas aulas, talleres, laboratorios, la biblioteca y el gimnasio.",
-    "La segunda parte del contrato afecta a la energía. El centro ya tiene una instalación fotovoltaica de 60 kilovatios de potencia, que se ampliará hasta los 100 kilovatios con las placas y las adaptaciones que hagan falta. La Junta calcula que producirá unos 164.000 kilovatios hora al año, que se destinarán al consumo del propio instituto, con la posibilidad de verter a la red la energía sobrante.",
-    "La actuación está incluida en la segunda fase del programa de Bioclimatización y Energías Renovables de los centros educativos públicos de Andalucía, que ejecuta la Agencia Pública Andaluza de Educación. Cuenta con cofinanciación europea del marco FEDER 2021-2027.",
-    "## Calendario sin concretar",
-    "La nota de la Junta no indica cuándo empezarán los trabajos ni cómo se compaginarán con la actividad del centro durante el curso.",
-    "El IES Hienipa es uno de los institutos públicos de la ciudad e imparte formación profesional, como el ciclo de Técnico en Construcción del que informó El Panadero a principios de mes.",
-    "<span class='howto'><b>Obras en el IES Hienipa.</b> Adjudicataria: Vivendio Sostenibilidad Energética S.L. Importe: 392.341,21 euros. Plazo: cuatro meses, sin fecha de inicio publicada. Alcance: refrigeración adiabática en 42 dependencias (3.363,69 m²) y ampliación de la fotovoltaica de 60 a 100 kW. Financiación: Junta de Andalucía con fondos FEDER 2021-2027. Expediente en el Perfil del Contratante de la Junta (número 1013860).</span>"
-   ],
-   "seo": [
-    "ies-hienipa-bioclimatizacion-placas-solares-adjudicacion",
-    "IES Hienipa: 392.341 euros en refrigeración y placas solares",
-    "La Junta adjudica a Vivendio la refrigeración adiabática y la ampliación fotovoltaica del IES Hienipa de Alcalá de Guadaíra, con cuatro meses de plazo.",
-    [
-     "IES Hienipa",
-     "bioclimatización",
-     "Agencia Pública Andaluza de Educación",
-     "placas solares",
-     "fondos FEDER",
-     "centros educativos"
-    ]
-   ],
-   "hora": "06:57"
-  },
-  {
-   "id": "soberano-poder-antonio-leon-hermano-mayor-via-crucis-consejo-reglas",
-   "sec": "hermandades",
-   "kicker": "Hermandades",
-   "iso": "2026-11-28",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=bFA4T7YZ-lI&t=25s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Antonio León fija sus prioridades en el Soberano Poder: el Vía Crucis del Consejo, las reglas y el paso",
-   "sub": "El nuevo hermano mayor, del grupo fundador de la hermandad, gobierna con una junta de 34 personas y no prevé cambios de capataz ni de vestidor",
-   "caption": "Antonio León Donoso, hermano mayor de la Hermandad del Soberano Poder, durante la entrevista en el programa Alcalá Cofrade.",
-   "foto": "soberano-poder-antonio-leon-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Antonio León Donoso es hermano mayor de la Hermandad del Soberano Poder desde la toma de posesión del 15 de noviembre de 2026.",
-    "Su primera prioridad es el Vía Crucis del Consejo de Hermandades de la próxima Cuaresma, que irá acompañado de un proyecto de caridad que la hermandad presentará en enero.",
-    "La junta quiere actualizar las reglas, aprobadas en 2008, y seguir con el paso del Señor y el palio sin cambiar la línea artística aprobada.",
-    "León mantiene a los capataces y al vestidor y no prevé optar a un segundo mandato."
-   ],
-   "body": [
-    "Antonio León Donoso, hermano mayor de la Hermandad del Soberano Poder de Alcalá de Guadaíra desde el 15 de noviembre, tiene como primeras tareas el Vía Crucis del Consejo de Hermandades, la reforma de las reglas de 2008 y el paso del Señor. Lo explicó en el programa Alcalá Cofrade del jueves 26 de noviembre.",
-    "León forma parte del grupo que fundó la corporación de la barriada de Pablo VI. Entró por primera vez en la junta hacia 1998, cuando todavía era una asociación cultural, y ha sido mayordomo, conciliario y teniente de hermano mayor. Los últimos cuatro años, con Jaime Otero al frente, llevó el estandarte en la cofradía. «Para mí, sobre todo, esto es un privilegio», dijo a El Panadero sobre el cargo.",
-    "El relevo se pactó entre los dos, que son compadres. Según León, hace cuatro años no se presentó por sus condiciones de trabajo y Otero dio el paso; esta vez le preguntó si pensaba seguir y Otero le cedió el turno. En la hermandad ningún hermano mayor ha repetido mandato, y León tampoco tiene intención de hacerlo, aunque las reglas lo permiten.",
-    "## El Vía Crucis del Consejo",
-    "La cita más cercana es el Vía Crucis del Consejo General de Hermandades y Cofradías, que esta Cuaresma corresponde al Soberano Poder. La hermandad ha creado una comisión para organizarlo y quiere que participen, además de los costaleros, el resto de los hermanos. Por coincidir con ese acto, no celebrará este año su vía crucis externo, aunque prepara otro culto para el sábado que le tocaba.",
-    "El Vía Crucis irá acompañado de un proyecto de caridad, como ya hizo la hermandad la vez anterior que le correspondió. Lo presentará a los hermanos en enero.",
-    "## Reglas, archivo y patrimonio",
-    "León gobierna con una junta de 34 personas entre oficiales y auxiliares, organizada en diputaciones que trabajan por separado y ponen en común sus propuestas. Entre los planes figuran actualizar las reglas, aprobadas en 2008, y recopilar la historia de la corporación de cara a su futuro 25 aniversario.",
-    "En patrimonio, al paso del Señor le quedan el dorado, el juego de luces, los candelabros auxiliares, las cartelas y la imaginería de la canastilla. El palio seguirá el proyecto de David Calleja aprobado por los hermanos: «hasta ahora no tenemos motivo para cambiarla», afirmó sobre la línea artística. La junta quiere dedicar también parte de la inversión a conservar lo que ya tiene.",
-    "No habrá cambios en los cargos de confianza: siguen los mismos capataces y el mismo vestidor. Otero, según León, quiere volcarse ahora en su cuadrilla como capataz. León quiere que la carga se reparta para que nadie se desgaste: «Si el listón lo subes muy alto, todo el mundo no está dispuesto a hipotecar su vida».",
-    "## Más citas cofrades",
-    "Un grupo de 83 personas de la hermandad viaja este fin de semana a Fátima, y el 4 de diciembre la corporación organiza una zambomba con Cáritas parroquial de San Mateo. En otras hermandades, la de San Mateo ha informado en su perfil de Facebook de que se reunió con el delegado diocesano de Hermandades y Cofradías, Marcelino Manzano, para tratar la futura incorporación de una nueva imagen de San Fernando. La Divina Misericordia celebra este sábado su XIII zambomba en el Cortijo Payar, y el Santo Entierro traslada a este sábado 28 su misa de hermandad, que coincide con la de San Judas Tadeo.",
-    "<span class='howto'><b>Hermandad del Soberano Poder.</b> Sede: parroquia de San Mateo (Pablo VI). Hermano mayor: Antonio León Donoso, desde el 15 de noviembre de 2026. Próximas citas: zambomba con Cáritas parroquial de San Mateo, 4 de diciembre; primera reunión con el resto de hermanos mayores, 17 de diciembre. La toma de posesión, en esta información. Entrevista completa en el canal de YouTube de MiGuadaíraTV (Alcalá Cofrade, 26 de noviembre, parte 3).</span>"
-   ],
-   "seo": [
-    "soberano-poder-antonio-leon-hermano-mayor-prioridades",
-    "Soberano Poder: las prioridades de Antonio León",
-    "Antonio León, nuevo hermano mayor del Soberano Poder de Alcalá, prepara el Vía Crucis del Consejo, la reforma de las reglas de 2008 y el paso del Señor.",
-    [
-     "Hermandad del Soberano Poder",
-     "Antonio León Donoso",
-     "Vía Crucis del Consejo",
-     "Pablo VI",
-     "Semana Santa de Alcalá",
-     "parroquia de San Mateo"
-    ]
-   ],
-   "hora": "06:57"
   }
  ]
 };
