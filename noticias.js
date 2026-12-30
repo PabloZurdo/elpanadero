@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "banda-alcala-concierto-navidad-19-diciembre-dos-sesiones-auditorio",
-    "fecha": "2026-12-15"
-   },
    {
     "id": "afar-vivienda-acogida-reforma-obramat-voluntarios-alcala",
     "fecha": "2026-12-16"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "comparsa-juvenil-alcala-la-ultima-hoja-falla-23-enero-chirigota-infantil-trabuco",
     "fecha": "2026-12-29"
+   },
+   {
+    "id": "personajes-solidarios-soberano-poder-juguetes-hospital-virgen-macarena-28-diciembre",
+    "fecha": "2026-12-30"
    }
   ]
  },
@@ -138,7 +138,7 @@ window.EP = {
    "cuando": "Vie 15 y sáb 16 ene, 21.00",
    "que": "Semifinales del III Concurso de Canción Andaluza (entrada libre hasta completar aforo; final, el 31 ene)",
    "donde": "Peña Flamenca La Soleá",
-   "noticia": null,
+   "noticia": "iii-concurso-cancion-andaluza-alcala-semifinales-15-16-enero-final-31-gutierrez-alba",
    "hasta": "2027-01-16"
   },
   {
@@ -159,7 +159,7 @@ window.EP = {
    "cuando": "Hasta 31 dic",
    "que": "Recogida de juguetes de Matacandela y Personajes Solidarios del Soberano Poder para el Hospital Virgen Macarena",
    "donde": "Matacandela, calle Gamazo, 16 (Sevilla)",
-   "noticia": "belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre",
+   "noticia": "personajes-solidarios-soberano-poder-juguetes-hospital-virgen-macarena-28-diciembre",
    "hasta": "2026-12-31"
   },
   {
@@ -359,7 +359,7 @@ window.EP = {
   },
   {
    "cuando": "Dom 3 ene, 12.30",
-   "que": "«Sones de la Cabalgata», concierto de la Banda Académica (gratis)",
+   "que": "«Sones de Cabalgata», concierto de la Banda Académica (gratis)",
    "donde": "La Plazuela",
    "noticia": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
    "hasta": "2027-01-03"
@@ -461,9 +461,462 @@ window.EP = {
    "donde": "Centro comercial Los Alcores",
    "noticia": "paco-pena-exposicion-pintura-centro-comercial-los-alcores-alcala-navidad-2026",
    "hasta": "2027-01-05"
+  },
+  {
+   "cuando": "Jue 31 dic",
+   "que": "Último día para renunciar a los módulos en 2027 o volver a ellos",
+   "donde": "Agencia Tributaria",
+   "noticia": "verifactu-aplazado-octubre-2028-autonomos-modulos-plazo-31-diciembre-alcala",
+   "hasta": "2026-12-31"
+  },
+  {
+   "cuando": "Sáb 2 y dom 3 ene, 18.00-20.00",
+   "que": "Pasacalles de un Rey Mago con charanga",
+   "donde": "Centro comercial Parque Guadaíra",
+   "noticia": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
+   "hasta": "2027-01-03"
+  },
+  {
+   "cuando": "Sáb 9 ene, 17.00",
+   "que": "«Solidarity Talent», gala a beneficio de Personajes Solidarios (7 euros)",
+   "donde": "Teatro Gutiérrez de Alba",
+   "noticia": "personajes-solidarios-soberano-poder-juguetes-hospital-virgen-macarena-28-diciembre",
+   "hasta": "2027-01-09"
+  },
+  {
+   "cuando": "Sáb 9 ene, 17.30 y 20.30",
+   "que": "«Los 3 Tenores», humor con Comandante Lara",
+   "donde": "Auditorio Riberas del Guadaíra",
+   "noticia": "el-brujo-segunda-venida-cristo-auditorio-riberas-guadaira-22-enero-programacion-enero-2027",
+   "hasta": "2027-01-09"
+  },
+  {
+   "cuando": "Sáb 16 ene, 18.00",
+   "que": "«Un paseo por Disney», con Mireia Montávez (desde 12 euros)",
+   "donde": "Auditorio Riberas del Guadaíra",
+   "noticia": "el-brujo-segunda-venida-cristo-auditorio-riberas-guadaira-22-enero-programacion-enero-2027",
+   "hasta": "2027-01-16"
+  },
+  {
+   "cuando": "Mié 20 ene, 19.00",
+   "que": "Taller sobre Las Sinsombrero y presentación de «Lunas de plata», de Elvira Almela (gratis)",
+   "donde": "Biblioteca Editor José Manuel Lara",
+   "noticia": "el-brujo-segunda-venida-cristo-auditorio-riberas-guadaira-22-enero-programacion-enero-2027",
+   "hasta": "2027-01-20"
+  },
+  {
+   "cuando": "Vie 22 ene, 21.00",
+   "que": "El Brujo: «La segunda venida de Cristo o el yoga de Jesús» (desde 20 euros)",
+   "donde": "Auditorio Riberas del Guadaíra",
+   "noticia": "el-brujo-segunda-venida-cristo-auditorio-riberas-guadaira-22-enero-programacion-enero-2027",
+   "hasta": "2027-01-22"
+  },
+  {
+   "cuando": "Sáb 23 ene, 20.00",
+   "que": "David Navarro: «Eso es!» (18 euros)",
+   "donde": "Auditorio Riberas del Guadaíra",
+   "noticia": "el-brujo-segunda-venida-cristo-auditorio-riberas-guadaira-22-enero-programacion-enero-2027",
+   "hasta": "2027-01-23"
+  },
+  {
+   "cuando": "Dom 24 ene, 18.00",
+   "que": "Tributo musical a «La Bella y la Bestia» (12 euros)",
+   "donde": "Explanada del Auditorio Riberas del Guadaíra",
+   "noticia": "el-brujo-segunda-venida-cristo-auditorio-riberas-guadaira-22-enero-programacion-enero-2027",
+   "hasta": "2027-01-24"
+  },
+  {
+   "cuando": "Sáb 30 ene, 17.00 y 19.00",
+   "que": "Gala de invierno de Bold Dance, «Protocol: Zero»",
+   "donde": "Auditorio Riberas del Guadaíra",
+   "noticia": "el-brujo-segunda-venida-cristo-auditorio-riberas-guadaira-22-enero-programacion-enero-2027",
+   "hasta": "2027-01-30"
+  },
+  {
+   "cuando": "Dom 31 ene, 12.00",
+   "que": "Final del III Concurso de Canción Andaluza (con invitación)",
+   "donde": "Teatro Gutiérrez de Alba",
+   "noticia": "iii-concurso-cancion-andaluza-alcala-semifinales-15-16-enero-final-31-gutierrez-alba",
+   "hasta": "2027-01-31"
   }
  ],
  "noticias": [
+  {
+   "id": "descuentos-transporte-publico-2027-alcala-autobuses-consorcio-junta-primer-semestre",
+   "sec": "alcala",
+   "kicker": "Transporte",
+   "iso": "2026-12-30",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Junta de Andalucía",
+   "fuente_url": "https://www.juntadeandalucia.es/presidencia/portavoz/infraestructuras/221714/JuntadeAndalucia/ConsejodeGobierno",
+   "title": "El autobús entre Alcalá y Sevilla mantendrá los descuentos con tarjeta hasta el 30 de junio de 2027",
+   "sub": "La rebaja general sigue en el 40 %, a medias entre el Estado y la Junta; los menores de 15 años viajarán gratis",
+   "caption": "Interior de un tren del Metro de Sevilla, donde también se aplican los descuentos, en una imagen de archivo de la Junta.",
+   "foto": "metro-sevilla-descuentos-transporte-2027-junta-of.jpg",
+   "fotocredito": "Junta de Andalucía",
+   "claves": [
+    "La Junta de Andalucía mantiene durante el primer semestre de 2027 sus descuentos adicionales en los abonos y tarjetas de transporte público.",
+    "La rebaja general es del 40 %, la mitad a cargo del Estado y la otra mitad de la Junta.",
+    "Los menores de 15 años seguirán viajando gratis y los jóvenes de hasta 30 tendrán un 50 % con la Tarjeta Joven.",
+    "El viaje de Alcalá a Sevilla cuesta hoy 1,80 euros con billete sencillo y 0,73 con la tarjeta del Consorcio."
+   ],
+   "body": [
+    "Los vecinos de Alcalá de Guadaíra que viajan en los autobuses del Consorcio de Transporte Metropolitano del Área de Sevilla conservarán los descuentos con tarjeta durante el primer semestre de 2027. El Consejo de Gobierno de la Junta de Andalucía aprobó el martes 29 de diciembre de 2026 la continuidad de sus bonificaciones desde el 1 de enero.",
+    "La rebaja general seguirá en el 40 %. El Ministerio de Transportes pone un 20 % y la Junta, el otro 20 %. Los menores de 15 años viajarán gratis y los jóvenes de hasta 30 años tendrán un descuento del 50 % con la Tarjeta Joven.",
+    "## Cuánto cuesta ir de Alcalá a Sevilla",
+    "El Consorcio cobra por saltos, que son los cambios de zona. Entre el núcleo urbano de Alcalá, que está en la zona C, y Sevilla, en la A, hay dos. <a href='https://siu.ctas.ctan.es/es/tarifa.php' target='_blank' rel='noopener'>Según las tarifas publicadas en su web</a>, vigentes desde el 1 de julio de 2025, ese viaje cuesta 1,80 euros con billete sencillo y 0,73 euros con la tarjeta.",
+    "Dentro de la misma zona, el precio es de 1,55 euros con billete y 0,61 con tarjeta. En el autobús urbano de Alcalá, la misma tabla recoge 1,20 euros el billete y 0,75 con la tarjeta del Consorcio.",
+    "Varias líneas metropolitanas unen Alcalá con Sevilla: la M-121, la M-122 directa y la M-123, que pasa por Quintillo. También están la M-120 a Torreblanca, la M-104 al Hospital de Valme y la M-123B a la Universidad Pablo de Olavide.",
+    "## Dónde se aplican",
+    "Las bonificaciones solo valen para abonos y títulos de varios viajes: la tarjeta verde y la Tarjeta Joven de los consorcios, los bonos de los metros y los abonos de otros operadores interurbanos que los tengan. El billete sencillo queda fuera. Se suman a los descuentos permanentes que paga la Junta.",
+    "## Qué pasará desde julio",
+    "La Junta garantiza estas ayudas solo hasta el final del primer semestre. Decidirá sobre la segunda mitad del año cuando conozca la financiación del Estado. El real decreto-ley que las regula, el 45/2026, de 24 de noviembre, permite revisar entonces el descuento estatal del 20 % y rebajarlo hasta diez puntos.",
+    "<span class='howto'><b>Descuentos desde el 1 de enero de 2027.</b> General: 40 %. Hasta 30 años, con Tarjeta Joven: 50 %. Menores de 15 años: gratis. <b>Información.</b> Consorcio de Transporte Metropolitano del Área de Sevilla, teléfono 955 038 665 y web siu.ctas.ctan.es.</span>"
+   ],
+   "seo": [
+    "descuentos-transporte-publico-alcala-sevilla-2027",
+    "Autobús Alcalá-Sevilla: descuentos de transporte en 2027",
+    "La Junta mantiene hasta junio de 2027 los descuentos del transporte público: 40 % general, 50 % para jóvenes y gratis para menores de 15 en Alcalá.",
+    [
+     "transporte público",
+     "Consorcio de Transporte Metropolitano",
+     "autobús Alcalá-Sevilla",
+     "Tarjeta Joven",
+     "Junta de Andalucía",
+     "descuentos 2027"
+    ]
+   ]
+  },
+  {
+   "id": "pensiones-2027-subida-3-5-minimas-no-contributivas-ayuda-junta-201-euros-alcala",
+   "sec": "economia",
+   "kicker": "Pensiones",
+   "iso": "2026-12-30",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "La Moncloa",
+   "fuente_url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/paginas/2026/171226-revalorizacion-pensiones.aspx",
+   "title": "Las pensiones suben un 3,5 % el 1 de enero y la Junta pagará 201,64 euros a las no contributivas",
+   "sub": "Las mínimas y las no contributivas aumentan entre un 8,8 % y un 14,2 %; ninguna de las dos subidas hay que solicitarla",
+   "caption": "Subida de las pensiones en 2027, con datos del Gobierno de España y de la Junta de Andalucía.",
+   "foto": "pensiones-2027-subida-grafico.jpg",
+   "fotocredito": "Gráfico de El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "Las pensiones contributivas y las de Clases Pasivas suben un 3,5 % desde el 1 de enero de 2027.",
+    "La pensión mínima de una persona de 65 años o más sin cónyuge será de 14.266 euros al año.",
+    "Las pensiones no contributivas de jubilación e invalidez quedan en 10.045 euros anuales.",
+    "La Junta añadirá un pago único de 201,64 euros a quienes cobran una no contributiva, en el primer trimestre."
+   ],
+   "body": [
+    "Los pensionistas de Alcalá de Guadaíra, como los del resto de España, cobrarán un 3,5 % más desde el 1 de enero de 2027 si su pensión es contributiva o de Clases Pasivas. Las mínimas y las no contributivas suben más, entre un 8,8 % y un 14,2 %. El real decreto-ley que lo regula ya está convalidado por la Diputación Permanente del Congreso.",
+    "La subida general sale de la inflación media registrada entre diciembre de 2025 y noviembre de 2026. Se aplica sobre el importe que tenga cada pensión el 31 de diciembre. Según el Gobierno, quien cobra la pensión media de jubilación recibirá unos 774,5 euros más en todo el año.",
+    "## Mínimas y no contributivas",
+    "La pensión mínima para quienes tienen 65 años o más y no tienen cónyuge queda en 14.266 euros al año. Con cónyuge a cargo sube a 20.088,60 euros. Para los jubilados menores de esa edad sin cónyuge es de 13.347,60 euros.",
+    "Las pensiones no contributivas de jubilación e invalidez tendrán un importe de 10.045 euros anuales. El Ingreso Mínimo Vital sube un 14,1 %. El complemento para reducir la brecha de género pasa a 38,20 euros al mes por hijo.",
+    "La pensión pública más alta que se podrá cobrar entre las que se reconozcan en 2027 será de 3.481 euros al mes.",
+    "## El pago extra de la Junta",
+    "La Junta de Andalucía aprobó el martes 29 de diciembre <a href='https://www.juntadeandalucia.es/presidencia/portavoz/social/221718/JuntadeAndalucia/ConsejodeGobierno' target='_blank' rel='noopener'>una ayuda extraordinaria de 201,64 euros</a> para quienes cobran una pensión no contributiva de jubilación o incapacidad. Es un 5 % más que la anterior y se abonará de una sola vez en el primer trimestre de 2027. Hay que ser titular de la pensión el 31 de diciembre de 2026 y seguir siéndolo cuando se haga el pago.",
+    "Los beneficiarios del Fondo de Asistencia Social y del Subsidio de Garantía de Ingresos Mínimos recibirán 1.950,10 euros al año, repartidos en cuatro pagas: marzo, junio, septiembre y diciembre.",
+    "<span class='howto'><b>¿Hay que pedirlo?</b> No. La ayuda de la Junta se ingresa de oficio, por transferencia. La subida estatal se aplica desde el 1 de enero y la Seguridad Social envía cada año una carta a cada pensionista con la cuantía exacta.</span>"
+   ],
+   "seo": [
+    "subida-pensiones-2027-minimas-no-contributivas-andalucia",
+    "Pensiones 2027: subida del 3,5 % y ayuda de la Junta",
+    "Las pensiones suben un 3,5 % el 1 de enero de 2027 y las mínimas, hasta un 14,2 %. La Junta pagará 201,64 euros a quien cobra una no contributiva.",
+    [
+     "pensiones 2027",
+     "pensiones no contributivas",
+     "pensión mínima",
+     "Ingreso Mínimo Vital",
+     "Junta de Andalucía",
+     "Seguridad Social"
+    ]
+   ]
+  },
+  {
+   "id": "verifactu-aplazado-octubre-2028-autonomos-modulos-plazo-31-diciembre-alcala",
+   "sec": "economia",
+   "kicker": "Autónomos",
+   "iso": "2026-12-30",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Agencia Tributaria",
+   "fuente_url": "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html",
+   "title": "VeriFactu no llega el 1 de enero: empresas y autónomos de Alcalá tienen hasta octubre de 2028",
+   "sub": "Este jueves, 31 de diciembre, acaba el plazo extraordinario para entrar o salir del sistema de módulos en 2027",
+   "caption": "Fechas de la adaptación a VeriFactu y del plazo de módulos, con datos del BOE y de la Agencia Tributaria.",
+   "foto": "verifactu-plazos-2028-modulos-grafico.jpg",
+   "fotocredito": "Gráfico de El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "Empresas y autónomos deberán tener adaptados sus programas de facturación antes del 6 de octubre de 2028.",
+    "La fecha anterior era el 1 de enero de 2027 para las sociedades y el 1 de julio para el resto.",
+    "El plazo para renunciar a los módulos en 2027, o volver a ellos, termina el 31 de diciembre de 2026."
+   ],
+   "body": [
+    "Las empresas y los autónomos de Alcalá de Guadaíra no tendrán que usar programas de facturación adaptados a VeriFactu el 1 de enero de 2027. La Agencia Tributaria informa de que el plazo se amplía y de que los sistemas deberán estar listos antes del 6 de octubre de 2028.",
+    "El cambio está en el Real Decreto-ley 43/2026, de 24 de noviembre, <a href='https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701' target='_blank' rel='noopener'>publicado en el Boletín Oficial del Estado (BOE)</a> y ya convalidado. Hasta ahora, las sociedades debían cumplir desde el 1 de enero de 2027 y el resto de los obligados, desde el 1 de julio.",
+    "## Qué es VeriFactu",
+    "Es el nombre con el que se conoce el reglamento de los sistemas informáticos de facturación. Exige que los programas guarden un registro de cada factura que no se pueda alterar. Las facturas llevarán además un código QR.",
+    "La norma retrasa la adaptación para que coincida con la implantación de la factura electrónica obligatoria entre empresas y profesionales.",
+    "## Los módulos, hasta este jueves",
+    "El mismo decreto mantiene en 2027 los límites que permiten a los pequeños autónomos tributar por módulos, el sistema de estimación objetiva. Son 250.000 euros de ingresos al año en general y 125.000 cuando se factura a empresas y profesionales. Las actividades agrícolas, ganaderas y forestales tienen su propio límite.",
+    "Como esos topes se han fijado a final de año, el decreto abrió un plazo especial para renunciar a los módulos en 2027 o para anular una renuncia anterior. Termina el jueves 31 de diciembre de 2026. Afecta también a los regímenes simplificado y agrario del IVA. Las renuncias presentadas desde el 6 de noviembre valen, aunque se pueden cambiar hasta ese día.",
+    "<span class='howto'><b>Fechas.</b> Módulos: renuncias y revocaciones para 2027, hasta el 31 de diciembre de 2026. VeriFactu: programas adaptados antes del 6 de octubre de 2028. <b>Consultas.</b> Sede electrónica de la Agencia Tributaria, sede.agenciatributaria.gob.es.</span>"
+   ],
+   "seo": [
+    "verifactu-aplazado-2028-autonomos-modulos-alcala",
+    "VeriFactu se aplaza a octubre de 2028: qué cambia",
+    "Empresas y autónomos de Alcalá tendrán que adaptar sus facturas a VeriFactu antes del 6 de octubre de 2028. El plazo de módulos acaba el 31 de diciembre.",
+    [
+     "VeriFactu",
+     "autónomos",
+     "módulos",
+     "Agencia Tributaria",
+     "factura electrónica",
+     "estimación objetiva"
+    ]
+   ]
+  },
+  {
+   "id": "alcala-nos-importa-alcala-recupera-vivienda-programa-27-31-alquiler-350-euros-sorteo",
+   "sec": "politica",
+   "kicker": "Vivienda",
+   "iso": "2026-12-30",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Alcalá Nos Importa (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1160399150146146&set=a.164060276446710",
+   "title": "Alcalá Nos Importa propone recuperar viviendas protegidas para alquilarlas por unos 350 euros al mes",
+   "sub": "El grupo presenta la medida como uno de los grandes proyectos de su programa, tras el sorteo de las 107 viviendas en venta",
+   "caption": "Cartel de «Alcalá recupera vivienda», difundido por Alcalá Nos Importa tras el sorteo. La publicación lleva la etiqueta de contenido de IA.",
+   "foto": "alcala-nos-importa-recupera-vivienda-cartel-fb.jpg",
+   "fotocredito": "Facebook de Alcalá Nos Importa",
+   "encuadre": "contain",
+   "claves": [
+    "Alcalá Nos Importa plantea que el Ayuntamiento recupere viviendas protegidas y amplíe su parque municipal.",
+    "El objetivo es ofrecer alquileres de unos 350 euros al mes y un alquiler social adaptado a cada familia.",
+    "El grupo explicará en los próximos días cómo quiere desarrollarlo y financiarlo."
+   ],
+   "body": [
+    "Alcalá Nos Importa ha presentado «Alcalá recupera vivienda» como uno de los grandes proyectos de su programa para los años 2027 a 2031. La formación propone que el Ayuntamiento de Alcalá de Guadaíra recupere viviendas protegidas para el patrimonio municipal y las alquile por unos 350 euros al mes, según ha publicado en su perfil de Facebook.",
+    "El mensaje llega después del <a href='#sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala'>sorteo de las 107 viviendas en venta de Mar Mediterráneo</a>, celebrado el martes 29 de diciembre de 2026. El grupo dice alegrarse por las familias elegidas y sostiene que el derecho a una vivienda «no puede depender de la suerte».",
+    "A su juicio, otras familias se quedan fuera por no tener ahorros para la entrada o porque su situación económica les impide acceder a una hipoteca.",
+    "## Qué propone",
+    "El proyecto tiene cinco objetivos: recuperar viviendas protegidas para el Ayuntamiento, ampliar el parque municipal, impulsar alquileres asequibles, ofrecer un alquiler social adaptado a la situación de cada familia y facilitar el acceso a jóvenes y familias de Alcalá.",
+    "El partido no concreta todavía cuántas viviendas quiere recuperar ni con qué dinero. Dice que explicará durante los próximos días en qué consiste, cómo pretende desarrollarlo y cómo propone financiarlo.",
+    "## Una moción ya aprobada",
+    "«No es una propuesta improvisada tras el sorteo», defiende la formación. El Pleno dio el visto bueno el 15 de diciembre a <a href='#pleno-mociones-vpo-tanteo-alcala-nos-importa-vox-gasto-diseminados'>una moción del grupo con el mismo nombre</a>, con la abstención del gobierno de PSOE y Andalucía Por Sí. Pedía que el Ayuntamiento use su derecho a comprar antes que otros los pisos protegidos que se pongan a la venta.",
+    "El portavoz, José Luis Roldán, aseguró entonces que se han vendido 1.462 viviendas de este tipo desde que Ana Isabel Jiménez es alcaldesa y que el Consistorio ha adquirido tres.",
+    "Los 350 euros coinciden con la renta de las 84 viviendas de alquiler que la empresa municipal VIVE Alcalá promueve en la Cornisa del Zacatín. El plazo garantizado para inscribirse y optar a ellas termina este jueves, 31 de diciembre.",
+    "El programa, que el partido llama «Un contrato con Alcalá», se ordena en cuatro bloques: empleo y oportunidades, seguridad y convivencia, servicios y barrios, y accesibilidad e igualdad."
+   ],
+   "seo": [
+    "alcala-nos-importa-recupera-vivienda-alquiler-350-euros",
+    "Alcalá Nos Importa propone alquileres de 350 euros",
+    "Alcalá Nos Importa propone que el Ayuntamiento de Alcalá recupere viviendas protegidas y las alquile por unos 350 euros al mes en su programa 2027-2031.",
+    [
+     "Alcalá Nos Importa",
+     "vivienda protegida",
+     "alquiler asequible",
+     "José Luis Roldán",
+     "Mar Mediterráneo",
+     "VIVE Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "personajes-solidarios-soberano-poder-juguetes-hospital-virgen-macarena-28-diciembre",
+   "sec": "hermandades",
+   "kicker": "Solidaridad",
+   "iso": "2026-12-30",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad del Soberano Poder (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1646699414157904&set=pcb.1646700327491146",
+   "title": "Personajes Solidarios lleva una actuación y juguetes a los niños ingresados en el Virgen Macarena",
+   "sub": "La Hermandad del Soberano Poder y la taberna Matacandela reunieron más de 250 juguetes nuevos; parte irá al Ropero del Socorro de Alcalá",
+   "caption": "Miembros de Personajes Solidarios, con varios acompañantes, ante los juguetes, en el Hospital Virgen Macarena de Sevilla.",
+   "foto": "personajes-solidarios-virgen-macarena-juguetes-28-diciembre-2026-fb.jpg",
+   "fotocredito": "Facebook de la Hermandad del Soberano Poder",
+   "claves": [
+    "El grupo Personajes Solidarios actuó el 28 de diciembre de 2026 para los niños ingresados en el Hospital Virgen Macarena de Sevilla.",
+    "La recogida reunió más de 250 juguetes nuevos, según la Hermandad del Soberano Poder.",
+    "Un lote se entregará en los próximos días al Ropero del Socorro, de la Hermandad de Jesús.",
+    "El sábado 9 de enero, una gala en el Teatro Gutiérrez de Alba recaudará fondos para el grupo."
+   ],
+   "body": [
+    "El grupo Personajes Solidarios, de la Hermandad del Soberano Poder de Alcalá de Guadaíra, actuó la mañana del lunes 28 de diciembre de 2026 para los niños ingresados en el Hospital Universitario Virgen Macarena de Sevilla. Después compartió con ellos juguetes reunidos en Alcalá, según ha contado la hermandad en su perfil de Facebook.",
+    "En las fotografías aparecen varios integrantes con trajes de personajes de cuento, junto a otros acompañantes y con los juguetes delante.",
+    "## Más de 250 juguetes",
+    "La hermandad organizó una recogida para esta visita. A ella se sumó la campaña de Navidad de la taberna cofrade Matacandela, que este año destinaba todos sus juguetes al grupo alcalareño. Entre las dos han reunido más de 250 juguetes nuevos. <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>La recogida en la taberna</a>, en la calle Gamazo de Sevilla, estaba anunciada hasta el 31 de diciembre.",
+    "La cantidad ha permitido preparar otro lote para el Ropero del Socorro, la obra social de la Hermandad de Jesús de Alcalá, que ayuda a familias con niños pequeños. Se entregará en los próximos días.",
+    "La hermandad ha dado las gracias a Matacandela, a quienes llevaron juguetes a la taberna o a la casa de hermandad y al equipo del hospital por su acogida.",
+    "## La próxima cita, el 9 de enero",
+    "El grupo volverá a escena el sábado 9 de enero de 2027, a las 17.00, en el Teatro Gutiérrez de Alba. El espectáculo se llama «Solidarity Talent» y es a beneficio de la Obra Social Personajes Solidarios. Las entradas cuestan siete euros y los asientos son numerados.",
+    "La hermandad las puso a la venta en su casa de hermandad los días 11 y 18 de diciembre y también atiende peticiones por WhatsApp. La reserva se confirma con el pago y la recogida en persona, según <a href='https://www.turismoalcaladeguadaira.es/eventos/solidarity-talent-de-personajes-solidarios/' target='_blank' rel='noopener'>la agenda municipal de turismo</a>.",
+    "<span class='howto'><b>Solidarity Talent.</b> Sábado 9 de enero de 2027, 17.00, Teatro Gutiérrez de Alba. Entrada: 7 euros, a beneficio de la Obra Social Personajes Solidarios. Reservas: por WhatsApp, en el número que figura en el cartel de la Hermandad del Soberano Poder.</span>"
+   ],
+   "seo": [
+    "personajes-solidarios-juguetes-hospital-virgen-macarena",
+    "Personajes Solidarios lleva juguetes al Virgen Macarena",
+    "Personajes Solidarios, del Soberano Poder de Alcalá, actuó en el Hospital Virgen Macarena. La recogida ha reunido más de 250 juguetes nuevos.",
+    [
+     "Personajes Solidarios",
+     "Hermandad del Soberano Poder",
+     "Hospital Virgen Macarena",
+     "Ropero del Socorro",
+     "Matacandela",
+     "Solidarity Talent"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "el-brujo-segunda-venida-cristo-auditorio-riberas-guadaira-22-enero-programacion-enero-2027",
+   "sec": "cultura",
+   "kicker": "Teatro",
+   "iso": "2026-12-30",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.turismoalcaladeguadaira.es/eventos/la-segunda-venida-de-cristo-rafael-alvarez-el-brujo/",
+   "title": "El Brujo actúa en Alcalá el 22 de enero, en un mes con humor, musicales y danza en el Auditorio",
+   "sub": "Comandante Lara abre la programación el sábado 9 y David Navarro actúa el 23; las entradas van de 12 a 28 euros",
+   "caption": "Cartel de «La segunda venida de Cristo o el yoga de Jesús», de Rafael Álvarez «El Brujo», en el Auditorio Riberas del Guadaíra.",
+   "foto": "el-brujo-segunda-venida-cristo-alcala-cartel-of.jpg",
+   "fotocredito": "Turismo de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "Rafael Álvarez «El Brujo» representa el viernes 22 de enero de 2027 «La segunda venida de Cristo o el yoga de Jesús».",
+    "La función empieza a las 21.00 en el Auditorio Riberas del Guadaíra y las entradas cuestan desde 20 euros.",
+    "Comandante Lara, Mireia Montávez y David Navarro completan enero en el mismo recinto."
+   ],
+   "body": [
+    "El actor Rafael Álvarez «El Brujo» regresa a Alcalá de Guadaíra el viernes 22 de enero de 2027 con «La segunda venida de Cristo o el yoga de Jesús». La función empieza a las 21.00 en el Auditorio Riberas del Guadaíra, según la agenda municipal de turismo. Las entradas cuestan desde 20 euros, más gastos de comisión.",
+    "Es un monólogo de 100 minutos, recomendado para mayores de 14 años, que mezcla humor, improvisación y música en vivo. Mira la figura de Jesús de Nazaret desde los evangelios, la filosofía oriental y la tradición del yoga.",
+    "## Un texto de Yogananda",
+    "La obra parte del libro del mismo título de Paramahansa Yogananda y de fragmentos de otro espectáculo que el actor hizo hace 15 años sobre el Evangelio de San Juan. La música original es de Javier Alejano. El Brujo, Medalla de Oro al Mérito en las Bellas Artes y con más de 50 años en los escenarios, la considera el título más arriesgado de su carrera, según la presentación.",
+    "## Humor y musicales",
+    "El Auditorio abre el año el sábado 9 de enero con dos pases de «Los 3 Tenores», a las 17.30 y a las 20.30. Es un espectáculo de humor de Comandante Lara, Jesús Tapia y Vicente Ruidos, en el que ninguno de los tres canta ópera. La entrada para el segundo pase cuesta 28 euros. En la mañana de este miércoles quedaban en la web de venta 24 asientos libres entre los dos.",
+    "El sábado 16, a las 18.00, la cantante Mireia Montávez protagoniza «Un paseo por Disney», un musical familiar con canciones, baile y magia, desde 12 euros. El sábado 23, a las 20.00, el cómico David Navarro presenta «Eso es!», para mayores de 16 años, por 18 euros.",
+    "La explanada del Auditorio acoge el domingo 24, a las 18.00, un tributo musical a «La Bella y la Bestia», con entrada de 12 euros. El sábado 30, la academia Bold Dance celebra su gala de invierno, «Protocol: Zero», con pases a las 17.00 y a las 19.00. La academia avisará de la venta de entradas a la vuelta de las vacaciones.",
+    "## Un taller sobre Las Sinsombrero",
+    "La Biblioteca Editor José Manuel Lara dedica la tarde del miércoles 20 de enero a Las Sinsombrero, las creadoras de la Generación del 27 que tardaron en ser reconocidas. Habrá lectura de poemas y se presentará «Lunas de plata», de Elvira Almela. Empieza a las 19.00 y es gratis.",
+    "<span class='howto'><b>Auditorio Riberas del Guadaíra, enero de 2027.</b> Sábado 9, 17.30 y 20.30: «Los 3 Tenores», 28 euros el segundo pase. Sábado 16, 18.00: «Un paseo por Disney», desde 12. Viernes 22, 21.00: El Brujo, desde 20. Sábado 23, 20.00: David Navarro, 18. Domingo 24, 18.00: tributo a «La Bella y la Bestia», en la explanada, 12. Sábado 30, 17.00 y 19.00: gala de Bold Dance. <b>Entradas.</b> En giglon.com para «Los 3 Tenores», «Un paseo por Disney», El Brujo y David Navarro; la comisión va aparte.</span>"
+   ],
+   "seo": [
+    "el-brujo-alcala-auditorio-riberas-guadaira-enero-2027",
+    "El Brujo actúa en Alcalá el 22 de enero de 2027",
+    "Rafael Álvarez «El Brujo» actúa el 22 de enero de 2027 en el Auditorio Riberas del Guadaíra de Alcalá. Consulta horarios y precios de todo el mes.",
+    [
+     "El Brujo",
+     "Auditorio Riberas del Guadaíra",
+     "Comandante Lara",
+     "David Navarro",
+     "Mireia Montávez",
+     "teatro en Alcalá",
+     "Elvira Almela"
+    ]
+   ]
+  },
+  {
+   "id": "iii-concurso-cancion-andaluza-alcala-semifinales-15-16-enero-final-31-gutierrez-alba",
+   "sec": "cultura",
+   "kicker": "Copla",
+   "iso": "2026-12-30",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.turismoalcaladeguadaira.es/eventos/iii-concurso-cancion-andaluza-de-alcala-2/",
+   "title": "El III Concurso de Canción Andaluza de Alcalá celebra sus semifinales el 15 y el 16 de enero",
+   "sub": "La Soleá acoge las dos noches con entrada libre y la final será el domingo 31 al mediodía en el Teatro Gutiérrez de Alba",
+   "caption": "Cartel del III Concurso de Canción Andaluza de Alcalá de Guadaíra.",
+   "foto": "iii-concurso-cancion-andaluza-alcala-2027-cartel-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "Las semifinales son el viernes 15 y el sábado 16 de enero de 2027, a las 21.00, en la Peña Flamenca La Soleá.",
+    "La final se celebra el domingo 31 de enero, a las 12.00, en el Teatro Gutiérrez de Alba.",
+    "A las semifinales se entra gratis hasta completar aforo; para la final hace falta invitación."
+   ],
+   "body": [
+    "El III Concurso de Canción Andaluza de Alcalá de Guadaíra celebra sus semifinales el viernes 15 y el sábado 16 de enero de 2027, a las 21.00, en la Peña Flamenca La Soleá. La final será el domingo 31 de enero, a las 12.00, en el Teatro Gutiérrez de Alba. Lo organiza el Ayuntamiento, con la colaboración de la peña.",
+    "## Cómo asistir",
+    "Las dos semifinales son de entrada libre hasta completar el aforo. Para la final hace falta una invitación, que se consigue por internet en entradas.alcaladeguadaira.es. La web municipal de entradas no mostraba todavía el acto en la mañana de este miércoles, 30 de diciembre.",
+    "El anuncio municipal no detalla los nombres de los semifinalistas, el jurado ni los premios.",
+    "## Una peña con concurso propio",
+    "La Soleá organiza también el Concurso Nacional de Cante Flamenco de Alcalá, que cumplió 33 ediciones en noviembre.",
+    "El concurso coincide con un fin de semana de deporte en la ciudad. El sábado 16 por la mañana termina en el Puente del Dragón <a href='#circuito-provincial-campo-a-traves-final-16-enero-2027-puente-dragon'>el Circuito Provincial de Campo a Través</a>, y el 16 y el 17 el Pinar de la Boticaria recibe <a href='#copa-espana-mushing-pinar-boticaria-16-17-enero-2027'>la Copa de España de Mushing</a>.",
+    "<span class='howto'><b>Semifinales.</b> Viernes 15 y sábado 16 de enero de 2027, 21.00, Peña Flamenca La Soleá. Entrada libre hasta completar aforo. <b>Final.</b> Domingo 31 de enero, 12.00, Teatro Gutiérrez de Alba. Invitaciones en entradas.alcaladeguadaira.es.</span>"
+   ],
+   "seo": [
+    "concurso-cancion-andaluza-alcala-semifinales-final-2027",
+    "Concurso de Canción Andaluza de Alcalá: fechas 2027",
+    "El III Concurso de Canción Andaluza de Alcalá de Guadaíra tiene semifinales el 15 y 16 de enero en La Soleá y final el 31 en el Gutiérrez de Alba.",
+    [
+     "Concurso de Canción Andaluza",
+     "Peña Flamenca La Soleá",
+     "Teatro Gutiérrez de Alba",
+     "copla",
+     "agenda cultural 2027"
+    ]
+   ]
+  },
+  {
+   "id": "tercera-palabra-camino-santiago-primitivo-lugo-17-24-julio-2027-499-euros",
+   "sec": "hermandades",
+   "kicker": "Camino de Santiago",
+   "iso": "2026-12-30",
+   "hora": "07:20",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad de la Tercera Palabra (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1178020504844489&set=a.160724266574123",
+   "title": "La Tercera Palabra de Alcalá organiza en julio el Camino de Santiago desde Lugo por 499 euros",
+   "sub": "El viaje es del 17 al 24 de julio de 2027, con autobús desde Alcalá, y la plaza se reserva con 100 euros",
+   "caption": "Cartel del Camino de Santiago que organiza la Hermandad de la Tercera Palabra para julio de 2027.",
+   "foto": "tercera-palabra-camino-santiago-julio-2027-cartel-fb.jpg",
+   "fotocredito": "Facebook de la Hermandad de la Tercera Palabra",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad de la Tercera Palabra recorrerá el Camino Primitivo entre Lugo y Santiago del 17 al 24 de julio de 2027.",
+    "El precio es de 499 euros e incluye autobús desde Alcalá, alojamiento, desayunos y transporte del equipaje.",
+    "La reserva cuesta 100 euros y el resto se paga antes del 17 de mayo."
+   ],
+   "body": [
+    "La Hermandad de la Tercera Palabra de Alcalá de Guadaíra ha abierto las reservas para hacer el Camino de Santiago del 17 al 24 de julio de 2027. El grupo recorrerá el Camino Primitivo desde Lugo hasta Santiago de Compostela. El precio es de 499 euros por ocho días y siete noches, según ha publicado en su perfil de Facebook.",
+    "La hermandad lo propone como regalo de Reyes. Las plazas son limitadas, aunque no indica cuántas hay.",
+    "## Etapas y precio",
+    "El itinerario del cartel pasa por Lugo, Ferreira, Melide, Ribadiso, O Pedrouzo y Santiago, donde el grupo dormirá dos noches antes de volver a Alcalá.",
+    "El precio incluye el autobús de ida y vuelta a Galicia, la noche en albergues privados y el desayuno, menos los días de viaje. También entran el traslado del equipaje entre etapas, un vehículo de apoyo, asistencia las 24 horas, la credencial del peregrino y la gestión de la compostelana, el certificado de haber hecho el Camino.",
+    "## Cómo se paga",
+    "La plaza se reserva con 100 euros. Los 399 restantes hay que abonarlos antes del 17 de mayo de 2027.",
+    "El anuncio llega días después de que la Tercera Palabra agotara en una hora y 35 minutos <a href='#rosco-reyes-solidario-2026-cronica-porciones-agotadas-tercera-palabra-caritas'>el Rosco de Reyes Solidario</a>, a beneficio de Cáritas, en La Plazuela.",
+    "<span class='howto'><b>Camino Primitivo con la Tercera Palabra.</b> Del 17 al 24 de julio de 2027, de Lugo a Santiago, con salida en autobús desde Alcalá. Precio: 499 euros. Reserva: 100 euros. Resto: antes del 17 de mayo. Contacto: Hermandad de la Tercera Palabra, 611 80 89 00.</span>"
+   ],
+   "seo": [
+    "tercera-palabra-camino-santiago-primitivo-julio-2027",
+    "La Tercera Palabra organiza el Camino de Santiago",
+    "La Hermandad de la Tercera Palabra de Alcalá hará el Camino Primitivo de Lugo a Santiago del 17 al 24 de julio de 2027 por 499 euros, con autobús.",
+    [
+     "Hermandad de la Tercera Palabra",
+     "Camino de Santiago",
+     "Camino Primitivo",
+     "Lugo",
+     "hermandades de Alcalá"
+    ]
+   ]
+  },
   {
    "id": "sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala",
    "sec": "alcala",
@@ -881,8 +1334,8 @@ window.EP = {
    "fuente_url": "https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Acuerdo-de-la-Comision-Paritaria-del-Convenio-Colectivo-del-sector-de-industrias-siderometalurgicas-de-Sevilla-aprobando-el-calendario-laboral-para-el-2027/",
    "title": "El metal de Sevilla fija su calendario de 2027: 1.759 horas y 228 días de trabajo de lunes a viernes",
    "sub": "Las empresas de Alcalá deben adaptar el modelo a sus festivos locales, el 4 de junio y el 21 de septiembre",
-   "caption": "Imagen genérica de la sección de Economía.",
-   "foto": "generica-economia.jpg",
+   "caption": "Jornada anual del metal de Sevilla en 2027 y festivos de Alcalá, con datos del BOP y del BOJA.",
+   "foto": "calendario-metal-sevilla-2027-grafico.jpg",
    "claves": [
     "La jornada anual del metal de la provincia de Sevilla será de 1.759 horas en 2027.",
     "El calendario modelo de lunes a viernes tiene 228 días de trabajo y 21 de vacaciones; el de lunes a sábado, 274 y 25.",
@@ -912,7 +1365,9 @@ window.EP = {
      "UGT-FICA",
      "festivos 2027"
     ]
-   ]
+   ],
+   "fotocredito": "Gráfico de El Panadero",
+   "encuadre": "contain"
   },
   {
    "id": "ayudas-junta-2027-musica-teatro-danza-circo-flamenco-plazos-enero",
@@ -1308,7 +1763,7 @@ window.EP = {
     "Sí quiere que los componentes tengan dónde seguir. «Que nadie que quiera seguir haciendo carnavales se quede sin eso», afirmó. García cree que el relevo juvenil puede salir de la comparsa infantil del colegio Antonio Machado, que el año pasado demostró, según él, que puede funcionar por su cuenta.",
     "## La chirigota infantil",
     "Los más pequeños ensayan desde julio. A principios de diciembre tenían montados la presentación, dos pasodobles y el popurrí, y les faltaban los cuplés. Su cita es la gala infantil del Carnaval de Alcalá, repartida entre el viernes 22 y el domingo 24 de enero, el mismo fin de semana en que la comparsa juvenil actúa en Cádiz.",
-    "El Panadero contó a comienzos de mes <a href='#escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo'>los ensayos de la agrupación del colegio San Mateo</a>, que este año pasa de chirigota a comparsa y tiene a la juvenil como referencia. El Carnaval de Alcalá empieza el 8 de enero con la Merienda Cantera, según <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>el calendario de la Asociación Alcalareña de Carnaval</a>.",
+    "El Panadero contó a comienzos de mes <a href='#escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo'>los ensayos de la agrupación del colegio San Mateo</a>, que este año pasa de chirigota a comparsa y tiene a la juvenil como referencia. El Carnaval de Alcalá empieza el 8 de enero con la Merienda Cantera, según el calendario de la Asociación Alcalareña de Carnaval.",
     "<span class='howto'><b>Fechas.</b> Sábado 23 de enero de 2027: «La última hoja», novena actuación de la sesión juvenil en el Gran Teatro Falla. Viernes 22 de enero, desde las 16.00, y domingo 24, desde las 15.00: gala infantil del Carnaval de Alcalá de Guadaíra. Horarios pendientes de confirmar por la asociación.</span>"
    ],
    "seo": [
@@ -1324,8 +1779,7 @@ window.EP = {
      "chirigota infantil",
      "Carnaval de Alcalá 2027"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "ayudas-ascensores-accesibilidad-junta-2027-comunidades-propietarios-sevilla-abril",
@@ -1339,8 +1793,8 @@ window.EP = {
    "fuente_url": "https://www.juntadeandalucia.es/boja/2026/248/2",
    "title": "La Junta pagará hasta el 80 % de los ascensores y obras de accesibilidad en edificios de viviendas",
    "sub": "Las comunidades de propietarios podrán pedir la ayuda durante un mes desde el 1 de abril; la provincia de Sevilla tiene reservados 3.853.200 euros",
-   "caption": "Imagen genérica de la sección de Alcalá.",
-   "foto": "generica-alcala.jpg",
+   "caption": "Ayudas de la Junta para ascensores y accesibilidad en 2027, con datos del BOJA.",
+   "foto": "ayudas-ascensores-2027-grafico.jpg",
    "claves": [
     "La Junta de Andalucía ha convocado ayudas para instalar ascensores y mejorar la accesibilidad en edificios de viviendas, abiertas a las comunidades de propietarios de Alcalá de Guadaíra.",
     "El plazo dura un mes y empieza a las 9.00 del 1 de abril de 2027, solo por vía electrónica.",
@@ -1375,7 +1829,9 @@ window.EP = {
      "BOJA",
      "vivienda"
     ]
-   ]
+   ],
+   "fotocredito": "Gráfico de El Panadero",
+   "encuadre": "contain"
   },
   {
    "id": "jurado-concurso-agrupaciones-carnaval-alcala-2027-maria-jose-blanco-raya",
@@ -1402,7 +1858,7 @@ window.EP = {
     "<a href='#concurso-agrupaciones-carnaval-2027-bases-premios-inscripcion'>Las bases del concurso</a> no fijan una puntuación numérica. Cada vocal valora las actuaciones según su criterio artístico y el fallo se decide por mayoría simple en cada modalidad. Lo que ocurra en las semifinales cuenta también para la final.",
     "El jurado repartirá primeros premios de 3.000 euros en comparsas y en chirigotas, de los que 600 dependen de actuar en la fiesta del hornazo, y de 700 en cuartetos. Hay además 200 euros para el mejor pasodoble de crítica social y otros 200 para el mejor cuplé original. A la final llegarán como máximo cuatro comparsas, cuatro chirigotas y dos cuartetos.",
     "La asociación recuerda que la inscripción sigue abierta. El plazo acaba el sábado 23 de enero y pueden participar hasta 60 agrupaciones. El orden de actuación se sortea al día siguiente, a las 12.00.",
-    "<span class='howto'><b>Inscripción.</b> Hasta el 23 de enero de 2027, en concursoscarnaval.es o por correo postal, con una fianza de 50 euros que se devuelve tras la primera actuación. Sorteo del orden: domingo 24 de enero, 12.00, previsto en el Teatro Gutiérrez de Alba. Concurso: del 28 de enero al 6 de febrero. El resto de actos está en <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>el calendario del Carnaval 2027</a>.</span>"
+    "<span class='howto'><b>Inscripción.</b> Hasta el 23 de enero de 2027, en concursoscarnaval.es o por correo postal, con una fianza de 50 euros que se devuelve tras la primera actuación. Sorteo del orden: domingo 24 de enero, 12.00, previsto en el Teatro Gutiérrez de Alba. Concurso: del 28 de enero al 6 de febrero. El resto de actos está en el calendario del Carnaval 2027.</span>"
    ],
    "seo": [
     "jurado-concurso-carnaval-alcala-2027",
@@ -1740,23 +2196,23 @@ window.EP = {
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "src": "El Panadero",
-   "title": "La semana en Alcalá, día a día: sorteo de las 107 viviendas, Precampanadas y procesión del Niño Dios",
-   "sub": "La Biblioteca acoge el miércoles los talleres de cuentos de Diego Magdaleno y la Amargura sale el sábado 2 de enero a las 17.00",
+   "title": "La semana en Alcalá, día a día: Precampanadas, música de Nochevieja y dos procesiones del Niño Jesús",
+   "sub": "La biblioteca acoge este miércoles los talleres de cuentos de Diego Magdaleno y la Amargura sale el sábado 2 de enero a las 17.00",
    "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra iluminada, en la plaza del Duque, en una imagen difundida en la Navidad de 2026.",
    "foto": "ayuntamiento-alcala-plaza-duque-navidad-2026-fb.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
    "claves": [
-    "El sorteo de las 107 viviendas protegidas de Mar Mediterráneo es el martes 29 de diciembre de 2026, a las 17.00, en el Auditorio Riberas del Guadaíra.",
-    "Las Precampanadas se celebran el miércoles 30 en la plaza del Duque, desde las 18.00, y la música de Nochevieja, el jueves 31 desde las 16.30.",
-    "La procesión del Niño Dios de la Hermandad de la Amargura sale el sábado 2 de enero de 2027, a las 17.00.",
-    "La AEMET da un 45 % de probabilidad de lluvia para el sábado 2 de enero, día de la procesión."
+    "Las Precampanadas se celebran el miércoles 30 de diciembre de 2026 en la plaza del Duque, desde las 18.00.",
+    "La música de Nochevieja empieza el jueves 31 a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro.",
+    "La Amargura saca al Niño Dios el sábado 2 de enero de 2027, a las 17.00, y el Dulce Nombre, el domingo 3 a las 18.30.",
+    "La AEMET baja al 30 % la probabilidad de lluvia para el sábado 2 y al 20 % para el domingo 3."
    ],
    "body": [
-    "Alcalá de Guadaíra cierra 2026 con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo, el martes 29 de diciembre; las Precampanadas de la plaza del Duque, el miércoles 30, y música en la calle la tarde de Nochevieja. El año nuevo empieza con dos procesiones del Niño Jesús y un concierto en La Plazuela, los días 2 y 3 de enero de 2027.",
-    "La predicción de la Agencia Estatal de Meteorología (AEMET) de la noche del lunes 28 mantiene el martes sin lluvia. Da un 10 % de probabilidad para el miércoles 30 y un 0 % para Nochevieja y Año Nuevo. El sábado 2 de enero sube al 45 % y el domingo 3 queda en el 40 %. Las máximas bajan de 19 grados el martes a 16 el viernes, con una mínima de tres.",
+    "Alcalá de Guadaíra despide 2026 con las Precampanadas de la plaza del Duque, el miércoles 30 de diciembre, y música en la calle la tarde de Nochevieja. El año nuevo empieza con dos procesiones del Niño Jesús y un concierto en La Plazuela, los días 2 y 3 de enero de 2027. La semana arrancó con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo.",
+    "La predicción que la Agencia Estatal de Meteorología (AEMET) elaboró la noche del martes 29 da un 20 % de probabilidad de lluvia para el miércoles 30 y un 0 % para Nochevieja y Año Nuevo. El sábado 2 de enero sube al 30 % y el domingo 3 baja al 20 %. La máxima será de 17 grados el miércoles y el jueves y de 15 el viernes, con una mínima de tres.",
     "## Lunes 28 y martes 29",
     "El lunes, las trabajadoras de la ayuda a domicilio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>estaban llamadas por CCOO a manifestarse</a> desde Servicios Sociales hasta el Ayuntamiento. La Biblioteca Editor José Manuel Lara tenía previsto por la mañana un torneo infantil de ajedrez según <a href='https://www.turismoalcaladeguadaira.es/agenda/'>la agenda municipal de turismo</a>.",
-    "El martes, a las 17.00, <a href='#sorteo-107-viviendas-mar-mediterraneo-29-diciembre-auditorio-notario'>el sorteo de las 107 viviendas</a> se celebra ante notario en el Auditorio Riberas del Guadaíra. Es un acto público y no hace falta asistir para participar: <a href='#sorteo-107-viviendas-mar-mediterraneo-como-funciona-bombo-suplentes-1907-aspirantes'>así funcionará el bombo</a>. También el martes, y el miércoles 30, la Cabalgata de Reyes Magos entrega los trajes en la calle Manuel de Falla, 9, de 17.00 a 20.30, según ha publicado en su Facebook.",
+    "El martes por la tarde, el sorteo ante notario en el Auditorio Riberas del Guadaíra <a href='#sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala'>dio adjudicatarios provisionales a las 107 viviendas</a>. La Cabalgata de Reyes Magos entrega los trajes el martes y también el miércoles 30 en la calle Manuel de Falla, 9, de 17.00 a 20.30, según ha publicado en su Facebook.",
     "## Miércoles 30: cuentos, cartel y Precampanadas",
     "El narrador Diego Magdaleno dirige los talleres de cuentos navideños de la biblioteca, de 10.30 a 13.30. A las 20.30, la Hermandad del Dulce Nombre presenta en San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
     "La plaza del Duque acoge ese día <a href='#precampanadas-2027-alcala-30-diciembre-plaza-duque-horario-uvas-20-30'>la fiesta de las Precampanadas</a>, con música desde las 18.00 y el ensayo de las doce campanadas a las 20.30. La asociación Al-Guadaíra Diversa ha convocado allí a las 19.00 su tercera quedada para el colectivo LGTBIQA+ y quien quiera sumarse, junto al banco arcoíris.",
@@ -1764,13 +2220,14 @@ window.EP = {
     "La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, según el cartel de los hosteleros. La agenda de turismo sitúa a las 17.00 la actuación de Parque Centro, con el grupo Singa & Olé y DJ Yanyo. Ese jueves acaba también el plazo para optar a las 84 viviendas de alquiler del Zacatín.",
     "## Fin de semana del 2 y 3 de enero",
     "La <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>procesión del Niño Dios de la Amargura</a> sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También el sábado está convocado el Cartero Real del Soberano Poder.",
-    "El domingo, a las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de la Cabalgata». A las 18.30 es la procesión infantil del Dulce Nombre de Jesús, desde la parroquia de San Sebastián y con el coro de la hermandad. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
+    "El domingo, a las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de Cabalgata». A las 18.30 sale de la parroquia de San Sebastián la procesión infantil del Dulce Nombre de Jesús, con el coro de la hermandad. Pasa por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba, y entra a las 19.45.",
+    "El centro comercial Parque Guadaíra ha programado un pasacalles con un Rey Mago y una charanga el sábado y el domingo, de 18.00 a 20.00. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
     "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): días 28, 29 y 30 y 4 de enero, 17.00-19.00. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero. «Pequeño formato», colectiva en el salón Talavera de la Casa de la Cultura, 11.00-14.00 y 18.00-21.00, hasta el 10 de enero.</span>"
    ],
    "seo": [
     "agenda-alcala-guadaira-28-diciembre-3-enero",
     "Agenda de Alcalá del 28 de diciembre al 3 de enero",
-    "Qué hacer en Alcalá de Guadaíra del 28 de diciembre al 3 de enero: sorteo de viviendas, Precampanadas, música de Nochevieja, procesiones y belenes.",
+    "Qué hacer en Alcalá de Guadaíra del 28 de diciembre al 3 de enero: Precampanadas, música de Nochevieja, procesiones del Niño Jesús y belenes.",
     [
      "agenda de Alcalá",
      "Navidad 2026",
@@ -1780,7 +2237,7 @@ window.EP = {
      "Diego Magdaleno"
     ]
    ],
-   "actualizada": "2026-12-29T07:14"
+   "actualizada": "2026-12-30T07:20"
   },
   {
    "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
@@ -5086,7 +5543,7 @@ window.EP = {
     "A esa última fase pasarán como máximo cuatro comparsas, cuatro chirigotas y dos cuartetos, con pasodobles y cuplés inéditos. Cada actuación puede durar hasta 30 minutos.",
     "## Sorteo y calendario",
     "El orden de actuación se sorteará el domingo 24 de enero a las 12.00 en el Teatro Gutiérrez de Alba, aunque las bases señalan el lugar como previsión. Habrá al menos una agrupación local en cada sesión de semifinales.",
-    "El concurso forma parte del <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>calendario del Carnaval 2027</a>, que empieza el 8 de enero e incluye el día 16 el pregón de Juan Manuel Moreno Gandul y la entrega de la Máscara de Oro a Carlos García, «Pichón».",
+    "El concurso forma parte del calendario del Carnaval 2027, que empieza el 8 de enero e incluye el día 16 el pregón de Juan Manuel Moreno Gandul y la entrega de la Máscara de Oro a Carlos García, «Pichón».",
     "<span class='howto'><b>Cómo inscribirse.</b> Hasta el 23 de enero de 2027, en concursoscarnaval.es o por correo a la calle Conde de Guadalhorce, 41 (41500 Alcalá de Guadaíra). Hace falta el boletín firmado, copia del DNI del director y del representante y el justificante de la fianza de 50 euros. <a href='https://drive.google.com/drive/folders/1nmnFO0CymbQ_f_ysrbfgiHLqwhZb9lme'>Bases y boletín</a>. Información: info@carnavaldealcala.es.</span>"
    ],
    "seo": [
@@ -7801,7 +8258,7 @@ window.EP = {
     "El mushing nació de las carreras de trineos tirados por perros y tiene una versión sobre tierra que se practica sin nieve. El deportista compite unido a uno o varios perros con un arnés y una línea elástica: a pie en el canicross, en bicicleta o en patinete en otras modalidades. La coordinación con el animal y la resistencia de ambos deciden el resultado.",
     "La Delegación de Deportes presenta la cita como una forma de dar a conocer los espacios naturales del municipio y de atraer turismo deportivo, con atención al medio ambiente y al bienestar de los animales. Invita también a los vecinos a acudir al pinar durante el fin de semana de competición.",
     "Alcalá+Deporte no ha detallado aún el programa de horarios, las categorías en liza ni el número de inscritos. Tampoco ha informado de si habrá participación de deportistas locales.",
-    "La ciudad tiene representación reciente en este deporte. A finales de noviembre, la alcalareña Belinda se proclamó <a href='#belinda-campeona-andalucia-canicross-samuel-bronce-mushing-lopera'>campeona de Andalucía de canicross en Lopera</a> y Samuel, también de Alcalá, logró el bronce en patinete con su perro Simba, en una prueba de la FADI que abría la Copa de Andalucía 2026/27.",
+    "La ciudad tiene representación reciente en este deporte. A finales de noviembre, la alcalareña Belinda se proclamó campeona de Andalucía de canicross en Lopera y Samuel, también de Alcalá, logró el bronce en patinete con su perro Simba, en una prueba de la FADI que abría la Copa de Andalucía 2026/27.",
     "<span class='howto'><b>Copa de España de Mushing RFEDI – Trofeo Dunhuellas.</b> Sábado 16 y domingo 17 de enero de 2027. Pinar de la Boticaria, Alcalá de Guadaíra. Organizan: Club Deportivo Dunhuellas y Delegación de Deportes del Ayuntamiento. Colabora: Federación Andaluza de Deportes de Invierno.</span>"
    ],
    "seo": [
@@ -10537,7 +10994,7 @@ window.EP = {
     "El recital es una de las citas fijas de la Navidad alcalareña y el Ayuntamiento lo ha incluido en el <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa municipal de Navidad</a>, que suma más de medio centenar de actividades gratuitas. El coro de la hermandad ofrecerá un repertorio de villancicos y canciones propias de estas fechas.",
     "La organización invita a vecinos y visitantes a sumarse a la noche de música. Como la entrada es libre y el aforo del templo es limitado, conviene llegar con antelación.",
     "## Un diciembre cargado en la hermandad",
-    "El recital se suma a otras citas navideñas del Dulce Nombre. La hermandad ha organizado una zambomba el 20 de diciembre, un día después del recital, y la exaltación de la Navidad del 8 de diciembre, que este año pronuncia <a href='#dulce-nombre-santiago-cano-exaltador-navidad-igualas-soledad-nino-dios'>Santiago Cano González</a>, seguida de la bendición del belén artístico de la Casa de la Virgen.",
+    "El recital se suma a otras citas navideñas del Dulce Nombre. La hermandad ha organizado una zambomba el 20 de diciembre, un día después del recital, y la exaltación de la Navidad del 8 de diciembre, que este año pronuncia Santiago Cano González, seguida de la bendición del belén artístico de la Casa de la Virgen.",
     "La hermandad mantiene también abierta una campaña de Navidad para colaborar con los Reyes Magos, con el lema «Ningún niño sin ilusión», según ha difundido en sus redes sociales.",
     "El Dulce Nombre prepara además el programa de su 75.º aniversario, que celebrará en 2027.",
     "<span class='howto'>XXXIX recital de villancicos «Pavo, turrón y a cantar». Coro de la Hermandad del Dulce Nombre. Sábado 19 de diciembre, 21.00. Parroquia de San Sebastián, Alcalá de Guadaíra. Entrada libre hasta completar el aforo.</span>"
@@ -10953,7 +11410,7 @@ window.EP = {
     "Al encuentro asistieron la alcaldesa, Ana Isabel Jiménez, y la delegada de Servicios Sociales, Rocío Bastida. Jiménez defendió «la educación inclusiva, en el respeto y reconocimiento a necesidades particulares» y pidió poner el énfasis «no en los déficits, sino en las proyecciones de cada persona». «Con estas actividades pretendemos dar a conocer su realidad y favorecer su inclusión social», añadió, según la nota municipal.",
     "El Ayuntamiento enmarca la jornada en su programa de participación activa en la ciudad. No ha detallado otras actividades para el propio 3 de diciembre.",
     "## Entidades con actividad propia",
-    "Varias de las entidades de la Mesa mantienen proyectos en la ciudad durante todo el año. La Asociación Zalo ha puesto en marcha <a href='#zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint'>un taller de sublimación para la transición a la vida adulta</a> y Te Naces organiza <a href='#zambomba-solidaria-te-naces-caseta-municipal-navidad-inclusiva'>una zambomba solidaria en la caseta municipal</a> estas navidades.",
+    "Varias de las entidades de la Mesa mantienen proyectos en la ciudad durante todo el año. La Asociación Zalo ha puesto en marcha <a href='#zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint'>un taller de sublimación para la transición a la vida adulta</a> y Te Naces organiza una zambomba solidaria en la caseta municipal estas navidades.",
     "<span class='howto'>Qué: encuentro intergeneracional por el Día Internacional de las Personas con Discapacidad (3 de diciembre). Cuándo: miércoles 2 de diciembre de 2026. Dónde: Centro de Mayores Luis Velázquez Peña. Organiza: Mesa de las Capacidades, con el Ayuntamiento de Alcalá de Guadaíra.</span>"
    ],
    "seo": [
@@ -11373,7 +11830,7 @@ window.EP = {
     "Ese cambio ha obligado también a los monitores a modificar la forma de ensayar y de escribir las letras. Insisten en que la mejora del grupo no viene de fichajes, sino del trabajo de los mismos componentes año tras año.",
     "## La referencia de la comparsa juvenil",
     "Los monitores ponen como modelo a la comparsa juvenil de Alcalá, que ya ha cantado en el Gran Teatro Falla de Cádiz. Reconocen que les queda mucho trabajo, pero dicen que de momento el grupo va bien. Detrás de cada actuación hay semanas para aprender letras, familiarizarse con las músicas y coordinarse en el escenario.",
-    "Las agrupaciones de la cantera tendrán su cita en la gala infantil del 22 de enero, dentro del <a href='#calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones'>calendario del Carnaval de Alcalá 2027</a>, que arranca el 8 de enero con la merienda de la cantera. La Máscara de Oro de esta edición será para Carlos Javier García «Pichón».",
+    "Las agrupaciones de la cantera tendrán su cita en la gala infantil del 22 de enero, dentro del calendario del Carnaval de Alcalá 2027, que arranca el 8 de enero con la merienda de la cantera. La Máscara de Oro de esta edición será para Carlos Javier García «Pichón».",
     "<span class='howto'>Qué: ensayos de las agrupaciones infantiles de la Escuela de Carnaval de Alcalá de Guadaíra. Próximas citas de la cantera: merienda el 8 de enero y gala infantil con el concurso del cartel y el pregón infantil el 22 de enero de 2027. Información: Asociación Alcalareña de Carnaval.</span>"
    ],
    "seo": [
@@ -11694,7 +12151,7 @@ window.EP = {
     "El inicio del Adviento, el tiempo de cuatro semanas que prepara la Navidad y abre el año litúrgico, ha cambiado el aspecto de varios altares de la ciudad este fin de semana, según han contado las propias hermandades en sus redes sociales.",
     "La Hermandad de Nuestra Señora del Águila, patrona de Alcalá, ha instalado en el Santuario la corona de Adviento. Según la hermandad, lleva tres velas moradas y una de tono rojizo, que se encenderá el tercer domingo, llamado Gaudete.",
     "En su capilla, la Hermandad del Santo Entierro ha ataviado ya para el Adviento a Nuestra Señora de la Soledad. La Asociación Parroquial de Fieles de la Divina Pastora, por su parte, ha vestido a su titular para la solemnidad de la Inmaculada Concepción y las fiestas de Navidad, con fotografías de Miguel Carrasco.",
-    "El Consejo General de Hermandades y Cofradías ha concretado además la hora de la ofrenda floral de las hermandades a la Inmaculada: será el lunes 7 de diciembre a las 19.00 en la capilla del Santo Entierro. Al día siguiente, el martes 8, el Dulce Nombre celebra a las 17.30 la <a href='#dulce-nombre-santiago-cano-exaltador-navidad-igualas-soledad-nino-dios'>exaltación de la Navidad a cargo de Santiago Cano</a> y la bendición de su belén.",
+    "El Consejo General de Hermandades y Cofradías ha concretado además la hora de la ofrenda floral de las hermandades a la Inmaculada: será el lunes 7 de diciembre a las 19.00 en la capilla del Santo Entierro. Al día siguiente, el martes 8, el Dulce Nombre celebra a las 17.30 la exaltación de la Navidad a cargo de Santiago Cano y la bendición de su belén.",
     "Entre los jóvenes cofrades, la Hermandad Servita de Jesús Cautivo ha convocado la primera reunión del curso de su grupo joven el miércoles 2 de diciembre a las 19.00 en su casa de hermandad de la calle San Sebastián, 25, para organizar las actividades de los próximos meses.",
     "<span class='howto'>Procesión del Niño Dios de la Amargura: sábado 2 de enero de 2027, por las calles de la feligresía (hora y recorrido, pendientes de publicar). Para salir en el cortejo con varita, cirio, insignia o de monaguillo, hay que dirigirse a la hermandad. Ofrenda floral a la Inmaculada: lunes 7 de diciembre, 19.00, capilla del Santo Entierro. Exaltación de la Navidad del Dulce Nombre: martes 8 de diciembre, 17.30.</span>"
    ],
@@ -11787,7 +12244,7 @@ window.EP = {
     "En la circunscripción de Sevilla, que elige 12 diputados, el escrutinio llega al 99,92 % con datos de las 00.57. El PP logra el 31,92 % y cuatro escaños; el PSOE, el 28,79 % y cuatro; VOX, el 16,82 % y dos, y ADELANTE ANDALUCÍA, el 14,5 % y dos. En 2023, el PSOE obtuvo cinco escaños, el PP cuatro, SUMAR dos y VOX uno. La participación provincial es del 80,79 %. Al Senado, con el 98,24 % escrutado, los cuatro más votados son dos candidatos del PP y dos de SDP. El detalle está en <a href='#29n-resultados-provincia-sevilla'>los resultados de la provincia</a>.",
     "## Andalucía y España",
     "En Andalucía, con el 99,97 % escrutado, el PP logra el 34,41 % y 23 escaños; el PSOE, el 27,93 % y 19; VOX, el 19,92 % y 14, y ADELANTE ANDALUCÍA, el 10,61 % y cuatro (<a href='#29n-resultados-andalucia'>resultados de Andalucía</a>).",
-    "En el conjunto de España, con el 99,98 % de las mesas y datos de las 01.33, el PP logra el 32,53 % y 132 escaños; el PSOE, el 28,87 % y 116, y VOX, el 16,1 % y 52. Ninguna candidatura alcanza la mayoría absoluta de 176. La participación es del 79,52 %, frente al 70,4 % de 2023. El reparto completo está en <a href='#29n-resultados-espana'>los resultados de España</a> y la participación de la jornada, en <a href='#29n-participacion-alcala'>la pieza de participación</a>.",
+    "En el conjunto de España, con el 99,98 % de las mesas y datos de las 01.33, el PP logra el 32,53 % y 132 escaños; el PSOE, el 28,87 % y 116, y VOX, el 16,1 % y 52. Ninguna candidatura alcanza la mayoría absoluta de 176. La participación es del 79,52 %, frente al 70,4 % de 2023. El reparto completo está en <a href='#29n-resultados-espana'>los resultados de España</a> y la participación de la jornada, en la pieza de participación.",
     "<span class='howto'><b>Dónde consultar el recuento.</b> El Ministerio del Interior publica el escrutinio provisional por municipio y por mesa en resultados.29neleccionesgenerales.es. Los resultados provisionales no son los oficiales: el escrutinio general lo hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
    ],
    "seo": [
@@ -11994,7 +12451,7 @@ window.EP = {
     "El PSOE obtiene 8.167.284 votos (28,87 %) y 116 diputados, y VOX, 4.554.310 votos (16,1 %) y 52. Les siguen ERC, con 11 escaños; FA, con 10; EH BILDU, con siete; JxCat, con cinco; ADELANTE ANDALUCÍA, con cuatro; COMPROMIS-EUPV-PODEM-ERPV, BNG y EAJ-PNV, con tres cada una, y CCa-1ºCAN y UPN-PP, con dos cada una. SALF, con el 1,63 %, no obtiene escaño.",
     "## Cambios respecto a 2023",
     "En las generales del 23 de julio de 2023, el PP obtuvo 136 escaños; el PSOE, 122; VOX, 33; SUMAR, 31; ERC y JxCAT - JUNTS, siete cada una; EH Bildu, seis, y EAJ-PNV, cinco. El PP pierde ahora cuatro diputados aunque suma 1.110.193 votos más; el PSOE pierde seis y gana 406.314 votos, y VOX gana 19 escaños y 1.520.566 votos. ERC pasa de siete a 11, BNG de uno a tres, EAJ-PNV de cinco a tres y JxCat de siete a cinco.",
-    "Han votado 28.588.605 personas, el 79,52 % del censo, frente al 70,4 % de 2023. Los pactos posibles se siguen en <a href='#29n-pactos-directo'>las cuentas de la investidura</a>. Los resultados de <a href='#29n-resultados-andalucia'>Andalucía</a>, de <a href='#29n-resultados-provincia-sevilla'>la provincia de Sevilla</a> y de <a href='#29n-resultados-alcala'>Alcalá de Guadaíra</a> están en sus piezas, y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "Han votado 28.588.605 personas, el 79,52 % del censo, frente al 70,4 % de 2023. Los pactos posibles se siguen en las cuentas de la investidura. Los resultados de <a href='#29n-resultados-andalucia'>Andalucía</a>, de <a href='#29n-resultados-provincia-sevilla'>la provincia de Sevilla</a> y de <a href='#29n-resultados-alcala'>Alcalá de Guadaíra</a> están en sus piezas, y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
     "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
    ],
    "seo": [
@@ -12046,7 +12503,7 @@ window.EP = {
     "## Cambio en el primer puesto respecto a 2023",
     "En las generales del 23 de julio de 2023, el PSOE fue primero en Alcalá con 13.955 votos (36,05 %); el PP, segundo con 11.797 (30,47 %); VOX, tercero con 5.995 (15,48 %), y SUMAR, cuarto con 5.563 (14,37 %). PP y PSOE intercambian ahora las dos primeras posiciones, y el cuarto puesto, que entonces ocupó SUMAR, es para ADELANTE ANDALUCÍA, que en 2023 no concurrió en la provincia de Sevilla.",
     "El PP gana 2.402 votos respecto a 2023, aunque su porcentaje baja un punto por el aumento de la participación. El PSOE pierde 1.467 votos y 10,13 puntos. VOX suma 3.084 votos más y sube 3,36 puntos. El PSOE había sido el partido más votado en el municipio en las cuatro generales celebradas entre 2016 y 2023, según el análisis por secciones de El Panadero con datos de Interior.",
-    "Han votado 48.723 personas de un censo de 62.454, el 78,01 %, frente al 66,01 % de 2023, cuando votaron 39.323. Hubo 611 votos en blanco y 547 nulos. La participación de Alcalá queda 2,76 puntos por debajo de la provincial, del 80,77 % con el 99,65 % escrutado. La evolución de la jornada está en <a href='#29n-participacion-alcala'>la pieza de participación</a>.",
+    "Han votado 48.723 personas de un censo de 62.454, el 78,01 %, frente al 66,01 % de 2023, cuando votaron 39.323. Hubo 611 votos en blanco y 547 nulos. La participación de Alcalá queda 2,76 puntos por debajo de la provincial, del 80,77 % con el 99,65 % escrutado. La evolución de la jornada está en la pieza de participación.",
     "## Dos Hermanas y Utrera",
     "El PP también es primero en los municipios cercanos. En Dos Hermanas, con el 98,4 % escrutado, logra el 30 %, frente al 26,64 % del PSOE, el 18,61 % de VOX y el 16,45 % de ADELANTE ANDALUCÍA. En Utrera, con el recuento completo, el PP suma el 30,7 %; el PSOE, el 26,59 %; VOX, el 21,13 %, y ADELANTE ANDALUCÍA, el 13,69 %. En 2023, el PSOE ganó en los dos municipios, con el 36,97 % y el 36,11 %.",
     "En la circunscripción de Sevilla, con el 99,65 % escrutado, PP y PSOE logran cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos. El recuento provincial y nacional se sigue en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
@@ -12073,521 +12530,6 @@ window.EP = {
     "alcala-generales-secciones-2016-2023"
    ],
    "actualizada": "2026-11-30T00:40"
-  },
-  {
-   "id": "29n-participacion-alcala",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "00:40",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La participación en Alcalá de Guadaíra en las generales del 29N es del 78,01 %, 12 puntos más que en 2023",
-   "sub": "Con el escrutinio provisional completo votan 48.723 alcalareños; la provincia de Sevilla llega al 80,77 % y España, al 79,52 %, con el recuento casi terminado",
-   "caption": "Participación en el escrutinio provisional y a las 18.00 en Alcalá de Guadaíra, la provincia de Sevilla, Andalucía y España en las generales del 29 de noviembre de 2026, frente a 2023.",
-   "foto": "29n-participacion-alcala-gfx-0040.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "Con el 100 % de las mesas escrutadas en Alcalá de Guadaíra, la participación en las generales del 29 de noviembre de 2026 es del 78,01 %, según el escrutinio provisional del Ministerio del Interior.",
-    "En la noche electoral de 2023, el escrutinio provisional dio en Alcalá una participación del 66,01 %, 12 puntos menos; han votado 48.723 personas, 9.400 más.",
-    "En la provincia de Sevilla, con el 99,65 % escrutado, vota el 80,77 % (el 70,17 % en 2023); en Andalucía, el 78,9 % (68,99 %), y en España, el 79,52 % (70,4 %).",
-    "A las 18.00 había votado en Alcalá el 67,12 % del censo, 15,54 puntos más que a la misma hora de 2023."
-   ],
-   "body": [
-    "<i>Actualizado a las 00:40 con el 100 % escrutado en Alcalá.</i>",
-    "La participación en las elecciones generales del domingo 29 de noviembre de 2026 en Alcalá de Guadaíra ha sido del 78,01 %, con las 107 mesas escrutadas, según el escrutinio provisional del Ministerio del Interior. Han votado 48.723 de los 62.454 electores del censo; la abstención es del 21,98 %.",
-    "El dato supera en 12 puntos al del escrutinio provisional de las generales del 23 de julio de 2023, cuando la participación en Alcalá fue del 66,01 % y votaron 39.323 personas, 9.400 menos que ahora. En la provincia de Sevilla, con el 99,65 % escrutado, la participación es del 80,77 %, frente al 70,17 % de 2023. Alcalá queda 2,76 puntos por debajo del dato provincial.",
-    "En Andalucía, con el 99,68 % de las mesas, vota el 78,9 % (el 68,99 % en 2023), y en España, con el 99,77 %, el 79,52 % (el 70,4 %). Entre los municipios cercanos, en Dos Hermanas, con el 98,4 % escrutado, la participación es del 80,95 % (68,68 % en 2023), y en Utrera, con el recuento completo, del 77,74 % (65,94 %).",
-    "## Los avances de la jornada",
-    "El 67,12 % de los electores de Alcalá de Guadaíra había votado a las 18.00 de este domingo 29 de noviembre en las elecciones generales, según el segundo avance de participación del Ministerio del Interior. Son 41.921 votantes de un censo de 62.454 y 15,54 puntos más que a la misma hora de las generales del 23 de julio de 2023, cuando la participación era del 51,58 %.",
-    "En el primer avance, a las 14.00, había votado en Alcalá el 44,81 % del censo, 27.986 personas, frente al 42,26 % de la misma hora de 2023. Entre las 14.00 y las 18.00 votaron en el municipio 13.935 electores más. Los dos avances recogen las 107 mesas de Alcalá.",
-    "## Alcalá, por debajo de la provincia",
-    "En la provincia de Sevilla votaba a las 18.00 el 69,18 % del censo, 1.081.562 electores, frente al 53,33 % de la misma hora de 2023, ya con las 2.625 mesas contabilizadas. Alcalá queda 2,06 puntos por debajo de la media provincial. El municipio también votó menos que la provincia en las cuatro generales celebradas entre 2016 y 2023.",
-    "Entre los municipios cercanos de tamaño similar, Dos Hermanas alcanzaba a las 18.00 el 68,88 %, 16,2 puntos más que en 2023, y Utrera, el 67,32 %, 15,34 puntos más.",
-    "En Andalucía la participación a las 18.00 era del 66,82 %, 4.365.775 votantes, frente al 53,18 % de 2023, y en el conjunto de España, del 68,15 %, frente al 53,13 %, con 24.503.423 votantes. Ambos datos recogen ya el 100 % de las mesas. A las 14.00 había votado el 45,12 % en la provincia (42,77 % en 2023), el 44,09 % en Andalucía (42,05 %) y el 45,73 % en España (40,48 %).",
-    "Los datos de esta noche no incluyen el voto de los residentes en el extranjero, que se suma en el escrutinio general. El reparto de votos está en <a href='#29n-resultados-alcala'>los resultados de Alcalá</a> y en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
-    "<span class='howto'><b>Dónde consultar los datos.</b> El Ministerio del Interior publica la participación y los resultados provisionales, mesa a mesa y por municipio, en resultados.29neleccionesgenerales.es. Los resultados provisionales no son los oficiales: el escrutinio general lo hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
-   ],
-   "seo": [
-    "participacion-alcala-guadaira-18-horas-elecciones-29n",
-    "Participación en Alcalá el 29N: 78,01 %",
-    "La participación en Alcalá de Guadaíra en las generales del 29N es del 78,01 % con el 100 % escrutado, 12 puntos más que el 66,01 % de 2023.",
-    [
-     "elecciones generales 29N",
-     "participación electoral",
-     "Alcalá de Guadaíra",
-     "provincia de Sevilla",
-     "Ministerio del Interior",
-     "Dos Hermanas",
-     "Utrera"
-    ]
-   ],
-   "actualizada": "2026-11-30T00:40"
-  },
-  {
-   "id": "29n-directo-espana",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "20:48",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Resultados de las elecciones generales del 29N en España, en directo",
-   "sub": "Votos y escaños del Congreso y participación con el escrutinio provisional del Ministerio del Interior, actualizado cada pocos minutos",
-   "caption": "Mesas electorales durante la jornada de votación del 29 de noviembre.",
-   "foto": "mesas-electorales-29n-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Interior difunde desde las 21:00 el escrutinio provisional del Congreso; esta página se actualiza con cada envío.",
-    "A las 18:00 había votado el 68,15 % del censo, frente al 53,13 % a la misma hora en julio de 2023.",
-    "La mayoría absoluta del Congreso está en 176 escaños.",
-    "Los gráficos comparan el reparto de escaños con el de las generales de julio de 2023."
-   ],
-   "body": [
-    "El Ministerio del Interior difunde desde las 21:00 el escrutinio provisional de las elecciones generales de este domingo 29 de noviembre. El Panadero sigue en esta página, en directo, el recuento de votos y escaños del Congreso, la participación y la comparación con 2023, con los datos oficiales que Interior publica en su web de resultados. Las cifras se actualizan solas.",
-    "## Participación más alta que en 2023",
-    "Las sumas de escaños para una investidura se siguen en <a href='#29n-pactos-directo'>¿Quién suma 176?</a>, que se recalcula con cada avance del escrutinio.",
-    "A las 18:00 había votado el 68,15 % de los 35.953.542 electores residentes, frente al 53,13 % a la misma hora en las generales del 23 de julio de 2023. A las 14:00 la participación era del 45,73 %, 5,25 puntos más que entonces.",
-    "## Cómo leer el escrutinio",
-    "Los datos de esta noche son provisionales. Los transmiten las mesas al terminar el recuento y no incluyen el voto de los residentes en el extranjero, que se suma el miércoles en el escrutinio general. Los resultados oficiales los proclama la Junta Electoral de cada provincia. El reparto de escaños cambia a medida que avanzan las mesas contadas. La participación en Alcalá de Guadaíra se sigue en <a href='#29n-participacion-alcala'>la pieza de participación de El Panadero</a>, y los resultados del municipio también aparecen al final de esta página."
-   ],
-   "seo": [
-    "resultados-elecciones-generales-29n-espana-directo",
-    "Resultados de las elecciones generales del 29N, en directo",
-    "Escrutinio del Congreso en directo: votos y escaños por partido, participación y comparación con 2023, con los datos oficiales del Ministerio del Interior.",
-    [
-     "elecciones generales",
-     "29N",
-     "resultados",
-     "escrutinio",
-     "Congreso",
-     "Ministerio del Interior",
-     "sondeo"
-    ]
-   ]
-  },
-  {
-   "id": "29n-pactos-directo",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-29",
-   "hora": "20:55",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "¿Quién suma 176? Las cuentas de escaños para la investidura, en directo",
-   "sub": "Las sumas de escaños de los partidos en el Congreso, recalculadas con cada avance del escrutinio del Ministerio del Interior, y una calculadora para hacer las propias",
-   "caption": "Sumas de escaños en el Congreso tras las elecciones generales del 29 de noviembre.",
-   "foto": "29n-pactos-directo-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "La mayoría absoluta del Congreso está en 176 de los 350 diputados.",
-    "Esta página suma en directo los escaños del escrutinio provisional del Ministerio del Interior.",
-    "Las sumas son aritméticas: no indican acuerdos entre partidos ni el sentido de su voto.",
-    "Un candidato puede ser investido en segunda votación con más síes que noes, sin llegar a 176."
-   ],
-   "body": [
-    "El reparto de los 350 escaños del Congreso decide quién puede formar Gobierno tras las elecciones generales de este domingo 29 de noviembre. El Panadero recalcula en esta página, con cada avance del escrutinio provisional del Ministerio del Interior, las sumas de escaños de distintas combinaciones de partidos y las compara con la mayoría absoluta, fijada en 176 diputados.",
-    "Las combinaciones que aparecen agrupan a partidos por cercanía ideológica o por su voto en investiduras anteriores, y también la suma de los dos partidos con más escaños. Son cuentas, no pronósticos: que una suma llegue a 176 no significa que esos partidos vayan a ponerse de acuerdo. La calculadora permite marcar cualquier otra combinación.",
-    "## Con el escrutinio provisional",
-    "Las cifras son las del reparto provisional de escaños que difunde el Ministerio del Interior y cambian a medida que avanzan las mesas contadas. No incluyen el voto de los residentes en el extranjero, que se suma el miércoles en el escrutinio general y puede mover algún escaño.",
-    "## Cómo se elige al presidente",
-    "Tras la constitución de las Cortes, el Rey propone un candidato después de consultar a los grupos. Según el artículo 99 de la Constitución, en la primera votación necesita la mayoría absoluta del Congreso, 176 votos. Si no la consigue, 48 horas después basta la mayoría simple: más votos a favor que en contra. Por eso las abstenciones cuentan. Si en dos meses desde la primera votación ningún candidato obtiene la confianza de la Cámara, se disuelven las Cortes y se convocan nuevas elecciones.",
-    "Los resultados completos del recuento están en <a href='#29n-directo-espana'>el directo de las elecciones generales en España</a>."
-   ],
-   "seo": [
-    "pactos-investidura-29n-sumas-escanos-directo",
-    "¿Quién suma 176? Pactos y escaños del 29N, en directo",
-    "Sumas de escaños de los partidos en el Congreso tras el 29N, en directo con el escrutinio de Interior, y calculadora para comprobar quién llega a la mayoría absoluta.",
-    [
-     "elecciones generales",
-     "29N",
-     "pactos",
-     "investidura",
-     "mayoría absoluta",
-     "Congreso",
-     "escaños"
-    ]
-   ]
-  },
-  {
-   "id": "el-juana-gana-33-concurso-nacional-cante-flamenco-pena-solea",
-   "sec": "cultura",
-   "kicker": "Flamenco",
-   "iso": "2026-11-29",
-   "hora": "21:54",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1620212886817718",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El sevillano Juan Ruiz «El Juana» gana el 33.º Concurso Nacional de Cante Flamenco de la Peña Soleá",
-   "sub": "Se impuso en la final del sábado 28 a otros cuatro cantaores, entre ellos el alcalareño Diego Benítez; La Debla y Pedro Cortés completan el cuadro de honor",
-   "caption": "Los premiados del 33.º Concurso Nacional de Cante Flamenco, con sus cuadros, en el escenario de la Peña Flamenca Soleá de Alcalá.",
-   "foto": "juana-concurso-cante-solea-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "Juan Ruiz «El Juana», de Sevilla, ganó el 33.º Concurso Nacional de Cante Flamenco de la Peña Flamenca Soleá de Alcalá de Guadaíra.",
-    "La final se celebró el sábado 28 de noviembre en la sede de la peña, que organiza el certamen con la Delegación municipal de Cultura.",
-    "Julia Moreno «La Debla» (premio Manolito el de María) y Pedro Cortés Cortés (premio Soleá de Alcalá) completan el cuadro de honor.",
-    "Susana Romero (premio Excelentísimo Ayuntamiento) quedó segunda; Estéfano Molin «El Nani» ganó el premio Peña Flamenca y el alcalareño Diego Benítez, el segundo accésit."
-   ],
-   "body": [
-    "El cantaor sevillano Juan Ruiz, «El Juana», ganó la noche del sábado 28 de noviembre el 33.º Concurso Nacional de Cante Flamenco de la Peña Flamenca Soleá de Alcalá de Guadaíra, según ha informado el Ayuntamiento en Facebook. La peña organiza el certamen con la Delegación municipal de Cultura.",
-    "Por detrás del ganador, la gaditana Susana Romero logró el premio Excelentísimo Ayuntamiento, que la sitúa en segundo lugar; el onubense Estéfano Molin, «El Nani», se llevó el premio Peña Flamenca, y el alcalareño Diego Benítez obtuvo el segundo accésit de la noche. Más de 40 cantaores se inscribieron en el concurso y 40 pasaron por las sesiones de semifinales, que se celebraron durante un mes en la sede de la peña.",
-    "Con su victoria en la final, El Juana se suma al cuadro de honor de esta edición, en el que ya figuraban los dos premios especiales que la peña había dado a conocer antes de la gala: la cantaora Julia Moreno, «La Debla», de Lopera (Jaén), con el premio Manolito el de María, y el gaditano de San Roque Pedro Cortés Cortés, con el premio Soleá de Alcalá. El Panadero adelantó esos dos nombres en la previa de la gala.",
-    "## Cinco cantaores en la final",
-    "El cartel de la final lo formaban cinco cantaores: el alicantino Iván Segura, «El Chaskío»; la gaditana de Vejer de la Frontera Susana Romero; el propio Juan Ruiz «El Juana»; el onubense Estéfano Molin, «El Nani», y el alcalareño Diego Benítez, único representante de la ciudad entre los finalistas. El Ayuntamiento no ha detallado la cuantía de los premios.",
-    "El delegado municipal de Cultura, Christopher Rivas, describió la final como «una noche para el recuerdo» y sostuvo que el resultado reafirma «la tradición y la fuerza de Alcalá de Guadaíra como vértice de nuestro arte flamenco». Rivas felicitó a los cinco finalistas y agradeció el trabajo de la Peña Soleá.",
-    "El delegado afirmó también que el apoyo municipal al flamenco no se limita a las aportaciones económicas y que incluye la difusión del cante y el respaldo a los nuevos talentos y a quienes trabajan por el flamenco en Alcalá.",
-    "## La soleá de Alcalá, en el centro",
-    "El concurso, con más de tres décadas de historia, se dedica a conservar y difundir el cante flamenco, con especial atención a la soleá de Alcalá, el estilo ligado a figuras locales como Joaquín el de la Paula y Manolito el de María, que da nombre a uno de los dos premios especiales.",
-    "La peña combina el certamen con actividades de difusión. Este mes abrió su sede a 125 alumnos de tres institutos de Alcalá por el Día del Flamenco.",
-    "El delegado del Gobierno de la Junta de Andalucía en Sevilla, que asistió a la final, defendió en declaraciones a El Panadero el papel de las peñas: «Están los espectáculos, están los grandes eventos, pero lo que apega al territorio son las peñas», afirmó, y pidió fomentar que el público joven se acerque a ellas.",
-    "<span class='howto'><b>33.º Concurso Nacional de Cante Flamenco.</b> Organizan: Peña Flamenca Soleá de Alcalá y Delegación de Cultura del Ayuntamiento. Final: sábado 28 de noviembre de 2026. Ganador: Juan Ruiz «El Juana» (Sevilla). Premio Manolito el de María: Julia Moreno «La Debla» (Lopera, Jaén). Premio Soleá de Alcalá: Pedro Cortés Cortés (San Roque, Cádiz).</span>"
-   ],
-   "seo": [
-    "el-juana-gana-concurso-nacional-cante-flamenco-pena-solea-alcala",
-    "«El Juana» gana el Concurso de Cante de la Peña Soleá",
-    "El sevillano Juan Ruiz «El Juana» gana el 33.º Concurso Nacional de Cante Flamenco de la Peña Soleá de Alcalá de Guadaíra, con La Debla y Pedro Cortés.",
-    [
-     "Peña Flamenca Soleá",
-     "Concurso Nacional de Cante Flamenco",
-     "Juan Ruiz El Juana",
-     "soleá de Alcalá",
-     "Diego Benítez",
-     "Christopher Rivas"
-    ]
-   ],
-   "actualizada": "2026-11-30T21:58"
-  },
-  {
-   "id": "campo-beatas-corona-reyes-magos-estrella-ilusion-2027",
-   "sec": "cultura",
-   "kicker": "Cabalgatas",
-   "iso": "2026-11-29",
-   "hora": "21:54",
-   "src": "Ana Isabel Jiménez (Facebook)",
-   "fuente_url": "https://www.facebook.com/1595493005932940/posts/1610015934480647",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El Campo de las Beatas corona a Claudia Ruiz como Estrella de la Ilusión y a sus tres Reyes Magos de 2027",
-   "sub": "Francisco Aguilera será Melchor; Francisco José Chamorro, Gaspar, y Francisco Yeray de Heras, Baltasar; el cartel de 2027 es obra de Paco Peña",
-   "caption": "La Estrella de la Ilusión y los Reyes Magos del Campo de las Beatas para 2027, junto a representantes municipales, tras la coronación.",
-   "foto": "beatas-reyes-estrella-2027-of.jpg",
-   "fotocredito": "Facebook de Ana Isabel Jiménez",
-   "claves": [
-    "La Cabalgata del Campo de las Beatas, en Alcalá de Guadaíra, coronó el domingo 29 de noviembre a sus Reyes Magos y a su Estrella de la Ilusión para 2027.",
-    "Claudia Ruiz Gómez será la Estrella de la Ilusión; Francisco Aguilera Sibianes, Melchor; Francisco José Chamorro Jiménez, Gaspar, y Francisco Yeray de Heras Martín, Baltasar.",
-    "El cartel anunciador de la cabalgata de 2027, obra del alcalareño Paco Peña, se presentó en el mismo acto.",
-    "La alcaldesa, Ana Isabel Jiménez, ha difundido los nombres en su perfil de Facebook."
-   ],
-   "body": [
-    "La Cabalgata de Reyes Magos del Campo de las Beatas, en Alcalá de Guadaíra, coronó el domingo 29 de noviembre a quienes encarnarán a sus Reyes Magos y a su Estrella de la Ilusión en 2027. Los nombres los ha difundido la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook.",
-    "La Estrella de la Ilusión será Claudia Ruiz Gómez. Francisco Aguilera Sibianes será el rey Melchor; Francisco José Chamorro Jiménez, Gaspar, y Francisco Yeray de Heras Martín, Baltasar.",
-    "La coronación estaba prevista desde el mediodía en el restaurante Zambra, como anunció la organización la semana pasada. Con ella, los cuatro protagonistas reciben las coronas que llevarán en el cortejo del barrio.",
-    "En el mismo acto, celebrado en el restaurante Zambra, la asociación presentó el cartel anunciador de su cabalgata de 2027, obra del artista alcalareño Paco Peña. El primer teniente de alcaldesa, Jesús Mora, asistió a la coronación y destacó en declaraciones a El Panadero que la cabalgata del barrio «va creciendo» y «va ganando en asociados» y en popularidad.",
-    "## Un costalero de la Esperanza, Baltasar",
-    "La Hermandad Servita de Jesús Cautivo ha felicitado en sus redes a Francisco Yeray de Heras, al que presenta como hermano de la corporación y costalero del paso de Nuestra Señora de la Esperanza, por su designación como rey Baltasar.",
-    "En su publicación, la alcaldesa sitúa el recorrido de la cabalgata del Campo de las Beatas en la mañana del 6 de enero. La asociación ya repartió en noviembre las papeletas de sitio para sus beduinos.",
-    "## Las cabalgatas de 2027",
-    "El Campo de las Beatas es una de las cabalgatas de barrio de Alcalá, junto a la de Silos, ReyeSilos, que coronó a sus Reyes el 21 de noviembre y ya tiene cartel para 2027. El desfile principal de la ciudad, que organiza la Asociación de la Cabalgata de Reyes, ya cuenta también con su cartel, obra de Mariano Fernández Goncer.",
-    "<span class='howto'><b>Cabalgata del Campo de las Beatas 2027.</b> Estrella de la Ilusión: Claudia Ruiz Gómez. Melchor: Francisco Aguilera Sibianes. Gaspar: Francisco José Chamorro Jiménez. Baltasar: Francisco Yeray de Heras Martín. Salida: mañana del 6 de enero de 2027, según la alcaldesa; la organización no ha publicado todavía el recorrido.</span>"
-   ],
-   "seo": [
-    "campo-beatas-reyes-magos-estrella-ilusion-2027",
-    "Campo de las Beatas corona a sus Reyes Magos de 2027",
-    "Claudia Ruiz será la Estrella de la Ilusión del Campo de las Beatas en 2027, con Francisco Aguilera, Francisco José Chamorro y Yeray de Heras como Reyes.",
-    [
-     "Cabalgata Campo de las Beatas",
-     "Reyes Magos 2027",
-     "Estrella de la Ilusión",
-     "cabalgatas de Alcalá",
-     "Hermandad del Cautivo"
-    ]
-   ],
-   "actualizada": "2026-11-30T21:58"
-  },
-  {
-   "id": "calendario-carnaval-alcala-2027-pregon-moreno-gandul-concurso-agrupaciones",
-   "sec": "cultura",
-   "kicker": "Carnaval",
-   "iso": "2026-11-29",
-   "hora": "21:54",
-   "src": "Asociación Alcalareña de Carnaval (Facebook)",
-   "fuente_url": "https://www.facebook.com/1611768100989737/posts/1626878436145370",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El Carnaval de Alcalá 2027 empieza el 8 de enero y celebra su concurso del 28 de enero al 6 de febrero",
-   "sub": "Juan Manuel Moreno Gandul dará el pregón el 16 de enero, día de la entrega de la Máscara de Oro; el Desfile de la Ilusión cierra el 13 de febrero",
-   "caption": "Cartel con el calendario del Carnaval 2027 publicado por la Asociación Alcalareña de Carnaval.",
-   "foto": "calendario-carnaval-2027-cartel-of.jpg",
-   "fotocredito": "Facebook de la Asociación Alcalareña de Carnaval",
-   "encuadre": "contain",
-   "claves": [
-    "La Asociación Alcalareña de Carnaval ha publicado el calendario del Carnaval de Alcalá de Guadaíra 2027, que empieza el viernes 8 de enero con la Merienda Cantera.",
-    "El sábado 16 de enero se presenta el cartel, se entrega la Máscara de Oro a Carlos García «Pichón» y Juan Manuel Moreno Gandul pronuncia el pregón.",
-    "El XXXIX Concurso de Agrupaciones se celebrará del jueves 28 de enero al sábado 6 de febrero.",
-    "La Gran Fiesta del Hornazo será el domingo 7 de febrero y el Gran Desfile de la Ilusión, el sábado 13 de febrero."
-   ],
-   "body": [
-    "La Asociación Alcalareña de Carnaval ha publicado en su perfil de Facebook el calendario del Carnaval de Alcalá de Guadaíra 2027, que comenzará el viernes 8 de enero y terminará el sábado 13 de febrero con el Gran Desfile de la Ilusión. El XXXIX Concurso de Agrupaciones se celebrará del 28 de enero al 6 de febrero.",
-    "La asociación avisa de que algunos horarios están todavía por confirmar y que los publicará más adelante.",
-    "## Pregón y Máscara de Oro, el 16 de enero",
-    "El primer acto es la Merienda Cantera, el viernes 8 de enero a las 16.00. El sábado 16 de enero, a las 20.00, llega uno de los días centrales: la presentación del cartel, la entrega de la Máscara de Oro a Carlos García, «Pichón», y el pregón del Carnaval 2027, a cargo de Juan Manuel Moreno Gandul.",
-    "La designación de Pichón como Máscara de Oro 2027 se conoció este fin de semana. La asociación le reconoce 40 años de trayectoria como autor de agrupaciones, desde que empezó en 1987 con «Los comecocos».",
-    "El carnaval infantil ocupa el viernes 22 de enero, desde las 16.00, y el domingo 24 de enero, desde las 15.00, con la Gala Infantil, el Concurso del Cartel infantil y el pregón infantil, que darán Pablo y Carmen Fernández Chacón.",
-    "## Concurso, Hornazo y desfile",
-    "El domingo 24 de enero, a las 12.00, se sortea el orden de actuación del XXXIX Concurso de Agrupaciones, que se celebrará entre el jueves 28 de enero y el sábado 6 de febrero. El calendario no detalla todavía el lugar del concurso.",
-    "Tras el concurso, el domingo 7 de febrero será la Gran Fiesta del Hornazo, y el sábado 13 de febrero el Gran Desfile de la Ilusión pondrá fin a la programación.",
-    "<span class='howto'><b>Carnaval de Alcalá 2027.</b> Viernes 8 de enero, 16.00: Merienda Cantera. Sábado 16 de enero, 20.00: cartel, Máscara de Oro y pregón. Viernes 22 de enero (16.00) y domingo 24 de enero (15.00): Gala Infantil, Concurso del Cartel infantil y pregón infantil. Domingo 24 de enero, 12.00: sorteo del concurso. Del 28 de enero al 6 de febrero: XXXIX Concurso de Agrupaciones. Domingo 7 de febrero: Gran Fiesta del Hornazo. Sábado 13 de febrero: Gran Desfile de la Ilusión. Horarios pendientes de confirmar, según la asociación.</span>"
-   ],
-   "seo": [
-    "calendario-carnaval-alcala-2027",
-    "Calendario del Carnaval de Alcalá 2027: fechas y pregón",
-    "El Carnaval de Alcalá de Guadaíra 2027 empieza el 8 de enero, su concurso de agrupaciones va del 28 de enero al 6 de febrero y el desfile es el 13.",
-    [
-     "Carnaval de Alcalá",
-     "Asociación Alcalareña de Carnaval",
-     "Concurso de Agrupaciones",
-     "Máscara de Oro",
-     "Juan Manuel Moreno Gandul",
-     "Fiesta del Hornazo"
-    ]
-   ]
-  },
-  {
-   "id": "zambomba-solidaria-te-naces-caseta-municipal-navidad-inclusiva",
-   "sec": "alcala",
-   "kicker": "Inclusión",
-   "iso": "2026-11-29",
-   "hora": "21:54",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/1605699894935684/posts/1620395683466105",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Te-Naces celebra su II Zambomba Solidaria en la Caseta Municipal por «una Navidad más inclusiva»",
-   "sub": "La asociación, que atiende a personas con discapacidad o diversidad funcional, reunió el sábado 28 a familias y artistas en el Recinto Ferial de San Juan",
-   "caption": "Actuación musical en la II Zambomba Solidaria de Te-Naces en la Caseta Municipal del Recinto Ferial de San Juan.",
-   "foto": "zambomba-solidaria-tenaces-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "La Asociación Te-Naces celebró el sábado 28 de noviembre su II Zambomba Solidaria en la Caseta Municipal del Recinto Ferial de San Juan, en Alcalá de Guadaíra.",
-    "El lema de esta edición fue «Juntos por una Navidad más inclusiva».",
-    "Actuaron Juanmi Matalia, José Luis Ortiz Sánchez y la Zambomba «Al Compás del Guadaíra»."
-   ],
-   "body": [
-    "La Asociación Te-Naces celebró en la tarde del sábado 28 de noviembre su II Zambomba Solidaria en la Caseta Municipal del Recinto Ferial de San Juan, en Alcalá de Guadaíra, con el lema «Juntos por una Navidad más inclusiva», según ha informado el Ayuntamiento en su perfil de Facebook.",
-    "La cita combinó una jornada de convivencia con actuaciones musicales de Juanmi Matalia, José Luis Ortiz Sánchez y la Zambomba «Al Compás del Guadaíra». El Ayuntamiento no ha detallado cuántas personas asistieron ni a qué se destinará lo recaudado.",
-    "## Apoyo terapéutico y ocio inclusivo",
-    "Te-Naces es una entidad sin ánimo de lucro de Alcalá dedicada al apoyo terapéutico, la intervención psicoeducativa, el deporte y el ocio inclusivo para personas con discapacidad o diversidad funcional y sus familias.",
-    "La asociación forma parte de la Mesa de las Capacidades, que agrupa a la Delegación municipal de Servicios Sociales y a once entidades de la ciudad y que celebró este mes sus diez años con una gala.",
-    "A la zambomba asistió la delegada municipal de Servicios Sociales, Rocío Bastida, con otros miembros del gobierno municipal. Bastida felicitó a la asociación por la iniciativa y destacó su trabajo con las personas con discapacidad: «Su compromiso, el acierto de todo lo que emprenden, su tenacidad, se reflejan en el bienestar de las personas y las familias a las que se dedican», afirmó.",
-    "Es una de las zambombas navideñas que entidades y hermandades de Alcalá organizan estas semanas. El Dulce Nombre, por ejemplo, celebrará la suya el 20 de diciembre con Antonio Canales.",
-    "<span class='howto'><b>II Zambomba Solidaria de Te-Naces.</b> Sábado 28 de noviembre de 2026, por la tarde. Caseta Municipal del Recinto Ferial de San Juan. Lema: «Juntos por una Navidad más inclusiva». Organiza: Asociación Te-Naces, integrante de la Mesa de las Capacidades.</span>"
-   ],
-   "seo": [
-    "zambomba-solidaria-te-naces-navidad-inclusiva",
-    "II Zambomba Solidaria de Te-Naces en Alcalá",
-    "La Asociación Te-Naces celebró su II Zambomba Solidaria en la Caseta Municipal del Recinto Ferial de San Juan de Alcalá por una Navidad más inclusiva.",
-    [
-     "Te-Naces",
-     "zambomba solidaria",
-     "Mesa de las Capacidades",
-     "discapacidad",
-     "Rocío Bastida",
-     "Recinto Ferial de San Juan"
-    ]
-   ]
-  },
-  {
-   "id": "poomsae-bronce-arturo-regadera-isabel-cubero-shiaolin-osbo-campeonato-andalucia",
-   "sec": "deportes",
-   "kicker": "Taekwondo",
-   "iso": "2026-11-29",
-   "hora": "21:54",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8451/arturo-regadera-e-isabel-maria-cubero-consiguen-el-bronce-en-el-campeonato-de-andalucia-de-poomsae",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Arturo Regadera e Isabel María Cubero, bronce en el Campeonato de Andalucía de Poomsae",
-   "sub": "Los dos deportistas del Club Shiaolin OsBo Do Sport subieron al podio en Alameda (Málaga); Alba María Pérez, lesionada, se quedó a décimas en la final júnior",
-   "caption": "Los deportistas del Club Shiaolin OsBo Do Sport en el pabellón de Alameda, durante el Campeonato de Andalucía de Poomsae.",
-   "foto": "poomsae-bronce-shiaolin-osbo-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "Los alcalareños Arturo Regadera Pastor e Isabel María Cubero Sánchez ganaron la medalla de bronce en poomsae en el Campeonato de Andalucía disputado el 28 de noviembre en Alameda (Málaga).",
-    "Los dos compiten con el Club Shiaolin OsBo Do Sport, de Alcalá de Guadaíra.",
-    "Alba María Pérez Guardia llegó a la final júnior pese a estar lesionada y se quedó a décimas del podio."
-   ],
-   "body": [
-    "Los taekwondistas alcalareños Arturo Regadera Pastor e Isabel María Cubero Sánchez, del Club Shiaolin OsBo Do Sport, ganaron la medalla de bronce en la modalidad de poomsae en el Campeonato de Andalucía de Poomsae, Freestyle y Adaptado, celebrado el sábado 28 de noviembre en Alameda (Málaga), según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
-    "El club alcalareño llevó a la cita autonómica a una tercera deportista, Alba María Pérez Guardia, que competía en categoría júnior. Pérez superó la semifinal y se clasificó para la final pese a estar lesionada, y terminó a escasas décimas de las medallas.",
-    "## Qué es el poomsae",
-    "El poomsae es la modalidad técnica del taekwondo: el deportista no combate con un rival, sino que ejecuta una secuencia fija de movimientos de ataque y defensa ante un panel de jueces, que puntúa la precisión, el equilibrio, la potencia y la expresión. Por eso las diferencias entre los finalistas se miden en décimas.",
-    "El campeonato, que en el calendario federativo figura como el de 2027, reunía en la misma cita las pruebas de poomsae tradicional, freestyle, que añade música y acrobacias, y la modalidad adaptada para deportistas con discapacidad.",
-    "La Delegación de Deportes del Ayuntamiento ha felicitado a los tres deportistas y al club por sus resultados. Alcalá+Deporte no ha detallado el número de participantes en cada categoría ni la puntuación de los alcalareños.",
-    "El bronce se suma a otros podios autonómicos de deportistas de Alcalá este otoño, como el de Álvaro Domínguez Mingorance, campeón de Andalucía de Motocross en 85 cc, o los dos subcampeonatos de La Magia Ecuestre en doma clásica paralímpica.",
-    "<span class='howto'><b>Campeonato de Andalucía de Poomsae, Freestyle y Adaptado.</b> Sábado 28 de noviembre de 2026, Alameda (Málaga). Bronce en poomsae: Arturo Regadera Pastor e Isabel María Cubero Sánchez. Finalista júnior: Alba María Pérez Guardia. Club: Shiaolin OsBo Do Sport (Alcalá de Guadaíra).</span>"
-   ],
-   "seo": [
-    "poomsae-bronce-campeonato-andalucia-shiaolin-osbo-alcala",
-    "Bronce andaluz en poomsae para dos taekwondistas de Alcalá",
-    "Arturo Regadera e Isabel María Cubero, del Club Shiaolin OsBo Do Sport de Alcalá, ganan el bronce en el Campeonato de Andalucía de Poomsae en Alameda.",
-    [
-     "taekwondo",
-     "poomsae",
-     "Club Shiaolin OsBo Do Sport",
-     "Campeonato de Andalucía",
-     "Arturo Regadera",
-     "Isabel María Cubero"
-    ]
-   ]
-  },
-  {
-   "id": "belinda-campeona-andalucia-canicross-samuel-bronce-mushing-lopera",
-   "sec": "deportes",
-   "kicker": "Mushing",
-   "iso": "2026-11-29",
-   "hora": "21:54",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8454/belinda-campeona-de-andalucia-de-canicross-y-samuel-bronce-en-mushing-tierra",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La alcalareña Belinda, campeona de Andalucía de canicross, y Samuel, bronce en mushing en Lopera",
-   "sub": "Los dos deportistas, de la misma familia, subieron al podio el domingo 29 en el Campeonato de Andalucía de Mushing Tierra 2026",
-   "caption": "Samuel y Belinda, con sus medallas y la bandera de Alcalá+Deporte, en el podio de Lopera.",
-   "foto": "canicross-belinda-mushing-lopera-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "La alcalareña Belinda se proclamó el domingo 29 de noviembre campeona de Andalucía de canicross en Lopera (Jaén).",
-    "Samuel, con su perro Simba, fue tercero en la modalidad DS1.",
-    "La prueba, el I Mushing «Entre Olivos», era el Campeonato de Andalucía de Mushing Tierra 2026 y la primera fase de la Copa de Andalucía 2026/27."
-   ],
-   "body": [
-    "La deportista alcalareña Belinda se proclamó el domingo 29 de noviembre campeona de Andalucía de canicross, y Samuel, también de Alcalá de Guadaíra, logró el bronce en la modalidad DS1 junto a su perro Simba, en el Campeonato de Andalucía de Mushing Tierra 2026 celebrado en Lopera (Jaén), según ha informado Alcalá+Deporte.",
-    "Los dos deportistas, de la misma familia según el portal deportivo municipal, compartieron podio en el I Mushing «Entre Olivos», disputado en el paraje de San Isidro de la localidad jiennense. Alcalá+Deporte no ha publicado sus apellidos ni el club con el que compiten.",
-    "## Una prueba con doble valor",
-    "La competición la organizaron la Federación Andaluza de Deportes de Invierno (FADI) y el Club Deportivo Córdoba Mushing Team. Era a la vez el Campeonato de Andalucía de Mushing Tierra de 2026 y la primera fase de la Copa de Andalucía de la temporada 2026/27.",
-    "El mushing tierra es la versión sin nieve de las carreras con perros de trineo. En el canicross, el deportista corre unido a su perro por un arnés y una línea elástica. El DS1 es una modalidad de patinete tirado por un perro. En todas, la compenetración entre deportista y animal es decisiva.",
-    "La Delegación de Deportes del Ayuntamiento de Alcalá ha felicitado a ambos por llevar el nombre de la ciudad a los podios andaluces. El portal no ha detallado tiempos ni el número de participantes en cada categoría.",
-    "Este fin de semana han sumado también medallas autonómicas los taekwondistas del Club Shiaolin OsBo Do Sport, con <a href='#poomsae-bronce-arturo-regadera-isabel-cubero-shiaolin-osbo-campeonato-andalucia'>dos bronces en el Campeonato de Andalucía de Poomsae</a>.",
-    "<span class='howto'><b>I Mushing «Entre Olivos».</b> Domingo 29 de noviembre de 2026, paraje de San Isidro, Lopera (Jaén). Campeonato de Andalucía de Mushing Tierra 2026 y 1.ª fase de la Copa de Andalucía 2026/27. Organizan: FADI y CD Córdoba Mushing Team. Alcalá: Belinda, oro en canicross; Samuel y Simba, bronce en DS1.</span>"
-   ],
-   "seo": [
-    "belinda-campeona-andalucia-canicross-mushing-lopera",
-    "Belinda, campeona andaluza de canicross desde Alcalá",
-    "La alcalareña Belinda gana el Campeonato de Andalucía de canicross en Lopera y Samuel, con su perro Simba, logra el bronce en mushing tierra DS1.",
-    [
-     "canicross",
-     "mushing tierra",
-     "Campeonato de Andalucía",
-     "Lopera",
-     "Federación Andaluza de Deportes de Invierno",
-     "deportistas de Alcalá"
-    ]
-   ]
-  },
-  {
-   "id": "palomas-raza-hienipa-xvii-concurso-exposicion-ganadores",
-   "sec": "deportes",
-   "kicker": "Colombicultura",
-   "iso": "2026-11-29",
-   "hora": "21:54",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8452/alcala-de-guadaira-clausura-su-xvii-concurso-exposicion-local-de-palomas-de-raza",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Juan José Puerto logra la nota más alta en el concurso de palomas de raza del CD Hienipa con 88,5 puntos",
-   "sub": "El XVII Concurso-Exposición Local cerró el domingo 29 con premios en cinco razas: laudino sevillano, jienense, moroncelo, clase y gaditano",
-   "caption": "Trofeos del Concurso-Exposición de Palomas de Raza de Alcalá de Guadaíra, ante las jaulas de la exposición.",
-   "foto": "palomas-raza-hienipa-premios-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "El Club Deportivo de Colombicultura Hienipa clausuró el domingo 29 de noviembre el XVII Concurso-Exposición Local de Palomas de Raza de Alcalá de Guadaíra.",
-    "La puntuación más alta fue la de Juan José Puerto Fernández en gaditano, con 88,5 puntos; José Manuel Ceballos Mendoza ganó en laudino sevillano con 88.",
-    "Compitieron ejemplares de cinco razas en las instalaciones de la avenida de Portugal, del 25 al 29 de noviembre."
-   ],
-   "body": [
-    "El Club Deportivo de Colombicultura Hienipa clausuró el domingo 29 de noviembre el XVII Concurso-Exposición Local de Palomas de Raza de Alcalá de Guadaíra con la entrega de premios en cinco razas. La nota más alta fue la de Juan José Puerto Fernández, que ganó en gaditano con 88,5 puntos, según ha informado Alcalá+Deporte.",
-    "El certamen se celebró del 25 al 29 de noviembre en las instalaciones de la avenida de Portugal, con la colaboración del Ayuntamiento y de la Federación Andaluza de Colombicultura. Participaron criadores de Alcalá, de municipios cercanos y de otras provincias. El Panadero publicó en su día la convocatoria del concurso.",
-    "## Ganadores por raza",
-    "En laudino sevillano ganó José Manuel Ceballos Mendoza, con 88 puntos, por delante de Manuel García Morales (86,5); el tercer puesto fue también para Ceballos, con otro ejemplar (86). En jienense, el primero fue Santiago Blanco Giraldo (84,5), seguido de José Luis Zárate Durán (84) y José Michael Ramírez Jiménez (83,5).",
-    "En moroncelo se impuso Francisco Javier Acevedo Cabezas (87,5), con Antonio Benítez Díaz segundo (86,75) y Acevedo de nuevo tercero (86). En la raza clase ganó Carmen González Sánchez (86,5), por delante de Laura Díaz Moreno (85,25), y González repitió en el tercer puesto (84,75).",
-    "En gaditano, Juan José Puerto Fernández ocupó los dos primeros puestos, con 88,5 y 87,5 puntos, y Juan José Aroca Valverde fue tercero (86).",
-    "## La junta del Hienipa",
-    "El club está presidido por José Ramírez Postigo. Completan la junta directiva José Michael Ramírez Jiménez, vicepresidente; Jesús Hermosín Nieto, secretario; Miguel Ángel Fernández Álvarez, tesorero, y José Morante Pardo y Francisco Romano Nuflo, vocales.",
-    "<span class='howto'><b>XVII Concurso-Exposición Local de Palomas de Raza.</b> Del 25 al 29 de noviembre de 2026, avenida de Portugal (Alcalá de Guadaíra). Organiza: CD de Colombicultura Hienipa. Razas: laudino sevillano, jienense, moroncelo, clase y gaditano. Mejor puntuación: Juan José Puerto Fernández, gaditano, 88,5 puntos.</span>"
-   ],
-   "seo": [
-    "concurso-exposicion-palomas-raza-hienipa-ganadores",
-    "Ganadores del concurso de palomas de raza del Hienipa",
-    "El CD Hienipa clausura en Alcalá de Guadaíra su XVII Concurso-Exposición de Palomas de Raza: Juan José Puerto logra la nota más alta, 88,5 en gaditano.",
-    [
-     "colombicultura",
-     "palomas de raza",
-     "CD Hienipa",
-     "Federación Andaluza de Colombicultura",
-     "avenida de Portugal",
-     "laudino sevillano"
-    ]
-   ]
-  },
-  {
-   "id": "dulce-nombre-santiago-cano-exaltador-navidad-igualas-soledad-nino-dios",
-   "sec": "hermandades",
-   "kicker": "Hermandades",
-   "iso": "2026-11-29",
-   "hora": "06:54",
-   "src": "Hermandad del Dulce Nombre (Facebook)",
-   "fuente_url": "https://www.facebook.com/1441239044763233/posts/1453857883501349",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El Dulce Nombre presenta a Santiago Cano como exaltador de la Navidad, que abrirá su Belén el 8 de diciembre",
-   "sub": "El Santo Entierro cita a los costaleros de la Soledad el 13 de diciembre y la Amargura forma la cuadrilla infantil del Niño Dios para el 2 de enero",
-   "caption": "Santiago Cano González, hermano del Dulce Nombre y exaltador de la Navidad 2026 de la hermandad.",
-   "foto": "dulce-nombre-santiago-cano-exaltador-of.jpg",
-   "fotocredito": "Facebook de la Hermandad del Dulce Nombre",
-   "claves": [
-    "La Hermandad de Caridad del Dulce Nombre de María ha anunciado a su hermano Santiago Cano González como exaltador de la Navidad 2026.",
-    "La exaltación acompañará la inauguración del Belén de la hermandad, prevista para el martes 8 de diciembre a las 17.30.",
-    "La Hermandad del Santo Entierro celebrará la igualá de los costaleros de la Virgen de la Soledad el domingo 13 de diciembre a las 12.00 en los salones del Consejo de Hermandades.",
-    "La Hermandad de la Amargura reunió el sábado a niños y jóvenes para formar la cuadrilla que portará al Niño Dios el 2 de enero."
-   ],
-   "body": [
-    "La Hermandad de Caridad de Nuestra Señora del Dulce Nombre de María de Alcalá de Guadaíra ha anunciado a su hermano Santiago Cano González como exaltador de la Navidad 2026. Lo ha comunicado la junta de gobierno en su perfil de Facebook.",
-    "La exaltación se pronunciará el martes 8 de diciembre, a las 17.30, en el acto de inauguración del Belén de la hermandad, que contará también con la actuación de su coro. Así lo detalló la hermandad al presentar su programa navideño, con la primera zambomba junto a Antonio Canales el 20 de diciembre.",
-    "La corporación ha abierto además una colaboración para el exorno floral de su capilla, con flores de pascua dedicadas a la Virgen. Quien quiera participar puede llamar al teléfono que ha facilitado la hermandad, el 685 73 63 23.",
-    "## Igualás para la Soledad y el Niño Dios",
-    "La Hermandad del Santo Entierro ha convocado la igualá de la cuadrilla de costaleros del paso de Nuestra Señora de la Soledad para el domingo 13 de diciembre, a las 12.00. Será en los salones del Consejo General de Hermandades y Cofradías, en la calle Nuestra Señora del Águila, número 30. La hermandad recomienda acudir con el calzado negro que se usará el Viernes Santo.",
-    "El mismo Santo Entierro recuerda a sus hermanos que, para deducir en la declaración de la renta las cuotas y donativos pagados en 2026 por banco, deben comunicarlo a la mayordomía antes de que termine el año. La ley de mecenazgo permite deducir el 80 % de los primeros 250 euros y el 40 % del resto, que puede llegar al 45 % en aportaciones recurrentes. Quien ya hizo el trámite otros años no tiene que repetirlo salvo que cambien sus datos.",
-    "La Hermandad de la Amargura celebró el sábado 28 de noviembre, en su casa hermandad, la igualá de la cuadrilla infantil y juvenil que portará al Niño Dios en su salida del 2 de enero por las calles de Alcalá. La convocatoria estaba abierta a menores de 18 años, con calzado blanco.",
-    "## Cultos de este domingo",
-    "Este domingo 29 de noviembre, primer domingo de Adviento, la Hermandad del Águila celebra a las 11.00 en el Santuario una misa por todos los hermanos difuntos, en el último domingo del mes dedicado a los fieles difuntos. A la misma hora, la Tercera Palabra celebra en la parroquia de Santa María y San Miguel la función de Madre de Dios de los Ángeles, seguida del besamanos, como adelantó El Panadero al contar el fajín de Estado Mayor que ha recibido la Virgen.",
-    "El Consejo de Hermandades mantiene abiertas las inscripciones para su Foro de Formación 2026-2027, que comienza el martes 1 de diciembre, según ha publicado en sus redes sociales.",
-    "<span class='howto'><b>Próximas citas cofrades.</b> Domingo 29 de noviembre, 11.00: misa de difuntos de la Hermandad del Águila (Santuario) y función y besamanos de Madre de Dios de los Ángeles (Santa María y San Miguel). Martes 1 de diciembre: arranca el Foro de Formación del Consejo de Hermandades, con inscripción en el formulario que enlaza el Consejo en Facebook. Martes 8 de diciembre, 17.30: inauguración del Belén y exaltación de la Navidad del Dulce Nombre, a cargo de Santiago Cano González. Domingo 13 de diciembre, 12.00: igualá de costaleros de la Virgen de la Soledad, calle Nuestra Señora del Águila, 30.</span>"
-   ],
-   "seo": [
-    "santiago-cano-exaltador-navidad-dulce-nombre-iguala-soledad",
-    "Santiago Cano, exaltador de la Navidad del Dulce Nombre",
-    "El Dulce Nombre de Alcalá anuncia a Santiago Cano como exaltador de la Navidad; el Santo Entierro cita el 13 de diciembre a los costaleros de la Soledad.",
-    [
-     "Hermandad del Dulce Nombre",
-     "Santiago Cano González",
-     "exaltación de la Navidad",
-     "Hermandad del Santo Entierro",
-     "Virgen de la Soledad",
-     "Hermandad de la Amargura",
-     "Niño Dios",
-     "Adviento"
-    ]
-   ]
   }
  ]
 };
