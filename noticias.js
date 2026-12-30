@@ -918,6 +918,55 @@ window.EP = {
    ]
   },
   {
+   "id": "carnaval-alcala-2027-calendario-fechas-horarios-pregon-concurso-desfile",
+   "sec": "cultura",
+   "kicker": "Carnaval",
+   "iso": "2026-12-30",
+   "hora": "09:14",
+   "src": "Asociación Alcalareña de Carnaval (Facebook)",
+   "fuente_url": "https://www.facebook.com/1611768100989737/posts/1626878436145370",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El Carnaval de Alcalá 2027 empieza el 8 de enero y celebra su concurso del 28 de enero al 6 de febrero",
+   "sub": "Juan Manuel Moreno Gandul dará el pregón el 16 de enero, día de la entrega de la Máscara de Oro; el Desfile de la Ilusión cierra el 13 de febrero",
+   "caption": "Cartel con el calendario del Carnaval 2027 publicado por la Asociación Alcalareña de Carnaval.",
+   "foto": "calendario-carnaval-2027-cartel-of.jpg",
+   "fotocredito": "Facebook de la Asociación Alcalareña de Carnaval",
+   "encuadre": "contain",
+   "claves": [
+    "La Asociación Alcalareña de Carnaval ha publicado el calendario del Carnaval de Alcalá de Guadaíra 2027, que empieza el viernes 8 de enero con la Merienda Cantera.",
+    "El sábado 16 de enero se presenta el cartel, se entrega la Máscara de Oro a Carlos García «Pichón» y Juan Manuel Moreno Gandul pronuncia el pregón.",
+    "El XXXIX Concurso de Agrupaciones se celebrará del jueves 28 de enero al sábado 6 de febrero.",
+    "La Gran Fiesta del Hornazo será el domingo 7 de febrero y el Gran Desfile de la Ilusión, el sábado 13 de febrero."
+   ],
+   "body": [
+    "La Asociación Alcalareña de Carnaval publicó el 29 de noviembre en su perfil de Facebook el calendario del Carnaval de Alcalá de Guadaíra 2027, que empieza el viernes 8 de enero y termina el sábado 13 de febrero con el Gran Desfile de la Ilusión. El XXXIX Concurso de Agrupaciones se celebrará del 28 de enero al 6 de febrero.",
+    "La asociación avisó entonces de que publicará más adelante los horarios que faltan. Las fechas de su calendario seguían siendo las mismas el 30 de diciembre.",
+    "## Pregón y Máscara de Oro, el 16 de enero",
+    "El primer acto es la Merienda Cantera, el viernes 8 de enero a las 16.00. El sábado 16 de enero, a las 20.00, llega uno de los días centrales: la presentación del cartel, la entrega de la Máscara de Oro a Carlos García, «Pichón», y el pregón del Carnaval 2027, a cargo de Juan Manuel Moreno Gandul.",
+    "La designación de Pichón como Máscara de Oro 2027 se conoció a finales de noviembre. La asociación le reconoce 40 años de trayectoria como autor de agrupaciones, desde que empezó en 1987 con «Los comecocos».",
+    "El carnaval infantil ocupa el viernes 22 de enero, desde las 16.00, y el domingo 24 de enero, desde las 15.00, con la Gala Infantil, el Concurso del Cartel infantil y el pregón infantil, que darán Pablo y Carmen Fernández Chacón.",
+    "## Concurso, Hornazo y desfile",
+    "El domingo 24 de enero, a las 12.00, se sortea el orden de actuación del XXXIX Concurso de Agrupaciones, que se celebrará entre el jueves 28 de enero y el sábado 6 de febrero. El calendario no detalla el lugar del concurso. Las bases prevén el sorteo en el Teatro Gutiérrez de Alba.",
+    "<a href='#concurso-agrupaciones-carnaval-2027-bases-premios-inscripcion'>La inscripción de las agrupaciones</a> está abierta hasta el sábado 23 de enero. <a href='#jurado-concurso-agrupaciones-carnaval-alcala-2027-maria-jose-blanco-raya'>El jurado lo preside María José Blanco Raya</a>, con Ismael Rincón Zamudio como secretario y siete vocales.",
+    "Tras el concurso, el domingo 7 de febrero será la Gran Fiesta del Hornazo, y el sábado 13 de febrero el Gran Desfile de la Ilusión pondrá fin a la programación.",
+    "<span class='howto'><b>Carnaval de Alcalá 2027.</b> Viernes 8 de enero, 16.00: Merienda Cantera. Sábado 16 de enero, 20.00: cartel, Máscara de Oro y pregón. Viernes 22 de enero (16.00) y domingo 24 de enero (15.00): Gala Infantil, Concurso del Cartel infantil y pregón infantil. Domingo 24 de enero, 12.00: sorteo del concurso. Del 28 de enero al 6 de febrero: XXXIX Concurso de Agrupaciones. Domingo 7 de febrero: Gran Fiesta del Hornazo. Sábado 13 de febrero: Gran Desfile de la Ilusión. Horarios pendientes de confirmar, según la asociación.</span>"
+   ],
+   "seo": [
+    "calendario-carnaval-alcala-2027",
+    "Calendario del Carnaval de Alcalá 2027: fechas y pregón",
+    "El Carnaval de Alcalá de Guadaíra 2027 empieza el 8 de enero, su concurso de agrupaciones va del 28 de enero al 6 de febrero y el desfile es el 13.",
+    [
+     "Carnaval de Alcalá",
+     "Asociación Alcalareña de Carnaval",
+     "Concurso de Agrupaciones",
+     "Máscara de Oro",
+     "Juan Manuel Moreno Gandul",
+     "Fiesta del Hornazo"
+    ]
+   ]
+  },
+  {
    "id": "sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala",
    "sec": "alcala",
    "kicker": "Vivienda",
@@ -1763,7 +1812,7 @@ window.EP = {
     "Sí quiere que los componentes tengan dónde seguir. «Que nadie que quiera seguir haciendo carnavales se quede sin eso», afirmó. García cree que el relevo juvenil puede salir de la comparsa infantil del colegio Antonio Machado, que el año pasado demostró, según él, que puede funcionar por su cuenta.",
     "## La chirigota infantil",
     "Los más pequeños ensayan desde julio. A principios de diciembre tenían montados la presentación, dos pasodobles y el popurrí, y les faltaban los cuplés. Su cita es la gala infantil del Carnaval de Alcalá, repartida entre el viernes 22 y el domingo 24 de enero, el mismo fin de semana en que la comparsa juvenil actúa en Cádiz.",
-    "El Panadero contó a comienzos de mes <a href='#escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo'>los ensayos de la agrupación del colegio San Mateo</a>, que este año pasa de chirigota a comparsa y tiene a la juvenil como referencia. El Carnaval de Alcalá empieza el 8 de enero con la Merienda Cantera, según el calendario de la Asociación Alcalareña de Carnaval.",
+    "El Panadero contó a comienzos de mes <a href='#escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo'>los ensayos de la agrupación del colegio San Mateo</a>, que este año pasa de chirigota a comparsa y tiene a la juvenil como referencia. El Carnaval de Alcalá empieza el 8 de enero con la Merienda Cantera, según <a href='#carnaval-alcala-2027-calendario-fechas-horarios-pregon-concurso-desfile'>el calendario de la Asociación Alcalareña de Carnaval</a>.",
     "<span class='howto'><b>Fechas.</b> Sábado 23 de enero de 2027: «La última hoja», novena actuación de la sesión juvenil en el Gran Teatro Falla. Viernes 22 de enero, desde las 16.00, y domingo 24, desde las 15.00: gala infantil del Carnaval de Alcalá de Guadaíra. Horarios pendientes de confirmar por la asociación.</span>"
    ],
    "seo": [
@@ -1858,7 +1907,7 @@ window.EP = {
     "<a href='#concurso-agrupaciones-carnaval-2027-bases-premios-inscripcion'>Las bases del concurso</a> no fijan una puntuación numérica. Cada vocal valora las actuaciones según su criterio artístico y el fallo se decide por mayoría simple en cada modalidad. Lo que ocurra en las semifinales cuenta también para la final.",
     "El jurado repartirá primeros premios de 3.000 euros en comparsas y en chirigotas, de los que 600 dependen de actuar en la fiesta del hornazo, y de 700 en cuartetos. Hay además 200 euros para el mejor pasodoble de crítica social y otros 200 para el mejor cuplé original. A la final llegarán como máximo cuatro comparsas, cuatro chirigotas y dos cuartetos.",
     "La asociación recuerda que la inscripción sigue abierta. El plazo acaba el sábado 23 de enero y pueden participar hasta 60 agrupaciones. El orden de actuación se sortea al día siguiente, a las 12.00.",
-    "<span class='howto'><b>Inscripción.</b> Hasta el 23 de enero de 2027, en concursoscarnaval.es o por correo postal, con una fianza de 50 euros que se devuelve tras la primera actuación. Sorteo del orden: domingo 24 de enero, 12.00, previsto en el Teatro Gutiérrez de Alba. Concurso: del 28 de enero al 6 de febrero. El resto de actos está en el calendario del Carnaval 2027.</span>"
+    "<span class='howto'><b>Inscripción.</b> Hasta el 23 de enero de 2027, en concursoscarnaval.es o por correo postal, con una fianza de 50 euros que se devuelve tras la primera actuación. Sorteo del orden: domingo 24 de enero, 12.00, previsto en el Teatro Gutiérrez de Alba. Concurso: del 28 de enero al 6 de febrero. El resto de actos está en <a href='#carnaval-alcala-2027-calendario-fechas-horarios-pregon-concurso-desfile'>el calendario del Carnaval 2027</a>.</span>"
    ],
    "seo": [
     "jurado-concurso-carnaval-alcala-2027",
@@ -5543,7 +5592,7 @@ window.EP = {
     "A esa última fase pasarán como máximo cuatro comparsas, cuatro chirigotas y dos cuartetos, con pasodobles y cuplés inéditos. Cada actuación puede durar hasta 30 minutos.",
     "## Sorteo y calendario",
     "El orden de actuación se sorteará el domingo 24 de enero a las 12.00 en el Teatro Gutiérrez de Alba, aunque las bases señalan el lugar como previsión. Habrá al menos una agrupación local en cada sesión de semifinales.",
-    "El concurso forma parte del calendario del Carnaval 2027, que empieza el 8 de enero e incluye el día 16 el pregón de Juan Manuel Moreno Gandul y la entrega de la Máscara de Oro a Carlos García, «Pichón».",
+    "El concurso forma parte del <a href='#carnaval-alcala-2027-calendario-fechas-horarios-pregon-concurso-desfile'>calendario del Carnaval 2027</a>, que empieza el 8 de enero e incluye el día 16 el pregón de Juan Manuel Moreno Gandul y la entrega de la Máscara de Oro a Carlos García, «Pichón».",
     "<span class='howto'><b>Cómo inscribirse.</b> Hasta el 23 de enero de 2027, en concursoscarnaval.es o por correo a la calle Conde de Guadalhorce, 41 (41500 Alcalá de Guadaíra). Hace falta el boletín firmado, copia del DNI del director y del representante y el justificante de la fianza de 50 euros. <a href='https://drive.google.com/drive/folders/1nmnFO0CymbQ_f_ysrbfgiHLqwhZb9lme'>Bases y boletín</a>. Información: info@carnavaldealcala.es.</span>"
    ],
    "seo": [
@@ -11830,7 +11879,7 @@ window.EP = {
     "Ese cambio ha obligado también a los monitores a modificar la forma de ensayar y de escribir las letras. Insisten en que la mejora del grupo no viene de fichajes, sino del trabajo de los mismos componentes año tras año.",
     "## La referencia de la comparsa juvenil",
     "Los monitores ponen como modelo a la comparsa juvenil de Alcalá, que ya ha cantado en el Gran Teatro Falla de Cádiz. Reconocen que les queda mucho trabajo, pero dicen que de momento el grupo va bien. Detrás de cada actuación hay semanas para aprender letras, familiarizarse con las músicas y coordinarse en el escenario.",
-    "Las agrupaciones de la cantera tendrán su cita en la gala infantil del 22 de enero, dentro del calendario del Carnaval de Alcalá 2027, que arranca el 8 de enero con la merienda de la cantera. La Máscara de Oro de esta edición será para Carlos Javier García «Pichón».",
+    "Las agrupaciones de la cantera tendrán su cita en la gala infantil del 22 de enero, dentro del <a href='#carnaval-alcala-2027-calendario-fechas-horarios-pregon-concurso-desfile'>calendario del Carnaval de Alcalá 2027</a>, que arranca el 8 de enero con la merienda de la cantera. La Máscara de Oro de esta edición será para Carlos Javier García «Pichón».",
     "<span class='howto'>Qué: ensayos de las agrupaciones infantiles de la Escuela de Carnaval de Alcalá de Guadaíra. Próximas citas de la cantera: merienda el 8 de enero y gala infantil con el concurso del cartel y el pregón infantil el 22 de enero de 2027. Información: Asociación Alcalareña de Carnaval.</span>"
    ],
    "seo": [
