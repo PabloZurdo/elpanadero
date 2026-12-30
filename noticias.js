@@ -65,10 +65,10 @@ window.EP = {
  },
  "agenda": [
   {
-   "cuando": "Sáb 2 ene",
-   "que": "Cartero Real de la Hermandad del Soberano Poder",
-   "donde": "Recorrido por confirmar",
-   "noticia": "soberano-poder-xxx-recogida-alimentos-pablo-vi-caritas-cartero-real",
+   "cuando": "Sáb 2 ene, 16.00",
+   "que": "Cartero Real de la Hermandad del Soberano Poder (salida del cortejo, 17.00)",
+   "donde": "Parroquia de San Mateo, avenida Princesa Sofía",
+   "noticia": "cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo",
    "hasta": "2027-01-02"
   },
   {
@@ -140,13 +140,6 @@ window.EP = {
    "donde": "Peña Flamenca La Soleá",
    "noticia": "iii-concurso-cancion-andaluza-alcala-semifinales-15-16-enero-final-31-gutierrez-alba",
    "hasta": "2027-01-16"
-  },
-  {
-   "cuando": "Mié 30 dic, 20.30",
-   "que": "Presentación del cartel del 75.º aniversario del Dulce Nombre, de José Cabrera Lasso de la Vega, tras la misa de réquiem por Manuel Pineda Calderón",
-   "donde": "Parroquia de San Sebastián",
-   "noticia": "dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027",
-   "hasta": "2026-12-30"
   },
   {
    "cuando": "Hasta 31 dic",
@@ -295,13 +288,6 @@ window.EP = {
    "hasta": "2027-01-06"
   },
   {
-   "cuando": "Mié 30 dic, 10.30-13.30",
-   "que": "Talleres de cuentos navideños con Diego Magdaleno",
-   "donde": "Biblioteca Editor José Manuel Lara",
-   "noticia": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
-   "hasta": "2026-12-30"
-  },
-  {
    "cuando": "Lun 4 ene, 10.30-12.00",
    "que": "«Pequeños Cuentistas», taller para niños de 6 a 11 años",
    "donde": "Biblioteca Editor José Manuel Lara",
@@ -407,20 +393,6 @@ window.EP = {
    "hasta": "2027-01-10"
   },
   {
-   "cuando": "Mar 29 y mié 30 dic, 17.00-20.30",
-   "que": "Recogida de trajes para la Cabalgata de Reyes Magos",
-   "donde": "Calle Manuel de Falla, 9",
-   "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
-   "hasta": "2026-12-30"
-  },
-  {
-   "cuando": "Mié 30 dic, 18.00",
-   "que": "Precampanadas 2027: música y ensayo de las doce campanadas (20.30)",
-   "donde": "Plaza del Duque",
-   "noticia": "precampanadas-2027-alcala-30-diciembre-plaza-duque-horario-uvas-20-30",
-   "hasta": "2026-12-30"
-  },
-  {
    "cuando": "Del 7 al 27 ene",
    "que": "Plazo de las ayudas de la Junta para música y flamenco",
    "donde": "Catálogo de procedimientos de la Junta de Andalucía",
@@ -450,7 +422,7 @@ window.EP = {
   },
   {
    "cuando": "Dom 24 ene, 11.00",
-   "que": "Igualá de María Santísima del Rosario (ensayos: 5 y 12 feb y 4 mar, 20.30)",
+   "que": "Igualás de María Santísima del Rosario y del Señor de la Oración en el Huerto (ensayos: 5 y 12 feb y 4 mar, 20.30)",
    "donde": "Hermandad del Rosario, lugar por confirmar",
    "noticia": null,
    "hasta": "2027-01-24"
@@ -538,9 +510,278 @@ window.EP = {
    "donde": "Teatro Gutiérrez de Alba",
    "noticia": "iii-concurso-cancion-andaluza-alcala-semifinales-15-16-enero-final-31-gutierrez-alba",
    "hasta": "2027-01-31"
+  },
+  {
+   "cuando": "Vie 1 ene, 12.00",
+   "que": "Misa de la Hermandad de la Borriquita",
+   "donde": "Parroquia de San Agustín",
+   "noticia": null,
+   "hasta": "2027-01-01"
   }
  ],
  "noticias": [
+  {
+   "id": "junta-gobierno-30-diciembre-2026-intermodal-montecarmelo-toldos-medina-haro-furgoneta-bomberos",
+   "sec": "alcala",
+   "kicker": "Junta de Gobierno",
+   "iso": "2026-12-30",
+   "hora": "22:17",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ana Isabel Jiménez (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1645021157646791&set=pcb.1645021204313453",
+   "title": "Alcalá aprueba el contrato para empezar las obras del intercambiador de transportes de Montecarmelo",
+   "sub": "La Junta de Gobierno Local da el visto bueno también a los toldos de la plaza Medina de Haro, una furgoneta para los bomberos y un contrato de asfaltado",
+   "caption": "Imagen con la que la alcaldesa, Ana Isabel Jiménez, ha difundido el acuerdo sobre el intercambiador de transportes de Montecarmelo.",
+   "foto": "intermodal-montecarmelo-junta-gobierno-30-diciembre-2026-fb.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "encuadre": "contain",
+   "claves": [
+    "La Junta de Gobierno Local de Alcalá de Guadaíra aprobó el miércoles 30 de diciembre de 2026 el contrato para iniciar las obras del área intermodal de Montecarmelo.",
+    "La plaza Medina de Haro tendrá toldos para el próximo verano, según el gobierno municipal.",
+    "También hay acuerdos sobre asfaltado, bomberos, mobiliario para el centro de adultos Diamantino García y subvenciones de turismo y medio ambiente."
+   ],
+   "body": [
+    "La Junta de Gobierno Local de Alcalá de Guadaíra ha aprobado el miércoles 30 de diciembre de 2026 el contrato para iniciar las obras del área intermodal, o intercambiador de transportes, en la zona de Montecarmelo. Lo ha publicado la alcaldesa, Ana Isabel Jiménez (PSOE), en su perfil de Facebook, junto a otros siete acuerdos de la sesión.",
+    "La publicación no detalla los importes ni los plazos de los contratos. Sobre la intermodal, la portavoz municipal, Ángeles Ballesteros, había adelantado el martes que se trataba de <a href='#estacion-intermodal-montecarmelo-alcala-licitacion-obras-nueve-meses-junta-gobierno-30-diciembre'>sacar las obras a licitación, con nueve meses de plazo de ejecución</a>.",
+    "## Qué se hará en Montecarmelo",
+    "El intercambiador se proyectó en una parcela municipal de 4.000 metros cuadrados, junto a la parada final del tranvía. Allí coincidirán autobuses urbanos e interurbanos, taxis, bicicletas y vehículos de movilidad personal. El <a href='#presupuesto-municipal-2027-161-millones-junta-gobierno'>presupuesto municipal de 2027</a> lo recoge entre sus inversiones.",
+    "## Toldos, asfalto y bomberos",
+    "La Junta ha aprobado el contrato para suministrar e instalar toldos en la plaza Medina de Haro. El gobierno municipal quiere que estén puestos el próximo verano. La plaza está frente al <a href='#centro-civico-medina-de-haro-inaugurado-distrito-este-juegos-tradicionales'>centro cívico del mismo nombre</a>, en el Distrito Este.",
+    "Otro de los contratos es para reponer pavimentos y asfaltar en la ciudad. La alcaldesa no ha indicado qué calles entran. El Servicio de Extinción de Incendios recibirá una furgoneta mixta para atender emergencias.",
+    "## Educación, industria y subvenciones",
+    "La sesión ha incluido la compra del mobiliario para poner en marcha el Centro de Educación de Adultos Diamantino García. En una sesión anterior, el gobierno local había aprobado <a href='#junta-gobierno-vial-intermedio-campo-beatas-jubilacion-parcial'>la acometida eléctrica que dará suministro al edificio</a>.",
+    "También ha salido adelante el diseño, la producción y el desarrollo de un centro incubadora de alta tecnología, orientado a la industria 4.0, es decir, a la automatización y la conexión digital de las fábricas. La publicación no dice dónde estará.",
+    "Los otros dos acuerdos son subvenciones. Unas corresponden a la delegación de Monumento Natural, Medio Ambiente y Sostenibilidad, para actuaciones de esa área. Ballesteros había explicado que son ayudas a entidades que colaboran en el mantenimiento del monumento natural. Las otras son de la delegación de Turismo y financian proyectos de asociaciones."
+   ],
+   "seo": [
+    "junta-gobierno-alcala-intermodal-montecarmelo-toldos",
+    "Alcalá aprueba el contrato de la intermodal de Montecarmelo",
+    "La Junta de Gobierno de Alcalá de Guadaíra aprueba el contrato para las obras de la intermodal de Montecarmelo, toldos en Medina de Haro y asfaltado.",
+    [
+     "Junta de Gobierno Local",
+     "intercambiador de transportes",
+     "Montecarmelo",
+     "plaza Medina de Haro",
+     "bomberos de Alcalá",
+     "Ana Isabel Jiménez"
+    ]
+   ]
+  },
+  {
+   "id": "psoe-vox-107-viviendas-sorteo-mar-mediterraneo-criticas-vivienda-protegida",
+   "sec": "politica",
+   "kicker": "Vivienda",
+   "iso": "2026-12-30",
+   "hora": "22:17",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "PSOE de Alcalá",
+   "fuente_url": "https://psoealcala.com/el-psoe-de-alcala-lamenta-la-oposicion-de-vox-a-la-construccion-de-vivienda-protegida-en-la-ciudad/",
+   "title": "PSOE y Vox se enfrentan por el sorteo de las 107 viviendas protegidas de Alcalá de Guadaíra",
+   "sub": "Los socialistas reprochan a Vox que se oponga a la vivienda pública y Pedro Navarro habla de «montaje político»; las obras están previstas para 2027",
+   "caption": "La alcaldesa, Ana Isabel Jiménez, entre Jesús Mora y Ricardo Martínez, en la mesa del sorteo de las 107 viviendas.",
+   "foto": "sorteo-107-viviendas-mesa-alcaldesa-mora-29-diciembre-2026-fb.jpg",
+   "fotocredito": "Facebook de Vive Alcalá",
+   "claves": [
+    "El PSOE de Alcalá respondió el 30 de diciembre de 2026 a las críticas de Vox al sorteo de las 107 viviendas protegidas de Mar Mediterráneo.",
+    "Los socialistas destacan que los pisos se venderán a 115.000 euros; Vox sostiene que el sorteo es una jugada electoralista.",
+    "La adjudicación es provisional y la construcción empezará en 2027, según las previsiones municipales."
+   ],
+   "body": [
+    "El PSOE de Alcalá de Guadaíra ha lamentado este miércoles 30 de diciembre de 2026 la oposición de Vox a la construcción de vivienda protegida en la ciudad. Responde así a las críticas de ese partido al <a href='#sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala'>sorteo de las 107 viviendas de la avenida Mar Mediterráneo</a>, celebrado el martes en el Auditorio Riberas del Guadaíra.",
+    "En una nota publicada en su web, el PSOE defiende que el sorteo permitirá que 107 familias tengan un piso por 115.000 euros. A ese precio se suman 15.000 euros por el garaje y el trastero, que van vinculados.",
+    "## Qué está hecho y qué falta",
+    "Los socialistas afirman que las viviendas «ya tienen propietario» y que está todo listo para empezar las obras «en breve». El subtítulo de la nota habla incluso de entrega de llaves. Los pisos todavía no se han construido: el Ayuntamiento prevé que las obras empiecen en 2027. La adjudicación es además provisional, hasta que la empresa municipal VIVE Alcalá compruebe que las personas elegidas cumplen los requisitos.",
+    "El PSOE enmarca esta promoción en un plan más amplio. Cita las 84 viviendas de alquiler que ya se están construyendo, otras 100 en Montecarmelo y 600 en Los Cercadillos. Acusa a Vox de tratar la vivienda como un bien de mercado y de votar en contra de estas iniciativas en el Pleno.",
+    "## Lo que dice Vox",
+    "El portavoz de Vox, Pedro Navarro, había criticado el sorteo en una nota de prensa. Lo llamó «otro engaño más y la última jugada electoralista de 2026» y «un montaje político pagado con más de 13,5 millones de euros de dinero público». Según Navarro, la alcaldesa, Ana Isabel Jiménez, «se va a marchar tras nueve años en el cargo entregando cero viviendas protegidas».",
+    "Vox sostiene que la promoción deja fuera a más de 1.800 familias y jóvenes y critica que las casas sean «semiprefabricadas». Según las cifras municipales previas al sorteo, 1.907 personas optaban a 103 pisos en el cupo general. Frente a ese modelo, el partido promete ayudar a las familias y construir «con cabeza y sentido común».",
+    "## Un debate que viene del Pleno",
+    "La vivienda protegida ya se debatió <a href='#pleno-mociones-vpo-tanteo-alcala-nos-importa-vox-gasto-diseminados'>en el Pleno del 15 de diciembre</a>, que apoyó una moción de Alcalá Nos Importa para que el Ayuntamiento compre pisos protegidos en venta. Ese grupo ha presentado también <a href='#alcala-nos-importa-alcala-recupera-vivienda-programa-27-31-alquiler-350-euros-sorteo'>su propio programa de vivienda</a>, con alquileres desde 350 euros. Las próximas elecciones municipales son en mayo de 2027."
+   ],
+   "seo": [
+    "psoe-vox-107-viviendas-protegidas-alcala",
+    "PSOE y Vox chocan por las 107 viviendas de Alcalá",
+    "El PSOE de Alcalá de Guadaíra critica que Vox se oponga a la vivienda protegida; Pedro Navarro califica el sorteo de 107 pisos de «montaje político».",
+    [
+     "PSOE de Alcalá",
+     "Vox Alcalá",
+     "Pedro Navarro",
+     "vivienda protegida",
+     "avenida Mar Mediterráneo",
+     "VIVE Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo",
+   "sec": "hermandades",
+   "kicker": "Navidad",
+   "iso": "2026-12-30",
+   "hora": "22:17",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad del Soberano Poder (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1647284624099383&set=pcb.1647284640766048",
+   "title": "El Cartero Real del Soberano Poder saldrá el 2 de enero desde San Mateo: horarios y recorrido",
+   "sub": "El cortejo, de unas 60 personas, visitará las asociaciones de vecinos Primero de Mayo y Hienipa antes de volver a la parroquia a las 20.30",
+   "caption": "Cartel del Cartero Real de la Hermandad del Soberano Poder, que sale el 2 de enero de 2027.",
+   "foto": "cartero-real-soberano-poder-2-enero-2027-cartel-fb.jpg",
+   "fotocredito": "Facebook de la Hermandad del Soberano Poder",
+   "encuadre": "contain",
+   "claves": [
+    "El Cartero Real de la Hermandad del Soberano Poder recorrerá Alcalá de Guadaíra el sábado 2 de enero de 2027.",
+    "Recibirá a los niños a las 16.00 en la parroquia de San Mateo y saldrá a la calle a las 17.00.",
+    "Hará paradas en las asociaciones de vecinos Primero de Mayo, a las 17.30, y Hienipa, a las 19.00."
+   ],
+   "body": [
+    "El Cartero Real de la Hermandad del Soberano Poder recorrerá el sábado 2 de enero de 2027 la barriada de Pablo VI, en Alcalá de Guadaíra, para recoger las cartas de los niños a los Reyes Magos. Estará a las 16.00 en la parroquia de San Mateo, en la avenida Princesa Sofía, y el cortejo se pondrá en marcha a las 17.00.",
+    "Según ha publicado la hermandad en su perfil de Facebook, participarán unas 60 personas, con beduinos y una charanga. Hay dos paradas previstas para entregar las cartas: la Asociación de Vecinos Primero de Mayo, a las 17.30, y la Asociación de Vecinos Hienipa, a las 19.00.",
+    "La hermandad ya recorrió la barriada el 13 de diciembre con <a href='#soberano-poder-xxx-recogida-alimentos-pablo-vi-caritas-cartero-real'>su recogida de alimentos</a>. El 2 de enero, también a las 17.00, sale de San Sebastián la procesión del Niño Dios de la Amargura, que figura en <a href='#semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios'>la agenda de la semana</a>.",
+    "<span class='howto'><b>Primer tramo, 17.00.</b> Avenida Princesa Sofía, avenida Purísima Concepción, Samaria, Escultor Pineda Calderón, Vicente Aleixandre y A. V. Primero de Mayo. <b>Segundo tramo, 18.30.</b> Vicente Aleixandre, Federico García Lorca, Betsabé, Picuda, Rapazalla, Félix Rodríguez de la Fuente, Pico Limón y A. V. Hienipa. <b>Regreso.</b> Alcalá y Henke, Picuda, Morón, José García Alcalareño, Nuestro Padre Jesús del Soberano Poder, Jorge Guillén y parroquia, a las 20.30. El texto de la hermandad fija la salida de este último tramo a las 19.30 y el cartel, a las 20.00.</span>"
+   ],
+   "seo": [
+    "cartero-real-soberano-poder-alcala-2-enero-2027",
+    "Cartero Real del Soberano Poder: horarios y recorrido",
+    "El Cartero Real del Soberano Poder recorre Alcalá de Guadaíra el sábado 2 de enero: 16.00 en San Mateo, salida a las 17.00 y paradas en Pablo VI.",
+    [
+     "Cartero Real",
+     "Hermandad del Soberano Poder",
+     "parroquia de San Mateo",
+     "A. V. Hienipa",
+     "A. V. Primero de Mayo",
+     "Navidad en Alcalá"
+    ]
+   ]
+  },
+  {
+   "id": "dulce-nombre-cartel-75-aniversario-presentado-cabrera-lasso-de-la-vega",
+   "sec": "hermandades",
+   "kicker": "Hermandad del Dulce Nombre",
+   "iso": "2026-12-30",
+   "hora": "22:17",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad del Dulce Nombre (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1487850033435467&set=a.422126153341199",
+   "title": "El Dulce Nombre presenta el cartel de su 75.º aniversario, con el rostro de la Virgen y la fecha de 1952",
+   "sub": "La obra es del pintor José Cabrera Lasso de la Vega y abre un año de actos; el siguiente, la procesión infantil del 3 de enero",
+   "caption": "Cartel del 75.º aniversario de la Hermandad del Dulce Nombre de Alcalá de Guadaíra, de José Cabrera Lasso de la Vega.",
+   "foto": "dulce-nombre-cartel-75-aniversario-cabrera-lasso-2026-fb.jpg",
+   "fotocredito": "Facebook de la Hermandad del Dulce Nombre",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra presentó el 30 de diciembre de 2026 el cartel de su 75.º aniversario.",
+    "La obra es de José Cabrera Lasso de la Vega.",
+    "El próximo acto es la procesión infantil del domingo 3 de enero, a las 18.30."
+   ],
+   "body": [
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra presentó la noche del miércoles 30 de diciembre de 2026 el cartel conmemorativo de su 75.º aniversario, realizado por el pintor José Cabrera Lasso de la Vega. La corporación lo ha difundido en su perfil de Facebook.",
+    "El rostro de la Virgen, con toca y rostrillo, ocupa buena parte de la composición. Junto a ella aparecen el Niño Jesús coronado y un templo dibujados en rojo, un corazón en llamas y una hoja de calendario con el número 75. El cartel lleva la inscripción «Ubi caritas et amor, Deus ibi est», que significa «donde hay caridad y amor, allí está Dios». Al pie figuran las fechas de 1952, año en que se fundó la hermandad, y 2027.",
+    "La presentación estaba convocada en la parroquia de San Sebastián, después de la misa de réquiem por el escultor Manuel Pineda Calderón, autor de la Virgen, que murió un 30 de diciembre, el de 1974.",
+    "## Los próximos actos",
+    "El programa sigue el domingo 3 de enero de 2027 con la procesión infantil extraordinaria del Dulce Nombre de Jesús y la función navideña. En septiembre, la Virgen irá en procesión extraordinaria hasta el Ayuntamiento, el sábado 11, y el arzobispo de Sevilla, José Ángel Saiz Meneses, presidirá una misa al día siguiente. El calendario completo está en <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el programa del aniversario</a>.",
+    "<span class='howto'><b>Procesión infantil.</b> Domingo 3 de enero de 2027. Salida, 18.30, de la parroquia de San Sebastián, por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba. Entrada, 19.45.</span>"
+   ],
+   "seo": [
+    "cartel-75-aniversario-dulce-nombre-alcala",
+    "Así es el cartel del 75 aniversario del Dulce Nombre",
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra presenta el cartel de su 75.º aniversario, obra del pintor José Cabrera Lasso de la Vega.",
+    [
+     "Hermandad del Dulce Nombre",
+     "José Cabrera Lasso de la Vega",
+     "75 aniversario Dulce Nombre",
+     "parroquia de San Sebastián",
+     "Manuel Pineda Calderón"
+    ]
+   ]
+  },
+  {
+   "id": "pablo-vi-benjamin-2017-almeria-cup-san-roque-cup-gana-barcelona-sevilla",
+   "sec": "deportes",
+   "kicker": "Fútbol base",
+   "iso": "2026-12-30",
+   "hora": "22:17",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Alcalá+Deporte",
+   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8474/el-benjamin-2017-del-cd-pablo-vi-consolida-su-trayectoria-entre-las-grandes-canteras-del-futbol-nacional",
+   "title": "El benjamín 2017 del CD Pablo VI gana al Barcelona en la Almería Cup y al Sevilla en la San Roque",
+   "sub": "El equipo alcalareño fue primero de grupo en los dos torneos y pelea en la liga por la segunda plaza, tras subir a Tercera División la temporada pasada",
+   "caption": "El equipo benjamín 2017 del CD Pablo VI de Alcalá de Guadaíra.",
+   "foto": "pablo-vi-benjamin-2017-diciembre-2026-of.jpg",
+   "fotocredito": "Alcalá+Deporte",
+   "claves": [
+    "El benjamín 2017 del CD Pablo VI ganó al FC Barcelona en la Almería Cup y llegó a los octavos de la fase oro.",
+    "En la San Roque Cup eliminó al Sevilla FC en cuartos y cayó en semifinales ante el Cádiz CF.",
+    "El bloque lleva cuatro años jugando junto."
+   ],
+   "body": [
+    "El equipo benjamín de 2017 del CD Pablo VI, de Alcalá de Guadaíra, ha ganado al FC Barcelona y al Sevilla FC en dos torneos de fútbol base jugados esta temporada, la Almería Cup y la San Roque Cup. Lo cuenta Alcalá+Deporte, el portal deportivo municipal, en un repaso publicado el 30 de diciembre de 2026.",
+    "En la Almería Cup, el Pablo VI terminó primero de su grupo y venció al Barcelona, que después fue subcampeón. El equipo llegó hasta los octavos de final de la fase oro. En <a href='#sevilla-fc-gana-alcala-cup-2026-almeria-penaltis-final'>la Alcalá Cup alevín</a>, jugada el 19 de diciembre con otro equipo del Pablo VI, el título fue para el Sevilla.",
+    "En la San Roque Cup también quedó primero, en un grupo en el que estaban Mérida, Xerez, Camas, Los Burreños y Betis, rivales con jugadores de segundo año de la categoría. En cuartos eliminó al Sevilla y perdió la semifinal contra el Cádiz.",
+    "## Cuatro años juntos",
+    "El bloque lleva cuatro años en el club y algunos jugadores, cinco. Como prebenjamines jugaron en la máxima categoría y solo perdieron con el Betis y el Sevilla. Entonces ya alcanzaron la fase oro de la Almería Cup, donde los eliminó el Atlético de Madrid. La temporada pasada subieron a Tercera División sin perder ningún partido, y ahora pelean por la segunda plaza.",
+    "El primer entrenador es Fernando Tomás, «Nandi». Lo acompañan David Rodríguez, como segundo, y Mario Ortiz, como delegado."
+   ],
+   "seo": [
+    "benjamin-2017-cd-pablo-vi-almeria-san-roque-cup",
+    "El benjamín del Pablo VI gana al Barcelona y al Sevilla",
+    "El benjamín 2017 del CD Pablo VI de Alcalá de Guadaíra gana al Barcelona en la Almería Cup y elimina al Sevilla en los cuartos de la San Roque Cup.",
+    [
+     "CD Pablo VI",
+     "fútbol base",
+     "Almería Cup",
+     "San Roque Cup",
+     "benjamín"
+    ]
+   ]
+  },
+  {
+   "id": "ribera-guadaira-15-anos-monumento-natural-decreto-382-2011-molinos-oromana",
+   "sec": "alcala",
+   "kicker": "Monumento Natural",
+   "iso": "2026-12-30",
+   "hora": "22:17",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Junta de Andalucía (BOJA)",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2012/8/6",
+   "title": "La ribera del Guadaíra cumple 15 años como Monumento Natural: diez kilómetros de río y doce molinos",
+   "sub": "La Junta de Andalucía aprobó la protección el 30 de diciembre de 2011; el espacio abarca 53,6 hectáreas, que llegan a 149,7 con la zona de protección",
+   "caption": "El río Guadaíra, crecido, entre la arboleda de la ribera.",
+   "foto": "ribera-guadaira-monumento-natural-15-anos-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El Consejo de Gobierno de la Junta declaró Monumento Natural la ribera del Guadaíra el 30 de diciembre de 2011.",
+    "El monumento mide 53,6 hectáreas, a las que se añaden 96,1 de zona de protección.",
+    "El tramo va del Molino Hundido al de Pelay Correa e incluye el Parque de Oromana."
+   ],
+   "body": [
+    "La ribera del Guadaíra cumple este miércoles 30 de diciembre de 2026 quince años como Monumento Natural. El Consejo de Gobierno de la Junta de Andalucía aprobó la declaración el 30 de diciembre de 2011, con el Decreto 382/2011, que <a href='https://www.juntadeandalucia.es/boja/2012/8/6' target='_blank' rel='noopener'>se publicó en el BOJA</a> el 13 de enero de 2012.",
+    "El mismo decreto protegió otros tres lugares de Andalucía: el Meandro de Montoro, en Córdoba; los Tajos de Alhama, en Granada, y la Peña de Arcos, en Cádiz. Los cuatro pasaron a formar parte de la Red de Espacios Naturales Protegidos de la comunidad.",
+    "## Del Molino Hundido al de Pelay Correa",
+    "El monumento alcalareño ocupa unos diez kilómetros de río, entre el Molino Hundido y el de Pelay Correa, y el Parque de Oromana. Mide 53,6 hectáreas. La zona de protección añade 96,1 más, hasta un total de 149,7. En ella están los parques de Retama y San Francisco, la Huerta la Perdida, la Huerta de Zafra y la Hacienda de Oromana.",
+    "La Junta lo clasificó como monumento de carácter mixto y ecocultural. El decreto destaca los doce molinos harineros de la ribera, de origen árabe. Tres de ellos, el de la Aceña, el del Algarrobo y el del Realaje, ya eran entonces Bien de Interés Cultural.",
+    "## Quién lo cuida",
+    "La gestión corresponde a la consejería de Medio Ambiente, que puede delegarla en el Ayuntamiento mediante un acuerdo. Entre los objetivos que fija la norma están conservar las orillas, mejorar la calidad del agua, retirar especies exóticas y fomentar el voluntariado.",
+    "## Los trabajos pendientes",
+    "El Ayuntamiento tiene varias actuaciones en marcha en la zona. Hasta el 8 de enero recibe ofertas para <a href='#molinos-san-juan-realaje-licitacion-235452-euros-8-enero'>reparar los molinos de San Juan y del Realaje</a>, por 235.452 euros. También prepara <a href='#parques-ribera-1700-arboles-80-bancos-parque-cerro-de-la-jara'>la plantación de unos 1.700 árboles y la colocación de 80 bancos</a> en los parques de ribera, sin fecha ni presupuesto publicados."
+   ],
+   "seo": [
+    "ribera-guadaira-monumento-natural-15-anos",
+    "Ribera del Guadaíra: 15 años como Monumento Natural",
+    "La ribera del Guadaíra, en Alcalá, cumple 15 años como Monumento Natural: diez kilómetros de río, doce molinos y el Parque de Oromana protegidos.",
+    [
+     "Monumento Natural Ribera del Guadaíra",
+     "Parque de Oromana",
+     "molinos del Guadaíra",
+     "Junta de Andalucía",
+     "río Guadaíra"
+    ]
+   ]
+  },
   {
    "id": "descuentos-transporte-publico-2027-alcala-autobuses-consorcio-junta-primer-semestre",
    "sec": "alcala",
@@ -989,14 +1230,15 @@ window.EP = {
    ],
    "body": [
     "Las 107 viviendas protegidas en venta de la avenida Mar Mediterráneo, en Alcalá de Guadaíra, ya tienen adjudicatarios provisionales. Salieron del sorteo público que se celebró ante notario la tarde del martes 29 de diciembre de 2026 en el Auditorio Riberas del Guadaíra. Lo ha anunciado VIVE Alcalá, la empresa municipal de vivienda, en su perfil de Facebook.",
-    "La empresa avisará directamente a esas personas «en los próximos días» para informarles del procedimiento y de los pasos siguientes. El mensaje lo comparten VIVE Alcalá y la alcaldesa, Ana Isabel Jiménez (PSOE), y no incluye los números que salieron del bombo. Agradece la asistencia a quienes fueron al Auditorio y a quienes lo siguieron por la retransmisión en directo.",
+    "La empresa avisará directamente a esas personas «en los próximos días» para informarles del procedimiento y de los pasos siguientes. El Ayuntamiento precisó el miércoles 30 que el aviso será individual. Ni VIVE Alcalá ni el Ayuntamiento han incluido en sus mensajes los números que salieron del bombo.",
+    "El sorteo se hizo ante el notario Juan Luis Nieto de Magriñá. Lo presidió la alcaldesa, Ana Isabel Jiménez (PSOE), junto al delegado de Urbanismo, Jesús Mora, y el gerente de VIVE Alcalá, Ricardo Martínez. En los dos cupos, <a href='https://www.alcaladeguadaira.es/noticias/10114/alcala-celebra-el-sorteo-de-107-viviendas-protegidas-un-paso-decisivo-para-facilitar-el-acceso-a-la-vivienda' target='_blank' rel='noopener'>según la nota municipal</a>, se sacaron también las listas de suplentes y se fijó el orden de reserva.",
     "## 1.926 solicitantes para 107 pisos",
-    "El Ayuntamiento contaba 1.926 aspirantes empadronados en Alcalá. En el cupo general había 1.907 personas para 103 viviendas, algo más de 18 por cada una. En el de movilidad reducida, 19 personas o unidades familiares optaban a cuatro. <a href='#sorteo-107-viviendas-mar-mediterraneo-como-funciona-bombo-suplentes-1907-aspirantes'>El procedimiento anunciado</a> consistía en sacar una bola por cada piso y extraer después 206 suplentes del cupo general, dos por vivienda.",
-    "El resultado no es todavía definitivo. VIVE Alcalá tiene que comprobar que cada persona elegida cumple las condiciones. Entre ellas están llevar más de tres años empadronada en Alcalá, figurar en el registro municipal de demandantes de vivienda y no tener otra en propiedad, según explicó el delegado de Urbanismo, Jesús Mora. Si alguien renuncia o no las cumple, el piso pasa a un suplente.",
+    "El Ayuntamiento contaba 1.926 aspirantes empadronados en Alcalá. En el cupo general había 1.907 personas para 103 viviendas, algo más de 18 por cada una; la nota posterior al sorteo eleva la cifra a 1.908. En el de movilidad reducida, 19 personas o unidades familiares optaban a cuatro. <a href='#sorteo-107-viviendas-mar-mediterraneo-como-funciona-bombo-suplentes-1907-aspirantes'>El procedimiento anunciado</a> consistía en sacar una bola por cada piso y extraer después 206 suplentes del cupo general, dos por vivienda.",
+    "El resultado no es todavía definitivo. VIVE Alcalá tiene que comprobar que cada persona elegida cumple las condiciones. Entre ellas están llevar más de tres años empadronada en Alcalá, figurar en el registro municipal de demandantes de vivienda y no tener otra en propiedad, según explicó Mora. Si alguien renuncia o no las cumple, el piso pasa a un suplente.",
     "Las viviendas, cuya construcción empezará en 2027 según las previsiones municipales, tienen dos dormitorios y cuestan 115.000 euros, más 15.000 por el garaje y el trastero, que van vinculados. Parte de la obra se paga con <a href='#diputacion-anticipo-cinco-millones-107-vpo-mar-mediterraneo-fear-vivienda'>un anticipo de cinco millones de euros de la Diputación de Sevilla</a>, que el Ayuntamiento devolverá sin intereses. La última Junta de Gobierno Local aprobó transferir ese dinero a VIVE Alcalá, según la portavoz municipal, Ángeles Ballesteros.",
     "## La crítica de Vox",
-    "Antes del acto, el portavoz de Vox, Pedro Navarro, calificó el sorteo de «otro engaño más y la última jugada electoralista de 2026» de la alcaldesa. En una nota de prensa sostenía que la promoción «no soluciona el grave problema de la vivienda en Alcalá», que deja fuera a más de 1.800 familias y jóvenes, y criticaba que las casas sean «semiprefabricadas». También reprocha a Jiménez que termine «tras nueve años en el cargo entregando cero viviendas protegidas».",
-    "Mora había defendido el sorteo como «el primer paso de una planificación con nuevos procesos de adjudicación de viviendas protegidas». La siguiente promoción es la de 84 pisos de alquiler asequible en la Cornisa del Zacatín, para la que hay que pedir la inscripción en el registro municipal de demandantes de vivienda. El plazo garantizado para hacerlo termina este jueves, 31 de diciembre.",
+    "Antes del acto, el portavoz de Vox, Pedro Navarro, calificó el sorteo de «otro engaño más y la última jugada electoralista de 2026» de la alcaldesa. En una nota de prensa sostenía que la promoción «no soluciona el grave problema de la vivienda en Alcalá», que deja fuera a más de 1.800 familias y jóvenes, y criticaba que las casas sean «semiprefabricadas». También reprocha a Jiménez que termine «tras nueve años en el cargo entregando cero viviendas protegidas». El PSOE respondió el miércoles y <a href='#psoe-vox-107-viviendas-sorteo-mar-mediterraneo-criticas-vivienda-protegida'>reprochó a Vox que se oponga a la vivienda protegida</a>.",
+    "Mora había defendido el sorteo como «el primer paso de una planificación con nuevos procesos de adjudicación de viviendas protegidas». La siguiente promoción es la de 84 pisos de alquiler asequible en la Cornisa del Zacatín, para la que hay que pedir la inscripción en el registro municipal de demandantes de vivienda. El plazo garantizado para hacerlo termina el jueves 31 de diciembre. El Ayuntamiento prevé impulsar en 2027 otras 600 viviendas en Los Cercadillos y 100 en Montecarmelo.",
     "<span class='howto'><b>¿Y ahora qué?</b> VIVE Alcalá avisará a los adjudicatarios provisionales. <b>Dudas.</b> Teléfono 854 52 62 32 y correo contacto@vivealcaladeguadaira.es. <b>Listas y anuncios.</b> Sede electrónica de la empresa: vivealcaladeguadaira.sedelectronica.es.</span>"
    ],
    "seo": [
@@ -1011,7 +1253,8 @@ window.EP = {
      "Vox Alcalá",
      "Auditorio Riberas del Guadaíra"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-30T22:17"
   },
   {
    "id": "ayuda-a-domicilio-alcala-nuevo-contrato-15-millones-subida-precio-hora-400-trabajadoras",
@@ -1070,31 +1313,31 @@ window.EP = {
    "elaboracion": "ia",
    "src": "El Panadero",
    "fuente_url": "https://www.youtube.com/watch?v=YyhuXYsgDNg&t=586s",
-   "title": "Alcalá llevará este miércoles a Junta de Gobierno la licitación de las obras de la estación intermodal",
-   "sub": "Los trabajos tienen un plazo previsto de nueve meses; el proyecto encargado en 2025 la sitúa en Montecarmelo, junto a la última parada del tranvía",
+   "title": "La estación intermodal de Alcalá tiene previstos nueve meses de obra, junto a la última parada del tranvía",
+   "sub": "La Junta de Gobierno aprobó el 30 de diciembre el contrato para iniciar las obras; irá en una parcela municipal de Montecarmelo",
    "caption": "La portavoz del gobierno municipal, Ángeles Ballesteros, durante su comparecencia.",
    "foto": "angeles-ballesteros-portavoz-intermodal-29-diciembre-2026-tv.jpg",
    "fotocredito": "MiGuadaíraTV",
    "claves": [
-    "La Junta de Gobierno Local de Alcalá de Guadaíra tiene previsto aprobar el miércoles 30 de diciembre de 2026 la licitación de las obras de la intermodal.",
+    "La Junta de Gobierno Local de Alcalá de Guadaíra aprobó el miércoles 30 de diciembre de 2026 el contrato para iniciar las obras de la intermodal.",
     "El plazo de ejecución previsto es de nueve meses.",
     "La estación se proyectó en una parcela municipal de 4.000 metros cuadrados, junto a la parada final del tranvía en Montecarmelo."
    ],
    "body": [
-    "El gobierno municipal de Alcalá de Guadaíra llevará a la Junta de Gobierno Local del miércoles 30 de diciembre de 2026 la licitación de las obras de la estación intermodal de transportes. El plazo de ejecución previsto es de nueve meses. Lo ha adelantado la portavoz, Ángeles Ballesteros, en declaraciones a El Panadero.",
+    "La Junta de Gobierno Local de Alcalá de Guadaíra aprobó el miércoles 30 de diciembre de 2026 <a href='#junta-gobierno-30-diciembre-2026-intermodal-montecarmelo-toldos-medina-haro-furgoneta-bomberos'>el contrato para iniciar las obras de la estación intermodal de transportes</a>, según ha publicado la alcaldesa, Ana Isabel Jiménez, en Facebook. La portavoz, Ángeles Ballesteros, había adelantado el día anterior, en declaraciones a El Panadero, que se sacarían a licitación con un plazo de ejecución previsto de nueve meses.",
     "No se ha precisado el importe de la obra ni la fecha de comienzo. El presupuesto municipal de 2027 ya incluye <a href='#presupuesto-municipal-2027-161-millones-junta-gobierno'>el intercambiador de transporte entre sus inversiones</a>, también sin detallar la cantidad.",
     "## Autobuses junto al tranvía",
     "La Junta de Gobierno encargó la redacción del proyecto en junio de 2025. Según explicó entonces el Ayuntamiento, la estación irá en Montecarmelo, junto a la parada final del tranvía, en una parcela municipal de 4.000 metros cuadrados.",
     "La idea es juntar en ese punto las paradas de los autobuses urbanos e interurbanos, los taxis, las bicicletas y los vehículos de movilidad personal. Habrá también lanzaderas para que los vecinos de otros municipios lleguen al tranvía. El delegado de Urbanismo, Jesús Mora, defendió en aquel momento que reduciría los tiempos y los costes de los viajes. En la misma zona, el Ayuntamiento construía un aparcamiento disuasorio de más de 300 plazas.",
     "La utilidad de la estación depende del tranvía, que todavía no funciona. La Junta de Andalucía mantiene <a href='#tranvia-alcala-2027-plan-transporte-metropolitano-sevilla-munoz-atanet'>su puesta en servicio para 2027</a>. Alcalá Nos Importa ha propuesto otro lugar para enlazar los transportes: <a href='#alcala-nos-importa-intercambiador-puerta-sevilla-autobuses-tranvia-lanzaderas'>una parcela a la entrada de la ciudad, entre las vías y la A-92</a>.",
     "## Los demás asuntos",
-    "La Junta de Gobierno del miércoles verá también el expediente para licitar los toldos de la plaza situada frente al Centro Cívico Medina de Haro y el inicio de la licitación de una furgoneta para los bomberos. Además, prevé conceder ayudas a entidades que colaboren en el mantenimiento del monumento natural y del medio ambiente.",
-    "En su última reunión, el gobierno local aprobó 13 nuevos itinerarios de formación del programa de empleo Relanza-T. Con ellos se completan los 60 previstos en esta convocatoria, a la que se han presentado casi 800 personas y que tiene una inversión de 5,7 millones de euros, según Ballesteros. También dio el visto bueno a la lista definitiva de ayudas a deportistas y a subvenciones para asociaciones de salud y entidades sociales."
+    "La Junta de Gobierno del miércoles aprobó también los toldos de la plaza situada frente al Centro Cívico Medina de Haro, la furgoneta para los bomberos y las subvenciones de la delegación de Monumento Natural y Medio Ambiente.",
+    "En la reunión anterior, el gobierno local aprobó 13 nuevos itinerarios de formación del programa de empleo Relanza-T. Con ellos se completan los 60 previstos en esta convocatoria, a la que se han presentado casi 800 personas y que tiene una inversión de 5,7 millones de euros, según Ballesteros. También dio el visto bueno a la lista definitiva de ayudas a deportistas y a subvenciones para asociaciones de salud y entidades sociales."
    ],
    "seo": [
     "estacion-intermodal-montecarmelo-alcala-licitacion-obras",
-    "Estación intermodal de Alcalá: salen a licitación las obras",
-    "Alcalá de Guadaíra lleva a Junta de Gobierno la licitación de la estación intermodal de Montecarmelo, junto al tranvía, con nueve meses de obra.",
+    "Estación intermodal de Alcalá: luz verde a las obras",
+    "Alcalá de Guadaíra aprueba en Junta de Gobierno el contrato para la estación intermodal de Montecarmelo, con un plazo previsto de nueve meses de obra.",
     [
      "estación intermodal",
      "Montecarmelo",
@@ -1103,7 +1346,8 @@ window.EP = {
      "Junta de Gobierno Local",
      "autobuses"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-30T22:17"
   },
   {
    "id": "axsi-acusa-vox-oposicion-ciudad-turismo-cultura-118000-butacas-navarro-responde",
@@ -2195,36 +2439,36 @@ window.EP = {
    "elaboracion": "ia",
    "src": "Hermandad del Dulce Nombre (Facebook)",
    "fuente_url": "https://www.facebook.com/photo?fbid=1483746300512507",
-   "title": "El Dulce Nombre abre el miércoles su 75.º aniversario con el cartel de José Cabrera Lasso de la Vega",
-   "sub": "La presentación será el 30 de diciembre a las 20.30, al terminar la misa de réquiem por Manuel Pineda Calderón, el escultor de la Virgen",
+   "title": "El Dulce Nombre abre su 75.º aniversario: cartel de José Cabrera Lasso de la Vega y programa de 2027",
+   "sub": "La hermandad presentó el cartel el 30 de diciembre; el programa incluye una procesión extraordinaria hasta el Ayuntamiento el 11 de septiembre",
    "caption": "La Virgen del Dulce Nombre de Alcalá de Guadaíra con el Niño, en una imagen difundida por su hermandad.",
    "foto": "dulce-nombre-virgen-75-aniversario-2026.jpg",
    "fotocredito": "Facebook de la Hermandad del Dulce Nombre",
    "claves": [
-    "La Hermandad del Dulce Nombre presenta el cartel de su 75.º aniversario el miércoles 30 de diciembre de 2026, a las 20.30, en la parroquia de San Sebastián de Alcalá de Guadaíra.",
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra presentó el cartel de su 75.º aniversario el miércoles 30 de diciembre de 2026.",
     "El cartel es obra del pintor sevillano José Cabrera Lasso de la Vega, autor también del de la Semana Santa de Alcalá de 2022.",
     "El programa incluye una procesión extraordinaria hasta el Ayuntamiento el sábado 11 de septiembre de 2027 y una misa presidida por el arzobispo de Sevilla el día 12.",
     "Los actos se cierran el 30 de diciembre de 2027."
    ],
    "body": [
-    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra presenta el miércoles 30 de diciembre de 2026, a las 20.30, el cartel de su 75.º aniversario. El acto será en la parroquia de San Sebastián, al terminar la misa anual de réquiem por el escultor Manuel Pineda Calderón, según ha publicado la hermandad en su perfil de Facebook. Con él empieza un año de actos.",
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra presentó el miércoles 30 de diciembre de 2026 <a href='#dulce-nombre-cartel-75-aniversario-presentado-cabrera-lasso-de-la-vega'>el cartel de su 75.º aniversario</a>, según ha publicado en su perfil de Facebook. El acto estaba convocado en la parroquia de San Sebastián, al terminar la misa anual de réquiem por el escultor Manuel Pineda Calderón. Con él empieza un año de actos.",
     "El cartel lo firma José Cabrera Lasso de la Vega. El pintor sevillano ya hizo el de la Semana Santa de Alcalá de 2022, dedicado a María Santísima de la Caridad, de la Hermandad del Soberano Poder.",
     "La fecha recuerda la muerte de Pineda Calderón, el 30 de diciembre de 1974. Nacido en Alcalá en 1906, talló la imagen de la Virgen y fue uno de los fundadores de la hermandad. Sus restos descansan desde 1981 en la capilla de la titular, <a href='https://dulcenombrealcala.org/historia/'>según la historia que publica la corporación</a>.",
     "## De Virgen del Águila a Dulce Nombre",
     "La talla nació con otra advocación. La encargó la familia Beca Gutiérrez después de la destrucción de imágenes de 1936 y se bendijo el 15 de junio de 1937 como Virgen del Águila, en casa del escultor. En abril de 1940 pasó a la parroquia de San Sebastián.",
     "Tomó el nombre de Dulce Nombre el 15 de abril de 1951 y en mayo de ese año hizo su primera procesión con él. La hermandad se fundó en 1952. Su lema es «La Caridad de Cristo nos impulsa». El logotipo del aniversario, un 75 con un corazón en llamas, es de Antonio Jaén Sánchez.",
     "## Qué actos habrá en 2027",
-    "Según el programa que la hermandad presentó en septiembre, el primero del año será el domingo 3 de enero, con la función navideña y la procesión infantil extraordinaria del Dulce Nombre de Jesús. La hermandad ha anunciado este domingo que será a las 18.30, por las calles de la feligresía y con su coro como acompañamiento musical. Pasará por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba, con entrada prevista a las 19.45. Después se celebrará la función navideña. En febrero habrá un rosario de la Candelaria hasta la plaza de la Almazara. La Semana de la Caridad será del 5 al 11 de abril, con un festival benéfico el sábado 10 y una misa con la Virgen en La Plazuela el domingo 11.",
+    "Según el programa que la hermandad presentó en septiembre, el primero del año será el domingo 3 de enero, con la función navideña y la procesión infantil extraordinaria del Dulce Nombre de Jesús. La hermandad ha anunciado que será a las 18.30, por las calles de la feligresía y con su coro como acompañamiento musical. Pasará por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba, con entrada prevista a las 19.45. Después se celebrará la función navideña. En febrero habrá un rosario de la Candelaria hasta la plaza de la Almazara. La Semana de la Caridad será del 5 al 11 de abril, con un festival benéfico el sábado 10 y una misa con la Virgen en La Plazuela el domingo 11.",
     "En mayo, el obispo auxiliar de Sevilla Teodoro León Muñoz presidirá la función principal, y la procesión anual está fijada para el sábado 15. Ángel Gutiérrez Oliveros pronunciará el pregón del aniversario el domingo 5 de septiembre.",
     "Los días centrales llegan en septiembre. Tras un triduo del 9 al 11, la Virgen saldrá el sábado 11 en procesión extraordinaria hasta el Ayuntamiento. El domingo 12, el arzobispo de Sevilla, José Ángel Saiz Meneses, presidirá la misa estacional. El programa sigue con una exposición en Sevilla en octubre y otra en Alcalá en noviembre, y termina el 30 de diciembre de 2027.",
     "## Las citas de esta Navidad",
-    "El martes 29 terminaba el plazo para pedir <a href='#dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion'>la visita del Niño Jesús a los enfermos</a>, que será el 2 y el 3 de enero. La <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>Cabalgata de Reyes del día 5</a> dedica su carroza del Nacimiento al Dulce Nombre.",
-    "<span class='howto'><b>Presentación del cartel.</b> Miércoles 30 de diciembre de 2026, 20.30, parroquia de San Sebastián, al acabar la misa de réquiem. <b>Procesión infantil.</b> Domingo 3 de enero de 2027. Salida, 18.30, de la parroquia de San Sebastián, por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba. Entrada, 19.45. <b>Belén de la hermandad.</b> En la casa hermandad, hasta el 4 de enero: de lunes a viernes, de 18.30 a 20.30; sábados y domingos, de 11.30 a 13.30. Cierra el 1 y el 2 de enero.</span>"
+    "El martes 29 terminó el plazo para pedir <a href='#dulce-nombre-visita-enfermos-2-3-enero-recital-villancicos-39-edicion'>la visita del Niño Jesús a los enfermos</a>, que será el 2 y el 3 de enero. La <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>Cabalgata de Reyes del día 5</a> dedica su carroza del Nacimiento al Dulce Nombre.",
+    "<span class='howto'><b>Procesión infantil.</b> Domingo 3 de enero de 2027. Salida, 18.30, de la parroquia de San Sebastián, por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba. Entrada, 19.45. <b>Belén de la hermandad.</b> En la casa hermandad, hasta el 4 de enero: de lunes a viernes, de 18.30 a 20.30; sábados y domingos, de 11.30 a 13.30. Cierra el 1 y el 2 de enero.</span>"
    ],
    "seo": [
     "dulce-nombre-alcala-75-aniversario-cartel",
     "Dulce Nombre de Alcalá: cartel y actos del 75 aniversario",
-    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra presenta el 30 de diciembre el cartel de su 75.º aniversario. Fechas de los actos previstos en 2027.",
+    "La Hermandad del Dulce Nombre de Alcalá de Guadaíra presentó el 30 de diciembre el cartel de su 75.º aniversario. Fechas de los actos previstos en 2027.",
     [
      "Hermandad del Dulce Nombre",
      "75 aniversario Dulce Nombre",
@@ -2234,7 +2478,7 @@ window.EP = {
      "José Ángel Saiz Meneses"
     ]
    ],
-   "actualizada": "2026-12-29T22:18"
+   "actualizada": "2026-12-30T22:17"
   },
   {
    "id": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
