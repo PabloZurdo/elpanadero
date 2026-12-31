@@ -159,7 +159,7 @@ window.EP = {
    "cuando": "Sáb 2 ene, 17.00",
    "que": "Procesión del Niño Dios de la Hermandad de la Amargura",
    "donde": "Salida: parroquia de San Sebastián",
-   "noticia": "que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero",
+   "noticia": "nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido",
    "hasta": "2027-01-02"
   },
   {
@@ -170,8 +170,8 @@ window.EP = {
    "hasta": "2027-01-04"
   },
   {
-   "cuando": "Lun 28 dic, 9.00",
-   "que": "Actividades Multideportivas de Navidad (también 29 y 30 dic y 4, 7 y 8 ene)",
+   "cuando": "Lun 4 ene, 9.00",
+   "que": "Campus Deportivo de Navidad (también 7 y 8 ene)",
    "donde": "Complejos deportivos Malasmañanas y Distrito Sur",
    "noticia": null,
    "hasta": "2027-01-08"
@@ -342,6 +342,13 @@ window.EP = {
    "donde": "La Plazuela, local junto a la farmacia",
    "noticia": "jovenes-hermandades-oracion-san-juan-evangelista-santiago-26-diciembre",
    "hasta": "2027-01-04"
+  },
+  {
+   "cuando": "Dom 3 ene, 12.00",
+   "que": "CD Mairena – CD Alcalá, jornada 17 (a puerta cerrada)",
+   "donde": "Campo de San Bartolomé, Mairena del Alcor",
+   "noticia": "cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17",
+   "hasta": "2027-01-03"
   },
   {
    "cuando": "Dom 3 ene, 12.30",
@@ -549,6 +556,141 @@ window.EP = {
  ],
  "noticias": [
   {
+   "id": "sepe-214249-euros-alcala-contratar-desempleados-temporales-2026-real-decreto-1108",
+   "sec": "economia",
+   "kicker": "Empleo",
+   "iso": "2026-12-31",
+   "hora": "22:11",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "BOE",
+   "fuente_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27599",
+   "title": "El SEPE reserva a Alcalá hasta 214.249 euros para contratar a parados tras los temporales de 2026",
+   "sub": "El Ayuntamiento tiene que pedir la ayuda, que paga sueldos y cotizaciones de contratos de tres a seis meses en labores de reconstrucción",
+   "caption": "El río Guadaíra, crecido junto al Puente durante la borrasca Leonardo, en febrero de 2026.",
+   "foto": "rio-guadaira-crecida-puente-borrasca-leonardo-febrero-2026-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Un real decreto publicado en el BOE el 31 de diciembre de 2026 asigna a Alcalá de Guadaíra hasta 214.249 euros para contratar a personas desempleadas.",
+    "La cantidad puede crecer en otros 42.850 euros si queda dinero sin pedir por otros municipios.",
+    "El Ayuntamiento tendrá un mes para solicitarla desde que el decreto entre en vigor.",
+    "Los vecinos en paro no tienen que hacer ningún trámite por ahora."
+   ],
+   "body": [
+    "El Servicio Público de Empleo Estatal (SEPE) reserva a Alcalá de Guadaíra hasta 214.249 euros para contratar a personas en paro en labores de reconstrucción tras los temporales de 2026. La cifra figura en el <a href='https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27599' target='_blank' rel='noopener'>Real Decreto 1108/2026</a>, publicado este jueves 31 de diciembre en el Boletín Oficial del Estado (BOE).",
+    "La ayuda todavía no está concedida. El Ayuntamiento debe solicitarla y presentar una memoria con las obras o servicios, sus objetivos y los puestos que quiere cubrir. Si otros municipios piden menos de lo que tienen asignado, Alcalá podría recibir hasta 42.850 euros más. Ese sobrante se repartirá por orden de llegada de las solicitudes.",
+    "## El único municipio de Sevilla en este reparto",
+    "El anexo del decreto incluye 25 municipios, 22 andaluces y tres extremeños. Alcalá de Guadaíra es el único de la provincia de Sevilla. Son localidades que se quedaron fuera de un primer decreto, aprobado en julio con 50 millones de euros.",
+    "Cada municipio parte de un mínimo de 11.124 euros. El resto se calcula con el coste de los daños sufridos, que pesa la mitad, la población de 2025 y el paro registrado a 31 de marzo de 2026. En noviembre, último dato publicado, Alcalá tenía <a href='#paro-noviembre-2026-alcala-5768'>5.768 personas en paro</a>.",
+    "El decreto no detalla qué daños se han valorado en cada localidad. En Alcalá, <a href='https://www.alcaladeguadaira.es/noticias/9308/balance-provisional-de-la-borrasca-leonardo-en-alcala-de-guadaira' target='_blank' rel='noopener'>la borrasca Leonardo</a> derribó en febrero tres pinos en Oromana, sin causar daños según el balance municipal. La crecida del Guadaíra obligó además a cortar unas horas el tráfico en el puente de la A-392.",
+    "## Quién podrá trabajar",
+    "Los contratos serán para personas inscritas como demandantes en los servicios públicos de empleo. Durarán entre tres y seis meses, a jornada completa o a media jornada como mínimo. La subvención cubre el salario que marque el convenio y la cotización de la empresa a la Seguridad Social. No sirve para ocupar puestos estructurales del Ayuntamiento.",
+    "En los puestos cualificados tendrán preferencia quienes busquen su primera experiencia laboral. En los demás, los menores de 30 años con baja cualificación y los mayores de 52. Después contará la antigüedad como demandante de empleo.",
+    "Es una ayuda distinta de <a href='#activa-t-joven-2027-ayuntamiento-alcala-11-contratos-jovenes-junta-plazo-15-febrero'>los 11 contratos para jóvenes</a> que financia la Junta de Andalucía. El Ayuntamiento puede pedirlos hasta el 15 de febrero.",
+    "<span class='howto'><b>Qué falta.</b> El Ayuntamiento tendrá un mes para pedir la ayuda desde el día siguiente a la entrada en vigor del decreto. El SEPE dispondrá de cuatro meses, también desde la entrada en vigor, para resolver. Si la concede, pagará todo por adelantado y los contratos deberán empezar en los doce meses siguientes. La selección se hará con ofertas en los servicios de empleo, en el portal Empléate o por otra vía que elija el Ayuntamiento.</span>"
+   ],
+   "seo": [
+    "sepe-ayuda-alcala-contratar-parados-temporales",
+    "SEPE: 214.249 € para contratar a parados en Alcalá",
+    "Alcalá de Guadaíra podrá pedir al SEPE hasta 214.249 euros para contratar a personas desempleadas en labores de reconstrucción tras los temporales.",
+    [
+     "SEPE",
+     "empleo en Alcalá de Guadaíra",
+     "borrasca Leonardo",
+     "Real Decreto 1108/2026",
+     "subvenciones",
+     "desempleo"
+    ]
+   ]
+  },
+  {
+   "id": "nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido",
+   "sec": "hermandades",
+   "kicker": "Hermandad de la Amargura",
+   "iso": "2026-12-31",
+   "hora": "22:11",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=W9l8zUWYSf8&t=24s",
+   "title": "El Niño Dios de la Amargura, una imagen pensada para un salón, abre las procesiones de 2027 en Alcalá",
+   "sub": "Sale el sábado 2 de enero a las 17.00 de San Sebastián, llevado por niños de varias hermandades; hay un 65 % de probabilidad de lluvia ese día",
+   "caption": "El Niño Dios de la Hermandad de la Amargura, en su paso, en una salida anterior por el centro de Alcalá.",
+   "foto": "nino-dios-amargura-procesion-infantil-alcala-fb.jpg",
+   "fotocredito": "Jacobo Díaz / Facebook de la Hermandad de la Amargura",
+   "claves": [
+    "El Niño Dios de la Hermandad de la Amargura sale el sábado 2 de enero de 2027, a las 17.00, de la parroquia de San Sebastián de Alcalá de Guadaíra.",
+    "Es la cuarta edición de la procesión, con dos cuadrillas de costaleros infantiles.",
+    "La imagen es obra de José María Leal y su dueño la donó a la hermandad."
+   ],
+   "body": [
+    "El Niño Dios de la Hermandad de la Amargura recorrerá el centro de Alcalá de Guadaíra el sábado 2 de enero de 2027, a partir de las 17.00, en la primera procesión del año. La imagen nació para la casa de un particular. Roberto Portillo, promotor de la salida, se la encargó al escultor José María Leal, amigo suyo, para tenerla en el salón.",
+    "Al ver el tamaño de la talla decidió donarla a la hermandad para que saliera a la calle, según cuenta Portillo en declaraciones a El Panadero. El paso, la banda y el cortejo se prepararon en tres semanas. La de 2027 será la cuarta edición.",
+    "## Dos cuadrillas de niños",
+    "Portillo compara la procesión con las cruces de mayo que organizan otras hermandades. Bajo el paso irán dos cuadrillas de niños, que vienen de distintas hermandades. Este año se ha incorporado otra niña. La organización ha intentado que nadie se quede fuera, aunque la altura lo ha impedido en un par de casos.",
+    "La música será de la Banda Juvenil de la Centuria Romana Macarena, que ha tocado en todas las ediciones. El primer año acordaron un precio y la hermandad puso además bocadillos de filete para los músicos, recuerda el promotor. El grupo joven de la hermandad se encarga de organizar el cortejo.",
+    "## Pendientes de la lluvia",
+    "La Agencia Estatal de Meteorología (AEMET) da un 65 % de probabilidad de lluvia para el sábado, concentrada a partir del mediodía, en la predicción elaborada el 31 de diciembre. La hermandad no había anunciado cambios en su perfil de Facebook la noche del jueves.",
+    "El sábado hay otra cita a la misma hora, <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que sale de San Mateo. El domingo 3 será el turno de la procesión infantil del Dulce Nombre, incluida en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía del fin de semana</a>.",
+    "<span class='howto'><b>Recorrido.</b> Parroquia de San Sebastián (17.00), San Sebastián, plaza de la Almazara, Mairena, La Plazuela, Gutiérrez de Alba, Canalejas y Méndez, San Sebastián y casa hermandad (20.00), según el cartel. <b>Para participar.</b> Los niños pueden ir en el cortejo con cirio o varita, sean o no hermanos. Hay que apuntarse en el WhatsApp 674 09 26 97 o en la casa hermandad, en el horario del belén.</span>"
+   ],
+   "seo": [
+    "nino-dios-amargura-alcala-procesion-2-enero-2027",
+    "Niño Dios de la Amargura en Alcalá: horario y recorrido",
+    "El Niño Dios de la Amargura sale el 2 de enero de 2027 a las 17.00 en Alcalá de Guadaíra: recorrido, cuadrillas infantiles y origen de la imagen.",
+    [
+     "Hermandad de la Amargura",
+     "Niño Dios",
+     "Roberto Portillo",
+     "José María Leal",
+     "Centuria Romana Macarena",
+     "parroquia de San Sebastián"
+    ]
+   ]
+  },
+  {
+   "id": "cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17",
+   "sec": "deportes",
+   "kicker": "Primera Andaluza",
+   "iso": "2026-12-31",
+   "hora": "22:11",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Club Deportivo Alcalá (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1789674699828703&set=a.464600082336178",
+   "title": "El CD Alcalá jugará a puerta cerrada en Mairena del Alcor su primer partido de 2027",
+   "sub": "El encuentro contra el CD Mairena, sexto clasificado, es el domingo 3 de enero a las 12.00 en el campo de San Bartolomé",
+   "caption": "Un once del CD Alcalá en el estadio Ciudad de Alcalá, en una imagen de octubre de 2026.",
+   "foto": "cd-alcala-3-0-camas-equipo-estadio-of.jpg",
+   "fotocredito": "Facebook del Club Deportivo Alcalá",
+   "claves": [
+    "El partido entre el CD Mairena y el CD Alcalá del domingo 3 de enero de 2027 se jugará sin público.",
+    "Empieza a las 12.00 en el campo de San Bartolomé, en Mairena del Alcor.",
+    "El Alcalá es séptimo con 24 puntos, a cinco del Mairena, sexto."
+   ],
+   "body": [
+    "El Club Deportivo Alcalá jugará a puerta cerrada su primer partido de 2027, el domingo 3 de enero a las 12.00 en el campo de San Bartolomé, en Mairena del Alcor. El club de Alcalá de Guadaíra ha avisado este jueves en su perfil de Facebook de que no se permitirá la entrada de público. No ha explicado el motivo.",
+    "El encuentro corresponde a la jornada 17 de la Primera Andaluza sénior de Sevilla. La Real Federación Andaluza de Fútbol confirma en su web la fecha, la hora y el campo, y ha designado árbitro a Ángel Rúa Arellano.",
+    "## Cinco puntos de diferencia",
+    "El Alcalá es séptimo con 24 puntos, los mismos que el Ventippo y el Pedrera. El Mairena es sexto con 29. La tabla incluye tres partidos de la jornada 17 que se adelantaron al 23 de diciembre. El equipo de Jaime Rodríguez llega después de <a href='#cd-alcala-3-0-camas-cronica-jornada-16-primera-andaluza'>ganar 3-0 al Camas</a> el 20 de diciembre; el Mairena empató sin goles ese fin de semana en el campo del San José.",
+    "Fuera de casa el Alcalá ha sumado siete de sus 24 puntos. La clasificación la encabeza La Barrera, también de Mairena del Alcor, con 39. Le siguen el Torreblanca, con 34, y el Mosqueo y el Pilas, con 33.",
+    "<span class='howto'><b>Próximos partidos del CD Alcalá.</b> Domingo 3 de enero, 12.00: CD Mairena – CD Alcalá, a puerta cerrada. 10 de enero: visita al San Marcos, en El Saucejo. 17 de enero: vuelve al estadio Ciudad de Alcalá contra el San José.</span>"
+   ],
+   "seo": [
+    "cd-mairena-cd-alcala-puerta-cerrada-3-enero",
+    "CD Mairena-CD Alcalá, a puerta cerrada: hora y campo",
+    "El CD Alcalá visita al CD Mairena el domingo 3 de enero de 2027, a las 12.00 y sin público, en la jornada 17 de la Primera Andaluza de Sevilla.",
+    [
+     "CD Alcalá",
+     "CD Mairena",
+     "Primera Andaluza",
+     "campo de San Bartolomé",
+     "Jaime Rodríguez",
+     "Mairena del Alcor"
+    ]
+   ]
+  },
+  {
    "id": "precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre",
    "sec": "cultura",
    "kicker": "Navidad",
@@ -754,16 +896,16 @@ window.EP = {
     "Este jueves 31 de diciembre de 2026 hay música en la calle en Alcalá de Guadaíra desde las 16.30.",
     "El sábado 2 de enero de 2027, a las 17.00, salen el Niño Dios de la Amargura y el Cartero Real del Soberano Poder.",
     "El domingo 3 toca la Banda Académica en La Plazuela, a las 12.30, y el Dulce Nombre sale a las 18.30.",
-    "La AEMET da un 35 % de probabilidad de lluvia para el sábado y el domingo."
+    "La AEMET da un 65 % de probabilidad de lluvia para el sábado y un 35 % para el domingo."
    ],
    "body": [
     "Alcalá de Guadaíra tiene música en la calle este jueves, 31 de diciembre de 2026, y dos procesiones del Niño Jesús, un Cartero Real y un concierto en el fin de semana del 2 y 3 de enero. El viernes, Año Nuevo, cierran al menos cinco de los belenes. Esta guía reúne horarios, lugares y farmacias de noche.",
-    "La Agencia Estatal de Meteorología (AEMET) prevé cielo despejado el jueves y el viernes, con máximas de 17 y 15 grados. La mínima de Año Nuevo será de tres. Para el sábado y el domingo da un 35 % de probabilidad de lluvia.",
+    "La Agencia Estatal de Meteorología (AEMET) prevé cielo despejado el jueves y el viernes, con máximas de 17 y 15 grados. La mínima de Año Nuevo será de cuatro. Para el sábado da un 65 % de probabilidad de lluvia, a partir del mediodía, y para el domingo, un 35 %.",
     "## Jueves 31: tarde de música",
     "<a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela y en la plaza del Cabildo. En La Plazuela actúa RqueR hasta las 20.30, según la agenda municipal de turismo. En Parque Centro, esa agenda anuncia a Singa & Olé y DJ Yanyo de 17.00 a 21.00; el cartel de los hosteleros pone el inicio a las 16.30.",
     "Quien vaya a un cotillón tiene unos consejos del 1-1-2 de Andalucía: comprobar que el local cumple el aforo, localizar las salidas de emergencia al entrar, no encender bengalas dentro y guardar la entrada por si hay que reclamar.",
     "## Sábado 2: Niño Dios y Cartero Real",
-    "La Amargura saca al Niño Dios a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. A la misma hora arranca en Pablo VI <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recibe a los niños desde las 16.00 en San Mateo y vuelve a las 20.30.",
+    "La Amargura saca <a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>al Niño Dios</a> a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. A la misma hora arranca en Pablo VI <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recibe a los niños desde las 16.00 en San Mateo y vuelve a las 20.30.",
     "## Domingo 3: concierto y Dulce Nombre",
     "La Banda Académica de Nuestra Señora del Águila ofrece a las 12.30 «Sones de Cabalgata» en La Plazuela, gratis. A las 18.30 sale de San Sebastián la procesión infantil del <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>Dulce Nombre de Jesús</a>, que entra a las 19.45. Un Rey Mago y una charanga recorren el centro comercial Parque Guadaíra el sábado y el domingo, de 18.00 a 20.00.",
     "<span class='howto'><b>Belenes.</b> Ayuntamiento: jueves, 10.00-14.00; reabre el lunes 4. Rosario (casa de hermandad): 11.00-13.00 y 18.00-20.30; cierra el día 1. Dulce Nombre: jueves, 18.30-20.30; domingo, 11.30-13.30; cierra el viernes y el sábado. Consejo (Nuestra Señora del Águila, 30): 11.30-13.30 y 18.00-20.00; cierra la tarde del jueves, el viernes y la tarde del domingo. Emanuel (Antonio Mairena, 60): 17.00-20.00; cierra el día 1. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata (Mairena, 27 y 36)</a>: horario comercial.</span>",
@@ -781,7 +923,8 @@ window.EP = {
      "belenes",
      "Hermandad de la Amargura"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-31T22:11"
   },
   {
    "id": "junta-gobierno-30-diciembre-2026-intermodal-montecarmelo-toldos-medina-haro-furgoneta-bomberos",
@@ -901,7 +1044,7 @@ window.EP = {
    "body": [
     "El Cartero Real de la Hermandad del Soberano Poder recorrerá el sábado 2 de enero de 2027 la barriada de Pablo VI, en Alcalá de Guadaíra, para recoger las cartas de los niños a los Reyes Magos. Estará a las 16.00 en la parroquia de San Mateo, en la avenida Princesa Sofía, y el cortejo se pondrá en marcha a las 17.00.",
     "Según ha publicado la hermandad en su perfil de Facebook, participarán unas 60 personas, con beduinos y una charanga. Hay dos paradas previstas para entregar las cartas: la Asociación de Vecinos Primero de Mayo, a las 17.30, y la Asociación de Vecinos Hienipa, a las 19.00.",
-    "La hermandad ya recorrió la barriada el 13 de diciembre con <a href='#soberano-poder-xxx-recogida-alimentos-pablo-vi-caritas-cartero-real'>su recogida de alimentos</a>. El 2 de enero, también a las 17.00, sale de San Sebastián la procesión del Niño Dios de la Amargura, que figura en <a href='#semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios'>la agenda de la semana</a>.",
+    "La hermandad ya recorrió la barriada el 13 de diciembre con <a href='#soberano-poder-xxx-recogida-alimentos-pablo-vi-caritas-cartero-real'>su recogida de alimentos</a>. El 2 de enero, también a las 17.00, sale de San Sebastián <a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>la procesión del Niño Dios de la Amargura</a>. La Agencia Estatal de Meteorología da para ese día un 65 % de probabilidad de lluvia, a partir del mediodía.",
     "<span class='howto'><b>Primer tramo, 17.00.</b> Avenida Princesa Sofía, avenida Purísima Concepción, Samaria, Escultor Pineda Calderón, Vicente Aleixandre y A. V. Primero de Mayo. <b>Segundo tramo, 18.30.</b> Vicente Aleixandre, Federico García Lorca, Betsabé, Picuda, Rapazalla, Félix Rodríguez de la Fuente, Pico Limón y A. V. Hienipa. <b>Regreso.</b> Alcalá y Henke, Picuda, Morón, José García Alcalareño, Nuestro Padre Jesús del Soberano Poder, Jorge Guillén y parroquia, a las 20.30. El texto de la hermandad fija la salida de este último tramo a las 19.30 y el cartel, a las 20.00.</span>"
    ],
    "seo": [
@@ -916,7 +1059,8 @@ window.EP = {
      "A. V. Primero de Mayo",
      "Navidad en Alcalá"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-31T22:11"
   },
   {
    "id": "dulce-nombre-cartel-75-aniversario-presentado-cabrera-lasso-de-la-vega",
@@ -2754,7 +2898,7 @@ window.EP = {
    "elaboracion": "ia",
    "src": "El Panadero",
    "title": "La semana en Alcalá, día a día: música de Nochevieja, Cartero Real y dos procesiones del Niño Jesús",
-   "sub": "La Amargura y el Soberano Poder salen el sábado 2 de enero a las 17.00; la lluvia tiene un 35 % de probabilidad ese día y el domingo",
+   "sub": "La Amargura y el Soberano Poder salen el sábado 2 de enero a las 17.00; la probabilidad de lluvia ese día es del 65 %",
    "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra iluminada, en la plaza del Duque, en una imagen difundida en la Navidad de 2026.",
    "foto": "ayuntamiento-alcala-plaza-duque-navidad-2026-fb.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
@@ -2762,11 +2906,11 @@ window.EP = {
     "La música de Nochevieja empieza el jueves 31 de diciembre de 2026 a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro.",
     "La Amargura saca al Niño Dios el sábado 2 de enero de 2027, a las 17.00, la misma hora a la que sale el Cartero Real del Soberano Poder.",
     "El Dulce Nombre sale el domingo 3 a las 18.30.",
-    "La AEMET da un 35 % de probabilidad de lluvia para el sábado 2 y para el domingo 3."
+    "La AEMET da un 65 % de probabilidad de lluvia para el sábado 2 y un 35 % para el domingo 3."
    ],
    "body": [
     "Alcalá de Guadaíra termina 2026 con música en la calle la tarde de Nochevieja, un día después de <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>las Precampanadas de la plaza del Duque</a>. El año nuevo empieza con dos procesiones del Niño Jesús, un Cartero Real y un concierto en La Plazuela, los días 2 y 3 de enero de 2027. La semana arrancó con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo.",
-    "La predicción que la Agencia Estatal de Meteorología (AEMET) elaboró la noche del miércoles 30 da cielo despejado y un 0 % de probabilidad de lluvia para Nochevieja y Año Nuevo. El sábado 2 y el domingo 3 de enero sube al 35 %. La máxima será de 17 grados el jueves, 15 el viernes, 17 el sábado y 18 el domingo, con una mínima de tres en Año Nuevo.",
+    "La predicción que la Agencia Estatal de Meteorología (AEMET) elaboró la tarde del jueves 31 da cielo despejado y un 0 % de probabilidad de lluvia para Nochevieja y Año Nuevo. El sábado 2 de enero sube al 65 %, a partir del mediodía, y el domingo 3 queda en el 35 %. La máxima será de 15 grados el viernes, 18 el sábado y 19 el domingo, con una mínima de cuatro en Año Nuevo.",
     "## Lunes 28 y martes 29",
     "El lunes, las trabajadoras de la ayuda a domicilio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>estaban llamadas por CCOO a manifestarse</a> desde Servicios Sociales hasta el Ayuntamiento. La Biblioteca Editor José Manuel Lara tenía previsto por la mañana un torneo infantil de ajedrez según <a href='https://www.turismoalcaladeguadaira.es/agenda/'>la agenda municipal de turismo</a>.",
     "El martes por la tarde, el sorteo ante notario en el Auditorio Riberas del Guadaíra <a href='#sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala'>dio adjudicatarios provisionales a las 107 viviendas</a>. La Cabalgata de Reyes Magos había fijado para el martes y el miércoles la entrega de trajes, según publicó en su Facebook.",
@@ -2776,8 +2920,8 @@ window.EP = {
     "## Jueves 31: música y último día del Zacatín",
     "La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, según el cartel de los hosteleros. La agenda de turismo sitúa a las 17.00 la actuación de Parque Centro, con el grupo Singa & Olé y DJ Yanyo, y anuncia a RqueR en La Plazuela hasta las 20.30. Ese jueves acaba también el plazo para optar a las 84 viviendas de alquiler del Zacatín.",
     "## Fin de semana del 2 y 3 de enero",
-    "La procesión del Niño Dios de la Amargura sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También a las 17.00 sale de San Mateo <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recorre Pablo VI y regresa a las 20.30.",
-    "El domingo, a las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de Cabalgata». A las 18.30 sale de la parroquia de San Sebastián la procesión infantil del Dulce Nombre de Jesús, con el coro de la hermandad. Pasa por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba, y entra a las 19.45.",
+    "<a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>La procesión del Niño Dios de la Amargura</a> sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También a las 17.00 sale de San Mateo <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recorre Pablo VI y regresa a las 20.30.",
+    "El domingo, a las 12.00, el CD Alcalá juega <a href='#cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17'>sin público en Mairena del Alcor</a>. A las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de Cabalgata». A las 18.30 sale de la parroquia de San Sebastián la procesión infantil del Dulce Nombre de Jesús, con el coro de la hermandad. Pasa por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba, y entra a las 19.45.",
     "El centro comercial Parque Guadaíra ha programado un pasacalles con un Rey Mago y una charanga el sábado y el domingo, de 18.00 a 20.00. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
     "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): lunes 4 de enero, 17.00-19.00. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata</a> (calle Mairena, 27 y 36): horario comercial. Más horarios y farmacias de noche, en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Nochevieja al domingo</a>. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero. «Pequeño formato», colectiva en el salón Talavera de la Casa de la Cultura, 11.00-14.00 y 18.00-21.00, hasta el 10 de enero.</span>"
    ],
@@ -2794,7 +2938,7 @@ window.EP = {
      "Diego Magdaleno"
     ]
    ],
-   "actualizada": "2026-12-31T07:14"
+   "actualizada": "2026-12-31T22:11"
   },
   {
    "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
@@ -3988,7 +4132,7 @@ window.EP = {
     "La Biblioteca Municipal Editor José Manuel Lara acoge un torneo infantil de ajedrez el lunes 28 de diciembre y talleres navideños el miércoles 30. El lunes 4 de enero, de 10:30 a 12:00, será el turno de «Pequeños Cuentistas», un taller para niños de 6 a 11 años.",
     "## Teatro y musical el domingo 27",
     "El domingo 27 de diciembre coinciden dos propuestas. La Harinera del Guadaíra abre de 12:00 a 20:00 <a href='#ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil'>«La ciudad de los cuentos de Navidad»</a>, con cuatro obras, talleres y un concurso de postales. A las 12:30, el Auditorio Riberas del Guadaíra programa «El libro de la selva, el musical de la jungla», con entradas en Giglon.",
-    "Para quien necesite varios días seguidos están las Actividades Multideportivas de Navidad, el 28, 29 y 30 de diciembre y el 4, 7 y 8 de enero, en los complejos de Malasmañanas y Distrito Sur. El Aula Concilia, el servicio municipal gratuito para niños de 3 a 12 años en el Centro de la Igualdad, cerró la inscripción el 22 de diciembre.",
+    "Para quien necesite varios días seguidos está el Campus Deportivo de Navidad, de la Delegación de Deportes, para niños de 4 a 14 años. Ya ha celebrado las jornadas del 28, 29 y 30 de diciembre en los complejos de Malasmañanas y Distrito Sur y <a href='https://www.alcalamasdeporte.com/noticias/8475/el-campus-de-navidad-de-alcala-de-guadaira-completa-sus-primeras-jornadas-y-regresara-los-dias-4-7-y-8-de-enero' target='_blank' rel='noopener'>se reanudará el 4, el 7 y el 8 de enero</a>. El Aula Concilia, el servicio municipal gratuito para niños de 3 a 12 años en el Centro de la Igualdad, cerró la inscripción el 22 de diciembre.",
     "## Los Reyes, del 4 al 6 de enero",
     "Los Heraldos Reales salen a caballo el lunes 4 de enero a las 18:30 desde la plaza del Derribo. La Cabalgata de Reyes Magos parte el martes 5 a las 17:00 de la calle Escultor Duque Cornejo. El miércoles 6 hay otras dos: la del Campo de las Beatas, a las 11:30, y ReyeSilos, a las 17:00. Los <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>recorridos completos</a> ya son públicos.",
     "El belén del Ayuntamiento se puede visitar gratis <a href='#belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata'>hasta el 5 de enero</a>, de lunes a viernes de 10:00 a 14:00.",
@@ -4006,7 +4150,8 @@ window.EP = {
      "Harinera del Guadaíra",
      "vacaciones escolares"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-31T22:11"
   },
   {
    "id": "suplemento-credito-1-2-millones-inversiones-definitivo-reclamaciones-presupuesto-exposicion",
@@ -4754,7 +4899,7 @@ window.EP = {
     "El Camas encadena cinco derrotas y es último con 10 puntos. El Montequinto es penúltimo con 12, y el Bellavista y el Arahal suman 13.",
     "## El próximo rival, el Mairena",
     "La liga vuelve en enero con dos salidas seguidas del Alcalá: el día 3 en el campo del CD Mairena y el 10 en el del San Marcos. El primer partido de 2027 en el Ciudad de Alcalá será el 17 de enero, contra el San José, según el calendario que ha publicado el club en su perfil de Facebook.",
-    "<span class='howto'><b>CD Alcalá, 3 – Camas CF, 0.</b> Goles: 1-0, Diego Martínez (36'); 2-0, Ismael Rico (61'); 3-0, Hugo Márquez (66'). Once del Alcalá: Hugo Nievas, Jaime Murga, Jorge Domínguez, José Alberto Tomás, Álvaro Duque, Joaquín Salgado, Alejandro Guerrero, Alejandro Mena, Ismael Rico, Diego Martínez y Alejandro Escudero. Próximo partido: CD Mairena – CD Alcalá, 3 de enero de 2027 (hora por confirmar).</span>"
+    "<span class='howto'><b>CD Alcalá, 3 – Camas CF, 0.</b> Goles: 1-0, Diego Martínez (36'); 2-0, Ismael Rico (61'); 3-0, Hugo Márquez (66'). Once del Alcalá: Hugo Nievas, Jaime Murga, Jorge Domínguez, José Alberto Tomás, Álvaro Duque, Joaquín Salgado, Alejandro Guerrero, Alejandro Mena, Ismael Rico, Diego Martínez y Alejandro Escudero. Próximo partido: CD Mairena – CD Alcalá, domingo 3 de enero de 2027, 12.00, <a href='#cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17'>a puerta cerrada</a>.</span>"
    ],
    "seo": [
     "cd-alcala-3-0-camas-primera-andaluza",
@@ -4768,7 +4913,8 @@ window.EP = {
      "Jaime Rodríguez",
      "CD Mairena"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-31T22:11"
   },
   {
    "id": "turismo-vuelca-alcala-herido-bomberos-consorcio-19-20-diciembre",
