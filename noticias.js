@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "afar-vivienda-acogida-reforma-obramat-voluntarios-alcala",
-    "fecha": "2026-12-16"
-   },
    {
     "id": "tunel-tren-panaderos-lumbrera-1873-estaciones-punto-san-francisco",
     "fecha": "2026-12-17"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "personajes-solidarios-soberano-poder-juguetes-hospital-virgen-macarena-28-diciembre",
     "fecha": "2026-12-30"
+   },
+   {
+    "id": "nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita",
+    "fecha": "2026-12-31"
    }
   ]
  },
@@ -159,7 +159,7 @@ window.EP = {
    "cuando": "Sáb 2 ene, 17.00",
    "que": "Procesión del Niño Dios de la Hermandad de la Amargura",
    "donde": "Salida: parroquia de San Sebastián",
-   "noticia": "amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades",
+   "noticia": "que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero",
    "hasta": "2027-01-02"
   },
   {
@@ -303,7 +303,7 @@ window.EP = {
   },
   {
    "cuando": "Jue 31 dic, 16.30",
-   "que": "Música en la calle de Nochevieja, «Alcalá suena a Navidad»",
+   "que": "Música en la calle de Nochevieja, «Alcalá suena a Navidad» (RqueR, Singa & Olé y DJ Yanyo)",
    "donde": "La Plazuela, Plaza del Cabildo y Parque Centro",
    "noticia": "musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas",
    "hasta": "2026-12-31"
@@ -517,9 +517,272 @@ window.EP = {
    "donde": "Parroquia de San Agustín",
    "noticia": null,
    "hasta": "2027-01-01"
+  },
+  {
+   "cuando": "Hasta el 4 ene, horario comercial",
+   "que": "Nacimientos de la Cabalgata: tradicional y de Playmobil (gratis)",
+   "donde": "Calle Mairena, 27 y 36",
+   "noticia": "nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita",
+   "hasta": "2027-01-04"
+  },
+  {
+   "cuando": "Sáb 16 ene, 10.00",
+   "que": "Igualá y ensayo del Triunfo de la Santa Cruz (Santo Entierro)",
+   "donde": "Almacén de la calle Rosario, 18A",
+   "noticia": "santo-entierro-igualas-costaleros-2027-16-23-enero-triunfo-soledad-buena-muerte",
+   "hasta": "2027-01-16"
+  },
+  {
+   "cuando": "Sáb 23 ene, 11.30 y 17.00",
+   "que": "Igualás de Nuestra Señora de la Soledad y del Santísimo Cristo de la Buena Muerte (Santo Entierro)",
+   "donde": "Salones parroquiales, calle Rosario, 11",
+   "noticia": "santo-entierro-igualas-costaleros-2027-16-23-enero-triunfo-soledad-buena-muerte",
+   "hasta": "2027-01-23"
+  },
+  {
+   "cuando": "Del 3 may al 30 jun",
+   "que": "Plazo de las ayudas de la Junta para nuevos autónomos",
+   "donde": "Sede electrónica de la Junta de Andalucía",
+   "noticia": "ayudas-nuevos-autonomos-junta-2027-5000-euros-plazo-3-mayo-30-junio",
+   "hasta": "2027-06-30"
   }
  ],
  "noticias": [
+  {
+   "id": "precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre",
+   "sec": "cultura",
+   "kicker": "Navidad",
+   "iso": "2026-12-31",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ana Isabel Jiménez (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1645298934285680&set=pcb.1645299020952338",
+   "title": "Alcalá ensaya las campanadas con gusanitos en lugar de uvas en la plaza del Duque",
+   "sub": "Las Precampanadas del 30 de diciembre llevaron música en directo y una pantalla gigante a la puerta del Ayuntamiento",
+   "caption": "Público y escenario de las Precampanadas en la plaza del Duque de Alcalá de Guadaíra, el 30 de diciembre de 2026.",
+   "foto": "precampanadas-2027-alcala-plaza-duque-publico-fb.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "claves": [
+    "Alcalá de Guadaíra celebró las Precampanadas el miércoles 30 de diciembre de 2026 en la plaza del Duque.",
+    "Los asistentes acompañaron el ensayo de las campanadas con gusanitos en vez de uvas, según la alcaldesa, Ana Isabel Jiménez.",
+    "La música vuelve a la calle este jueves 31, desde las 16.30, en La Plazuela y la plaza del Cabildo, y también en Parque Centro."
+   ],
+   "body": [
+    "Alcalá de Guadaíra despidió 2026 un día antes de tiempo. La plaza del Duque acogió el miércoles 30 de diciembre las Precampanadas, una fiesta con música en directo y un ensayo de las campanadas en el que los gusanitos sustituyeron a las uvas, según ha publicado la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook.",
+    "«Esta vez hemos cambiado las uvas por gusanitos para despedir el 2026 y dar la bienvenida al 2027», escribió Jiménez pasada la medianoche. Sus fotos muestran al público delante del escenario y una pantalla gigante con el mensaje «Feliz 2027». La publicación no da una cifra de asistentes.",
+    "## Dos horas y media de música antes del ensayo",
+    "El programa anunciado empezaba hacia las 18.00 y fijaba las campanadas a las 20.30. En el cartel figuraban <a href='#precampanadas-2027-alcala-30-diciembre-plaza-duque-horario-uvas-20-30'>Yanyo, SHDW, Adolf López y Alex Atienza</a>, además de invitados sorpresa, con 30.000 vatios de sonido. Lo firmaban el Ayuntamiento y Party Revive.",
+    "La fiesta forma parte del <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa municipal de Navidad</a>, que reúne más de 50 actividades gratuitas y acaba con los Reyes Magos.",
+    "## Este jueves, más música en la calle",
+    "La tarde de Nochevieja tiene otra ración de música, esta vez a cargo de los hosteleros. «Alcalá suena a Navidad» empieza a las 16.30 en La Plazuela y la plaza del Cabildo. En Parque Centro, el cartel da esa misma hora y la agenda municipal, las 17.00. La Agencia Estatal de Meteorología (AEMET) da cielo despejado para este jueves, con una máxima de 17 grados y sin probabilidad de lluvia.",
+    "El calendario sigue el fin de semana con el Cartero Real de la Hermandad del Soberano Poder y dos procesiones del Niño Jesús. Los Heraldos Reales salen el lunes 4 de enero y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata de Reyes</a>, el martes 5.",
+    "<span class='howto'><b>Lo que viene.</b> Jueves 31 de diciembre: música en La Plazuela y la plaza del Cabildo, 16.30, y en Parque Centro, 17.00 según la agenda municipal. Sábado 2 de enero, 17.00: procesión del Niño Dios de la Amargura y Cartero Real del Soberano Poder. Domingo 3, 12.30: «Sones de Cabalgata» en La Plazuela. Los horarios completos, con belenes y farmacias, están en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Nochevieja al domingo</a>.</span>"
+   ],
+   "seo": [
+    "precampanadas-2027-alcala-cronica-plaza-duque",
+    "Precampanadas de Alcalá: gusanitos en lugar de uvas",
+    "Alcalá de Guadaíra celebró las Precampanadas el 30 de diciembre en la plaza del Duque, con música en directo y gusanitos en lugar de las doce uvas.",
+    [
+     "Precampanadas",
+     "plaza del Duque",
+     "Navidad 2026",
+     "Ana Isabel Jiménez",
+     "Nochevieja 2026"
+    ]
+   ]
+  },
+  {
+   "id": "ayudas-nuevos-autonomos-junta-2027-5000-euros-plazo-3-mayo-30-junio",
+   "sec": "economia",
+   "kicker": "Autónomos",
+   "iso": "2026-12-31",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "BOJA",
+   "fuente_url": "https://www.juntadeandalucia.es/boja/2026/251/4",
+   "title": "La Junta dará 5.000 o 3.800 euros en Alcalá a quienes se hagan autónomos entre octubre y abril",
+   "sub": "Las ayudas se pedirán del 3 de mayo al 30 de junio de 2027 y se conceden por orden de llegada; Sevilla tiene 11,46 millones",
+   "caption": "Cuantías y plazo de las ayudas de la Junta para nuevos autónomos en 2027 en municipios desde 10.000 habitantes, con datos del BOJA.",
+   "foto": "ayudas-nuevos-autonomos-junta-2027-grafico.jpg",
+   "fotocredito": "Gráfico de El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "La Junta de Andalucía convoca para 2027 ayudas a nuevos autónomos: en municipios como Alcalá de Guadaíra son de 5.000 o 3.800 euros, según la edad y el sexo.",
+    "Pueden pedirlas quienes empiecen entre el 1 de octubre de 2026 y el 30 de abril de 2027 y tengan la cuota reducida de la Seguridad Social.",
+    "El plazo va del 3 de mayo al 30 de junio de 2027 y puede cerrarse antes si se agota el dinero.",
+    "La provincia de Sevilla dispone de 11.460.577 de los 50 millones de euros."
+   ],
+   "body": [
+    "La Junta de Andalucía dará en 2027 ayudas de 5.000 o 3.800 euros a quienes empiecen a trabajar como autónomos en Alcalá de Guadaíra entre el 1 de octubre de 2026 y el 30 de abril de 2027. La convocatoria, válida para toda la comunidad, se publica este jueves, 31 de diciembre, en el Boletín Oficial de la Junta de Andalucía (BOJA).",
+    "Las solicitudes se presentarán del 3 de mayo al 30 de junio de 2027, solo por vía electrónica. El plazo se cerrará antes si se acaba el dinero. No hay concurso entre solicitudes: se atienden según llegan, si cumplen los requisitos.",
+    "## Cuánto se cobra",
+    "La cantidad es fija y depende de la edad y el sexo. Son 5.000 euros para las mujeres menores de 35 años y los hombres menores de 30. A partir de esas edades, la ayuda es de 3.800 euros. La edad que cuenta es la del día en que se presenta la solicitud.",
+    "En los municipios de menos de 10.000 habitantes las cuantías suben a 5.500 y 5.000 euros. Alcalá supera esa población, así que se aplican las generales.",
+    "El presupuesto es de 50 millones de euros para toda Andalucía: 10 de fondos propios de la Junta y 40 del Plan de Empleo. A la provincia de Sevilla le corresponden 11.460.577 euros, la cantidad más alta de las ocho. Si en una provincia sobra dinero, puede pasar a otra.",
+    "## Qué se exige",
+    "Quien pida la ayuda debe estar de alta en el régimen de autónomos (RETA) y tener la cuota reducida que la Seguridad Social aplica a quienes empiezan. La actividad tiene que desarrollarse en Andalucía.",
+    "También hace falta un plan de viabilidad, con una previsión de beneficios antes de impuestos en todos los años que abarque.",
+    "La ayuda obliga a seguir como autónomo doce meses seguidos desde el día de la solicitud. En ese tiempo se puede trabajar también por cuenta ajena, pero como máximo durante una cuarta parte del periodo. Quien no cumpla tendrá que devolver el dinero.",
+    "La Junta tiene cuatro meses para resolver cada petición. Si no contesta en ese tiempo, se entiende denegada.",
+    "Los autónomos tienen otra fecha este mismo jueves: acaba <a href='#verifactu-aplazado-octubre-2028-autonomos-modulos-plazo-31-diciembre-alcala'>el plazo para renunciar al sistema de módulos en 2027 o volver a él</a>.",
+    "<span class='howto'><b>Ayudas a nuevos autónomos 2027.</b> Inicio de la actividad: del 1 de octubre de 2026 al 30 de abril de 2027. Solicitudes: del 3 de mayo al 30 de junio de 2027, en la sede electrónica de la Junta. Cuantía: 5.000 euros (mujeres menores de 35 y hombres menores de 30) o 3.800 euros (resto). Texto completo en <a href='https://www.juntadeandalucia.es/boja/2026/251/4' target='_blank' rel='noopener'>el BOJA número 251</a>.</span>"
+   ],
+   "seo": [
+    "ayudas-nuevos-autonomos-andalucia-2027",
+    "Ayudas a nuevos autónomos en Andalucía 2027: plazo",
+    "La Junta dará 5.000 o 3.800 euros a quienes se hagan autónomos entre octubre y abril. Se piden del 3 de mayo al 30 de junio, también desde Alcalá.",
+    [
+     "autónomos",
+     "Junta de Andalucía",
+     "ayudas 2027",
+     "BOJA",
+     "RETA",
+     "empleo"
+    ]
+   ]
+  },
+  {
+   "id": "santo-entierro-igualas-costaleros-2027-16-23-enero-triunfo-soledad-buena-muerte",
+   "sec": "hermandades",
+   "kicker": "Costaleros",
+   "iso": "2026-12-31",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Hermandad del Santo Entierro (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1717155983780455&set=pcb.1717151303780923",
+   "title": "El Santo Entierro de Alcalá convoca las igualás de sus tres pasos para el 16 y el 23 de enero",
+   "sub": "El Triunfo de la Santa Cruz abre el calendario; la Soledad y la Buena Muerte igualan el mismo sábado, por la mañana y por la tarde",
+   "caption": "Cartel de la igualá y el ensayo del paso del Triunfo de la Santa Cruz, de la Hermandad del Santo Entierro.",
+   "foto": "santo-entierro-iguala-triunfo-santa-cruz-16-enero-2027-cartel-fb.jpg",
+   "fotocredito": "Facebook de la Hermandad del Santo Entierro",
+   "encuadre": "contain",
+   "claves": [
+    "La Hermandad del Santo Entierro de Alcalá de Guadaíra iguala el paso del Triunfo de la Santa Cruz el sábado 16 de enero de 2027, a las 10.00.",
+    "El sábado 23 de enero igualan Nuestra Señora de la Soledad, a las 11.30, y el Santísimo Cristo de la Buena Muerte, a las 17.00.",
+    "Los costaleros deben ir a la igualá con el calzado negro que usarán el Viernes Santo, que en 2027 cae el 26 de marzo."
+   ],
+   "body": [
+    "La Hermandad del Santo Entierro de Alcalá de Guadaíra igualará a los costaleros de sus tres pasos los sábados 16 y 23 de enero de 2027. La corporación publicó los carteles de las tres convocatorias el miércoles 30 de diciembre en su perfil de Facebook.",
+    "El primero será el paso del Triunfo de la Santa Cruz, el sábado 16 a las 10.00, con igualá y ensayo en el almacén de la calle Rosario, 18A. Una semana después, el sábado 23, llega el turno de los otros dos, en los salones parroquiales de la calle Rosario, 11: Nuestra Señora de la Soledad a las 11.30 y el Santísimo Cristo de la Buena Muerte a las 17.00.",
+    "En la igualá, los capataces miden a los costaleros y los reparten por altura bajo las trabajaderas. La hermandad pide acudir ya con el calzado negro que se usará el Viernes Santo, que en 2027 cae el 26 de marzo.",
+    "## Segunda convocatoria para la Soledad",
+    "La cuadrilla de la Soledad ya estaba citada el 13 de diciembre. Aquel día faltaron costaleros y <a href='#navidad-cofrade-san-juan-evangelista-27-diciembre-nacimiento-consejo-alcala'>la igualá quedó en una reunión informativa</a>. El capataz, Ismael Oliveros, avanzó entonces que se repetiría.",
+    "## Las demás cuadrillas",
+    "Con estas fechas, enero reúne igualás de al menos seis hermandades de Alcalá. <a href='#costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero'>El Cautivo y el Soberano Poder</a> empiezan el miércoles 13. El Perdón iguala los domingos 17 y 24, y <a href='#amargura-igualas-costaleros-2027-21-22-enero-ensayos-mudas'>la Amargura</a>, el jueves 21 y el viernes 22. El Rosario lo hace el domingo 24.",
+    "Ninguna de las tres citas del Santo Entierro coincide en día con las publicadas por las otras hermandades.",
+    "<span class='howto'><b>Igualás del Santo Entierro.</b> Triunfo de la Santa Cruz: sábado 16 de enero, 10.00, almacén de la calle Rosario, 18A (igualá y ensayo). Nuestra Señora de la Soledad: sábado 23 de enero, 11.30, salones parroquiales, calle Rosario, 11. Santísimo Cristo de la Buena Muerte: sábado 23 de enero, 17.00, en el mismo lugar. Hay que llevar el calzado negro de salida. <b>Otras fechas.</b> Esperanza (Cautivo) y Soberano Poder: 13 de enero, 20.30. Caridad (Soberano Poder): 14 de enero, 20.30. Cautivo: 17 de enero, 11.00. Cristo del Perdón: 17 de enero, 13.00. Cristo del Amor (Amargura): 21 de enero, 20.30. Virgen de la Amargura: 22 de enero, 20.30. Rosario: 24 de enero, 11.00. Angustias (Perdón): 24 de enero, 13.00.</span>"
+   ],
+   "seo": [
+    "santo-entierro-alcala-igualas-costaleros-2027",
+    "Santo Entierro de Alcalá: igualás de costaleros 2027",
+    "La Hermandad del Santo Entierro de Alcalá de Guadaíra iguala el 16 y el 23 de enero de 2027. Horas y lugares del Triunfo, la Soledad y la Buena Muerte.",
+    [
+     "Hermandad del Santo Entierro",
+     "costaleros",
+     "igualá",
+     "Semana Santa 2027",
+     "Nuestra Señora de la Soledad",
+     "Viernes Santo"
+    ]
+   ]
+  },
+  {
+   "id": "nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita",
+   "sec": "cultura",
+   "kicker": "Belenes",
+   "iso": "2026-12-31",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Cabalgata de Reyes Magos de Alcalá (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1905957414225783&set=pcb.1905964910891700",
+   "title": "La parroquia de San Sebastián y el bar Malaguita, en miniatura en el Nacimiento de la Cabalgata de Alcalá",
+   "sub": "Un segundo local de la calle Mairena recrea con más de 2.000 figuras de Playmobil la salida de los Reyes Magos de sus reinos",
+   "caption": "Recreación de la parroquia de San Sebastián en el Nacimiento de la Cabalgata de Reyes Magos de Alcalá, en la calle Mairena, 27.",
+   "foto": "nacimiento-cabalgata-san-sebastian-miniatura-2026-fb.jpg",
+   "fotocredito": "Facebook de la Cabalgata de Reyes Magos de Alcalá",
+   "claves": [
+    "La Cabalgata de Reyes Magos de Alcalá de Guadaíra tiene abiertos dos nacimientos en la calle Mairena, en los números 27 y 36.",
+    "El tradicional, de Juan Carlos Vargas «China», reproduce la parroquia de San Sebastián y el antiguo bar Malaguita.",
+    "El de Playmobil, de Ildefonso Cano «Chiqui», suma más de 2.000 figuras y 5.000 piezas.",
+    "Se visitan gratis en horario comercial, y la agenda municipal los anuncia hasta el 4 de enero de 2027."
+   ],
+   "body": [
+    "La parroquia de San Sebastián y el antiguo bar Malaguita de Alcalá de Guadaíra se pueden ver estos días en miniatura. Forman parte del Nacimiento de la Cabalgata de Reyes Magos, instalado en el número 27 de la calle Mairena. Lo ha montado Juan Carlos Vargas «China», según ha publicado la Cabalgata en su perfil de Facebook.",
+    "A unos pasos, en el número 36, hay un segundo montaje hecho con Playmobil. Es obra de Ildefonso Cano «Chiqui» y representa la salida de los Reyes Magos desde sus reinos. Reúne más de 2.000 figuras y 5.000 piezas, según la Cabalgata.",
+    "## Dos locales cerrados que vuelven a abrir",
+    "Los dos nacimientos ocupan locales de negocios que ya no funcionan. El tradicional está en la antigua Óptica Alcalá. El de Playmobil, en el que fue el bar de los Salesianos.",
+    "La entidad los inauguró y bendijo el martes 8 de diciembre de 2026, como adelantó <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>la agenda de belenes de El Panadero</a>. Abren en horario comercial. La agenda municipal de turismo los anuncia hasta el lunes 4 de enero, con entrada gratuita.",
+    "## La Cabalgata, el martes 5",
+    "La asociación que los monta es la misma que organiza el cortejo del 5 de enero, que saldrá a las 17.00 de la calle Escultor Duque Cornejo. El día antes, a las 18.30, los Heraldos Reales recorren la ciudad a caballo desde la plaza del Derribo. Los itinerarios están en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de las cabalgatas de 2027</a>.",
+    "En la misma zona del centro se puede visitar también <a href='#nacimiento-consejo-hermandades-sede-calle-aguila-horario'>el Nacimiento del Consejo de Hermandades</a>, en la calle Nuestra Señora del Águila, y el belén del Ayuntamiento, en la plaza del Duque.",
+    "<span class='howto'><b>Nacimientos de la Cabalgata.</b> Tradicional: calle Mairena, 27. Playmobil: calle Mairena, 36. En horario comercial, hasta el 4 de enero de 2027, según la agenda municipal. Entrada gratuita.</span>"
+   ],
+   "seo": [
+    "nacimientos-cabalgata-alcala-calle-mairena",
+    "Nacimientos de la Cabalgata de Alcalá en calle Mairena",
+    "La Cabalgata de Alcalá de Guadaíra abre dos nacimientos en la calle Mairena: uno recrea San Sebastián y otro usa más de 2.000 figuras de Playmobil.",
+    [
+     "Cabalgata de Reyes Magos de Alcalá",
+     "belenes",
+     "calle Mairena",
+     "Playmobil",
+     "parroquia de San Sebastián",
+     "Navidad 2026"
+    ]
+   ],
+   "destacado": true
+  },
+  {
+   "id": "que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero",
+   "sec": "cultura",
+   "kicker": "Guía",
+   "iso": "2026-12-31",
+   "hora": "07:14",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "El Panadero",
+   "title": "Qué hacer en Alcalá de Nochevieja al domingo: música, belenes, procesiones y farmacias de noche",
+   "sub": "La Plazuela, el Cabildo y Parque Centro tienen música este jueves por la tarde; el sábado coinciden dos cortejos a las 17.00",
+   "caption": "Pantalla con el mensaje «Feliz 2027» en las Precampanadas de la plaza del Duque, el 30 de diciembre de 2026.",
+   "foto": "feliz-2027-pantalla-plaza-duque-alcala-fb.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "claves": [
+    "Este jueves 31 de diciembre de 2026 hay música en la calle en Alcalá de Guadaíra desde las 16.30.",
+    "El sábado 2 de enero de 2027, a las 17.00, salen el Niño Dios de la Amargura y el Cartero Real del Soberano Poder.",
+    "El domingo 3 toca la Banda Académica en La Plazuela, a las 12.30, y el Dulce Nombre sale a las 18.30.",
+    "La AEMET da un 35 % de probabilidad de lluvia para el sábado y el domingo."
+   ],
+   "body": [
+    "Alcalá de Guadaíra tiene música en la calle este jueves, 31 de diciembre de 2026, y dos procesiones del Niño Jesús, un Cartero Real y un concierto en el fin de semana del 2 y 3 de enero. El viernes, Año Nuevo, cierran al menos cinco de los belenes. Esta guía reúne horarios, lugares y farmacias de noche.",
+    "La Agencia Estatal de Meteorología (AEMET) prevé cielo despejado el jueves y el viernes, con máximas de 17 y 15 grados. La mínima de Año Nuevo será de tres. Para el sábado y el domingo da un 35 % de probabilidad de lluvia.",
+    "## Jueves 31: tarde de música",
+    "<a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela y en la plaza del Cabildo. En La Plazuela actúa RqueR hasta las 20.30, según la agenda municipal de turismo. En Parque Centro, esa agenda anuncia a Singa & Olé y DJ Yanyo de 17.00 a 21.00; el cartel de los hosteleros pone el inicio a las 16.30.",
+    "Quien vaya a un cotillón tiene unos consejos del 1-1-2 de Andalucía: comprobar que el local cumple el aforo, localizar las salidas de emergencia al entrar, no encender bengalas dentro y guardar la entrada por si hay que reclamar.",
+    "## Sábado 2: Niño Dios y Cartero Real",
+    "La Amargura saca al Niño Dios a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. A la misma hora arranca en Pablo VI <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recibe a los niños desde las 16.00 en San Mateo y vuelve a las 20.30.",
+    "## Domingo 3: concierto y Dulce Nombre",
+    "La Banda Académica de Nuestra Señora del Águila ofrece a las 12.30 «Sones de Cabalgata» en La Plazuela, gratis. A las 18.30 sale de San Sebastián la procesión infantil del <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>Dulce Nombre de Jesús</a>, que entra a las 19.45. Un Rey Mago y una charanga recorren el centro comercial Parque Guadaíra el sábado y el domingo, de 18.00 a 20.00.",
+    "<span class='howto'><b>Belenes.</b> Ayuntamiento: jueves, 10.00-14.00; reabre el lunes 4. Rosario (casa de hermandad): 11.00-13.00 y 18.00-20.30; cierra el día 1. Dulce Nombre: jueves, 18.30-20.30; domingo, 11.30-13.30; cierra el viernes y el sábado. Consejo (Nuestra Señora del Águila, 30): 11.30-13.30 y 18.00-20.00; cierra la tarde del jueves, el viernes y la tarde del domingo. Emanuel (Antonio Mairena, 60): 17.00-20.00; cierra el día 1. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata (Mairena, 27 y 36)</a>: horario comercial.</span>",
+    "<span class='howto'><b>Farmacias de noche.</b> Jueves 31: Mairena, 28 (955 683 984). Viernes 1: plaza del Paraíso, 4 (955 683 392). Sábado 2: Madueño de los Aires, 39 (955 686 504). Domingo 3: Reyes Católicos, s/n (955 686 872).</span>"
+   ],
+   "seo": [
+    "que-hacer-alcala-nochevieja-ano-nuevo",
+    "Qué hacer en Alcalá en Nochevieja y Año Nuevo 2027",
+    "Música desde las 16.30, belenes, procesiones y farmacias de noche en Alcalá de Guadaíra, del jueves 31 de diciembre al domingo 3 de enero de 2027.",
+    [
+     "Nochevieja 2026",
+     "Año Nuevo 2027",
+     "agenda de Alcalá",
+     "farmacias de guardia",
+     "belenes",
+     "Hermandad de la Amargura"
+    ]
+   ]
+  },
   {
    "id": "junta-gobierno-30-diciembre-2026-intermodal-montecarmelo-toldos-medina-haro-furgoneta-bomberos",
    "sec": "alcala",
@@ -792,8 +1055,8 @@ window.EP = {
    "elaboracion": "ia",
    "src": "Junta de Andalucía",
    "fuente_url": "https://www.juntadeandalucia.es/presidencia/portavoz/infraestructuras/221714/JuntadeAndalucia/ConsejodeGobierno",
-   "title": "El autobús entre Alcalá y Sevilla mantendrá los descuentos con tarjeta hasta el 30 de junio de 2027",
-   "sub": "La rebaja general sigue en el 40 %, a medias entre el Estado y la Junta; los menores de 15 años viajarán gratis",
+   "title": "El autobús entre Alcalá y Sevilla mantiene su precio hasta junio: 1,80 euros el billete y 0,73 con tarjeta",
+   "sub": "El Consorcio conserva las tarifas y los descuentos con tarjeta durante el primer semestre de 2027",
    "caption": "Interior de un tren del Metro de Sevilla, donde también se aplican los descuentos, en una imagen de archivo de la Junta.",
    "foto": "metro-sevilla-descuentos-transporte-2027-junta-of.jpg",
    "fotocredito": "Junta de Andalucía",
@@ -801,14 +1064,15 @@ window.EP = {
     "La Junta de Andalucía mantiene durante el primer semestre de 2027 sus descuentos adicionales en los abonos y tarjetas de transporte público.",
     "La rebaja general es del 40 %, la mitad a cargo del Estado y la otra mitad de la Junta.",
     "Los menores de 15 años seguirán viajando gratis y los jóvenes de hasta 30 tendrán un 50 % con la Tarjeta Joven.",
-    "El viaje de Alcalá a Sevilla cuesta hoy 1,80 euros con billete sencillo y 0,73 con la tarjeta del Consorcio."
+    "El viaje de Alcalá a Sevilla seguirá en 1,80 euros con billete sencillo y 0,73 con tarjeta durante el primer semestre de 2027, según el BOP del 31 de diciembre."
    ],
    "body": [
     "Los vecinos de Alcalá de Guadaíra que viajan en los autobuses del Consorcio de Transporte Metropolitano del Área de Sevilla conservarán los descuentos con tarjeta durante el primer semestre de 2027. El Consejo de Gobierno de la Junta de Andalucía aprobó el martes 29 de diciembre de 2026 la continuidad de sus bonificaciones desde el 1 de enero.",
     "La rebaja general seguirá en el 40 %. El Ministerio de Transportes pone un 20 % y la Junta, el otro 20 %. Los menores de 15 años viajarán gratis y los jóvenes de hasta 30 años tendrán un descuento del 50 % con la Tarjeta Joven.",
     "## Cuánto cuesta ir de Alcalá a Sevilla",
-    "El Consorcio cobra por saltos, que son los cambios de zona. Entre el núcleo urbano de Alcalá, que está en la zona C, y Sevilla, en la A, hay dos. <a href='https://siu.ctas.ctan.es/es/tarifa.php' target='_blank' rel='noopener'>Según las tarifas publicadas en su web</a>, vigentes desde el 1 de julio de 2025, ese viaje cuesta 1,80 euros con billete sencillo y 0,73 euros con la tarjeta.",
-    "Dentro de la misma zona, el precio es de 1,55 euros con billete y 0,61 con tarjeta. En el autobús urbano de Alcalá, la misma tabla recoge 1,20 euros el billete y 0,75 con la tarjeta del Consorcio.",
+    "El precio no cambia el 1 de enero. El Boletín Oficial de la Provincia (BOP) publica este jueves, 31 de diciembre, <a href='https://bopsevilla.dipusevilla.es/publica/buscador-anuncios/anuncio/Anuncio-sobre-las-tarifas-de-los-servicios-metropolitanos-durante-el-primer-semestre-de-2027/' target='_blank' rel='noopener'>el anuncio del Consorcio</a> que mantiene las tarifas durante el primer semestre de 2027. Lo fija una resolución de la Gerencia, tras los acuerdos del Consejo de Administración del 16 de diciembre. Para el segundo semestre puede haber cambios.",
+    "El Consorcio cobra por saltos, que son los cambios de zona. Entre el núcleo urbano de Alcalá, que está en la zona C, y Sevilla, en la A, hay dos. Ese viaje seguirá en 1,80 euros con billete sencillo y 0,73 euros con la tarjeta. Los precios incluyen el IVA y el seguro.",
+    "Dentro de la misma zona, el precio es de 1,55 euros con billete y 0,61 con tarjeta. Con un salto son 1,70 y 0,64 euros; con tres, 2,35 y 1,01. En el autobús urbano de Alcalá, <a href='https://siu.ctas.ctan.es/es/tarifa.php' target='_blank' rel='noopener'>la web del Consorcio</a> recogía el miércoles 1,20 euros el billete y 0,75 con su tarjeta.",
     "Varias líneas metropolitanas unen Alcalá con Sevilla: la M-121, la M-122 directa y la M-123, que pasa por Quintillo. También están la M-120 a Torreblanca, la M-104 al Hospital de Valme y la M-123B a la Universidad Pablo de Olavide.",
     "## Dónde se aplican",
     "Las bonificaciones solo valen para abonos y títulos de varios viajes: la tarjeta verde y la Tarjeta Joven de los consorcios, los bonos de los metros y los abonos de otros operadores interurbanos que los tengan. El billete sencillo queda fuera. Se suman a los descuentos permanentes que paga la Junta.",
@@ -818,7 +1082,7 @@ window.EP = {
    ],
    "seo": [
     "descuentos-transporte-publico-alcala-sevilla-2027",
-    "Autobús Alcalá-Sevilla: descuentos de transporte en 2027",
+    "Autobús Alcalá-Sevilla: precio hasta junio de 2027",
     "La Junta mantiene hasta junio de 2027 los descuentos del transporte público: 40 % general, 50 % para jóvenes y gratis para menores de 15 en Alcalá.",
     [
      "transporte público",
@@ -828,7 +1092,8 @@ window.EP = {
      "Junta de Andalucía",
      "descuentos 2027"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-31T07:14"
   },
   {
    "id": "pensiones-2027-subida-3-5-minimas-no-contributivas-ayuda-junta-201-euros-alcala",
@@ -1017,8 +1282,7 @@ window.EP = {
      "Matacandela",
      "Solidarity Talent"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "el-brujo-segunda-venida-cristo-auditorio-riberas-guadaira-22-enero-programacion-enero-2027",
@@ -1580,31 +1844,30 @@ window.EP = {
    "elaboracion": "ia",
    "src": "Ana Isabel Jiménez (Facebook)",
    "fuente_url": "https://www.facebook.com/photo/?fbid=1642878367861070",
-   "title": "Las Precampanadas de Alcalá empiezan este miércoles a las 18.00, con las uvas de prueba a las 20.30",
-   "sub": "La plaza del Duque tendrá pantalla gigante, reparto de chucherías y las actuaciones de Yanyo, SHDW, Adolf López y Alex Atienza",
+   "title": "Las Precampanadas de Alcalá citaron al público el 30 de diciembre a las 18.00, con el ensayo a las 20.30",
+   "sub": "El programa de la plaza del Duque incluía pantalla gigante y las actuaciones de Yanyo, SHDW, Adolf López y Alex Atienza",
    "caption": "Cartel de las Precampanadas 2027 de Alcalá de Guadaíra.",
    "foto": "precampanadas-2027-alcala-cartel-fb.jpg",
    "fotocredito": "Facebook de Ana Isabel Jiménez",
    "encuadre": "contain",
    "claves": [
-    "Las Precampanadas de Alcalá de Guadaíra son el miércoles 30 de diciembre de 2026, desde las 18.00, en la plaza del Duque.",
-    "El ensayo de las doce campanadas es a las 20.30, con chucherías en lugar de uvas.",
-    "El cartel anuncia a Yanyo, SHDW, Adolf López, Alex Atienza e invitados sorpresa."
+    "Las Precampanadas de Alcalá de Guadaíra se celebraron el miércoles 30 de diciembre de 2026 en la plaza del Duque.",
+    "El ensayo de las campanadas estaba fijado a las 20.30 y se hizo con gusanitos en lugar de uvas.",
+    "El cartel anunciaba a Yanyo, SHDW, Adolf López, Alex Atienza e invitados sorpresa."
    ],
    "body": [
-    "Alcalá de Guadaíra celebra las Precampanadas este miércoles 30 de diciembre de 2026 en la plaza del Duque, desde las 18.00 aproximadamente. El ensayo de las doce campanadas será a las 20.30. La alcaldesa, Ana Isabel Jiménez, ha publicado el cartel y los horarios en su perfil de Facebook.",
-    "Habrá una pantalla gigante y 30.000 vatios de sonido, según el cartel. En lugar de uvas se regalarán chucherías para acompañar las campanadas.",
-    "En el cartel figuran Yanyo, SHDW, Adolf López y Alex Atienza, además de invitados sorpresa que no se han desvelado. Como organizadores y colaboradores aparecen el Ayuntamiento y Party Revive. La fiesta forma parte del <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa municipal de Navidad</a>, con más de 50 actividades gratuitas.",
-    "La Agencia Estatal de Meteorología (AEMET) da para el miércoles una máxima de 17 grados, una mínima de cinco y un 10 % de probabilidad de lluvia.",
+    "Alcalá de Guadaíra celebró las Precampanadas el miércoles 30 de diciembre de 2026 en la plaza del Duque. La cita empezaba hacia las 18.00 y el ensayo de las campanadas estaba fijado a las 20.30, según el cartel que publicó la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook. <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>Los gusanitos sustituyeron a las uvas</a>, contó después la alcaldesa.",
+    "El programa anunciaba una pantalla gigante, 30.000 vatios de sonido y el reparto de chucherías para acompañar las campanadas.",
+    "En el cartel figuraban Yanyo, SHDW, Adolf López y Alex Atienza, además de invitados sorpresa sin desvelar. Como organizadores y colaboradores aparecían el Ayuntamiento y Party Revive. La fiesta forma parte del <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa municipal de Navidad</a>, con más de 50 actividades gratuitas.",
     "## Otras citas del miércoles",
-    "La asociación Al-Guadaíra Diversa ha convocado a las 19.00, en la misma plaza y junto al banco arcoíris, su tercera quedada para el colectivo LGTBIQA+ y quien quiera sumarse. A las 20.30, la misma hora de las campanadas, la Hermandad del Dulce Nombre presenta en la parroquia de San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
+    "La asociación Al-Guadaíra Diversa había convocado a las 19.00, en la misma plaza y junto al banco arcoíris, su tercera quedada para el colectivo LGTBIQA+ y quien quisiera sumarse. A las 20.30, la Hermandad del Dulce Nombre presentaba en la parroquia de San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
     "El jueves 31 la música vuelve a la calle desde las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, con <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>el programa de los hosteleros para la tarde de Nochevieja</a>.",
-    "<span class='howto'><b>Precampanadas 2027.</b> Miércoles 30 de diciembre, plaza del Duque. Desde las 18.00, música en directo. A las 20.30, ensayo de las doce campanadas. El resto de actos está en <a href='#semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios'>la agenda de la semana</a>.</span>"
+    "<span class='howto'><b>Próximas citas.</b> Jueves 31 de diciembre, 16.30: música en La Plazuela y la plaza del Cabildo; Parque Centro, 17.00 según la agenda municipal. Los horarios de los actos, belenes y farmacias están en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Nochevieja al domingo</a>.</span>"
    ],
    "seo": [
     "precampanadas-2027-alcala-plaza-duque-horario",
     "Precampanadas de Alcalá 2027: horario y actuaciones",
-    "Las Precampanadas de Alcalá de Guadaíra son el miércoles 30 de diciembre en la plaza del Duque: música desde las 18.00 y campanadas a las 20.30.",
+    "Alcalá de Guadaíra celebró las Precampanadas el miércoles 30 de diciembre en la plaza del Duque: horario, cartel y actuaciones de la fiesta de Navidad.",
     [
      "Precampanadas",
      "plaza del Duque",
@@ -1613,7 +1876,8 @@ window.EP = {
      "Adolf López",
      "Ana Isabel Jiménez"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-31T07:14"
   },
   {
    "id": "calendario-laboral-metal-sevilla-2027-1759-horas-festivos-alcala",
@@ -2489,38 +2753,38 @@ window.EP = {
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "src": "El Panadero",
-   "title": "La semana en Alcalá, día a día: Precampanadas, música de Nochevieja y dos procesiones del Niño Jesús",
-   "sub": "La biblioteca acoge este miércoles los talleres de cuentos de Diego Magdaleno y la Amargura sale el sábado 2 de enero a las 17.00",
+   "title": "La semana en Alcalá, día a día: música de Nochevieja, Cartero Real y dos procesiones del Niño Jesús",
+   "sub": "La Amargura y el Soberano Poder salen el sábado 2 de enero a las 17.00; la lluvia tiene un 35 % de probabilidad ese día y el domingo",
    "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra iluminada, en la plaza del Duque, en una imagen difundida en la Navidad de 2026.",
    "foto": "ayuntamiento-alcala-plaza-duque-navidad-2026-fb.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
    "claves": [
-    "Las Precampanadas se celebran el miércoles 30 de diciembre de 2026 en la plaza del Duque, desde las 18.00.",
-    "La música de Nochevieja empieza el jueves 31 a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro.",
-    "La Amargura saca al Niño Dios el sábado 2 de enero de 2027, a las 17.00, y el Dulce Nombre, el domingo 3 a las 18.30.",
-    "La AEMET baja al 30 % la probabilidad de lluvia para el sábado 2 y al 20 % para el domingo 3."
+    "La música de Nochevieja empieza el jueves 31 de diciembre de 2026 a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro.",
+    "La Amargura saca al Niño Dios el sábado 2 de enero de 2027, a las 17.00, la misma hora a la que sale el Cartero Real del Soberano Poder.",
+    "El Dulce Nombre sale el domingo 3 a las 18.30.",
+    "La AEMET da un 35 % de probabilidad de lluvia para el sábado 2 y para el domingo 3."
    ],
    "body": [
-    "Alcalá de Guadaíra despide 2026 con las Precampanadas de la plaza del Duque, el miércoles 30 de diciembre, y música en la calle la tarde de Nochevieja. El año nuevo empieza con dos procesiones del Niño Jesús y un concierto en La Plazuela, los días 2 y 3 de enero de 2027. La semana arrancó con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo.",
-    "La predicción que la Agencia Estatal de Meteorología (AEMET) elaboró la noche del martes 29 da un 20 % de probabilidad de lluvia para el miércoles 30 y un 0 % para Nochevieja y Año Nuevo. El sábado 2 de enero sube al 30 % y el domingo 3 baja al 20 %. La máxima será de 17 grados el miércoles y el jueves y de 15 el viernes, con una mínima de tres.",
+    "Alcalá de Guadaíra termina 2026 con música en la calle la tarde de Nochevieja, un día después de <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>las Precampanadas de la plaza del Duque</a>. El año nuevo empieza con dos procesiones del Niño Jesús, un Cartero Real y un concierto en La Plazuela, los días 2 y 3 de enero de 2027. La semana arrancó con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo.",
+    "La predicción que la Agencia Estatal de Meteorología (AEMET) elaboró la noche del miércoles 30 da cielo despejado y un 0 % de probabilidad de lluvia para Nochevieja y Año Nuevo. El sábado 2 y el domingo 3 de enero sube al 35 %. La máxima será de 17 grados el jueves, 15 el viernes, 17 el sábado y 18 el domingo, con una mínima de tres en Año Nuevo.",
     "## Lunes 28 y martes 29",
     "El lunes, las trabajadoras de la ayuda a domicilio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>estaban llamadas por CCOO a manifestarse</a> desde Servicios Sociales hasta el Ayuntamiento. La Biblioteca Editor José Manuel Lara tenía previsto por la mañana un torneo infantil de ajedrez según <a href='https://www.turismoalcaladeguadaira.es/agenda/'>la agenda municipal de turismo</a>.",
-    "El martes por la tarde, el sorteo ante notario en el Auditorio Riberas del Guadaíra <a href='#sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala'>dio adjudicatarios provisionales a las 107 viviendas</a>. La Cabalgata de Reyes Magos entrega los trajes el martes y también el miércoles 30 en la calle Manuel de Falla, 9, de 17.00 a 20.30, según ha publicado en su Facebook.",
+    "El martes por la tarde, el sorteo ante notario en el Auditorio Riberas del Guadaíra <a href='#sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala'>dio adjudicatarios provisionales a las 107 viviendas</a>. La Cabalgata de Reyes Magos había fijado para el martes y el miércoles la entrega de trajes, según publicó en su Facebook.",
     "## Miércoles 30: cuentos, cartel y Precampanadas",
-    "El narrador Diego Magdaleno dirige los talleres de cuentos navideños de la biblioteca, de 10.30 a 13.30. A las 20.30, la Hermandad del Dulce Nombre presenta en San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
-    "La plaza del Duque acoge ese día <a href='#precampanadas-2027-alcala-30-diciembre-plaza-duque-horario-uvas-20-30'>la fiesta de las Precampanadas</a>, con música desde las 18.00 y el ensayo de las doce campanadas a las 20.30. La asociación Al-Guadaíra Diversa ha convocado allí a las 19.00 su tercera quedada para el colectivo LGTBIQA+ y quien quiera sumarse, junto al banco arcoíris.",
+    "La biblioteca tenía previstos por la mañana los talleres de cuentos navideños del narrador Diego Magdaleno. A las 20.30, la Hermandad del Dulce Nombre presentó en San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
+    "La plaza del Duque acogió por la tarde las Precampanadas, con música en directo y <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>gusanitos en lugar de uvas</a>. La asociación Al-Guadaíra Diversa había convocado allí a las 19.00 su tercera quedada para el colectivo LGTBIQA+ y quien quisiera sumarse, junto al banco arcoíris.",
     "## Jueves 31: música y último día del Zacatín",
-    "La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, según el cartel de los hosteleros. La agenda de turismo sitúa a las 17.00 la actuación de Parque Centro, con el grupo Singa & Olé y DJ Yanyo. Ese jueves acaba también el plazo para optar a las 84 viviendas de alquiler del Zacatín.",
+    "La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, según el cartel de los hosteleros. La agenda de turismo sitúa a las 17.00 la actuación de Parque Centro, con el grupo Singa & Olé y DJ Yanyo, y anuncia a RqueR en La Plazuela hasta las 20.30. Ese jueves acaba también el plazo para optar a las 84 viviendas de alquiler del Zacatín.",
     "## Fin de semana del 2 y 3 de enero",
-    "La <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>procesión del Niño Dios de la Amargura</a> sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También el sábado está convocado el Cartero Real del Soberano Poder.",
+    "La procesión del Niño Dios de la Amargura sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También a las 17.00 sale de San Mateo <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recorre Pablo VI y regresa a las 20.30.",
     "El domingo, a las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de Cabalgata». A las 18.30 sale de la parroquia de San Sebastián la procesión infantil del Dulce Nombre de Jesús, con el coro de la hermandad. Pasa por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba, y entra a las 19.45.",
     "El centro comercial Parque Guadaíra ha programado un pasacalles con un Rey Mago y una charanga el sábado y el domingo, de 18.00 a 20.00. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
-    "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): días 28, 29 y 30 y 4 de enero, 17.00-19.00. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero. «Pequeño formato», colectiva en el salón Talavera de la Casa de la Cultura, 11.00-14.00 y 18.00-21.00, hasta el 10 de enero.</span>"
+    "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): lunes 4 de enero, 17.00-19.00. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata</a> (calle Mairena, 27 y 36): horario comercial. Más horarios y farmacias de noche, en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Nochevieja al domingo</a>. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero. «Pequeño formato», colectiva en el salón Talavera de la Casa de la Cultura, 11.00-14.00 y 18.00-21.00, hasta el 10 de enero.</span>"
    ],
    "seo": [
     "agenda-alcala-guadaira-28-diciembre-3-enero",
     "Agenda de Alcalá del 28 de diciembre al 3 de enero",
-    "Qué hacer en Alcalá de Guadaíra del 28 de diciembre al 3 de enero: Precampanadas, música de Nochevieja, procesiones del Niño Jesús y belenes.",
+    "Qué hacer en Alcalá de Guadaíra hasta el 3 de enero: música de Nochevieja, Cartero Real, procesiones del Niño Jesús, conciertos y belenes abiertos.",
     [
      "agenda de Alcalá",
      "Navidad 2026",
@@ -2530,7 +2794,7 @@ window.EP = {
      "Diego Magdaleno"
     ]
    ],
-   "actualizada": "2026-12-30T07:20"
+   "actualizada": "2026-12-31T07:14"
   },
   {
    "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
@@ -2830,7 +3094,7 @@ window.EP = {
     "Las fotografías muestran al coro ante el retablo de la capilla, acompañado por guitarras, con el público en los bancos.",
     "Para después del concierto, la hermandad había preparado un ambigú con precios populares y una zambomba en el patio, abierta a los asistentes.",
     "El coro llegó a esta actuación una semana después de participar en <a href='#banda-alcala-concierto-navidad-2026-cronica-160-anos-escuela-musica'>el Concierto de Navidad de la Banda de Música de Alcalá</a>, el sábado 19, en el Auditorio Riberas del Guadaíra. Ese mismo día, el Coro Infantil cantó en la misa mensual de la hermandad.",
-    "Las próximas citas de las hermandades en Navidad son la <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>procesión del Niño Dios de la Amargura</a>, el sábado 2 de enero a las 17.00, y la procesión infantil del Dulce Nombre de Jesús, el domingo 3 a las 18.30."
+    "Las próximas citas de las hermandades en Navidad son la <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>procesión del Niño Dios de la Amargura</a>, el sábado 2 de enero a las 17.00, y la procesión infantil del Dulce Nombre de Jesús, el domingo 3 a las 18.30."
    ],
    "seo": [
     "concierto-villancicos-coro-rocio-alcala-salesianos",
@@ -3111,7 +3375,7 @@ window.EP = {
     "El programa se ha abierto después a otros colectivos. La Dársena <a href='https://www.darsenadeportivasevilla.org/noticias/the-crew-together?elem=400655'>presentó en noviembre la nueva edición</a> con la participación de cuatro asociaciones del ámbito de la salud mental, y explicó que mantiene su trabajo con personas refugiadas y con discapacidad.",
     "Las actividades se adaptan a cada grupo y cuentan con el equipo técnico y el voluntariado de la Dársena. El objetivo, según la entidad sevillana, es que quienes encuentran más barreras para hacer deporte puedan practicar piragüismo en un entorno seguro, relacionarse y reforzar su autoestima.",
     "## La actividad de ZALO en Alcalá",
-    "El remo se suma a otras líneas de trabajo de la asociación. En noviembre, el alumnado de su programa de Transición a la Vida Adulta <a href='#zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint'>aprendió a estampar tazas, gorras y tejidos</a> con una máquina comprada gracias a una ayuda municipal.",
+    "El remo se suma a otras líneas de trabajo de la asociación. En noviembre, el alumnado de su programa de Transición a la Vida Adulta aprendió a estampar tazas, gorras y tejidos con una máquina comprada gracias a una ayuda municipal.",
     "ZALO forma parte también de la Mesa de las Capacidades, que reúne a la Delegación municipal de Servicios Sociales y a 11 entidades de la ciudad. La Mesa cumplió diez años este otoño y lo celebró con una gala en la que participaron usuarios y familias.",
     "<span class='howto'><b>The Crew Together.</b> Qué es: programa de piragüismo y remo inclusivo. Quién lo organiza: Dársena Deportiva Sevilla (darsenadeportivasevilla.org). Con quién trabaja: personas refugiadas, con discapacidad, del ámbito de la salud mental y otros colectivos vulnerables. Entidad de Alcalá participante: Asociación ZALO.</span>"
    ],
@@ -3231,27 +3495,27 @@ window.EP = {
    "src": "Asociación de Hosteleros de Alcalá (Facebook)",
    "fuente_url": "https://www.facebook.com/photo.php?fbid=1587271093436076&set=pb.100064596016661.-2207520000&type=3",
    "title": "Música en La Plazuela, el Cabildo y Parque Centro para la tarde de Nochevieja en Alcalá",
-   "sub": "Los hosteleros programan actuaciones el 31 de diciembre a las 16.30 y el día de Reyes a las 18.00; las Precampanadas son el 30",
+   "sub": "Los hosteleros programan actuaciones el 31 de diciembre a las 16.30 y el día de Reyes a las 18.00; RqueR toca en La Plazuela",
    "caption": "Cartel de «Alcalá suena a Navidad», el programa de música en la calle de la Asociación de Hosteleros de Alcalá.",
    "foto": "alcala-suena-a-navidad-hosteleros-2026-cartel-fb.jpg",
    "fotocredito": "Facebook de la Asociación de Hosteleros de Alcalá",
    "encuadre": "contain",
    "claves": [
-    "La tarde del 31 de diciembre de 2026 habrá música desde las 16.30 en La Plazuela, la Plaza del Cabildo y Parque Centro, en Alcalá de Guadaíra.",
+    "La tarde del 31 de diciembre de 2026 habrá música desde las 16.30 en La Plazuela y la plaza del Cabildo de Alcalá de Guadaíra, y también en Parque Centro.",
     "El 6 de enero de 2027, a las 18.00, la música vuelve a la Plaza del Cabildo.",
-    "El Ayuntamiento celebra las Precampanadas el miércoles 30 de diciembre en la plaza del Duque."
+    "La agenda municipal anuncia a RqueR en La Plazuela, hasta las 20.30, y a Singa & Olé y DJ Yanyo en Parque Centro, de 17.00 a 21.00."
    ],
    "body": [
-    "La Asociación de Hosteleros de Alcalá de Guadaíra ha programado música en la calle para la tarde del jueves 31 de diciembre de 2026, desde las 16.30, en La Plazuela, la Plaza del Cabildo y Parque Centro. El programa se llama «Alcalá suena a Navidad», lleva el logotipo del Ayuntamiento y se ha publicado en el perfil de Facebook de la asociación.",
-    "La primera tanda estaba fijada para la tarde de Nochebuena, el jueves 24, a la misma hora y en los mismos lugares. El cartel añade una última cita el miércoles 6 de enero de 2027, a las 18.00, solo en la Plaza del Cabildo.",
+    "La Asociación de Hosteleros de Alcalá de Guadaíra ha programado música en la calle para la tarde del jueves 31 de diciembre de 2026, en La Plazuela, la Plaza del Cabildo y Parque Centro. El cartel da las 16.30 para los tres sitios; la agenda municipal retrasa Parque Centro a las 17.00. El programa se llama «Alcalá suena a Navidad», lleva el logotipo del Ayuntamiento y se ha publicado en el perfil de Facebook de la asociación.",
+    "El mismo programa estaba fijado también para la tarde de Nochebuena, el jueves 24. El cartel añade una última cita el miércoles 6 de enero de 2027, a las 18.00, solo en la Plaza del Cabildo.",
     "## Dónde suena la música",
-    "Cada punto va unido a los bares de la zona. En La Plazuela participan La Nueva Boba, Plazuela 4 y Karnivora. En la Plaza del Cabildo, Bliss, que repite el día de Reyes. En Parque Centro, New Central Park. El cartel no indica qué grupos o disyóqueis actúan ni la hora a la que termina la música.",
+    "Cada punto va unido a los bares de la zona. En La Plazuela participan La Nueva Boba, Plazuela 4 y Karnivora. En la Plaza del Cabildo, Bliss, que repite el día de Reyes. En Parque Centro, New Central Park. El cartel no indica quién actúa, pero la agenda municipal de turismo anuncia a RqueR en La Plazuela, de 16.30 a 20.30, y a Singa & Olé y DJ Yanyo en Parque Centro, de 17.00 a 21.00.",
     "La Plaza del Cabildo es uno de los dos espacios del centro que el Ayuntamiento ha abierto para estas fiestas antes de acabar las obras. <a href='#la-mina-abierta-navidad-alcaldesa-pp-garantias-seguridad'>La calle La Mina y la plaza</a> se pueden usar durante la Navidad y los trabajos se reanudarán después de Reyes.",
     "## Las Precampanadas, un día antes",
-    "El miércoles 30 de diciembre es la fiesta municipal de las Precampanadas, en la plaza del Duque. La delegada de Fiestas Mayores, Rocío Bastida, la destacó al presentar <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>el programa de más de 50 actividades gratuitas de Navidad</a>.",
-    "La Agencia Estatal de Meteorología (AEMET) da para ese día en Alcalá cielo nuboso, una máxima de 16 grados y un 35 % de probabilidad de lluvia, según la predicción elaborada la noche del 24. Para el 31 esa predicción aún no da datos.",
+    "La plaza del Duque acogió el miércoles 30 de diciembre <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>la fiesta municipal de las Precampanadas</a>, con gusanitos en lugar de uvas. Forma parte del <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa de más de 50 actividades gratuitas de Navidad</a>.",
+    "La Agencia Estatal de Meteorología (AEMET) da para el jueves 31 cielo despejado, una máxima de 17 grados y un 0 % de probabilidad de lluvia, según la predicción elaborada la noche del 30.",
     "El 6 de enero, la música del Cabildo coincide con la Cabalgata ReyeSilos, que recorre Alcalá de 17.00 a 21.00 y pasa por la plaza de Cervantes, La Plata y la plaza del Paraíso, según <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>los recorridos publicados por el Ayuntamiento</a>.",
-    "<span class='howto'><b>Precampanadas:</b> miércoles 30 de diciembre, plaza del Duque. <b>Alcalá suena a Navidad:</b> jueves 31 de diciembre, 16.30, en La Plazuela (La Nueva Boba, Plazuela 4 y Karnivora), Plaza del Cabildo (Bliss) y Parque Centro (New Central Park); miércoles 6 de enero, 18.00, Plaza del Cabildo (Bliss).</span>"
+    "<span class='howto'><b>Alcalá suena a Navidad:</b> jueves 31 de diciembre, 16.30, en La Plazuela (La Nueva Boba, Plazuela 4 y Karnivora), Plaza del Cabildo (Bliss) y Parque Centro (New Central Park; 17.00 según la agenda municipal); miércoles 6 de enero, 18.00, Plaza del Cabildo (Bliss).</span>"
    ],
    "seo": [
     "musica-nochevieja-alcala-plazuela-cabildo-hosteleros",
@@ -3265,7 +3529,8 @@ window.EP = {
      "Parque Centro",
      "Precampanadas"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-31T07:14"
   },
   {
    "id": "tasa-bomberos-2027-ordenanza-definitiva-10-por-ciento-seguro-20-euros",
@@ -3678,7 +3943,7 @@ window.EP = {
     "## Cartero Real y Rosco solidario, el sábado 26",
     "El Cartero Real visita la parroquia de San Agustín el sábado 26, de 16:30 a 19:00, en el patio de la iglesia. La Divina Pastora ha preparado pintacaras, juegos y regalos para los niños.",
     "A la misma hora, a las 16:30, empieza en La Plazuela <a href='#rosco-reyes-solidario-aplazado-26-diciembre-lluvia-tercera-palabra'>el Rosco de Reyes Solidario de la Tercera Palabra</a>, aplazado una semana por la lluvia. La hermandad ha confirmado la hora y el lugar, con cinco actuaciones y porciones de rosco con café o chocolate a 3 euros.",
-    "La Amargura, por su parte, admite a niños y jóvenes, sean o no hermanos, en <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>la procesión del Niño Dios del 2 de enero</a>. Se pueden apuntar en la casa hermandad, en el horario de visita del belén.",
+    "La Amargura, por su parte, admite a niños y jóvenes, sean o no hermanos, en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la procesión del Niño Dios del 2 de enero</a>. Se pueden apuntar en la casa hermandad, en el horario de visita del belén.",
     "<span class='howto'><b>Horarios.</b> 25 dic: misa de Navidad en el Santuario del Águila, 11:00, y en San Agustín, 12:00. 26 dic: misa de San Juan de la Hermandad de Jesús, 12:00; Cartero Real en San Agustín, 16:30-19:00; Rosco Solidario en La Plazuela, 16:30. 27 dic: misa de San Juan del Perdón, 12:00, y del Santo Entierro, 19:00. 28 dic: capilla del Santo Entierro, 10:00-12:00 y 17:30-19:30.</span>"
    ],
    "seo": [
@@ -4096,7 +4361,7 @@ window.EP = {
     "El Consejo General de Hermandades y Cofradías ha instalado su Nacimiento en su sede de la calle Nuestra Señora del Águila, 30, según ha informado en Facebook. Se puede visitar por las mañanas, de 11:30 a 13:30, y por las tardes, de 18:00 a 20:00. Permanecerá cerrado las mañanas del 21 al 23 de diciembre, las tardes de los domingos, las del 24 y el 31, y todo el día 25 y el 1 de enero.",
     "La apertura indica que ya se puede pasar con normalidad por la calle Nuestra Señora del Águila, aunque todavía no ha habido una puesta en servicio oficial tras las obras. El Consejo prepara nuevas exposiciones en su sede para los próximos meses, entre ellas una que no pudo celebrarse el año pasado por los trabajos.",
     "## Restauraciones e igualás",
-    "La Amargura sigue pendiente de la última fase de la restauración del Santísimo Cristo del Amor, que lleva a cabo Laura Pérez. La imagen está retirada del culto desde principios de septiembre y la hermandad espera recuperarla para su quinario de febrero, que coincide con la semana del Miércoles de Ceniza. Antes, el sábado 2 de enero, saldrá <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>la procesión del Niño Dios con los más jóvenes</a>.",
+    "La Amargura sigue pendiente de la última fase de la restauración del Santísimo Cristo del Amor, que lleva a cabo Laura Pérez. La imagen está retirada del culto desde principios de septiembre y la hermandad espera recuperarla para su quinario de febrero, que coincide con la semana del Miércoles de Ceniza. Antes, el sábado 2 de enero, saldrá <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la procesión del Niño Dios con los más jóvenes</a>.",
     "El Santo Entierro convocó una igualá el domingo 13 de diciembre que acabó en reunión informativa, porque por las fiestas no acudieron costaleros suficientes para medir los huecos. El capataz, Ismael Oliveros, repetirá la convocatoria en las próximas semanas, en una fecha por anunciar. El Dulce Nombre hizo el martes 15 su igualá general en el Consejo, con antelación porque la cuadrilla de Joaquín Varela tendrá cuatro salidas en 2027: el 7 de febrero, una extraordinaria en marzo, la habitual de mayo y otra extraordinaria en septiembre.",
     "El grupo joven del Perdón mantiene abierta la inscripción para la visita de los Reyes Magos a las casas en la noche del 5 al 6 de enero, a cambio de un donativo solidario. El resto del calendario de costaleros ya está publicado, como <a href='#amargura-igualas-costaleros-2027-21-22-enero-ensayos-mudas'>las igualás de la Amargura del 21 y el 22 de enero</a>.",
     "<span class='howto'><b>Agenda.</b> Misa de San Juan Evangelista del Perdón: domingo 27 de diciembre, 12:00, parroquia de la Inmaculada Concepción. Nacimiento del Consejo de Hermandades: calle Nuestra Señora del Águila, 30; de 11:30 a 13:30 y de 18:00 a 20:00, salvo los cierres indicados.</span>"
@@ -4623,8 +4888,8 @@ window.EP = {
     "Las mudás, los traslados de los pasos antes y después de la estación de penitencia, también tienen fecha. La ida del paso de la Virgen es el jueves 11 de marzo y la del Cristo, el jueves 18. La vuelta de los dos será el martes 30 de marzo. Todas empiezan a las 21.00.",
     "La Semana Santa de 2027 cae en marzo. El Jueves Santo es el día 25 y el Domingo de Resurrección, el 28.",
     "## Las otras hermandades con fecha",
-    "La Amargura se suma a las corporaciones que ya han publicado sus convocatorias. <a href='#costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero'>El Cautivo y el Soberano Poder</a> igualan entre el 13 y el 17 de enero, y el Perdón, los domingos 17 y 24. El Santo Entierro convocó la de Nuestra Señora de la Soledad para el 13 de diciembre.",
-    "Antes, la hermandad tiene en la calle otra cita: <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>la procesión del Niño Dios</a>, el sábado 2 de enero por las calles de la feligresía.",
+    "La Amargura se suma a las corporaciones que ya han publicado sus convocatorias. <a href='#costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero'>El Cautivo y el Soberano Poder</a> igualan entre el 13 y el 17 de enero, y el Perdón, los domingos 17 y 24. El Santo Entierro <a href='#santo-entierro-igualas-costaleros-2027-16-23-enero-triunfo-soledad-buena-muerte'>iguala sus tres pasos el 16 y el 23 de enero</a>.",
+    "Antes, la hermandad tiene en la calle otra cita: la procesión del Niño Dios, el sábado 2 de enero a las 17.00, que figura en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Nochevieja al domingo</a>.",
     "<span class='howto'><b>Costaleros de la Amargura 2027.</b> Cristo del Amor: igualá, jueves 21 de enero, 20.30; ensayo, sábado 6 de marzo, 16.30; mudás, jueves 18 y martes 30 de marzo, 21.00. Virgen de la Amargura: igualá, viernes 22 de enero, 20.30; ensayos, jueves 18 y miércoles 24 de febrero, 20.45; mudás, jueves 11 y martes 30 de marzo, 21.00.</span>"
    ],
    "seo": [
@@ -4639,7 +4904,8 @@ window.EP = {
      "Cristo del Amor",
      "Jueves Santo"
     ]
-   ]
+   ],
+   "actualizada": "2026-12-31T07:14"
   },
   {
    "iso": "2026-12-20",
@@ -5559,7 +5825,7 @@ window.EP = {
     "La Peña Ajedrecística Oromana de Alcalá de Guadaíra se ha proclamado campeona de la Copa de Sevilla por equipos y ha revalidado el título de la Supercopa provincial, según informó el viernes 18 de diciembre de 2026 Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
     "Con esos dos títulos, el club acaba el año con cuatro puestos de podio por equipos. A los trofeos provinciales se suman los subcampeonatos de Andalucía y de España. El portal municipal no detalla los rivales, los resultados ni las alineaciones de las dos finales.",
     "## El segundo puesto en Marbella",
-    "El resultado de más nivel llegó en noviembre. El equipo, que compite como Oromana CEN Solutions por su patrocinador, fue <a href='#pena-ajedrecistica-oromana-subcampeona-espana-division-honor'>subcampeón de España en la División de Honor</a>, la máxima categoría nacional. El torneo reunió en Marbella a los ocho mejores clubes del país entre el 20 y el 26 de noviembre y lo ganó el Jaime Casas de Monzón, de Aragón.",
+    "El resultado de más nivel llegó en noviembre. El equipo, que compite como Oromana CEN Solutions por su patrocinador, fue subcampeón de España en la División de Honor, la máxima categoría nacional. El torneo reunió en Marbella a los ocho mejores clubes del país entre el 20 y el 26 de noviembre y lo ganó el Jaime Casas de Monzón, de Aragón.",
     "En aquella plantilla estaban, entre otros, Nodirbek Yakubboev, Parham Maghsoodloo, David Antón, Alan Pichot y Sara Khadem.",
     "## La cantera, el otro frente",
     "Además del primer equipo, la peña mantiene una escuela de formación, organiza torneos y promueve el ajedrez entre los jóvenes de la ciudad. La entidad, con más de 70 años de historia, afronta 2027 con el objetivo de que los resultados del equipo de élite atraigan a nuevos jugadores, según Alcalá+Deporte.",
@@ -10219,7 +10485,7 @@ window.EP = {
     "## Las hermandades, también como objeto de estudio",
     "La hermandad destaca que parte de su trabajo académico ha tratado el fenómeno de las cofradías desde la sociología y la ciencia política. Según el Perdón, esa investigación aporta claves para entender cómo viven hoy los jóvenes la religiosidad y qué papel tienen las hermandades en la sociedad actual.",
     "Su vida parroquial está ligada a San Mateo, donde recibió su formación cristiana y donde hoy es catequista. Pertenece desde niño a la Hermandad de la Amargura y colabora en su equipo de comunicación. También es hermano de la Hermandad de Santa María del Águila, en cuya junta de gobierno ocupa el cargo de secretario tercero.",
-    "La Hermandad de la Amargura, que este mes prepara la <a href='#amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades'>procesión del Niño Dios del 2 de enero</a>, ha felicitado en sus redes a su hermano. La corporación considera el nombramiento un reconocimiento a su compromiso y a su vínculo con las tradiciones cofrades de Alcalá, y confía en que sabrá transmitir lo que significa vivir la Semana Santa siendo joven.",
+    "La Hermandad de la Amargura, que este mes prepara la <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>procesión del Niño Dios del 2 de enero</a>, ha felicitado en sus redes a su hermano. La corporación considera el nombramiento un reconocimiento a su compromiso y a su vínculo con las tradiciones cofrades de Alcalá, y confía en que sabrá transmitir lo que significa vivir la Semana Santa siendo joven.",
     "Ni el Perdón ni la Amargura han detallado todavía la fecha ni el lugar del pregón juvenil de 2027."
    ],
    "seo": [
@@ -11703,7 +11969,7 @@ window.EP = {
     "Al encuentro asistieron la alcaldesa, Ana Isabel Jiménez, y la delegada de Servicios Sociales, Rocío Bastida. Jiménez defendió «la educación inclusiva, en el respeto y reconocimiento a necesidades particulares» y pidió poner el énfasis «no en los déficits, sino en las proyecciones de cada persona». «Con estas actividades pretendemos dar a conocer su realidad y favorecer su inclusión social», añadió, según la nota municipal.",
     "El Ayuntamiento enmarca la jornada en su programa de participación activa en la ciudad. No ha detallado otras actividades para el propio 3 de diciembre.",
     "## Entidades con actividad propia",
-    "Varias de las entidades de la Mesa mantienen proyectos en la ciudad durante todo el año. La Asociación Zalo ha puesto en marcha <a href='#zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint'>un taller de sublimación para la transición a la vida adulta</a> y Te Naces organiza una zambomba solidaria en la caseta municipal estas navidades.",
+    "Varias de las entidades de la Mesa mantienen proyectos en la ciudad durante todo el año. La Asociación Zalo ha puesto en marcha un taller de sublimación para la transición a la vida adulta y Te Naces organiza una zambomba solidaria en la caseta municipal estas navidades.",
     "<span class='howto'>Qué: encuentro intergeneracional por el Día Internacional de las Personas con Discapacidad (3 de diciembre). Cuándo: miércoles 2 de diciembre de 2026. Dónde: Centro de Mayores Luis Velázquez Peña. Organiza: Mesa de las Capacidades, con el Ayuntamiento de Alcalá de Guadaíra.</span>"
    ],
    "seo": [
@@ -12162,12 +12428,12 @@ window.EP = {
    ],
    "body": [
     "Vox ha hecho balance de su resultado en Alcalá de Guadaíra en las elecciones generales del domingo 29 de noviembre de 2026 y mira ya a las municipales. Su portavoz en la ciudad, Pedro Navarro, ha agradecido en un comunicado los 9.079 votos obtenidos, 3.084 más que en las generales de julio de 2023.",
-    "Según el escrutinio provisional del Ministerio del Interior, Vox fue la tercera candidatura más votada en Alcalá, con el 18,84 % de los votos válidos. En 2023 obtuvo 5.995 votos, el 15,48 %. Sube 3,36 puntos y aumenta un 51 % su número de papeletas. Mantiene la tercera posición, por detrás del PP y del PSOE, como recoge <a href='#29n-resultados-alcala'>la pieza de resultados de Alcalá</a>.",
+    "Según el escrutinio provisional del Ministerio del Interior, Vox fue la tercera candidatura más votada en Alcalá, con el 18,84 % de los votos válidos. En 2023 obtuvo 5.995 votos, el 15,48 %. Sube 3,36 puntos y aumenta un 51 % su número de papeletas. Mantiene la tercera posición, por detrás del PP y del PSOE, como recoge la pieza de resultados de Alcalá.",
     "## «Ahora a por Alcalá»",
     "En el comunicado, Navarro da las gracias a los votantes y al trabajo de afiliados, apoderados, simpatizantes y colaboradores durante la campaña. El partido sostiene que ahora su objetivo es el Ayuntamiento y plantea «una nueva etapa» en la ciudad. Entre sus prioridades cita la seguridad, los impuestos y la situación de los barrios. El texto termina con el lema «Andalucía, España y ahora a por Alcalá».",
     "Las próximas elecciones municipales están previstas para mayo de 2027. Vox tiene representación en el Pleno de Alcalá, donde su portavoz es Pedro Navarro.",
     "## El resto de partidos",
-    "El PP fue la candidatura más votada en Alcalá en unas generales por primera vez, con 14.199 votos (29,47 %), por delante del PSOE, con 12.488 (25,92 %). Adelante Andalucía fue cuarta, con 8.169 votos (16,95 %). El reparto de escaños en la provincia está en <a href='#29n-resultados-provincia-sevilla'>la pieza de la circunscripción de Sevilla</a>, y el análisis de los municipios donde el PP relevó al PSOE, en <a href='#alcala-29n-pp-primera-fuerza-municipios-sevilla'>esta otra</a>.",
+    "El PP fue la candidatura más votada en Alcalá en unas generales por primera vez, con 14.199 votos (29,47 %), por delante del PSOE, con 12.488 (25,92 %). Adelante Andalucía fue cuarta, con 8.169 votos (16,95 %). El reparto de escaños en la provincia está en la pieza de la circunscripción de Sevilla, y el análisis de los municipios donde el PP relevó al PSOE, en esta otra.",
     "<span class='howto'>Datos: resultados provisionales del Ministerio del Interior para el Congreso en Alcalá de Guadaíra (29 de noviembre de 2026) y de las generales del 23 de julio de 2023. Vox: 9.079 votos (18,84 %) en 2026 frente a 5.995 (15,48 %) en 2023. Próximas municipales: previstas para mayo de 2027.</span>"
    ],
    "seo": [
@@ -12276,553 +12542,6 @@ window.EP = {
      "información pública"
     ]
    ]
-  },
-  {
-   "id": "distrito-sur-adjudicacion-servicios-888870-euros",
-   "sec": "deportes",
-   "kicker": "Instalaciones deportivas",
-   "iso": "2026-11-30",
-   "hora": "21:58",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10040/el-complejo-deportivo-distrito-sur-refuerza-su-oferta-de-deporte-y-ocio-saludable",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá adjudica por 888.870 euros al año los servicios del Complejo Deportivo Distrito Sur",
-   "sub": "El contrato incluye mantenimiento, socorrismo, monitores y control de acceso, y prevé nuevos espacios deportivos y más de 60 horas de formación al año",
-   "caption": "Responsables municipales, durante una visita al pabellón polideportivo del Complejo Deportivo Distrito Sur.",
-   "foto": "distrito-sur-servicios-888870-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha adjudicado todos los servicios del Complejo Deportivo Urbano Distrito Sur con una inversión anual de 888.870 euros.",
-    "El contrato cubre el mantenimiento, el socorrismo, los monitores de actividades dirigidas, el control de acceso y los servicios auxiliares.",
-    "Según el delegado de Deportes, Pedro Gracia, la nueva prestación incorporará espacios deportivos interiores y al aire libre y el acondicionamiento de la sala de transferencia.",
-    "El Ayuntamiento no ha detallado qué empresa presta el servicio ni la duración del contrato."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha adjudicado todos los servicios necesarios para el funcionamiento del Complejo Deportivo Urbano Distrito Sur, una de las mayores instalaciones deportivas municipales, con una inversión anual de 888.870 euros, según ha informado el propio Ayuntamiento. El contrato incluye el mantenimiento, el socorrismo, los monitores de actividades dirigidas, el control de acceso y los servicios auxiliares.",
-    "El delegado municipal de Deportes, Pedro Gracia, ha explicado que con la nueva prestación de servicios se incorporarán nuevos espacios deportivos, tanto al aire libre como en el interior del complejo. El contrato prevé además el acondicionamiento de la sala de transferencia, uno de los espacios del centro, y más de 60 horas anuales de formación para personal municipal y para agentes deportivos locales.",
-    "La nota municipal no detalla qué empresa o empresas prestarán los servicios, cuánto dura el contrato ni qué nuevos espacios deportivos se construirán o habilitarán, ni en qué plazo.",
-    "## Un complejo abierto todo el año",
-    "El Distrito Sur abre durante todo el año. Cuenta con piscinas cubiertas, pabellón polideportivo, campo de fútbol, pistas de pádel, pista de vóley playa y salas de entrenamiento. Su oferta incluye cursos de natación para todas las edades, natación terapéutica y para embarazadas, aquagym, programas de ejercicio saludable, acondicionamiento físico, fisioterapia y readaptación deportiva, además del alquiler de pistas de pádel, del campo de fútbol y del pabellón.",
-    "El complejo alberga también una Unidad Activa de Ejercicio Físico (UAEF), que funciona en colaboración con los centros de salud de Alcalá para promover la actividad física como forma de mejorar la calidad de vida.",
-    "Gracia sostiene que la instalación da servicio a toda la ciudad, pero en especial a los vecinos de su entorno, una zona que, según el delegado, está creciendo con la construcción de cientos de viviendas en las proximidades del complejo. «Es una pieza fundamental para dar servicio de proximidad a todas las personas que las habitarán», afirmó.",
-    "## Sede de campus y competiciones",
-    "El Distrito Sur es una de las dos sedes, junto al complejo de Malasmañanas, del campus deportivo de Navidad que organiza el Ayuntamiento para niños de 4 a 14 años, y su pabellón acoge los partidos del CB Alcalá, que ganó allí 76-70 al CB San Fernando. La ciudad tiene en obras otra gran instalación, el Centro Deportivo Los Cercadillos, que alcanzó el 50 % de ejecución en noviembre.",
-    "<span class='howto'><b>Complejo Deportivo Urbano Distrito Sur.</b> Gestión: Delegación de Deportes del Ayuntamiento de Alcalá de Guadaíra. Servicios adjudicados: mantenimiento, socorrismo, monitores, control de acceso y servicios auxiliares, por 888.870 euros al año. Instalaciones: piscinas cubiertas, pabellón, campo de fútbol, pádel, vóley playa y salas de entrenamiento. Abierto todo el año.</span>"
-   ],
-   "seo": [
-    "complejo-deportivo-distrito-sur-adjudicacion-servicios",
-    "Distrito Sur: servicios adjudicados por 888.870 € al año",
-    "El Ayuntamiento de Alcalá de Guadaíra adjudica mantenimiento, socorrismo y monitores del Complejo Deportivo Distrito Sur por 888.870 euros anuales.",
-    [
-     "Complejo Deportivo Distrito Sur",
-     "Pedro Gracia",
-     "Delegación de Deportes",
-     "instalaciones deportivas",
-     "contratos municipales",
-     "natación"
-    ]
-   ]
-  },
-  {
-   "id": "pena-ajedrecistica-oromana-subcampeona-espana-division-honor",
-   "sec": "deportes",
-   "kicker": "Ajedrez",
-   "iso": "2026-11-30",
-   "hora": "21:58",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8456/la-pena-ajedrecistica-oromana-se-proclama-subcampeona-de-espana-por-equipos-en-division-de-honor",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La Peña Ajedrecística Oromana, subcampeona de España por equipos en División de Honor",
-   "sub": "El equipo alcalareño, que compite como Oromana CEN Solutions, terminó segundo en Marbella por detrás del aragonés Jaime Casas de Monzón",
-   "caption": "Jugadores y directivos del Oromana CEN Solutions, con la bandera de la Peña Ajedrecística Oromana, en el Campeonato de España de División de Honor en Marbella.",
-   "foto": "oromana-subcampeona-espana-division-honor-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "La Peña Ajedrecística Oromana, de Alcalá de Guadaíra, terminó segunda en el Campeonato de España por equipos de División de Honor, la máxima categoría del ajedrez nacional.",
-    "El torneo se jugó del 20 al 26 de noviembre de 2026 en Marbella (Málaga) con los ocho mejores clubes del país.",
-    "El campeón fue el equipo aragonés Jaime Casas de Monzón; el alcalareño mantuvo opciones de título hasta la última ronda."
-   ],
-   "body": [
-    "La Peña Ajedrecística Oromana, de Alcalá de Guadaíra, se ha proclamado subcampeona de España por equipos en la División de Honor, la máxima categoría del ajedrez nacional, en el campeonato disputado del 20 al 26 de noviembre en Marbella (Málaga), según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento.",
-    "El equipo alcalareño, que compite con el nombre de Oromana CEN Solutions por su patrocinador principal, lideró la clasificación en distintos momentos del torneo y llegó a la última ronda con opciones de ganar el título. Terminó en segunda posición, solo por detrás del equipo aragonés Jaime Casas de Monzón, campeón de esta edición.",
-    "En el campeonato participaron los ocho mejores clubes de España. Antes de empezar, El Panadero contó que la peña viajaba a Marbella con una plantilla de primer nivel para competir en esta categoría.",
-    "## Una plantilla internacional",
-    "Entre los jugadores del Oromana CEN Solutions en Marbella figuraban Nodirbek Yakubboev, Parham Maghsoodloo, David Antón, Alan Pichot y Sara Khadem, a los que Alcalá+Deporte presenta como referentes del ajedrez nacional e internacional. El portal atribuye el resultado al nivel de la plantilla, a la cohesión del grupo y al respaldo del patrocinador.",
-    "La Delegación de Deportes del Ayuntamiento ha felicitado a todos los integrantes del equipo y a la peña por el resultado, que el portal municipal califica de histórico para el club.",
-    "## Más de siete décadas de ajedrez en Alcalá",
-    "La Peña Ajedrecística Oromana tiene más de 70 años de trayectoria. Además del equipo de élite, mantiene una escuela de formación, organiza torneos y desarrolla actividades para acercar el ajedrez a los jóvenes de Alcalá. Según el portal municipal, el subcampeonato consolida a la ciudad como referente del ajedrez andaluz y nacional.",
-    "<span class='howto'><b>Campeonato de España por equipos, División de Honor 2026.</b> Sede: Marbella (Málaga). Fechas: del 20 al 26 de noviembre. Participantes: ocho clubes. Campeón: Jaime Casas de Monzón (Aragón). Subcampeón: Oromana CEN Solutions (Peña Ajedrecística Oromana, Alcalá de Guadaíra).</span>"
-   ],
-   "seo": [
-    "pena-ajedrecistica-oromana-subcampeona-espana-division-honor",
-    "Oromana, subcampeona de España de ajedrez por equipos",
-    "La Peña Ajedrecística Oromana de Alcalá de Guadaíra termina segunda en la División de Honor jugada en Marbella, por detrás de Jaime Casas de Monzón.",
-    [
-     "Peña Ajedrecística Oromana",
-     "Oromana CEN Solutions",
-     "ajedrez",
-     "División de Honor",
-     "Marbella",
-     "Campeonato de España por equipos"
-    ]
-   ]
-  },
-  {
-   "id": "pepe-garcia-campeon-mutua-madrid-open-sub16-malaga",
-   "sec": "deportes",
-   "kicker": "Tenis",
-   "iso": "2026-11-30",
-   "hora": "21:58",
-   "src": "Alcalá+Deporte",
-   "fuente_url": "https://www.alcalamasdeporte.com/noticias/8455/el-alcalareno-pepe-garcia-se-proclama-campeon-del-mutua-madrid-open-sub-16",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El alcalareño Pepe García gana en Málaga la prueba del Mutua Madrid Open sub-16 sin ceder un set",
-   "sub": "El título le da plaza en el Máster del circuito, que se jugará en abril de 2027 en la Caja Mágica de Madrid durante el Mutua Madrid Open",
-   "caption": "Pepe García, con el trofeo de campeón de la prueba de Málaga del circuito Mutua Madrid Open sub-16.",
-   "foto": "pepe-garcia-mutua-madrid-open-sub16-of.jpg",
-   "fotocredito": "Alcalá+Deporte",
-   "claves": [
-    "El tenista alcalareño Pepe García ganó la prueba de Málaga del circuito Mutua Madrid Open sub-16, disputada del 27 al 29 de noviembre de 2026.",
-    "En la final venció a Diego Ignacio Inostroza Alfaro por 6-3 y 7-5 y no perdió ningún set en todo el torneo.",
-    "Con el título se clasifica para el Máster del circuito, en abril de 2027 en la Caja Mágica de Madrid."
-   ],
-   "body": [
-    "El tenista alcalareño Pepe García ha ganado la prueba de Málaga del circuito Mutua Madrid Open sub-16, disputada del viernes 27 al domingo 29 de noviembre, sin ceder un solo set, según ha informado Alcalá+Deporte, el portal deportivo del Ayuntamiento de Alcalá de Guadaíra. El título le da plaza en el Máster del circuito.",
-    "García, que acudió al torneo con su entrenador, Agustín Boje, ganó sus cuatro partidos en dos sets. En primera ronda se impuso a Robert López Balak por 6-1 y 6-0; en segunda, a Artem Pandrak por 7-5 y 6-2, y en semifinales, a Alberto Hernández por 6-0 y 6-3.",
-    "En la final, el alcalareño derrotó a Diego Ignacio Inostroza Alfaro por 6-3 y 7-5. Ninguno de sus cuatro rivales le ganó un set.",
-    "## Al Máster de la Caja Mágica",
-    "Con esta victoria, Pepe García jugará el Máster del circuito sub-16, que se celebrará en abril de 2027 en la Caja Mágica de Madrid, a la vez que el Mutua Madrid Open profesional. Según el portal municipal, los tenistas del Máster comparten esos días instalaciones, vestuarios, comedor y pistas de entrenamiento con los profesionales del circuito internacional, como ocurre en el Trofeo Conde de Godó.",
-    "El portal deportivo del Ayuntamiento presenta el título como un paso más en la trayectoria del joven tenista, al que sitúa entre las promesas del tenis nacional.",
-    "## Tenis alcalareño en noviembre",
-    "El tenis base de Alcalá ya sumó otro podio este otoño: Irene Torres y Claudia Gavira, del Club de Tenis Oromana, fueron subcampeonas de Andalucía de dobles sub-13.",
-    "<span class='howto'><b>Mutua Madrid Open sub-16, prueba de Málaga.</b> Fechas: del 27 al 29 de noviembre de 2026. Campeón: Pepe García (Alcalá de Guadaíra), entrenado por Agustín Boje. Final: 6-3 y 7-5 a Diego Ignacio Inostroza Alfaro. Premio: plaza en el Máster del circuito, en abril de 2027 en la Caja Mágica de Madrid.</span>"
-   ],
-   "seo": [
-    "pepe-garcia-campeon-mutua-madrid-open-sub16",
-    "Pepe García gana el Mutua Madrid Open sub-16 en Málaga",
-    "El tenista de Alcalá de Guadaíra Pepe García gana la prueba de Málaga del Mutua Madrid Open sub-16 sin perder un set y jugará el Máster de la Caja Mágica.",
-    [
-     "Pepe García",
-     "tenis",
-     "Mutua Madrid Open sub-16",
-     "Caja Mágica",
-     "Agustín Boje",
-     "tenis base"
-    ]
-   ]
-  },
-  {
-   "id": "amargura-procesion-nino-dios-2-enero-cartel-adviento-hermandades",
-   "sec": "hermandades",
-   "kicker": "Adviento",
-   "iso": "2026-11-30",
-   "hora": "06:55",
-   "src": "Hermandad de la Amargura (Facebook)",
-   "fuente_url": "https://www.facebook.com/1491046389785408/posts/1504685335088180",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La Amargura presenta el cartel de la procesión del Niño Dios, que saldrá el 2 de enero en Alcalá",
-   "sub": "Las hermandades alcalareñas abren el Adviento con la corona del Santuario del Águila, la Soledad del Santo Entierro ataviada y la Divina Pastora vestida para la Inmaculada",
-   "caption": "Cartel anunciador de la salida procesional del Niño Dios de la Hermandad de la Amargura, el 2 de enero de 2027, con fotografía de Jacobo Díaz.",
-   "foto": "amargura-procesion-nino-dios-2-enero-cartel-of.jpg",
-   "fotocredito": "Facebook de la Hermandad de la Amargura",
-   "encuadre": "contain",
-   "claves": [
-    "La Hermandad de la Amargura de Alcalá de Guadaíra presentó el domingo 29 de noviembre el cartel de la procesión del Niño Dios, que recorrerá las calles de su feligresía el sábado 2 de enero de 2027.",
-    "Los hermanos pueden acompañar al Niño Dios con varita, cirio o insignia, o salir de monaguillo; la música la pondrá la Banda de Cornetas y Tambores Juvenil de la Centuria Romana Macarena.",
-    "El Santuario de Nuestra Señora del Águila ya tiene su corona de Adviento y la Soledad del Santo Entierro y la Divina Pastora lucen ya los atuendos del nuevo tiempo litúrgico.",
-    "El calendario cofrade de diciembre incluye la ofrenda floral a la Inmaculada del lunes 7 a las 19.00 en la capilla del Santo Entierro."
-   ],
-   "body": [
-    "La Hermandad de la Amargura de Alcalá de Guadaíra presentó el domingo 29 de noviembre, primer domingo de Adviento, el cartel de la procesión del Niño Dios, que saldrá por su feligresía el sábado 2 de enero de 2027, víspera del Dulce Nombre de Jesús, según ha publicado en su perfil de Facebook.",
-    "El cartel muestra la imagen del Niño Dios sobre su paso, entre candelabros y ángeles, con el lema «Salida procesional | 2 de enero». La fotografía es de Jacobo Díaz Portillo, a quien la hermandad agradece su colaboración.",
-    "La corporación invita a formar parte del cortejo portando varita, cirio o insignia, o como monaguillo. El acompañamiento musical correrá a cargo, un año más, de la Banda de Cornetas y Tambores Juvenil de la Centuria Romana Macarena. La hermandad no ha publicado todavía la hora de salida ni el recorrido.",
-    "## El Adviento en las hermandades de Alcalá",
-    "El inicio del Adviento, el tiempo de cuatro semanas que prepara la Navidad y abre el año litúrgico, ha cambiado el aspecto de varios altares de la ciudad este fin de semana, según han contado las propias hermandades en sus redes sociales.",
-    "La Hermandad de Nuestra Señora del Águila, patrona de Alcalá, ha instalado en el Santuario la corona de Adviento. Según la hermandad, lleva tres velas moradas y una de tono rojizo, que se encenderá el tercer domingo, llamado Gaudete.",
-    "En su capilla, la Hermandad del Santo Entierro ha ataviado ya para el Adviento a Nuestra Señora de la Soledad. La Asociación Parroquial de Fieles de la Divina Pastora, por su parte, ha vestido a su titular para la solemnidad de la Inmaculada Concepción y las fiestas de Navidad, con fotografías de Miguel Carrasco.",
-    "El Consejo General de Hermandades y Cofradías ha concretado además la hora de la ofrenda floral de las hermandades a la Inmaculada: será el lunes 7 de diciembre a las 19.00 en la capilla del Santo Entierro. Al día siguiente, el martes 8, el Dulce Nombre celebra a las 17.30 la exaltación de la Navidad a cargo de Santiago Cano y la bendición de su belén.",
-    "Entre los jóvenes cofrades, la Hermandad Servita de Jesús Cautivo ha convocado la primera reunión del curso de su grupo joven el miércoles 2 de diciembre a las 19.00 en su casa de hermandad de la calle San Sebastián, 25, para organizar las actividades de los próximos meses.",
-    "<span class='howto'>Procesión del Niño Dios de la Amargura: sábado 2 de enero de 2027, por las calles de la feligresía (hora y recorrido, pendientes de publicar). Para salir en el cortejo con varita, cirio, insignia o de monaguillo, hay que dirigirse a la hermandad. Ofrenda floral a la Inmaculada: lunes 7 de diciembre, 19.00, capilla del Santo Entierro. Exaltación de la Navidad del Dulce Nombre: martes 8 de diciembre, 17.30.</span>"
-   ],
-   "seo": [
-    "procesion-nino-dios-amargura-alcala-2-enero-adviento",
-    "Procesión del Niño Dios de la Amargura en Alcalá: 2 de enero",
-    "La Hermandad de la Amargura de Alcalá de Guadaíra presenta el cartel del Niño Dios, que saldrá el 2 de enero, y las hermandades abren el Adviento.",
-    [
-     "Hermandad de la Amargura",
-     "Niño Dios",
-     "Adviento",
-     "Hermandad del Águila",
-     "Santo Entierro",
-     "Divina Pastora",
-     "Inmaculada"
-    ]
-   ]
-  },
-  {
-   "id": "zalo-formacion-sublimacion-transicion-vida-adulta-guadaprint",
-   "sec": "alcala",
-   "kicker": "Inclusión",
-   "iso": "2026-11-30",
-   "hora": "06:55",
-   "src": "Asociación ZALO (Facebook)",
-   "fuente_url": "https://www.facebook.com/1094918843550115/posts/1109182862123713",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El alumnado de ZALO aprende a sublimar productos con la máquina que compró gracias a una ayuda municipal",
-   "sub": "La formación, dentro del programa de Transición a la Vida Adulta de la asociación alcalareña, la impartió la empresaria Sara Córdoba Gaitán, de Soluciones Gráficas Guadaprint",
-   "caption": "Un alumno de la Asociación ZALO maneja la máquina de sublimación durante la formación en la sede de la entidad, en Alcalá de Guadaíra.",
-   "foto": "zalo-formacion-sublimacion-vida-adulta-of.jpg",
-   "fotocredito": "Facebook de la Asociación ZALO",
-   "claves": [
-    "El alumnado del programa de Transición a la Vida Adulta de la Asociación ZALO, de Alcalá de Guadaíra, ha recibido una formación en sublimación, una técnica para estampar diseños en tejidos y objetos.",
-    "La asociación usó una máquina de sublimación 8 en 1 que compró con la subvención municipal para mejoras de las sedes de entidades sociales.",
-    "Impartió la formación Sara Córdoba Gaitán, de la empresa Soluciones Gráficas Guadaprint.",
-    "ZALO es una de las 11 entidades que forman la Mesa de las Capacidades de Alcalá junto a la Delegación municipal de Servicios Sociales."
-   ],
-   "body": [
-    "El alumnado del programa de Transición a la Vida Adulta de la Asociación ZALO, entidad de Alcalá de Guadaíra que trabaja con personas con discapacidad, ha recibido una formación en sublimación para adquirir nuevas competencias laborales, según ha publicado la asociación en su perfil de Facebook el domingo 29 de noviembre.",
-    "La sublimación es una técnica de estampación por calor que permite pasar un diseño a tejidos, tazas, gorras u otros objetos. Para el taller, la asociación usó una máquina de sublimación 8 en 1, que admite varias piezas intercambiables para estampar soportes distintos.",
-    "ZALO explica que compró esa máquina con la subvención del Ayuntamiento de Alcalá para mejoras de las sedes de las entidades. La asociación no precisa de qué convocatoria procede la ayuda. La línea municipal de ayudas para equipar sedes de entidades sociales abrió su convocatoria de 2026 el 13 de noviembre, con 63.400 euros, como publicó el Boletín Oficial de la Provincia.",
-    "La formación la impartió Sara Córdoba Gaitán, de la empresa Soluciones Gráficas Guadaprint, a quien la entidad agradece haber compartido «sus conocimientos, su tiempo y su experiencia» para acercar a sus alumnos al oficio. Según ZALO, el objetivo era que adquirieran «nuevas habilidades ocupacionales», y la asociación vincula el taller a sus productos solidarios.",
-    "El programa de Transición a la Vida Adulta es la línea de ZALO que acompaña a sus usuarios en el paso a la etapa adulta, y la entidad lo presenta con el lema «Avanzamos juntos en tu transición a la vida adulta». Con este taller, según la asociación, el alumnado suma competencias laborales nuevas.",
-    "ZALO forma parte de la Mesa de las Capacidades, que agrupa a la Delegación municipal de Servicios Sociales y a 11 entidades de la ciudad que trabajan por la inclusión y que cumplió diez años este otoño con una gala en la que participaron usuarios y familias.",
-    "<span class='howto'>Quién: Asociación ZALO, entidad de Alcalá de Guadaíra que integra la Mesa de las Capacidades. Qué: formación en sublimación del programa de Transición a la Vida Adulta. Con quién: Sara Córdoba Gaitán (Soluciones Gráficas Guadaprint). Equipo: máquina de sublimación 8 en 1, comprada con una ayuda municipal para sedes de entidades sociales.</span>"
-   ],
-   "seo": [
-    "zalo-formacion-sublimacion-transicion-vida-adulta-alcala",
-    "ZALO forma a su alumnado en sublimación en Alcalá",
-    "La Asociación ZALO de Alcalá de Guadaíra forma en sublimación a su alumnado de Transición a la Vida Adulta con una máquina pagada con una ayuda municipal.",
-    [
-     "Asociación ZALO",
-     "discapacidad",
-     "Mesa de las Capacidades",
-     "formación",
-     "Transición a la Vida Adulta",
-     "Guadaprint"
-    ]
-   ]
-  },
-  {
-   "id": "29n-escrutinio-directo",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "01:38",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Escrutinio del 29N: el PP gana en Alcalá, en la provincia de Sevilla y en España, con casi todo escrutado",
-   "sub": "En Sevilla, con el 99,92 % de las mesas, PP y PSOE logran cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos; en España, el PP suma 132 diputados",
-   "caption": "Voto al Congreso en Alcalá de Guadaíra, con el 100 % escrutado, y en la provincia de Sevilla, con el 99,92 %, en las generales del 29 de noviembre de 2026, según el escrutinio provisional del Ministerio del Interior.",
-   "foto": "29n-escrutinio-directo-gfx-0135.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "Con el 100 % de las mesas escrutadas en Alcalá de Guadaíra, el PP suma el 29,47 % de los votos al Congreso y el PSOE, el 25,92 %, según el Ministerio del Interior.",
-    "En la provincia de Sevilla, con el 99,92 % escrutado, PP y PSOE logran cuatro de los 12 escaños cada uno, VOX dos y ADELANTE ANDALUCÍA dos.",
-    "En Andalucía, con el 99,97 %, el PP suma 23 escaños, el PSOE 19, VOX 14 y ADELANTE ANDALUCÍA cuatro.",
-    "En España, con el 99,98 % de las mesas, el PP logra 132 escaños, el PSOE 116 y VOX 52; son datos provisionales."
-   ],
-   "body": [
-    "<i>Actualizado a las 01:38 con el 100 % escrutado en Alcalá, el 99,92 % en la provincia y el 99,98 % en España.</i>",
-    "El PP es la candidatura más votada en Alcalá de Guadaíra al Congreso de los Diputados en las elecciones generales del domingo 29 de noviembre, con las 107 mesas escrutadas: suma 14.199 votos, el 29,47 % de los válidos, según el escrutinio provisional del Ministerio del Interior. El PSOE le sigue a 1.711 votos, con 12.488 y el 25,92 %.",
-    "VOX logra en Alcalá el 18,84 % (9.079 votos); ADELANTE ANDALUCÍA, el 16,95 % (8.169); SALF, el 3,64 % (1.755), y FA, el 2,57 % (1.240). Han votado 48.723 personas, el 78,01 % del censo, frente al 66,01 % de 2023. El análisis del municipio está en <a href='#29n-resultados-alcala'>los resultados de Alcalá</a>.",
-    "## Provincia de Sevilla",
-    "En la circunscripción de Sevilla, que elige 12 diputados, el escrutinio llega al 99,92 % con datos de las 00.57. El PP logra el 31,92 % y cuatro escaños; el PSOE, el 28,79 % y cuatro; VOX, el 16,82 % y dos, y ADELANTE ANDALUCÍA, el 14,5 % y dos. En 2023, el PSOE obtuvo cinco escaños, el PP cuatro, SUMAR dos y VOX uno. La participación provincial es del 80,79 %. Al Senado, con el 98,24 % escrutado, los cuatro más votados son dos candidatos del PP y dos de SDP. El detalle está en <a href='#29n-resultados-provincia-sevilla'>los resultados de la provincia</a>.",
-    "## Andalucía y España",
-    "En Andalucía, con el 99,97 % escrutado, el PP logra el 34,41 % y 23 escaños; el PSOE, el 27,93 % y 19; VOX, el 19,92 % y 14, y ADELANTE ANDALUCÍA, el 10,61 % y cuatro (<a href='#29n-resultados-andalucia'>resultados de Andalucía</a>).",
-    "En el conjunto de España, con el 99,98 % de las mesas y datos de las 01.33, el PP logra el 32,53 % y 132 escaños; el PSOE, el 28,87 % y 116, y VOX, el 16,1 % y 52. Ninguna candidatura alcanza la mayoría absoluta de 176. La participación es del 79,52 %, frente al 70,4 % de 2023. El reparto completo está en <a href='#29n-resultados-espana'>los resultados de España</a> y la participación de la jornada, en la pieza de participación.",
-    "<span class='howto'><b>Dónde consultar el recuento.</b> El Ministerio del Interior publica el escrutinio provisional por municipio y por mesa en resultados.29neleccionesgenerales.es. Los resultados provisionales no son los oficiales: el escrutinio general lo hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
-   ],
-   "seo": [
-    "escrutinio-elecciones-generales-29n-alcala-guadaira-directo",
-    "Escrutinio del 29N en Alcalá de Guadaíra, en directo",
-    "Escrutinio del 29N: el PP gana en Alcalá de Guadaíra con el 29,47 %, en la provincia de Sevilla y en España. Resultados con el recuento casi completo.",
-    [
-     "elecciones generales 29N",
-     "escrutinio",
-     "Alcalá de Guadaíra",
-     "provincia de Sevilla",
-     "Congreso de los Diputados",
-     "Ministerio del Interior"
-    ]
-   ],
-   "rel": [
-    "29n-resultados-alcala",
-    "29n-resultados-provincia-sevilla",
-    "29n-resultados-andalucia",
-    "29n-resultados-espana"
-   ],
-   "actualizada": "2026-11-30T01:38"
-  },
-  {
-   "id": "alcala-29n-pp-primera-fuerza-municipios-sevilla",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "04:27",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá es uno de los 16 municipios de Sevilla donde el PP releva al PSOE como lista más votada el 29N",
-   "sub": "El PP gana ahora en 33 de los 106 municipios de la provincia, frente a 18 en 2023; entre los grandes, el cambio se da en siete, con Dos Hermanas y Utrera",
-   "caption": "Número de municipios de la provincia de Sevilla en los que cada candidatura fue la más votada al Congreso en las generales de 2023 y en las del 29 de noviembre de 2026.",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "El PP es la lista más votada al Congreso en 33 de los 106 municipios de la provincia de Sevilla en las generales del 29 de noviembre de 2026, frente a 18 en julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
-    "Alcalá de Guadaíra es uno de los 16 municipios donde el PP pasa por delante del PSOE; solo Dos Hermanas, de ellos, tiene más electores.",
-    "Entre los 20 municipios de la provincia con 15.000 electores o más, el PSOE fue primero en 13 en 2023 y pierde ese puesto en siete: Alcalá, Dos Hermanas, Carmona, Lebrija, Utrera, El Viso del Alcor y Marchena.",
-    "La participación en Alcalá sube 12 puntos, hasta el 78,01 %, y su distancia con la media provincial baja de 4,16 a 2,78 puntos."
-   ],
-   "body": [
-    "Alcalá de Guadaíra es uno de los 16 municipios de la provincia de Sevilla en los que el PP ha pasado por delante del PSOE como lista más votada al Congreso en las elecciones generales del domingo 29 de noviembre de 2026, según el escrutinio provisional del Ministerio del Interior. Entre ellos, solo Dos Hermanas tiene más electores.",
-    "En Alcalá, el PP obtiene 14.199 votos (29,47 %) y el PSOE, 12.488 (25,92 %), con 1.711 votos de diferencia. En julio de 2023 el orden era el contrario: PSOE, 13.955 votos (36,05 %), y PP, 11.797 (30,47 %). El resultado completo está en <a href='#29n-resultados-alcala'>la información de los resultados en Alcalá</a>.",
-    "## El mapa de la provincia",
-    "El PP es la candidatura más votada en 33 de los 106 municipios de la provincia, frente a 18 en 2023. El PSOE lo es en 72, frente a 84. SUMAR, que fue primera en cuatro municipios hace tres años, no se presenta en Sevilla en estas elecciones, y PODEMOS gana en uno, Marinaleda.",
-    "En total, 21 municipios cambian de lista más votada respecto a 2023. En 16 el PSOE cede el primer puesto al PP. En los demás, el PSOE gana en tres donde ganó SUMAR (Pedrera, Badolatosa y Casariche) y en uno donde ganó el PP (Alanís), y PODEMOS, en Marinaleda.",
-    "El cambio se concentra en las ciudades medias. De los 20 municipios con 15.000 electores o más, el PSOE fue primero en 13 en 2023 y conserva ese puesto en seis: Morón de la Frontera, Coria del Río, San Juan de Aznalfarache, Arahal, Camas y La Rinconada. En los otros siete pasa a ser primero el PP: Alcalá, Dos Hermanas, Carmona, Lebrija, Utrera, El Viso del Alcor y Marchena. El PP es ahora la lista más votada en 14 de los 20, el doble que en 2023.",
-    "El porcentaje del PSOE en Alcalá, del 25,92 %, es el 14.º de esos 20 municipios. El de ADELANTE ANDALUCÍA, del 16,95 %, es el tercero más alto, por detrás de La Rinconada y Mairena del Aljarafe. VOX logra en Alcalá el 18,84 %, 3,36 puntos más que en 2023.",
-    "## Participación",
-    "En Alcalá han votado 48.723 de los 62.454 electores, el 78,01 %, 12 puntos más que en 2023. Entre los municipios grandes, solo Coria del Río, Dos Hermanas y El Viso del Alcor tienen una subida mayor. La distancia con la media provincial, del 80,79 % con el 99,96 % de las mesas escrutadas, baja de 4,16 puntos en 2023 a 2,78. Alcalá ha votado por debajo de la provincia en las cinco generales desde 2016, como contó El Panadero en su análisis por secciones previo a la jornada.",
-    "Interior todavía no ha publicado los resultados de 2026 por sección censal, por lo que aún no se puede saber en qué barrios de Alcalá ha cambiado más el voto.",
-    "<span class='howto'><b>De dónde salen los datos.</b> Escrutinio provisional del Congreso del Ministerio del Interior (resultados.29neleccionesgenerales.es), consultado el 30 de noviembre a las 4.20 para los 106 municipios de la provincia, con la comparación con julio de 2023 que publica la misma web. Todos están escrutados al 100 %, salvo Sevilla capital (99,89 %). «Lista más votada» se refiere al número de votos en cada municipio; los escaños se reparten en el conjunto de la provincia, como recoge <a href='#29n-resultados-provincia-sevilla'>la pieza de resultados provinciales</a>. Los datos por mesa llegarán a la web Infoelectoral de Interior.</span>"
-   ],
-   "seo": [
-    "alcala-pp-lista-mas-votada-municipios-sevilla-29n",
-    "29N: el PP gana en Alcalá y en 33 municipios de Sevilla",
-    "Alcalá de Guadaíra es uno de los 16 municipios de Sevilla donde el PP supera al PSOE el 29N. El PP es primero en 33 de 106 municipios, frente a 18 en 2023.",
-    [
-     "elecciones generales 29N",
-     "Alcalá de Guadaíra",
-     "provincia de Sevilla",
-     "PP",
-     "PSOE",
-     "ADELANTE ANDALUCÍA",
-     "VOX",
-     "Ministerio del Interior"
-    ]
-   ],
-   "foto": "alcala-29n-pp-primera-fuerza-municipios-sevilla-gfx.jpg"
-  },
-  {
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "01:38",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "id": "29n-resultados-provincia-sevilla",
-   "title": "PP y PSOE logran cuatro diputados cada uno por Sevilla en el 29N y VOX y ADELANTE ANDALUCÍA, dos",
-   "sub": "Con el 99,92 % escrutado, el PSOE pierde un escaño respecto a 2023 y VOX gana uno; en el Senado, PP y SDP se reparten los cuatro puestos",
-   "caption": "Porcentaje de voto y escaños al Congreso por candidatura en la circunscripción de Sevilla en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
-   "foto": "29n-resultados-provincia-sevilla-gfx-0135.jpg",
-   "claves": [
-    "En la circunscripción de Sevilla, que elige 12 diputados, el PP logra el 31,92 % y cuatro escaños, y el PSOE, el 28,79 % y cuatro, con el 99,92 % de las mesas escrutadas, según el Ministerio del Interior.",
-    "VOX obtiene el 16,82 % y dos escaños, uno más que en 2023, y ADELANTE ANDALUCÍA, el 14,5 % y dos.",
-    "El PSOE, primero en 2023 con el 36,63 % y cinco escaños, pierde uno y pasa a segunda fuerza.",
-    "Al Senado, con el 98,24 % escrutado, los cuatro más votados son dos candidatos del PP y dos de SDP (PSOE, IU y MS)."
-   ],
-   "body": [
-    "El PP ha sido la candidatura más votada al Congreso en la provincia de Sevilla en las elecciones generales del domingo 29 de noviembre de 2026. Con el 99,92 % de las mesas escrutadas, suma 398.313 votos, el 31,92 % de los válidos, y cuatro de los 12 escaños de la circunscripción, según el escrutinio provisional del Ministerio del Interior.",
-    "El PSOE obtiene 359.258 votos (28,79 %) y otros cuatro diputados, 39.055 votos por detrás. VOX logra 209.900 votos (16,82 %) y dos escaños, y ADELANTE ANDALUCÍA, 180.979 votos (14,5 %) y dos. FA, con el 3,04 %, y SALF, con el 2,6 %, se quedan sin representación. El dato es de las 00.57 y quedan por escrutar dos de las 2.625 mesas.",
-    "## Un escaño menos para el PSOE y uno más para VOX",
-    "En las generales del 23 de julio de 2023, el PSOE ganó en la provincia con el 36,63 % y cinco escaños; el PP fue segundo con el 33,37 % y cuatro; SUMAR logró el 14 % y dos, y VOX, el 13,32 % y uno. El PSOE pierde ahora un diputado y 27.255 votos. El PP mantiene sus cuatro escaños y suma 46.211 votos más, aunque baja 1,45 puntos. VOX gana un escaño y 69.378 votos. Los dos diputados que tuvo SUMAR van ahora a ADELANTE ANDALUCÍA, que en 2023 no se presentó en la provincia de Sevilla.",
-    "La participación provincial es del 80,79 %, frente al 70,17 % de 2023: han votado 1.262.296 personas, 191.651 más. En <a href='#29n-resultados-alcala'>Alcalá de Guadaíra</a>, con el recuento completo, el PP es primero con el 29,47 % y el PSOE, segundo con el 25,92 %.",
-    "## Senado",
-    "El escrutinio del Senado en Sevilla llega al 98,24 % de las mesas con datos de las 01.34. Los cuatro candidatos más votados son Juan Manuel Ávila Gutiérrez (PP), con 493.298 votos; María Teresa Astolfi González-Mogena (PP), con 483.901; Rosario Andújar Torrejón (SDP, la candidatura de PSOE, IU y MS), con 397.671, y Antonio Gutiérrez Limones (SDP), con 384.938. La quinta es Eva Patricia Bueno Campanario (SDP), con 377.440, 7.498 votos por detrás del cuarto. Interior todavía no ha marcado a los cuatro como electos.",
-    "El reparto en Andalucía está en <a href='#29n-resultados-andalucia'>los resultados andaluces</a> y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
-    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
-   ],
-   "seo": [
-    "resultados-elecciones-generales-29n-provincia-sevilla-escanos",
-    "Resultados del 29N en Sevilla: PP y PSOE, 4 escaños",
-    "PP y PSOE logran cuatro diputados cada uno por Sevilla en las generales del 29N, VOX y ADELANTE ANDALUCÍA dos. Resultados del Congreso y el Senado.",
-    [
-     "elecciones generales 29N",
-     "provincia de Sevilla",
-     "resultados electorales",
-     "Congreso de los Diputados",
-     "Senado",
-     "PP",
-     "PSOE",
-     "VOX"
-    ]
-   ],
-   "rel": [
-    "29n-escrutinio-directo",
-    "29n-resultados-alcala",
-    "29n-resultados-andalucia"
-   ]
-  },
-  {
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "01:38",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "id": "29n-resultados-andalucia",
-   "title": "El PP gana en Andalucía las generales del 29N con 23 escaños y VOX sube de nueve a 14",
-   "sub": "Con el 99,97 % escrutado, el PSOE logra 19 diputados andaluces, dos menos que en 2023, y ADELANTE ANDALUCÍA entra con cuatro",
-   "caption": "Porcentaje de voto y escaños al Congreso por candidatura en Andalucía en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
-   "foto": "29n-resultados-andalucia-gfx-0135.jpg",
-   "claves": [
-    "El PP es la candidatura más votada al Congreso en Andalucía en las generales del 29 de noviembre de 2026, con el 34,41 % y 23 de los 61 escaños andaluces, con el 99,97 % escrutado.",
-    "El PSOE logra el 27,93 % y 19 escaños; VOX, el 19,92 % y 14, y ADELANTE ANDALUCÍA, el 10,61 % y cuatro.",
-    "En 2023, el PP sumó 25 escaños andaluces, el PSOE 21, VOX nueve y SUMAR seis.",
-    "La participación en Andalucía es del 78,9 %, frente al 68,99 % de 2023."
-   ],
-   "body": [
-    "El PP ha sido la candidatura más votada al Congreso en Andalucía en las elecciones generales del domingo 29 de noviembre de 2026. Con el 99,97 % de las mesas escrutadas, suma 1.754.144 votos, el 34,41 %, y 23 de los 61 diputados que eligen las ocho provincias, según el escrutinio provisional del Ministerio del Interior, con datos de las 01.33.",
-    "El PSOE obtiene 1.424.028 votos (27,93 %) y 19 escaños. VOX logra 1.015.486 votos (19,92 %) y 14 diputados, y ADELANTE ANDALUCÍA, 541.304 votos (10,61 %) y cuatro. FA (2,51 %) y SALF (2,41 %) no obtienen escaño en la comunidad.",
-    "## Cambios respecto a 2023",
-    "En las generales del 23 de julio de 2023, el PP sumó en Andalucía el 36,44 % y 25 escaños; el PSOE, el 33,48 % y 21; VOX, el 15,33 % y nueve, y SUMAR, el 11,95 % y seis. El PP pierde ahora dos diputados aunque gana 165.965 votos; el PSOE pierde dos escaños y 35.236 votos, y VOX gana cinco escaños y 347.207 votos. ADELANTE ANDALUCÍA, que en 2023 solo logró el 0,2 % en la comunidad, consigue cuatro diputados.",
-    "Han votado 5.153.823 andaluces, el 78,9 % del censo, frente al 68,99 % de 2023. En la <a href='#29n-resultados-provincia-sevilla'>provincia de Sevilla</a>, PP y PSOE logran cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos. El reparto nacional está en <a href='#29n-resultados-espana'>los resultados de España</a> y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
-    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
-   ],
-   "seo": [
-    "resultados-elecciones-generales-29n-andalucia-escanos",
-    "Resultados del 29N en Andalucía: el PP logra 23 escaños",
-    "El PP gana en Andalucía las generales del 29N con 23 escaños, el PSOE logra 19, VOX 14 y ADELANTE ANDALUCÍA cuatro, con el 99,97 % escrutado.",
-    [
-     "elecciones generales 29N",
-     "Andalucía",
-     "resultados electorales",
-     "Congreso de los Diputados",
-     "PP",
-     "PSOE",
-     "VOX",
-     "ADELANTE ANDALUCÍA"
-    ]
-   ],
-   "rel": [
-    "29n-escrutinio-directo",
-    "29n-resultados-provincia-sevilla",
-    "29n-resultados-espana"
-   ]
-  },
-  {
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "01:38",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "id": "29n-resultados-espana",
-   "title": "El PP gana las generales del 29N con 132 escaños, el PSOE logra 116 y VOX, 52",
-   "sub": "Con el 99,98 % escrutado, ninguna candidatura llega a la mayoría absoluta de 176 diputados; la participación sube al 79,52 %",
-   "caption": "Escaños del Congreso por candidatura en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
-   "foto": "29n-resultados-espana-gfx-0135.jpg",
-   "claves": [
-    "El PP es la candidatura más votada en las generales del 29 de noviembre de 2026, con el 32,53 % y 132 escaños, con el 99,98 % escrutado, según el Ministerio del Interior.",
-    "El PSOE logra el 28,87 % y 116 diputados, y VOX, el 16,1 % y 52.",
-    "Ninguna candidatura alcanza la mayoría absoluta del Congreso, fijada en 176 de 350 escaños.",
-    "La participación es del 79,52 %, frente al 70,4 % de 2023."
-   ],
-   "body": [
-    "El PP ha sido la candidatura más votada en las elecciones generales del domingo 29 de noviembre de 2026. Con el 99,98 % de las mesas escrutadas, suma 9.202.033 votos, el 32,53 %, y 132 de los 350 escaños del Congreso, según el escrutinio provisional del Ministerio del Interior, con datos de las 01.33. Ninguna candidatura alcanza la mayoría absoluta, de 176.",
-    "El PSOE obtiene 8.167.284 votos (28,87 %) y 116 diputados, y VOX, 4.554.310 votos (16,1 %) y 52. Les siguen ERC, con 11 escaños; FA, con 10; EH BILDU, con siete; JxCat, con cinco; ADELANTE ANDALUCÍA, con cuatro; COMPROMIS-EUPV-PODEM-ERPV, BNG y EAJ-PNV, con tres cada una, y CCa-1ºCAN y UPN-PP, con dos cada una. SALF, con el 1,63 %, no obtiene escaño.",
-    "## Cambios respecto a 2023",
-    "En las generales del 23 de julio de 2023, el PP obtuvo 136 escaños; el PSOE, 122; VOX, 33; SUMAR, 31; ERC y JxCAT - JUNTS, siete cada una; EH Bildu, seis, y EAJ-PNV, cinco. El PP pierde ahora cuatro diputados aunque suma 1.110.193 votos más; el PSOE pierde seis y gana 406.314 votos, y VOX gana 19 escaños y 1.520.566 votos. ERC pasa de siete a 11, BNG de uno a tres, EAJ-PNV de cinco a tres y JxCat de siete a cinco.",
-    "Han votado 28.588.605 personas, el 79,52 % del censo, frente al 70,4 % de 2023. Los pactos posibles se siguen en las cuentas de la investidura. Los resultados de <a href='#29n-resultados-andalucia'>Andalucía</a>, de <a href='#29n-resultados-provincia-sevilla'>la provincia de Sevilla</a> y de <a href='#29n-resultados-alcala'>Alcalá de Guadaíra</a> están en sus piezas, y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
-    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
-   ],
-   "seo": [
-    "resultados-elecciones-generales-29n-espana-escanos-congreso",
-    "Resultados del 29N en España: PP 132, PSOE 116 y VOX 52",
-    "El PP gana las generales del 29N con 132 escaños, el PSOE logra 116 y VOX 52, con el 99,98 % escrutado. Ningún partido llega a la mayoría absoluta.",
-    [
-     "elecciones generales 29N",
-     "resultados electorales",
-     "Congreso de los Diputados",
-     "escaños",
-     "PP",
-     "PSOE",
-     "VOX",
-     "mayoría absoluta"
-    ]
-   ],
-   "rel": [
-    "29n-escrutinio-directo",
-    "29n-resultados-andalucia",
-    "29n-pactos-directo"
-   ]
-  },
-  {
-   "id": "29n-resultados-alcala",
-   "sec": "politica",
-   "kicker": "Elecciones 29N",
-   "iso": "2026-11-30",
-   "hora": "00:40",
-   "src": "Ministerio del Interior",
-   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El PP gana las generales del 29N en Alcalá de Guadaíra con el 29,47 % y el PSOE pasa a segunda fuerza",
-   "sub": "Con el 100 % escrutado, VOX es tercero con el 18,84 % y ADELANTE ANDALUCÍA, cuarta con el 16,95 %; la participación llega al 78,01 %, 12 puntos más que en 2023",
-   "caption": "Porcentaje de voto al Congreso por candidatura en Alcalá de Guadaíra en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, con el escrutinio provisional del Ministerio del Interior.",
-   "foto": "29n-resultados-alcala-gfx-0040.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "El PP es la candidatura más votada al Congreso en Alcalá de Guadaíra en las generales del 29 de noviembre de 2026, con 14.199 votos (29,47 %) y el 100 % de las mesas escrutadas, según el Ministerio del Interior.",
-    "El PSOE, primero en julio de 2023 con el 36,05 %, queda segundo con 12.488 votos (25,92 %), 1.711 menos que el PP.",
-    "VOX sube del 15,48 % al 18,84 % y ADELANTE ANDALUCÍA, que no se presentó en la provincia de Sevilla en 2023, logra el 16,95 %.",
-    "La participación es del 78,01 %, frente al 66,01 % de 2023: votan 48.723 personas, 9.400 más."
-   ],
-   "body": [
-    "El PP ha sido la candidatura más votada al Congreso de los Diputados en Alcalá de Guadaíra en las elecciones generales del domingo 29 de noviembre de 2026. Con las 107 mesas escrutadas, suma 14.199 votos, el 29,47 % de los válidos, según el escrutinio provisional del Ministerio del Interior. El PSOE queda segundo con 12.488 votos.",
-    "La diferencia entre las dos primeras candidaturas es de 1.711 votos. El PSOE obtiene el 25,92 %; VOX es tercero con 9.079 votos (18,84 %), y ADELANTE ANDALUCÍA, cuarta con 8.169 (16,95 %). Les siguen SALF, con 1.755 votos (3,64 %); FA, con 1.240 (2,57 %), y PACMA, con 305 (0,63 %). El resto de candidaturas no llega al 0,5 %.",
-    "## Cambio en el primer puesto respecto a 2023",
-    "En las generales del 23 de julio de 2023, el PSOE fue primero en Alcalá con 13.955 votos (36,05 %); el PP, segundo con 11.797 (30,47 %); VOX, tercero con 5.995 (15,48 %), y SUMAR, cuarto con 5.563 (14,37 %). PP y PSOE intercambian ahora las dos primeras posiciones, y el cuarto puesto, que entonces ocupó SUMAR, es para ADELANTE ANDALUCÍA, que en 2023 no concurrió en la provincia de Sevilla.",
-    "El PP gana 2.402 votos respecto a 2023, aunque su porcentaje baja un punto por el aumento de la participación. El PSOE pierde 1.467 votos y 10,13 puntos. VOX suma 3.084 votos más y sube 3,36 puntos. El PSOE había sido el partido más votado en el municipio en las cuatro generales celebradas entre 2016 y 2023, según el análisis por secciones de El Panadero con datos de Interior.",
-    "Han votado 48.723 personas de un censo de 62.454, el 78,01 %, frente al 66,01 % de 2023, cuando votaron 39.323. Hubo 611 votos en blanco y 547 nulos. La participación de Alcalá queda 2,76 puntos por debajo de la provincial, del 80,77 % con el 99,65 % escrutado. La evolución de la jornada está en la pieza de participación.",
-    "## Dos Hermanas y Utrera",
-    "El PP también es primero en los municipios cercanos. En Dos Hermanas, con el 98,4 % escrutado, logra el 30 %, frente al 26,64 % del PSOE, el 18,61 % de VOX y el 16,45 % de ADELANTE ANDALUCÍA. En Utrera, con el recuento completo, el PP suma el 30,7 %; el PSOE, el 26,59 %; VOX, el 21,13 %, y ADELANTE ANDALUCÍA, el 13,69 %. En 2023, el PSOE ganó en los dos municipios, con el 36,97 % y el 36,11 %.",
-    "En la circunscripción de Sevilla, con el 99,65 % escrutado, PP y PSOE logran cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos. El recuento provincial y nacional se sigue en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
-    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es, consultables por municipio y por mesa. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
-   ],
-   "seo": [
-    "resultados-elecciones-generales-29n-alcala-guadaira",
-    "Resultados del 29N en Alcalá: el PP gana con el 29,47 %",
-    "El PP gana las generales del 29N en Alcalá de Guadaíra con el 29,47 % y el PSOE es segundo con el 25,92 %, con el 100 % escrutado. Comparación con 2023.",
-    [
-     "elecciones generales 29N",
-     "resultados electorales",
-     "Alcalá de Guadaíra",
-     "PP",
-     "PSOE",
-     "VOX",
-     "ADELANTE ANDALUCÍA",
-     "Ministerio del Interior"
-    ]
-   ],
-   "rel": [
-    "29n-escrutinio-directo",
-    "29n-participacion-alcala",
-    "alcala-generales-secciones-2016-2023"
-   ],
-   "actualizada": "2026-11-30T00:40"
   }
  ]
 };
