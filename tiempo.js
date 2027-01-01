@@ -1,7 +1,7 @@
 window.TIEMPO = {
  "fuente": "AEMET",
  "fuente_url": "https://www.aemet.es/es/eltiempo/prediccion/municipios/alcala-de-guadaira-id41004",
- "elaborado": "2026-12-31T19:03:11",
+ "elaborado": "2026-12-31T21:03:09",
  "dias": [
   {
    "fecha": "2026-12-31",
@@ -12,7 +12,7 @@ window.TIEMPO = {
   },
   {
    "fecha": "2027-01-01",
-   "cielo": "Despejado",
+   "cielo": "Poco nuboso",
    "max": 15,
    "min": 4,
    "lluvia": 0
@@ -22,7 +22,7 @@ window.TIEMPO = {
    "cielo": "Cubierto",
    "max": 18,
    "min": 7,
-   "lluvia": 65
+   "lluvia": 80
   },
   {
    "fecha": "2027-01-03",

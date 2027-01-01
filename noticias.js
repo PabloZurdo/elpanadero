@@ -6,10 +6,6 @@ window.EP = {
   "apertura": 2,
   "destacado_historial": [
    {
-    "id": "tunel-tren-panaderos-lumbrera-1873-estaciones-punto-san-francisco",
-    "fecha": "2026-12-17"
-   },
-   {
     "id": "isidoro-villalba-40-cabalgatas-director-artistico",
     "fecha": "2026-12-18"
    },
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita",
     "fecha": "2026-12-31"
+   },
+   {
+    "id": "nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido",
+    "fecha": "2027-01-01"
    }
   ]
  },
@@ -140,20 +140,6 @@ window.EP = {
    "donde": "Peña Flamenca La Soleá",
    "noticia": "iii-concurso-cancion-andaluza-alcala-semifinales-15-16-enero-final-31-gutierrez-alba",
    "hasta": "2027-01-16"
-  },
-  {
-   "cuando": "Hasta 31 dic",
-   "que": "Plazo garantizado para pedir la inscripción en el registro de demandantes y optar a las 84 viviendas de alquiler del Zacatín",
-   "donde": "VIVE Alcalá y sede electrónica",
-   "noticia": null,
-   "hasta": "2026-12-31"
-  },
-  {
-   "cuando": "Hasta 31 dic",
-   "que": "Recogida de juguetes de Matacandela y Personajes Solidarios del Soberano Poder para el Hospital Virgen Macarena",
-   "donde": "Matacandela, calle Gamazo, 16 (Sevilla)",
-   "noticia": "personajes-solidarios-soberano-poder-juguetes-hospital-virgen-macarena-28-diciembre",
-   "hasta": "2026-12-31"
   },
   {
    "cuando": "Sáb 2 ene, 17.00",
@@ -302,13 +288,6 @@ window.EP = {
    "hasta": "2027-02-05"
   },
   {
-   "cuando": "Jue 31 dic, 16.30",
-   "que": "Música en la calle de Nochevieja, «Alcalá suena a Navidad» (RqueR, Singa & Olé y DJ Yanyo)",
-   "donde": "La Plazuela, Plaza del Cabildo y Parque Centro",
-   "noticia": "musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas",
-   "hasta": "2026-12-31"
-  },
-  {
    "cuando": "Mié 6 ene, 11.45-15.15",
    "que": "Visitas de los Reyes de ReyeSilos a centros y parroquias",
    "donde": "Seis paradas, desde Paz y Bien hasta la Ciudad San Juan de Dios",
@@ -442,13 +421,6 @@ window.EP = {
    "hasta": "2027-01-05"
   },
   {
-   "cuando": "Jue 31 dic",
-   "que": "Último día para renunciar a los módulos en 2027 o volver a ellos",
-   "donde": "Agencia Tributaria",
-   "noticia": "verifactu-aplazado-octubre-2028-autonomos-modulos-plazo-31-diciembre-alcala",
-   "hasta": "2026-12-31"
-  },
-  {
    "cuando": "Sáb 2 y dom 3 ene, 18.00-20.00",
    "que": "Pasacalles de un Rey Mago con charanga",
    "donde": "Centro comercial Parque Guadaíra",
@@ -556,50 +528,52 @@ window.EP = {
  ],
  "noticias": [
   {
-   "id": "sepe-214249-euros-alcala-contratar-desempleados-temporales-2026-real-decreto-1108",
-   "sec": "economia",
-   "kicker": "Empleo",
-   "iso": "2026-12-31",
-   "hora": "22:11",
+   "id": "cambios-1-enero-2027-alcala-tasa-bomberos-pensiones-autobus-ayudas",
+   "sec": "alcala",
+   "kicker": "Año nuevo",
+   "iso": "2027-01-01",
+   "hora": "07:13",
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
-   "src": "BOE",
-   "fuente_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27599",
-   "title": "El SEPE reserva a Alcalá hasta 214.249 euros para contratar a parados tras los temporales de 2026",
-   "sub": "El Ayuntamiento tiene que pedir la ayuda, que paga sueldos y cotizaciones de contratos de tres a seis meses en labores de reconstrucción",
-   "caption": "El río Guadaíra, crecido junto al Puente durante la borrasca Leonardo, en febrero de 2026.",
-   "foto": "rio-guadaira-crecida-puente-borrasca-leonardo-febrero-2026-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "src": "El Panadero",
+   "title": "Qué cambia en Alcalá el 1 de enero de 2027: tasa de bomberos, subida de pensiones y autobús al mismo precio",
+   "sub": "El año empieza además con el presupuesto municipal de 2026 prorrogado y con VeriFactu aplazado hasta octubre de 2028",
+   "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra con la iluminación de Navidad, en una imagen publicada el 28 de diciembre de 2026.",
+   "foto": "ayuntamiento-alcala-fachada-luces-navidad-2026-fb.jpg",
+   "fotocredito": "Facebook de Izquierda Alcalareña",
    "claves": [
-    "Un real decreto publicado en el BOE el 31 de diciembre de 2026 asigna a Alcalá de Guadaíra hasta 214.249 euros para contratar a personas desempleadas.",
-    "La cantidad puede crecer en otros 42.850 euros si queda dinero sin pedir por otros municipios.",
-    "El Ayuntamiento tendrá un mes para solicitarla desde que el decreto entre en vigor.",
-    "Los vecinos en paro no tienen que hacer ningún trámite por ahora."
+    "La nueva tasa de bomberos de Alcalá de Guadaíra se aplica desde el 1 de enero de 2027: el 10 % de la prima contra incendios o 20 euros por cada inmueble sin seguro.",
+    "Las pensiones contributivas suben un 3,5 % y las mínimas y no contributivas, entre un 8,8 % y un 14,2 %.",
+    "El billete de autobús de Alcalá a Sevilla sigue en 1,80 euros, y en 0,73 con tarjeta, hasta el 30 de junio.",
+    "Las empresas y los autónomos no tienen que usar todavía programas de facturación VeriFactu."
    ],
    "body": [
-    "El Servicio Público de Empleo Estatal (SEPE) reserva a Alcalá de Guadaíra hasta 214.249 euros para contratar a personas en paro en labores de reconstrucción tras los temporales de 2026. La cifra figura en el <a href='https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27599' target='_blank' rel='noopener'>Real Decreto 1108/2026</a>, publicado este jueves 31 de diciembre en el Boletín Oficial del Estado (BOE).",
-    "La ayuda todavía no está concedida. El Ayuntamiento debe solicitarla y presentar una memoria con las obras o servicios, sus objetivos y los puestos que quiere cubrir. Si otros municipios piden menos de lo que tienen asignado, Alcalá podría recibir hasta 42.850 euros más. Ese sobrante se repartirá por orden de llegada de las solicitudes.",
-    "## El único municipio de Sevilla en este reparto",
-    "El anexo del decreto incluye 25 municipios, 22 andaluces y tres extremeños. Alcalá de Guadaíra es el único de la provincia de Sevilla. Son localidades que se quedaron fuera de un primer decreto, aprobado en julio con 50 millones de euros.",
-    "Cada municipio parte de un mínimo de 11.124 euros. El resto se calcula con el coste de los daños sufridos, que pesa la mitad, la población de 2025 y el paro registrado a 31 de marzo de 2026. En noviembre, último dato publicado, Alcalá tenía <a href='#paro-noviembre-2026-alcala-5768'>5.768 personas en paro</a>.",
-    "El decreto no detalla qué daños se han valorado en cada localidad. En Alcalá, <a href='https://www.alcaladeguadaira.es/noticias/9308/balance-provisional-de-la-borrasca-leonardo-en-alcala-de-guadaira' target='_blank' rel='noopener'>la borrasca Leonardo</a> derribó en febrero tres pinos en Oromana, sin causar daños según el balance municipal. La crecida del Guadaíra obligó además a cortar unas horas el tráfico en el puente de la A-392.",
-    "## Quién podrá trabajar",
-    "Los contratos serán para personas inscritas como demandantes en los servicios públicos de empleo. Durarán entre tres y seis meses, a jornada completa o a media jornada como mínimo. La subvención cubre el salario que marque el convenio y la cotización de la empresa a la Seguridad Social. No sirve para ocupar puestos estructurales del Ayuntamiento.",
-    "En los puestos cualificados tendrán preferencia quienes busquen su primera experiencia laboral. En los demás, los menores de 30 años con baja cualificación y los mayores de 52. Después contará la antigüedad como demandante de empleo.",
-    "Es una ayuda distinta de <a href='#activa-t-joven-2027-ayuntamiento-alcala-11-contratos-jovenes-junta-plazo-15-febrero'>los 11 contratos para jóvenes</a> que financia la Junta de Andalucía. El Ayuntamiento puede pedirlos hasta el 15 de febrero.",
-    "<span class='howto'><b>Qué falta.</b> El Ayuntamiento tendrá un mes para pedir la ayuda desde el día siguiente a la entrada en vigor del decreto. El SEPE dispondrá de cuatro meses, también desde la entrada en vigor, para resolver. Si la concede, pagará todo por adelantado y los contratos deberán empezar en los doce meses siguientes. La selección se hará con ofertas en los servicios de empleo, en el portal Empléate o por otra vía que elija el Ayuntamiento.</span>"
+    "Alcalá de Guadaíra aplica desde este viernes, 1 de enero de 2027, una nueva ordenanza de la tasa de bomberos, con cuotas más altas. Ese mismo día suben las pensiones y se abre el plazo de las ayudas de la Junta para víctimas de violencia de género. El precio del autobús metropolitano a Sevilla no cambia hasta el verano.",
+    "## La tasa de bomberos",
+    "En los inmuebles con seguro, <a href='#tasa-bomberos-2027-ordenanza-definitiva-10-por-ciento-seguro-20-euros'>la nueva tasa municipal</a> es el 10 % de la prima contra incendios y la ingresa la aseguradora. En los seguros multirriesgo solo cuenta la mitad de la prima. El porcentaje es el doble del que fijaba la ordenanza anterior, en vigor desde 2025. El propietario de un inmueble sin seguro tendrá que presentar una autoliquidación de 20 euros entre el 15 de mayo y el 15 de julio.",
+    "Las obras de vivienda protegida pagan un 95 % menos por ocupar la vía pública con vallas o andamios. Las empresas que quieran la bonificación por crear empleo en el impuesto de actividades económicas deben pedirla en enero o febrero.",
+    "## Pensiones",
+    "Las pensiones contributivas y las de Clases Pasivas <a href='#pensiones-2027-subida-3-5-minimas-no-contributivas-ayuda-junta-201-euros-alcala'>suben un 3,5 %</a>. La mínima para quien tiene 65 años o más y no tiene cónyuge queda en 14.266 euros al año, y las no contributivas, en 10.045. La Junta sumará a estas últimas un pago único de 201,64 euros en el primer trimestre. No hay que solicitar ninguna de las subidas.",
+    "## Transporte",
+    "Ir de Alcalá a Sevilla en los autobuses del Consorcio <a href='#descuentos-transporte-publico-2027-alcala-autobuses-consorcio-junta-primer-semestre'>sigue costando 1,80 euros con billete sencillo y 0,73 con tarjeta</a> durante el primer semestre. Se mantienen el descuento general del 40 % en abonos y tarjetas, el viaje gratis para los menores de 15 años y el 50 % de rebaja para jóvenes de hasta 30 con la Tarjeta Joven.",
+    "## Ayudas y autónomos",
+    "Las <a href='#ayudas-iam-2027-victimas-violencia-genero-solicitud-1-enero'>ayudas del Instituto Andaluz de la Mujer</a> para víctimas de violencia de género se pueden pedir desde hoy y durante todo el año, con 2,25 millones de euros para Andalucía. Quien empiece como autónomo entre octubre de 2026 y abril de 2027 tendrá que esperar al 3 de mayo para solicitar <a href='#ayudas-nuevos-autonomos-junta-2027-5000-euros-plazo-3-mayo-30-junio'>los 5.000 o 3.800 euros de la Junta</a>.",
+    "Lo que no llega este año es VeriFactu, el reglamento de los programas de facturación. Las sociedades debían cumplirlo desde este 1 de enero y <a href='#verifactu-aplazado-octubre-2028-autonomos-modulos-plazo-31-diciembre-alcala'>el plazo se ha ampliado hasta antes del 6 de octubre de 2028</a>.",
+    "## Un presupuesto pendiente",
+    "El Ayuntamiento empieza el año con las cuentas de 2026 prorrogadas. El Pleno aprobó de forma inicial <a href='#presupuesto-2027-aprobado-pleno-oposicion-abandona-salon'>el presupuesto de 2027, de 161 millones,</a> el 22 de diciembre, y se puede reclamar contra él durante 15 días hábiles. El gobierno municipal prevé la aprobación definitiva en enero.",
+    "<span class='howto'><b>Fechas de 2027.</b> Bonificación por empleo en el impuesto de actividades económicas: enero y febrero. Ayudas a nuevos autónomos: del 3 de mayo al 30 de junio. Tasa de bomberos sin seguro: del 15 de mayo al 15 de julio. <b>Festivos locales.</b> Viernes 4 de junio y martes 21 de septiembre. El Día de Andalucía pasa al lunes 1 de marzo.</span>"
    ],
    "seo": [
-    "sepe-ayuda-alcala-contratar-parados-temporales",
-    "SEPE: 214.249 € para contratar a parados en Alcalá",
-    "Alcalá de Guadaíra podrá pedir al SEPE hasta 214.249 euros para contratar a personas desempleadas en labores de reconstrucción tras los temporales.",
+    "cambios-1-enero-2027-alcala",
+    "Qué cambia en Alcalá el 1 de enero de 2027",
+    "Nueva tasa de bomberos, subida de las pensiones, precio del autobús a Sevilla y ayudas: lo que cambia en Alcalá de Guadaíra desde el 1 de enero de 2027.",
     [
-     "SEPE",
-     "empleo en Alcalá de Guadaíra",
-     "borrasca Leonardo",
-     "Real Decreto 1108/2026",
-     "subvenciones",
-     "desempleo"
+     "tasa de bomberos",
+     "pensiones 2027",
+     "Consorcio de Transporte",
+     "ayudas de la Junta",
+     "VeriFactu",
+     "presupuesto municipal 2027"
     ]
    ]
   },
@@ -652,6 +626,98 @@ window.EP = {
    ]
   },
   {
+   "id": "zalo-bio-alverde-huerto-ecologico-ceip-angeles-martin-mateo-visita",
+   "sec": "alcala",
+   "kicker": "Inclusión",
+   "iso": "2027-01-01",
+   "hora": "07:13",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Asociación ZALO (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1143143502060982&set=pcb.1143161545392511",
+   "title": "ZALO y el colegio Ángeles Martín Mateo de Alcalá comparten una jornada en el huerto ecológico de Bio-Alverde",
+   "sub": "Plantaron semilleros e hicieron bolsas aromáticas en la finca de Montequinto que gestiona la empresa de inserción de Cáritas",
+   "caption": "Participantes en la visita de la Asociación ZALO y el colegio Ángeles Martín Mateo a las instalaciones de Bio-Alverde.",
+   "foto": "zalo-bio-alverde-huerto-ecologico-visita-2026-fb.jpg",
+   "fotocredito": "Facebook de la Asociación ZALO",
+   "claves": [
+    "La Asociación ZALO, de Alcalá de Guadaíra, ha visitado el huerto ecológico de Bio-Alverde con alumnado del colegio público Ángeles Martín Mateo.",
+    "Los participantes prepararon semilleros y elaboraron bolsas aromáticas con productos naturales.",
+    "Bio-Alverde es una empresa de inserción sin ánimo de lucro impulsada por Cáritas Diocesana de Sevilla."
+   ],
+   "body": [
+    "La Asociación ZALO, entidad de Alcalá de Guadaíra que trabaja con personas con discapacidad, ha visitado el huerto ecológico de Bio-Alverde junto a alumnado del colegio público Ángeles Martín Mateo. Lo contó el miércoles 30 de diciembre de 2026 en su perfil de Facebook, sin precisar el día de la salida ni el número de participantes.",
+    "El grupo conoció cómo funciona el huerto, preparó y plantó semilleros y elaboró bolsas aromáticas con productos naturales. La jornada se dedicó a la agricultura ecológica y al respeto por el medio ambiente. La asociación la relaciona también con la inclusión y la transición a la vida adulta, y agradece al colegio y a Bio-Alverde la experiencia compartida.",
+    "## Un huerto que da empleo",
+    "Bio-Alverde es <a href='https://bioalverde.com/' target='_blank' rel='noopener'>una empresa de inserción sin ánimo de lucro</a> que impulsa Cáritas Diocesana de Sevilla. Su objetivo es dar trabajo a personas en situación o riesgo de exclusión social. El huerto está en Montequinto, en Dos Hermanas, junto a la estación de metro Olivar de Quintos. La finca tiene 30 hectáreas, según <a href='https://www.upo.es/diario/cultura-social/2022/10/bioalverde-consumo-mas-justo-saludable/' target='_blank' rel='noopener'>la Universidad Pablo de Olavide</a>, que presentó con la empresa un programa conjunto en 2022.",
+    "La empresa organiza visitas guiadas para colegios, entidades y particulares. Los grupos pueden pedirlas a partir de diez personas, y suelen hacerse los jueves por la mañana.",
+    "## Otras actividades de ZALO",
+    "El alumnado del programa de Transición a la Vida Adulta de la asociación aprendió en noviembre a estampar tazas, gorras y tejidos. ZALO también ha participado este otoño en <a href='#zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion'>un programa de remo y piragüismo en el Guadalquivir</a>, y estuvo en <a href='#dia-personas-discapacidad-encuentro-intergeneracional-mesa-capacidades'>el encuentro entre mayores y niños</a> del Día de las Personas con Discapacidad.",
+    "<span class='howto'><b>Visitar el huerto de Bio-Alverde.</b> Avenida Condes de Ibarra, s/n, Montequinto (Dos Hermanas). Grupos de diez personas o más: formulario en <a href='https://bioalverde.com/visita-el-huerto/' target='_blank' rel='noopener'>su web</a>, con una propuesta de fecha. Particulares: lista de interesados para las visitas guiadas, que suelen ser un sábado al mes. Teléfono del huerto: 686 322 595.</span>"
+   ],
+   "seo": [
+    "zalo-colegio-angeles-martin-mateo-bio-alverde",
+    "ZALO y un colegio de Alcalá visitan un huerto ecológico",
+    "La Asociación ZALO y alumnado del colegio Ángeles Martín Mateo de Alcalá de Guadaíra visitan el huerto ecológico de Bio-Alverde, la empresa de Cáritas.",
+    [
+     "Asociación ZALO",
+     "CEIP Ángeles Martín Mateo",
+     "Bio-Alverde",
+     "agricultura ecológica",
+     "inclusión",
+     "discapacidad"
+    ]
+   ]
+  },
+  {
+   "id": "sepe-214249-euros-alcala-contratar-desempleados-temporales-2026-real-decreto-1108",
+   "sec": "economia",
+   "kicker": "Empleo",
+   "iso": "2026-12-31",
+   "hora": "22:11",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "BOE",
+   "fuente_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27599",
+   "title": "El SEPE reserva a Alcalá hasta 214.249 euros para contratar a parados tras los temporales de 2026",
+   "sub": "El Ayuntamiento tiene que pedir la ayuda, que paga sueldos y cotizaciones de contratos de tres a seis meses en labores de reconstrucción",
+   "caption": "El río Guadaíra, crecido junto al Puente durante la borrasca Leonardo, en febrero de 2026.",
+   "foto": "rio-guadaira-crecida-puente-borrasca-leonardo-febrero-2026-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Un real decreto publicado en el BOE el 31 de diciembre de 2026 asigna a Alcalá de Guadaíra hasta 214.249 euros para contratar a personas desempleadas.",
+    "La cantidad puede crecer en otros 42.850 euros si queda dinero sin pedir por otros municipios.",
+    "El Ayuntamiento tendrá un mes para solicitarla desde que el decreto entre en vigor.",
+    "Los vecinos en paro no tienen que hacer ningún trámite por ahora."
+   ],
+   "body": [
+    "El Servicio Público de Empleo Estatal (SEPE) reserva a Alcalá de Guadaíra hasta 214.249 euros para contratar a personas en paro en labores de reconstrucción tras los temporales de 2026. La cifra figura en el <a href='https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27599' target='_blank' rel='noopener'>Real Decreto 1108/2026</a>, publicado este jueves 31 de diciembre en el Boletín Oficial del Estado (BOE).",
+    "La ayuda todavía no está concedida. El Ayuntamiento debe solicitarla y presentar una memoria con las obras o servicios, sus objetivos y los puestos que quiere cubrir. Si otros municipios piden menos de lo que tienen asignado, Alcalá podría recibir hasta 42.850 euros más. Ese sobrante se repartirá por orden de llegada de las solicitudes.",
+    "## El único municipio de Sevilla en este reparto",
+    "El anexo del decreto incluye 25 municipios, 22 andaluces y tres extremeños. Alcalá de Guadaíra es el único de la provincia de Sevilla. Son localidades que se quedaron fuera de un primer decreto, aprobado en julio con 50 millones de euros.",
+    "Cada municipio parte de un mínimo de 11.124 euros. El resto se calcula con el coste de los daños sufridos, que pesa la mitad, la población de 2025 y el paro registrado a 31 de marzo de 2026. En noviembre, último dato publicado, Alcalá tenía <a href='#paro-noviembre-2026-alcala-5768'>5.768 personas en paro</a>.",
+    "El decreto no detalla qué daños se han valorado en cada localidad. En Alcalá, <a href='https://www.alcaladeguadaira.es/noticias/9308/balance-provisional-de-la-borrasca-leonardo-en-alcala-de-guadaira' target='_blank' rel='noopener'>la borrasca Leonardo</a> derribó en febrero tres pinos en Oromana, sin causar daños según el balance municipal. La crecida del Guadaíra obligó además a cortar unas horas el tráfico en el puente de la A-392.",
+    "## Quién podrá trabajar",
+    "Los contratos serán para personas inscritas como demandantes en los servicios públicos de empleo. Durarán entre tres y seis meses, a jornada completa o a media jornada como mínimo. La subvención cubre el salario que marque el convenio y la cotización de la empresa a la Seguridad Social. No sirve para ocupar puestos estructurales del Ayuntamiento.",
+    "En los puestos cualificados tendrán preferencia quienes busquen su primera experiencia laboral. En los demás, los menores de 30 años con baja cualificación y los mayores de 52. Después contará la antigüedad como demandante de empleo.",
+    "Es una ayuda distinta de <a href='#activa-t-joven-2027-ayuntamiento-alcala-11-contratos-jovenes-junta-plazo-15-febrero'>los 11 contratos para jóvenes</a> que financia la Junta de Andalucía. El Ayuntamiento puede pedirlos hasta el 15 de febrero.",
+    "<span class='howto'><b>Qué falta.</b> El Ayuntamiento tendrá un mes para pedir la ayuda desde el día siguiente a la entrada en vigor del decreto. El SEPE dispondrá de cuatro meses, también desde la entrada en vigor, para resolver. Si la concede, pagará todo por adelantado y los contratos deberán empezar en los doce meses siguientes. La selección se hará con ofertas en los servicios de empleo, en el portal Empléate o por otra vía que elija el Ayuntamiento.</span>"
+   ],
+   "seo": [
+    "sepe-ayuda-alcala-contratar-parados-temporales",
+    "SEPE: 214.249 € para contratar a parados en Alcalá",
+    "Alcalá de Guadaíra podrá pedir al SEPE hasta 214.249 euros para contratar a personas desempleadas en labores de reconstrucción tras los temporales.",
+    [
+     "SEPE",
+     "empleo en Alcalá de Guadaíra",
+     "borrasca Leonardo",
+     "Real Decreto 1108/2026",
+     "subvenciones",
+     "desempleo"
+    ]
+   ]
+  },
+  {
    "id": "nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido",
    "sec": "hermandades",
    "kicker": "Hermandad de la Amargura",
@@ -662,7 +728,7 @@ window.EP = {
    "src": "El Panadero",
    "fuente_url": "https://www.youtube.com/watch?v=W9l8zUWYSf8&t=24s",
    "title": "El Niño Dios de la Amargura, una imagen pensada para un salón, abre las procesiones de 2027 en Alcalá",
-   "sub": "Sale el sábado 2 de enero a las 17.00 de San Sebastián, llevado por niños de varias hermandades; hay un 65 % de probabilidad de lluvia ese día",
+   "sub": "Sale el sábado 2 de enero a las 17.00 de San Sebastián, llevado por niños de varias hermandades; hay un 80 % de probabilidad de lluvia ese día",
    "caption": "El Niño Dios de la Hermandad de la Amargura, en su paso, en una salida anterior por el centro de Alcalá.",
    "foto": "nino-dios-amargura-procesion-infantil-alcala-fb.jpg",
    "fotocredito": "Jacobo Díaz / Facebook de la Hermandad de la Amargura",
@@ -678,7 +744,7 @@ window.EP = {
     "Portillo compara la procesión con las cruces de mayo que organizan otras hermandades. Bajo el paso irán dos cuadrillas de niños, que vienen de distintas hermandades. Este año se ha incorporado otra niña. La organización ha intentado que nadie se quede fuera, aunque la altura lo ha impedido en un par de casos.",
     "La música será de la Banda Juvenil de la Centuria Romana Macarena, que ha tocado en todas las ediciones. El primer año acordaron un precio y la hermandad puso además bocadillos de filete para los músicos, recuerda el promotor. El grupo joven de la hermandad se encarga de organizar el cortejo.",
     "## Pendientes de la lluvia",
-    "La Agencia Estatal de Meteorología (AEMET) da un 65 % de probabilidad de lluvia para el sábado, concentrada a partir del mediodía, en la predicción elaborada el 31 de diciembre. La hermandad no había anunciado cambios en su perfil de Facebook la noche del jueves.",
+    "La Agencia Estatal de Meteorología (AEMET) da un 80 % de probabilidad de lluvia para el sábado, concentrada a partir del mediodía, en la predicción elaborada la noche del 31 de diciembre. La hermandad no había anunciado cambios en su perfil de Facebook a primera hora de este viernes.",
     "El sábado hay otra cita a la misma hora, <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que sale de San Mateo. El domingo 3 será el turno de la procesión infantil del Dulce Nombre, incluida en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía del fin de semana</a>.",
     "<span class='howto'><b>Recorrido.</b> Parroquia de San Sebastián (17.00), San Sebastián, plaza de la Almazara, Mairena, La Plazuela, Gutiérrez de Alba, Canalejas y Méndez, San Sebastián y casa hermandad (20.00), según el cartel. <b>Para participar.</b> Los niños pueden ir en el cortejo con cirio o varita, sean o no hermanos. Hay que apuntarse en el WhatsApp 674 09 26 97 o en la casa hermandad, en el horario del belén.</span>"
    ],
@@ -694,7 +760,9 @@ window.EP = {
      "Centuria Romana Macarena",
      "parroquia de San Sebastián"
     ]
-   ]
+   ],
+   "actualizada": "2027-01-01T07:13",
+   "destacado": true
   },
   {
    "id": "cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17",
@@ -756,7 +824,7 @@ window.EP = {
    "claves": [
     "Alcalá de Guadaíra celebró las Precampanadas el miércoles 30 de diciembre de 2026 en la plaza del Duque.",
     "Los asistentes acompañaron el ensayo de las campanadas con gusanitos en vez de uvas, según la alcaldesa, Ana Isabel Jiménez.",
-    "La música vuelve a la calle este jueves 31, desde las 16.30, en La Plazuela y la plaza del Cabildo, y también en Parque Centro."
+    "La última cita de la música en la calle de los hosteleros es el 6 de enero de 2027, a las 18.00, en la plaza del Cabildo."
    ],
    "body": [
     "Alcalá de Guadaíra despidió 2026 un día antes de tiempo. La plaza del Duque acogió el miércoles 30 de diciembre las Precampanadas, una fiesta con música en directo y un ensayo de las campanadas en el que los gusanitos sustituyeron a las uvas, según ha publicado la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook.",
@@ -764,10 +832,10 @@ window.EP = {
     "## Dos horas y media de música antes del ensayo",
     "El programa anunciado empezaba hacia las 18.00 y fijaba las campanadas a las 20.30. En el cartel figuraban <a href='#precampanadas-2027-alcala-30-diciembre-plaza-duque-horario-uvas-20-30'>Yanyo, SHDW, Adolf López y Alex Atienza</a>, además de invitados sorpresa, con 30.000 vatios de sonido. Lo firmaban el Ayuntamiento y Party Revive.",
     "La fiesta forma parte del <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa municipal de Navidad</a>, que reúne más de 50 actividades gratuitas y acaba con los Reyes Magos.",
-    "## Este jueves, más música en la calle",
-    "La tarde de Nochevieja tiene otra ración de música, esta vez a cargo de los hosteleros. «Alcalá suena a Navidad» empieza a las 16.30 en La Plazuela y la plaza del Cabildo. En Parque Centro, el cartel da esa misma hora y la agenda municipal, las 17.00. La Agencia Estatal de Meteorología (AEMET) da cielo despejado para este jueves, con una máxima de 17 grados y sin probabilidad de lluvia.",
+    "## La música sigue el día de Reyes",
+    "Los hosteleros tenían programada otra ración de música para la tarde de Nochevieja, en La Plazuela, la plaza del Cabildo y Parque Centro. <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> se despide el miércoles 6 de enero, a las 18.00, en la plaza del Cabildo.",
     "El calendario sigue el fin de semana con el Cartero Real de la Hermandad del Soberano Poder y dos procesiones del Niño Jesús. Los Heraldos Reales salen el lunes 4 de enero y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata de Reyes</a>, el martes 5.",
-    "<span class='howto'><b>Lo que viene.</b> Jueves 31 de diciembre: música en La Plazuela y la plaza del Cabildo, 16.30, y en Parque Centro, 17.00 según la agenda municipal. Sábado 2 de enero, 17.00: procesión del Niño Dios de la Amargura y Cartero Real del Soberano Poder. Domingo 3, 12.30: «Sones de Cabalgata» en La Plazuela. Los horarios completos, con belenes y farmacias, están en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Nochevieja al domingo</a>.</span>"
+    "<span class='howto'><b>Lo que viene.</b> Sábado 2 de enero, 17.00: procesión del Niño Dios de la Amargura y Cartero Real del Soberano Poder. Domingo 3, 12.30: «Sones de Cabalgata» en La Plazuela. Los horarios completos, con belenes y farmacias, están en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Año Nuevo al domingo</a>.</span>"
    ],
    "seo": [
     "precampanadas-2027-alcala-cronica-plaza-duque",
@@ -780,7 +848,8 @@ window.EP = {
      "Ana Isabel Jiménez",
      "Nochevieja 2026"
     ]
-   ]
+   ],
+   "actualizada": "2027-01-01T07:13"
   },
   {
    "id": "ayudas-nuevos-autonomos-junta-2027-5000-euros-plazo-3-mayo-30-junio",
@@ -805,7 +874,7 @@ window.EP = {
     "La provincia de Sevilla dispone de 11.460.577 de los 50 millones de euros."
    ],
    "body": [
-    "La Junta de Andalucía dará en 2027 ayudas de 5.000 o 3.800 euros a quienes empiecen a trabajar como autónomos en Alcalá de Guadaíra entre el 1 de octubre de 2026 y el 30 de abril de 2027. La convocatoria, válida para toda la comunidad, se publica este jueves, 31 de diciembre, en el Boletín Oficial de la Junta de Andalucía (BOJA).",
+    "La Junta de Andalucía dará en 2027 ayudas de 5.000 o 3.800 euros a quienes empiecen a trabajar como autónomos en Alcalá de Guadaíra entre el 1 de octubre de 2026 y el 30 de abril de 2027. La convocatoria, válida para toda la comunidad, se publicó el jueves, 31 de diciembre, en el Boletín Oficial de la Junta de Andalucía (BOJA).",
     "Las solicitudes se presentarán del 3 de mayo al 30 de junio de 2027, solo por vía electrónica. El plazo se cerrará antes si se acaba el dinero. No hay concurso entre solicitudes: se atienden según llegan, si cumplen los requisitos.",
     "## Cuánto se cobra",
     "La cantidad es fija y depende de la edad y el sexo. Son 5.000 euros para las mujeres menores de 35 años y los hombres menores de 30. A partir de esas edades, la ayuda es de 3.800 euros. La edad que cuenta es la del día en que se presenta la solicitud.",
@@ -816,7 +885,7 @@ window.EP = {
     "También hace falta un plan de viabilidad, con una previsión de beneficios antes de impuestos en todos los años que abarque.",
     "La ayuda obliga a seguir como autónomo doce meses seguidos desde el día de la solicitud. En ese tiempo se puede trabajar también por cuenta ajena, pero como máximo durante una cuarta parte del periodo. Quien no cumpla tendrá que devolver el dinero.",
     "La Junta tiene cuatro meses para resolver cada petición. Si no contesta en ese tiempo, se entiende denegada.",
-    "Los autónomos tienen otra fecha este mismo jueves: acaba <a href='#verifactu-aplazado-octubre-2028-autonomos-modulos-plazo-31-diciembre-alcala'>el plazo para renunciar al sistema de módulos en 2027 o volver a él</a>.",
+    "El jueves 31 de diciembre terminó también <a href='#verifactu-aplazado-octubre-2028-autonomos-modulos-plazo-31-diciembre-alcala'>el plazo para renunciar al sistema de módulos en 2027 o volver a él</a>.",
     "<span class='howto'><b>Ayudas a nuevos autónomos 2027.</b> Inicio de la actividad: del 1 de octubre de 2026 al 30 de abril de 2027. Solicitudes: del 3 de mayo al 30 de junio de 2027, en la sede electrónica de la Junta. Cuantía: 5.000 euros (mujeres menores de 35 y hombres menores de 30) o 3.800 euros (resto). Texto completo en <a href='https://www.juntadeandalucia.es/boja/2026/251/4' target='_blank' rel='noopener'>el BOJA número 251</a>.</span>"
    ],
    "seo": [
@@ -831,7 +900,8 @@ window.EP = {
      "RETA",
      "empleo"
     ]
-   ]
+   ],
+   "actualizada": "2027-01-01T07:13"
   },
   {
    "id": "santo-entierro-igualas-costaleros-2027-16-23-enero-triunfo-soledad-buena-muerte",
@@ -923,8 +993,7 @@ window.EP = {
      "parroquia de San Sebastián",
      "Navidad 2026"
     ]
-   ],
-   "destacado": true
+   ]
   },
   {
    "id": "que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero",
@@ -935,36 +1004,35 @@ window.EP = {
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "src": "El Panadero",
-   "title": "Qué hacer en Alcalá de Nochevieja al domingo: música, belenes, procesiones y farmacias de noche",
-   "sub": "La Plazuela, el Cabildo y Parque Centro tienen música este jueves por la tarde; el sábado coinciden dos cortejos a las 17.00",
+   "title": "Qué hacer en Alcalá de Año Nuevo al domingo: procesiones, concierto, belenes y farmacias de noche",
+   "sub": "El sábado coinciden dos cortejos a las 17.00, con un 80 % de probabilidad de lluvia ese día; el domingo hay concierto en La Plazuela",
    "caption": "Pantalla con el mensaje «Feliz 2027» en las Precampanadas de la plaza del Duque, el 30 de diciembre de 2026.",
    "foto": "feliz-2027-pantalla-plaza-duque-alcala-fb.jpg",
    "fotocredito": "Facebook de Ana Isabel Jiménez",
    "claves": [
-    "Este jueves 31 de diciembre de 2026 hay música en la calle en Alcalá de Guadaíra desde las 16.30.",
+    "El viernes 1 de enero de 2027 cierran al menos cinco de los belenes de Alcalá de Guadaíra.",
     "El sábado 2 de enero de 2027, a las 17.00, salen el Niño Dios de la Amargura y el Cartero Real del Soberano Poder.",
     "El domingo 3 toca la Banda Académica en La Plazuela, a las 12.30, y el Dulce Nombre sale a las 18.30.",
-    "La AEMET da un 65 % de probabilidad de lluvia para el sábado y un 35 % para el domingo."
+    "La AEMET da un 80 % de probabilidad de lluvia para el sábado, a partir del mediodía, y un 35 % para el domingo."
    ],
    "body": [
-    "Alcalá de Guadaíra tiene música en la calle este jueves, 31 de diciembre de 2026, y dos procesiones del Niño Jesús, un Cartero Real y un concierto en el fin de semana del 2 y 3 de enero. El viernes, Año Nuevo, cierran al menos cinco de los belenes. Esta guía reúne horarios, lugares y farmacias de noche.",
-    "La Agencia Estatal de Meteorología (AEMET) prevé cielo despejado el jueves y el viernes, con máximas de 17 y 15 grados. La mínima de Año Nuevo será de cuatro. Para el sábado da un 65 % de probabilidad de lluvia, a partir del mediodía, y para el domingo, un 35 %.",
-    "## Jueves 31: tarde de música",
-    "<a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela y en la plaza del Cabildo. En La Plazuela actúa RqueR hasta las 20.30, según la agenda municipal de turismo. En Parque Centro, esa agenda anuncia a Singa & Olé y DJ Yanyo de 17.00 a 21.00; el cartel de los hosteleros pone el inicio a las 16.30.",
-    "Quien vaya a un cotillón tiene unos consejos del 1-1-2 de Andalucía: comprobar que el local cumple el aforo, localizar las salidas de emergencia al entrar, no encender bengalas dentro y guardar la entrada por si hay que reclamar.",
+    "Alcalá de Guadaíra tiene dos procesiones del Niño Jesús, un Cartero Real y un concierto gratuito en el fin de semana del 2 y 3 de enero de 2027. Este viernes, Año Nuevo, cierran al menos cinco de los belenes. Esta guía reúne horarios, lugares y farmacias de noche.",
+    "La Agencia Estatal de Meteorología (AEMET) no prevé lluvia este viernes, con 15 grados de máxima y cuatro de mínima. Para el sábado da un 80 % de probabilidad de lluvia, a partir del mediodía, y para el domingo, un 35 %. La predicción es de la noche del 31 de diciembre.",
+    "## Viernes 1: misa de la Borriquita",
+    "La Hermandad de la Borriquita celebra su misa mensual a las 12.00 en la parroquia de San Agustín, según ha publicado en su perfil de Facebook. El jueves por la tarde estaba programada <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>la música de «Alcalá suena a Navidad»</a>, que vuelve el día de Reyes a la plaza del Cabildo.",
     "## Sábado 2: Niño Dios y Cartero Real",
     "La Amargura saca <a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>al Niño Dios</a> a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. A la misma hora arranca en Pablo VI <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recibe a los niños desde las 16.00 en San Mateo y vuelve a las 20.30.",
     "## Domingo 3: concierto y Dulce Nombre",
     "La Banda Académica de Nuestra Señora del Águila ofrece a las 12.30 «Sones de Cabalgata» en La Plazuela, gratis. A las 18.30 sale de San Sebastián la procesión infantil del <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>Dulce Nombre de Jesús</a>, que entra a las 19.45. Un Rey Mago y una charanga recorren el centro comercial Parque Guadaíra el sábado y el domingo, de 18.00 a 20.00.",
-    "<span class='howto'><b>Belenes.</b> Ayuntamiento: jueves, 10.00-14.00; reabre el lunes 4. Rosario (casa de hermandad): 11.00-13.00 y 18.00-20.30; cierra el día 1. Dulce Nombre: jueves, 18.30-20.30; domingo, 11.30-13.30; cierra el viernes y el sábado. Consejo (Nuestra Señora del Águila, 30): 11.30-13.30 y 18.00-20.00; cierra la tarde del jueves, el viernes y la tarde del domingo. Emanuel (Antonio Mairena, 60): 17.00-20.00; cierra el día 1. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata (Mairena, 27 y 36)</a>: horario comercial.</span>",
-    "<span class='howto'><b>Farmacias de noche.</b> Jueves 31: Mairena, 28 (955 683 984). Viernes 1: plaza del Paraíso, 4 (955 683 392). Sábado 2: Madueño de los Aires, 39 (955 686 504). Domingo 3: Reyes Católicos, s/n (955 686 872).</span>"
+    "<span class='howto'><b>Belenes.</b> Ayuntamiento: cerrado el viernes y el fin de semana; reabre el lunes 4, 10.00-14.00. Rosario (casa de hermandad): 11.00-13.00 y 18.00-20.30; cierra el día 1. Dulce Nombre: domingo, 11.30-13.30; cierra el viernes y el sábado. Consejo (Nuestra Señora del Águila, 30): 11.30-13.30 y 18.00-20.00; cierra el viernes y la tarde del domingo. Emanuel (Antonio Mairena, 60): 17.00-20.00; cierra el día 1. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata (Mairena, 27 y 36)</a>: horario comercial.</span>",
+    "<span class='howto'><b>Farmacias de noche.</b> Viernes 1: plaza del Paraíso, 4 (955 683 392). Sábado 2: Madueño de los Aires, 39 (955 686 504). Domingo 3: Reyes Católicos, s/n (955 686 872).</span>"
    ],
    "seo": [
     "que-hacer-alcala-nochevieja-ano-nuevo",
-    "Qué hacer en Alcalá en Nochevieja y Año Nuevo 2027",
-    "Música desde las 16.30, belenes, procesiones y farmacias de noche en Alcalá de Guadaíra, del jueves 31 de diciembre al domingo 3 de enero de 2027.",
+    "Qué hacer en Alcalá en Año Nuevo y el 2 y 3 de enero",
+    "Procesiones del Niño Jesús, Cartero Real, concierto, belenes abiertos y farmacias de noche en Alcalá de Guadaíra, del 1 al 3 de enero de 2027.",
     [
-     "Nochevieja 2026",
+     "Cartero Real",
      "Año Nuevo 2027",
      "agenda de Alcalá",
      "farmacias de guardia",
@@ -972,7 +1040,7 @@ window.EP = {
      "Hermandad de la Amargura"
     ]
    ],
-   "actualizada": "2026-12-31T22:11"
+   "actualizada": "2027-01-01T07:13"
   },
   {
    "id": "junta-gobierno-30-diciembre-2026-intermodal-montecarmelo-toldos-medina-haro-furgoneta-bomberos",
@@ -1092,7 +1160,7 @@ window.EP = {
    "body": [
     "El Cartero Real de la Hermandad del Soberano Poder recorrerá el sábado 2 de enero de 2027 la barriada de Pablo VI, en Alcalá de Guadaíra, para recoger las cartas de los niños a los Reyes Magos. Estará a las 16.00 en la parroquia de San Mateo, en la avenida Princesa Sofía, y el cortejo se pondrá en marcha a las 17.00.",
     "Según ha publicado la hermandad en su perfil de Facebook, participarán unas 60 personas, con beduinos y una charanga. Hay dos paradas previstas para entregar las cartas: la Asociación de Vecinos Primero de Mayo, a las 17.30, y la Asociación de Vecinos Hienipa, a las 19.00.",
-    "La hermandad ya recorrió la barriada el 13 de diciembre con <a href='#soberano-poder-xxx-recogida-alimentos-pablo-vi-caritas-cartero-real'>su recogida de alimentos</a>. El 2 de enero, también a las 17.00, sale de San Sebastián <a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>la procesión del Niño Dios de la Amargura</a>. La Agencia Estatal de Meteorología da para ese día un 65 % de probabilidad de lluvia, a partir del mediodía.",
+    "La hermandad ya recorrió la barriada el 13 de diciembre con <a href='#soberano-poder-xxx-recogida-alimentos-pablo-vi-caritas-cartero-real'>su recogida de alimentos</a>. El 2 de enero, también a las 17.00, sale de San Sebastián <a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>la procesión del Niño Dios de la Amargura</a>. La Agencia Estatal de Meteorología da para ese día un 80 % de probabilidad de lluvia, a partir del mediodía, según la predicción de la noche del 31.",
     "<span class='howto'><b>Primer tramo, 17.00.</b> Avenida Princesa Sofía, avenida Purísima Concepción, Samaria, Escultor Pineda Calderón, Vicente Aleixandre y A. V. Primero de Mayo. <b>Segundo tramo, 18.30.</b> Vicente Aleixandre, Federico García Lorca, Betsabé, Picuda, Rapazalla, Félix Rodríguez de la Fuente, Pico Limón y A. V. Hienipa. <b>Regreso.</b> Alcalá y Henke, Picuda, Morón, José García Alcalareño, Nuestro Padre Jesús del Soberano Poder, Jorge Guillén y parroquia, a las 20.30. El texto de la hermandad fija la salida de este último tramo a las 19.30 y el cartel, a las 20.00.</span>"
    ],
    "seo": [
@@ -1108,7 +1176,7 @@ window.EP = {
      "Navidad en Alcalá"
     ]
    ],
-   "actualizada": "2026-12-31T22:11"
+   "actualizada": "2027-01-01T07:13"
   },
   {
    "id": "dulce-nombre-cartel-75-aniversario-presentado-cabrera-lasso-de-la-vega",
@@ -1346,7 +1414,7 @@ window.EP = {
    "src": "Agencia Tributaria",
    "fuente_url": "https://sede.agenciatributaria.gob.es/Sede/iva/sistemas-informaticos-facturacion-verifactu/nota-informativa-ampliacion-plazo-adaptacion-facturacion.html",
    "title": "VeriFactu no llega el 1 de enero: empresas y autónomos de Alcalá tienen hasta octubre de 2028",
-   "sub": "Este jueves, 31 de diciembre, acaba el plazo extraordinario para entrar o salir del sistema de módulos en 2027",
+   "sub": "El plazo extraordinario para entrar o salir del sistema de módulos en 2027 terminó el jueves, 31 de diciembre",
    "caption": "Fechas de la adaptación a VeriFactu y del plazo de módulos, con datos del BOE y de la Agencia Tributaria.",
    "foto": "verifactu-plazos-2028-modulos-grafico.jpg",
    "fotocredito": "Gráfico de El Panadero",
@@ -1354,18 +1422,18 @@ window.EP = {
    "claves": [
     "Empresas y autónomos deberán tener adaptados sus programas de facturación antes del 6 de octubre de 2028.",
     "La fecha anterior era el 1 de enero de 2027 para las sociedades y el 1 de julio para el resto.",
-    "El plazo para renunciar a los módulos en 2027, o volver a ellos, termina el 31 de diciembre de 2026."
+    "El plazo para renunciar a los módulos en 2027, o volver a ellos, terminó el 31 de diciembre de 2026."
    ],
    "body": [
-    "Las empresas y los autónomos de Alcalá de Guadaíra no tendrán que usar programas de facturación adaptados a VeriFactu el 1 de enero de 2027. La Agencia Tributaria informa de que el plazo se amplía y de que los sistemas deberán estar listos antes del 6 de octubre de 2028.",
+    "Las empresas y los autónomos de Alcalá de Guadaíra no tienen que usar todavía, desde el 1 de enero de 2027, programas de facturación adaptados a VeriFactu. La Agencia Tributaria informa de que el plazo se amplía y de que los sistemas deberán estar listos antes del 6 de octubre de 2028.",
     "El cambio está en el Real Decreto-ley 43/2026, de 24 de noviembre, <a href='https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24701' target='_blank' rel='noopener'>publicado en el Boletín Oficial del Estado (BOE)</a> y ya convalidado. Hasta ahora, las sociedades debían cumplir desde el 1 de enero de 2027 y el resto de los obligados, desde el 1 de julio.",
     "## Qué es VeriFactu",
     "Es el nombre con el que se conoce el reglamento de los sistemas informáticos de facturación. Exige que los programas guarden un registro de cada factura que no se pueda alterar. Las facturas llevarán además un código QR.",
     "La norma retrasa la adaptación para que coincida con la implantación de la factura electrónica obligatoria entre empresas y profesionales.",
-    "## Los módulos, hasta este jueves",
+    "## Los módulos, plazo cerrado",
     "El mismo decreto mantiene en 2027 los límites que permiten a los pequeños autónomos tributar por módulos, el sistema de estimación objetiva. Son 250.000 euros de ingresos al año en general y 125.000 cuando se factura a empresas y profesionales. Las actividades agrícolas, ganaderas y forestales tienen su propio límite.",
-    "Como esos topes se han fijado a final de año, el decreto abrió un plazo especial para renunciar a los módulos en 2027 o para anular una renuncia anterior. Termina el jueves 31 de diciembre de 2026. Afecta también a los regímenes simplificado y agrario del IVA. Las renuncias presentadas desde el 6 de noviembre valen, aunque se pueden cambiar hasta ese día.",
-    "<span class='howto'><b>Fechas.</b> Módulos: renuncias y revocaciones para 2027, hasta el 31 de diciembre de 2026. VeriFactu: programas adaptados antes del 6 de octubre de 2028. <b>Consultas.</b> Sede electrónica de la Agencia Tributaria, sede.agenciatributaria.gob.es.</span>"
+    "Como esos topes se han fijado a final de año, el decreto abrió un plazo especial para renunciar a los módulos en 2027 o para anular una renuncia anterior. Terminó el jueves 31 de diciembre de 2026. Afectaba también a los regímenes simplificado y agrario del IVA. Las renuncias presentadas desde el 6 de noviembre valen, aunque se podían cambiar hasta ese día.",
+    "<span class='howto'><b>Fechas.</b> Módulos: renuncias y revocaciones para 2027, terminaron el 31 de diciembre de 2026. VeriFactu: programas adaptados antes del 6 de octubre de 2028. <b>Consultas.</b> Sede electrónica de la Agencia Tributaria, sede.agenciatributaria.gob.es.</span>"
    ],
    "seo": [
     "verifactu-aplazado-2028-autonomos-modulos-alcala",
@@ -1379,7 +1447,8 @@ window.EP = {
      "factura electrónica",
      "estimación objetiva"
     ]
-   ]
+   ],
+   "actualizada": "2027-01-01T07:13"
   },
   {
    "id": "alcala-nos-importa-alcala-recupera-vivienda-programa-27-31-alquiler-350-euros-sorteo",
@@ -2054,7 +2123,7 @@ window.EP = {
     "## Otras citas del miércoles",
     "La asociación Al-Guadaíra Diversa había convocado a las 19.00, en la misma plaza y junto al banco arcoíris, su tercera quedada para el colectivo LGTBIQA+ y quien quisiera sumarse. A las 20.30, la Hermandad del Dulce Nombre presentaba en la parroquia de San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
     "El jueves 31 la música vuelve a la calle desde las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, con <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>el programa de los hosteleros para la tarde de Nochevieja</a>.",
-    "<span class='howto'><b>Próximas citas.</b> Jueves 31 de diciembre, 16.30: música en La Plazuela y la plaza del Cabildo; Parque Centro, 17.00 según la agenda municipal. Los horarios de los actos, belenes y farmacias están en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Nochevieja al domingo</a>.</span>"
+    "<span class='howto'><b>Próximas citas.</b> Jueves 31 de diciembre, 16.30: música en La Plazuela y la plaza del Cabildo; Parque Centro, 17.00 según la agenda municipal. Los horarios de los actos, belenes y farmacias están en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Año Nuevo al domingo</a>.</span>"
    ],
    "seo": [
     "precampanadas-2027-alcala-plaza-duque-horario",
@@ -2512,7 +2581,7 @@ window.EP = {
     "Sí quiere que los componentes tengan dónde seguir. «Que nadie que quiera seguir haciendo carnavales se quede sin eso», afirmó. García cree que el relevo juvenil puede salir de la comparsa infantil del colegio Antonio Machado, que el año pasado demostró, según él, que puede funcionar por su cuenta.",
     "## La chirigota infantil",
     "Los más pequeños ensayan desde julio. A principios de diciembre tenían montados la presentación, dos pasodobles y el popurrí, y les faltaban los cuplés. Su cita es la gala infantil del Carnaval de Alcalá, repartida entre el viernes 22 y el domingo 24 de enero, el mismo fin de semana en que la comparsa juvenil actúa en Cádiz.",
-    "El Panadero contó a comienzos de mes <a href='#escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo'>los ensayos de la agrupación del colegio San Mateo</a>, que este año pasa de chirigota a comparsa y tiene a la juvenil como referencia. El Carnaval de Alcalá empieza el 8 de enero con la Merienda Cantera, según <a href='#carnaval-alcala-2027-calendario-fechas-horarios-pregon-concurso-desfile'>el calendario de la Asociación Alcalareña de Carnaval</a>.",
+    "El Panadero contó a comienzos de mes los ensayos de la agrupación del colegio San Mateo, que este año pasa de chirigota a comparsa y tiene a la juvenil como referencia. El Carnaval de Alcalá empieza el 8 de enero con la Merienda Cantera, según <a href='#carnaval-alcala-2027-calendario-fechas-horarios-pregon-concurso-desfile'>el calendario de la Asociación Alcalareña de Carnaval</a>.",
     "<span class='howto'><b>Fechas.</b> Sábado 23 de enero de 2027: «La última hoja», novena actuación de la sesión juvenil en el Gran Teatro Falla. Viernes 22 de enero, desde las 16.00, y domingo 24, desde las 15.00: gala infantil del Carnaval de Alcalá de Guadaíra. Horarios pendientes de confirmar por la asociación.</span>"
    ],
    "seo": [
@@ -2945,38 +3014,38 @@ window.EP = {
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "src": "El Panadero",
-   "title": "La semana en Alcalá, día a día: música de Nochevieja, Cartero Real y dos procesiones del Niño Jesús",
-   "sub": "La Amargura y el Soberano Poder salen el sábado 2 de enero a las 17.00; la probabilidad de lluvia ese día es del 65 %",
+   "title": "La semana en Alcalá, día a día: Cartero Real, dos procesiones del Niño Jesús y concierto en La Plazuela",
+   "sub": "La Amargura y el Soberano Poder salen el sábado 2 de enero a las 17.00; la probabilidad de lluvia ese día es del 80 %",
    "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra iluminada, en la plaza del Duque, en una imagen difundida en la Navidad de 2026.",
    "foto": "ayuntamiento-alcala-plaza-duque-navidad-2026-fb.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
    "claves": [
-    "La música de Nochevieja empieza el jueves 31 de diciembre de 2026 a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro.",
+    "La Banda Académica toca gratis en La Plazuela el domingo 3 de enero de 2027, a las 12.30.",
     "La Amargura saca al Niño Dios el sábado 2 de enero de 2027, a las 17.00, la misma hora a la que sale el Cartero Real del Soberano Poder.",
     "El Dulce Nombre sale el domingo 3 a las 18.30.",
-    "La AEMET da un 65 % de probabilidad de lluvia para el sábado 2 y un 35 % para el domingo 3."
+    "La AEMET da un 80 % de probabilidad de lluvia para el sábado 2, a partir del mediodía, y un 35 % para el domingo 3."
    ],
    "body": [
-    "Alcalá de Guadaíra termina 2026 con música en la calle la tarde de Nochevieja, un día después de <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>las Precampanadas de la plaza del Duque</a>. El año nuevo empieza con dos procesiones del Niño Jesús, un Cartero Real y un concierto en La Plazuela, los días 2 y 3 de enero de 2027. La semana arrancó con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo.",
-    "La predicción que la Agencia Estatal de Meteorología (AEMET) elaboró la tarde del jueves 31 da cielo despejado y un 0 % de probabilidad de lluvia para Nochevieja y Año Nuevo. El sábado 2 de enero sube al 65 %, a partir del mediodía, y el domingo 3 queda en el 35 %. La máxima será de 15 grados el viernes, 18 el sábado y 19 el domingo, con una mínima de cuatro en Año Nuevo.",
+    "Alcalá de Guadaíra empieza 2027 con dos procesiones del Niño Jesús, un Cartero Real y un concierto en La Plazuela, los días 2 y 3 de enero. La semana arrancó con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo y siguió con <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>las Precampanadas de la plaza del Duque</a>.",
+    "La predicción que la Agencia Estatal de Meteorología (AEMET) elaboró la noche del jueves 31 no prevé lluvia en Año Nuevo. Para el sábado 2 de enero da un 80 % de probabilidad de lluvia, a partir del mediodía, y para el domingo 3, un 35 %. La máxima será de 15 grados el viernes, 18 el sábado y 19 el domingo, con una mínima de cuatro en Año Nuevo.",
     "## Lunes 28 y martes 29",
     "El lunes, las trabajadoras de la ayuda a domicilio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>estaban llamadas por CCOO a manifestarse</a> desde Servicios Sociales hasta el Ayuntamiento. La Biblioteca Editor José Manuel Lara tenía previsto por la mañana un torneo infantil de ajedrez según <a href='https://www.turismoalcaladeguadaira.es/agenda/'>la agenda municipal de turismo</a>.",
     "El martes por la tarde, el sorteo ante notario en el Auditorio Riberas del Guadaíra <a href='#sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala'>dio adjudicatarios provisionales a las 107 viviendas</a>. La Cabalgata de Reyes Magos había fijado para el martes y el miércoles la entrega de trajes, según publicó en su Facebook.",
     "## Miércoles 30: cuentos, cartel y Precampanadas",
     "La biblioteca tenía previstos por la mañana los talleres de cuentos navideños del narrador Diego Magdaleno. A las 20.30, la Hermandad del Dulce Nombre presentó en San Sebastián <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>el cartel de su 75.º aniversario</a>.",
     "La plaza del Duque acogió por la tarde las Precampanadas, con música en directo y <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>gusanitos en lugar de uvas</a>. La asociación Al-Guadaíra Diversa había convocado allí a las 19.00 su tercera quedada para el colectivo LGTBIQA+ y quien quisiera sumarse, junto al banco arcoíris.",
-    "## Jueves 31: música y último día del Zacatín",
-    "La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> empieza a las 16.30 en La Plazuela, la plaza del Cabildo y Parque Centro, según el cartel de los hosteleros. La agenda de turismo sitúa a las 17.00 la actuación de Parque Centro, con el grupo Singa & Olé y DJ Yanyo, y anuncia a RqueR en La Plazuela hasta las 20.30. Ese jueves acaba también el plazo para optar a las 84 viviendas de alquiler del Zacatín.",
+    "## Jueves 31: música y fin de plazo del Zacatín",
+    "El jueves por la tarde estaba anunciada <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>la música en la calle de «Alcalá suena a Navidad»</a>, desde las 16.30 en La Plazuela y la plaza del Cabildo y también en Parque Centro. El programa vuelve a la plaza del Cabildo el día de Reyes, a las 18.00. El jueves acabó además el plazo garantizado para optar a las 84 viviendas de alquiler del Zacatín.",
     "## Fin de semana del 2 y 3 de enero",
     "<a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>La procesión del Niño Dios de la Amargura</a> sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También a las 17.00 sale de San Mateo <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recorre Pablo VI y regresa a las 20.30.",
     "El domingo, a las 12.00, el CD Alcalá juega <a href='#cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17'>sin público en Mairena del Alcor</a>. A las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de Cabalgata». A las 18.30 sale de la parroquia de San Sebastián la procesión infantil del Dulce Nombre de Jesús, con el coro de la hermandad. Pasa por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba, y entra a las 19.45.",
     "El centro comercial Parque Guadaíra ha programado un pasacalles con un Rey Mago y una charanga el sábado y el domingo, de 18.00 a 20.00. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
-    "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): lunes 4 de enero, 17.00-19.00. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata</a> (calle Mairena, 27 y 36): horario comercial. Más horarios y farmacias de noche, en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Nochevieja al domingo</a>. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero. «Pequeño formato», colectiva en el salón Talavera de la Casa de la Cultura, 11.00-14.00 y 18.00-21.00, hasta el 10 de enero.</span>"
+    "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): lunes 4 de enero, 17.00-19.00. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata</a> (calle Mairena, 27 y 36): horario comercial. Más horarios y farmacias de noche, en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Año Nuevo al domingo</a>. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero. «Pequeño formato», colectiva en el salón Talavera de la Casa de la Cultura, 11.00-14.00 y 18.00-21.00, hasta el 10 de enero.</span>"
    ],
    "seo": [
     "agenda-alcala-guadaira-28-diciembre-3-enero",
     "Agenda de Alcalá del 28 de diciembre al 3 de enero",
-    "Qué hacer en Alcalá de Guadaíra hasta el 3 de enero: música de Nochevieja, Cartero Real, procesiones del Niño Jesús, conciertos y belenes abiertos.",
+    "Qué hacer en Alcalá de Guadaíra hasta el 3 de enero de 2027: Cartero Real, dos procesiones del Niño Jesús, concierto en La Plazuela y belenes abiertos.",
     [
      "agenda de Alcalá",
      "Navidad 2026",
@@ -2986,7 +3055,7 @@ window.EP = {
      "Diego Magdaleno"
     ]
    ],
-   "actualizada": "2026-12-31T22:11"
+   "actualizada": "2027-01-01T07:13"
   },
   {
    "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
@@ -3425,7 +3494,7 @@ window.EP = {
     "## De dónde viene la multa",
     "La sanción la impuso el Tribunal Administrativo de Recursos Contractuales de Andalucía, un órgano de la Junta. En una resolución del 15 de diciembre <a href='#hotel-oromana-tribunal-inadmite-tercer-recurso-multa-1500-euros'>rechazó el tercer recurso contra la concesión</a>, presentado por Iniciativas Sociales Productivas S.L., y apreció «temeridad manifiesta».",
     "El Ayuntamiento informó de la decisión el miércoles 23 de diciembre. En esa nota, Rivas defendió que el objetivo es avanzar en un procedimiento que permita renovar y ampliar el hotel, con las condiciones de la concesión «claramente definidas».",
-    "El mismo tribunal había estimado en parte el recurso anterior. El 18 de noviembre <a href='#hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion'>anuló varios apartados de los pliegos</a> por falta de claridad, y el Ayuntamiento tuvo que corregirlos y abrir otro plazo.",
+    "El mismo tribunal había estimado en parte el recurso anterior. El 18 de noviembre anuló varios apartados de los pliegos por falta de claridad, y el Ayuntamiento tuvo que corregirlos y abrir otro plazo.",
     "## El Museo y los molinos",
     "Las otras dos licitaciones que cita Vox también se han repetido. La primera convocatoria para ampliar el Museo quedó desierta y el Ayuntamiento <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>la ha vuelto a sacar por 1,16 millones de euros</a>. Tampoco hubo ofertas en 2025 para reparar los molinos de San Juan y del Realaje, que <a href='#molinos-san-juan-realaje-licitacion-235452-euros-8-enero'>han vuelto a concurso por 235.452 euros</a>.",
     "Vox ya había criticado al gobierno por el hotel y el Museo a principios de diciembre. Rivas <a href='#vox-plan-turismo-oromana-museo-rivas-responde-cuestiones-tecnicas'>atribuyó entonces los problemas a cuestiones técnicas</a>, recordó que los pliegos los redactan los servicios municipales y acusó a la oposición de «mala fe».",
@@ -3686,33 +3755,33 @@ window.EP = {
    "elaboracion": "ia",
    "src": "Asociación de Hosteleros de Alcalá (Facebook)",
    "fuente_url": "https://www.facebook.com/photo.php?fbid=1587271093436076&set=pb.100064596016661.-2207520000&type=3",
-   "title": "Música en La Plazuela, el Cabildo y Parque Centro para la tarde de Nochevieja en Alcalá",
-   "sub": "Los hosteleros programan actuaciones el 31 de diciembre a las 16.30 y el día de Reyes a las 18.00; RqueR toca en La Plazuela",
+   "title": "«Alcalá suena a Navidad» vuelve a la plaza del Cabildo el día de Reyes, tras la música de Nochevieja",
+   "sub": "Los hosteleros programan la última cita de la calle para el miércoles 6 de enero, a las 18.00",
    "caption": "Cartel de «Alcalá suena a Navidad», el programa de música en la calle de la Asociación de Hosteleros de Alcalá.",
    "foto": "alcala-suena-a-navidad-hosteleros-2026-cartel-fb.jpg",
    "fotocredito": "Facebook de la Asociación de Hosteleros de Alcalá",
    "encuadre": "contain",
    "claves": [
-    "La tarde del 31 de diciembre de 2026 habrá música desde las 16.30 en La Plazuela y la plaza del Cabildo de Alcalá de Guadaíra, y también en Parque Centro.",
-    "El 6 de enero de 2027, a las 18.00, la música vuelve a la Plaza del Cabildo.",
-    "La agenda municipal anuncia a RqueR en La Plazuela, hasta las 20.30, y a Singa & Olé y DJ Yanyo en Parque Centro, de 17.00 a 21.00."
+    "El programa «Alcalá suena a Navidad» termina el miércoles 6 de enero de 2027, a las 18.00, en la plaza del Cabildo de Alcalá de Guadaíra.",
+    "La música de Nochevieja estaba fijada para las 16.30 del 31 de diciembre en La Plazuela, la plaza del Cabildo y Parque Centro.",
+    "La agenda municipal anunciaba a RqueR en La Plazuela y a Singa & Olé y DJ Yanyo en Parque Centro."
    ],
    "body": [
-    "La Asociación de Hosteleros de Alcalá de Guadaíra ha programado música en la calle para la tarde del jueves 31 de diciembre de 2026, en La Plazuela, la Plaza del Cabildo y Parque Centro. El cartel da las 16.30 para los tres sitios; la agenda municipal retrasa Parque Centro a las 17.00. El programa se llama «Alcalá suena a Navidad», lleva el logotipo del Ayuntamiento y se ha publicado en el perfil de Facebook de la asociación.",
-    "El mismo programa estaba fijado también para la tarde de Nochebuena, el jueves 24. El cartel añade una última cita el miércoles 6 de enero de 2027, a las 18.00, solo en la Plaza del Cabildo.",
+    "La Asociación de Hosteleros de Alcalá de Guadaíra ha programado para el miércoles 6 de enero de 2027, a las 18.00, la última cita de «Alcalá suena a Navidad», su programa de música en la calle. Será en la plaza del Cabildo. El cartel, publicado en el perfil de Facebook de la asociación, lleva el logotipo del Ayuntamiento.",
+    "Las dos tandas anteriores estaban fijadas para las tardes de Nochebuena y Nochevieja, el 24 y el 31 de diciembre, en La Plazuela, la plaza del Cabildo y Parque Centro. El cartel daba las 16.30 para los tres sitios; la agenda municipal retrasaba Parque Centro a las 17.00.",
     "## Dónde suena la música",
-    "Cada punto va unido a los bares de la zona. En La Plazuela participan La Nueva Boba, Plazuela 4 y Karnivora. En la Plaza del Cabildo, Bliss, que repite el día de Reyes. En Parque Centro, New Central Park. El cartel no indica quién actúa, pero la agenda municipal de turismo anuncia a RqueR en La Plazuela, de 16.30 a 20.30, y a Singa & Olé y DJ Yanyo en Parque Centro, de 17.00 a 21.00.",
+    "Cada punto va unido a los bares de la zona. En la plaza del Cabildo participa Bliss, que repite el día de Reyes. En La Plazuela figuraban La Nueva Boba, Plazuela 4 y Karnivora, y en Parque Centro, New Central Park. El cartel no indica quién actúa. Para Nochevieja, la agenda municipal de turismo anunciaba a RqueR en La Plazuela y a Singa & Olé y DJ Yanyo en Parque Centro.",
     "La Plaza del Cabildo es uno de los dos espacios del centro que el Ayuntamiento ha abierto para estas fiestas antes de acabar las obras. <a href='#la-mina-abierta-navidad-alcaldesa-pp-garantias-seguridad'>La calle La Mina y la plaza</a> se pueden usar durante la Navidad y los trabajos se reanudarán después de Reyes.",
     "## Las Precampanadas, un día antes",
     "La plaza del Duque acogió el miércoles 30 de diciembre <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>la fiesta municipal de las Precampanadas</a>, con gusanitos en lugar de uvas. Forma parte del <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa de más de 50 actividades gratuitas de Navidad</a>.",
-    "La Agencia Estatal de Meteorología (AEMET) da para el jueves 31 cielo despejado, una máxima de 17 grados y un 0 % de probabilidad de lluvia, según la predicción elaborada la noche del 30.",
+    "La Agencia Estatal de Meteorología (AEMET) da para el miércoles 6 cielo despejado, una máxima de 21 grados y un 0 % de probabilidad de lluvia, según la predicción elaborada la noche del 31.",
     "El 6 de enero, la música del Cabildo coincide con la Cabalgata ReyeSilos, que recorre Alcalá de 17.00 a 21.00 y pasa por la plaza de Cervantes, La Plata y la plaza del Paraíso, según <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>los recorridos publicados por el Ayuntamiento</a>.",
-    "<span class='howto'><b>Alcalá suena a Navidad:</b> jueves 31 de diciembre, 16.30, en La Plazuela (La Nueva Boba, Plazuela 4 y Karnivora), Plaza del Cabildo (Bliss) y Parque Centro (New Central Park; 17.00 según la agenda municipal); miércoles 6 de enero, 18.00, Plaza del Cabildo (Bliss).</span>"
+    "<span class='howto'><b>Alcalá suena a Navidad.</b> Última cita: miércoles 6 de enero de 2027, 18.00, plaza del Cabildo (Bliss).</span>"
    ],
    "seo": [
     "musica-nochevieja-alcala-plazuela-cabildo-hosteleros",
-    "Nochevieja en Alcalá: música en la calle el 31",
-    "Los hosteleros de Alcalá de Guadaíra programan música el 31 de diciembre a las 16.30 en La Plazuela, el Cabildo y Parque Centro, y el 6 de enero.",
+    "Música el día de Reyes en la plaza del Cabildo de Alcalá",
+    "«Alcalá suena a Navidad», el programa de música en la calle de los hosteleros de Alcalá de Guadaíra, acaba el 6 de enero de 2027 en la plaza del Cabildo.",
     [
      "Nochevieja 2026",
      "Asociación de Hosteleros de Alcalá",
@@ -3722,7 +3791,7 @@ window.EP = {
      "Precampanadas"
     ]
    ],
-   "actualizada": "2026-12-31T07:14"
+   "actualizada": "2027-01-01T07:13"
   },
   {
    "id": "tasa-bomberos-2027-ordenanza-definitiva-10-por-ciento-seguro-20-euros",
@@ -4270,7 +4339,7 @@ window.EP = {
     "Según la nota municipal, el tribunal considera que el escrito no contenía argumentos para impugnar el anuncio y aprecia «temeridad manifiesta». Por eso no entra en el fondo del asunto y aplica la sanción prevista en la Ley de Contratos del Sector Público.",
     "La consecuencia práctica es que el procedimiento no se detiene. El Ayuntamiento no tiene que modificar las condiciones ni volver a una fase anterior, como sí ocurrió con los dos primeros recursos.",
     "## Los dos recursos anteriores",
-    "El mismo tribunal estimó en parte <a href='#hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion'>el segundo recurso el 18 de noviembre</a>. Anuló los apartados que puntuaban las inversiones adicionales de los aspirantes, porque no explicaban con claridad cómo se convertían en puntos, y ordenó suprimir las mejoras libres. El Ayuntamiento corrigió los pliegos y <a href='#hotel-oromana-tercera-licitacion-concesion-plazo-18-enero'>sacó la concesión por tercera vez</a> en diciembre.",
+    "El mismo tribunal estimó en parte el segundo recurso el 18 de noviembre. Anuló los apartados que puntuaban las inversiones adicionales de los aspirantes, porque no explicaban con claridad cómo se convertían en puntos, y ordenó suprimir las mejoras libres. El Ayuntamiento corrigió los pliegos y <a href='#hotel-oromana-tercera-licitacion-concesion-plazo-18-enero'>sacó la concesión por tercera vez</a> en diciembre.",
     "Vox ha criticado estos retrasos y los atribuye a la falta de planificación del gobierno municipal. El delegado de Turismo, Christopher Rivas (Andalucía Por Sí), <a href='#vox-plan-turismo-oromana-museo-rivas-responde-cuestiones-tecnicas'>ha defendido que se debían a cuestiones técnicas</a>.",
     "Tras la nueva resolución, Rivas afirma en la nota que «el objetivo municipal es avanzar en un procedimiento de contratación que permita renovar y ampliar el Hotel Oromana», con las condiciones de la concesión «claramente definidas».",
     "## Qué pasa a partir de ahora",
@@ -5083,7 +5152,7 @@ window.EP = {
     "La Semana Santa de 2027 cae en marzo. El Jueves Santo es el día 25 y el Domingo de Resurrección, el 28.",
     "## Las otras hermandades con fecha",
     "La Amargura se suma a las corporaciones que ya han publicado sus convocatorias. <a href='#costaleros-2027-cautivo-soberano-poder-igualas-ensayos-enero'>El Cautivo y el Soberano Poder</a> igualan entre el 13 y el 17 de enero, y el Perdón, los domingos 17 y 24. El Santo Entierro <a href='#santo-entierro-igualas-costaleros-2027-16-23-enero-triunfo-soledad-buena-muerte'>iguala sus tres pasos el 16 y el 23 de enero</a>.",
-    "Antes, la hermandad tiene en la calle otra cita: la procesión del Niño Dios, el sábado 2 de enero a las 17.00, que figura en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Nochevieja al domingo</a>.",
+    "Antes, la hermandad tiene en la calle otra cita: la procesión del Niño Dios, el sábado 2 de enero a las 17.00, que figura en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Año Nuevo al domingo</a>.",
     "<span class='howto'><b>Costaleros de la Amargura 2027.</b> Cristo del Amor: igualá, jueves 21 de enero, 20.30; ensayo, sábado 6 de marzo, 16.30; mudás, jueves 18 y martes 30 de marzo, 21.00. Virgen de la Amargura: igualá, viernes 22 de enero, 20.30; ensayos, jueves 18 y miércoles 24 de febrero, 20.45; mudás, jueves 11 y martes 30 de marzo, 21.00.</span>"
    ],
    "seo": [
@@ -5218,7 +5287,7 @@ window.EP = {
     "La fecha del sorteo no está fijada. La aprobará en los próximos días el Consejo de Administración de VIVE Alcalá, según el Ayuntamiento. Será un acto público ante notario y se retransmitirá en directo por internet. No hace falta asistir ni confirmar nada para participar.",
     "## Cómo se reparten las inscripciones",
     "La lista más numerosa es la del cupo general de empadronados y asimilados, con 1.907 inscripciones. La de no empadronados tiene 253. En el cupo de movilidad reducida hay 19 de empadronados y asimilados y dos de no empadronados. Están en el <a href='https://vivealcaladeguadaira.sedelectronica.es/board' target='_blank' rel='noopener'>tablón de anuncios de la sede electrónica de VIVE Alcalá</a>.",
-    "Las <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>listas provisionales, publicadas el 1 de diciembre</a>, sumaban 2.163 inscripciones, 18 menos. VIVE Alcalá asegura que ha atendido 63 solicitudes de subsanación, por documentación nueva, errores o aclaraciones, y que ha hecho 32 rectificaciones de oficio. También ha habido renuncias, de las que no ha dado la cifra.",
+    "Las listas provisionales, publicadas el 1 de diciembre, sumaban 2.163 inscripciones, 18 menos. VIVE Alcalá asegura que ha atendido 63 solicitudes de subsanación, por documentación nueva, errores o aclaraciones, y que ha hecho 32 rectificaciones de oficio. También ha habido renuncias, de las que no ha dado la cifra.",
     "## Dos posibles duplicidades, según Alcalá Nos Importa",
     "El grupo municipal Alcalá Nos Importa afirma en una nota de prensa que ha detectado dos posibles duplicidades en las listas definitivas, en las que coinciden el nombre, los apellidos y las cuatro cifras visibles del DNI. Admite que pueden ser errores administrativos y pide una revisión completa antes del sorteo.",
     "«¿Cómo es posible que, después de un periodo de alegaciones y revisión, nos encontremos con estas incidencias?», plantea su portavoz, José Luis Roldán. La formación añade que no ha recibido respuesta a <a href='#ani-impugna-listados-vpo-mar-mediterraneo-auditoria'>la impugnación de las listas provisionales</a> que registró el 7 de diciembre. La nota municipal no menciona ese escrito.",
@@ -7332,6 +7401,7 @@ window.EP = {
    "body": [
     "Alcalá de Guadaíra tendrá tres cabalgatas de Reyes Magos y un cortejo de Heraldos Reales entre el 4 y el 6 de enero de 2027. El Ayuntamiento ha publicado los horarios y los recorridos tras reunir a las entidades organizadoras con la Policía Local, Protección Civil, la empresa municipal Aira y los servicios de tráfico y equipamientos urbanos.",
     "La reunión, que el Ayuntamiento llama «Plan Caramelos», la presidió la delegada de Fiestas Mayores, Rocío Bastida (PSOE). En ella se trataron los recorridos, los dispositivos de seguridad y limpieza, los cortes de tráfico, los aparcamientos, la altura de los cables, el apoyo sanitario y las inspecciones previas. El Ayuntamiento no ha detallado todavía los cortes ni las zonas donde se prohibirá aparcar.",
+    "La Agencia Estatal de Meteorología (AEMET) no espera lluvia para la Cabalgata: da un 5 % de probabilidad el lunes 4 y un 0 % el martes 5 y el miércoles 6, con máximas de entre 20 y 22 grados. Es la predicción elaborada la noche del 31 de diciembre.",
     "## Lunes 4: los Heraldos Reales",
     "El cortejo a caballo de la Asociación Amigos de los Reyes Magos sale a las 18.30 de la plaza del Derribo. Pasa por José Lafita, plaza del Duque, La Mina, Cervantes, la Plazuela, Mairena, Santa Ana, San Sebastián, plaza de la Almazara y Pepe Luces. Llega a la Casa de la Cultura a las 20.30.",
     "## Martes 5: la Cabalgata de Reyes Magos",
@@ -7355,7 +7425,8 @@ window.EP = {
      "Navidad 2026",
      "Rocío Bastida"
     ]
-   ]
+   ],
+   "actualizada": "2027-01-01T07:13"
   },
   {
    "id": "pleno-ordenanza-cesion-espacios-municipales-pp-dia-constitucion",
@@ -7429,7 +7500,7 @@ window.EP = {
     "La propuesta consiste en que el Ayuntamiento compre viviendas de protección oficial (VPO) ya construidas. La ley permite a la administración adelantarse a otros compradores cuando un propietario pone a la venta un piso protegido, una vez cumplidos los años en que no puede venderlo.",
     "## Los números de Roldán",
     "Roldán sostuvo en declaraciones a El Panadero que esa línea ya figuraba en el plan municipal de vivienda 2018-2023 y que el Ayuntamiento apenas la ha usado. Según sus datos, desde que Ana Isabel Jiménez es alcaldesa se han vendido 1.462 viviendas de este tipo y el Consistorio ha adquirido tres. «Si hubiéramos comprado nada más que la mitad, tendríamos 731 viviendas», afirmó.",
-    "El concejal cree que con la inversión prevista para las 191 viviendas protegidas en marcha se podrían haber comprado muchas más. La cifra equivale a la suma de las <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>107 en venta de Mar Mediterráneo</a> y las 84 de alquiler del Zacatín, las dos promociones de la empresa municipal Vive Alcalá.",
+    "El concejal cree que con la inversión prevista para las 191 viviendas protegidas en marcha se podrían haber comprado muchas más. La cifra equivale a la suma de las 107 en venta de Mar Mediterráneo y las 84 de alquiler del Zacatín, las dos promociones de la empresa municipal Vive Alcalá.",
     "El Pleno rechazó la otra moción del grupo, que pedía estudiar e incorporar a las cuentas de 2027 las medidas de <a href='#alcala-nos-importa-presupuesto-alternativo-2027-145-millones'>su presupuesto alternativo, «Cada euro cuenta»</a>. Roldán aseguró que no pretendía sustituir el documento del gobierno. Entre sus propuestas citó un intercambiador junto al cementerio, con aparcamientos disuasorios y lanzaderas para conectar los barrios con el tranvía, Sevilla, los hospitales y las universidades.",
     "## Vox pide menos impuestos y menos gasto",
     "Tampoco prosperó la moción de Vox. La concejala Carmen Loscertales explicó que planteaba reducir tasas e impuestos municipales y compensarlo con recortes en los gastos que no sean servicios directos a los vecinos, como los de marketing o las actividades que su grupo considera ideológicas. Criticó además que el gobierno no negocie los presupuestos con la oposición y que los aprobara en Junta de Gobierno el mismo día del Pleno.",
@@ -7475,7 +7546,7 @@ window.EP = {
    ],
    "body": [
     "Las empresas interesadas en rehabilitar y explotar el Hotel Oromana, en Alcalá de Guadaíra, pueden presentarse a la nueva licitación hasta el 18 de enero de 2027. El delegado de Turismo, Christopher Rivas (Andalucía Por Sí), informó de la apertura del proceso en el Pleno celebrado el martes 15 de diciembre de 2026.",
-    "Es la tercera vez que el Ayuntamiento saca la concesión. El Tribunal Administrativo de Recursos Contractuales de Andalucía <a href='#hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion'>estimó en parte un segundo recurso</a> el 18 de noviembre y ordenó corregir los pliegos y conceder un plazo completo a los candidatos.",
+    "Es la tercera vez que el Ayuntamiento saca la concesión. El Tribunal Administrativo de Recursos Contractuales de Andalucía estimó en parte un segundo recurso el 18 de noviembre y ordenó corregir los pliegos y conceder un plazo completo a los candidatos.",
     "## Qué ha cambiado en los pliegos",
     "El tribunal anuló los apartados que puntuaban las inversiones adicionales de los licitadores, porque no explicaban con claridad cómo se convertían esas cantidades en puntos. También mandó suprimir las mejoras libres y ajustar las condiciones técnicas a los criterios administrativos. La Junta de Gobierno aprobó los cambios a principios de diciembre.",
     "Rivas explicó la semana pasada, en declaraciones a El Panadero, que los dos recursos los presentó la misma empresa y que los pliegos los redactan los servicios municipales. Dijo entonces que <a href='#vox-plan-turismo-oromana-museo-rivas-responde-cuestiones-tecnicas'>confiaba en que esta licitación fuera la definitiva</a>. Vox atribuye los retrasos a la falta de planificación del gobierno municipal.",
@@ -9817,7 +9888,7 @@ window.EP = {
     "Vox Alcalá de Guadaíra ha responsabilizado a la alcaldesa, Ana Isabel Jiménez, y al teniente de alcaldesa y delegado de Turismo, Christopher Rivas (Andalucía por Sí), de los problemas de la concesión del Hotel Oromana y de la ampliación del Museo de la Ciudad. Rivas responde que se trata de cuestiones técnicas y acusa a la oposición de «mala fe».",
     "El portavoz de Vox, Pedro Navarro, sostiene que ambos episodios reflejan falta de planificación, perjudican la imagen turística de Alcalá y pueden crear inseguridad entre las empresas interesadas en invertir. Su partido promete elaborar un plan estratégico de turismo, centrado en el empleo y la actividad económica, si llega al gobierno municipal.",
     "## Los dos expedientes",
-    "En el caso del Hotel Oromana, el Tribunal Administrativo de Recursos Contractuales de Andalucía <a href='#hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion'>estimó en parte un segundo recurso contra los pliegos</a> de la concesión y obligó al Ayuntamiento a corregirlos y abrir otro plazo. La primera licitación de la ampliación del Museo quedó desierta, y el Ayuntamiento la <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>ha convocado de nuevo por 1,16 millones de euros</a>, unos 192.400 euros más que la anterior.",
+    "En el caso del Hotel Oromana, el Tribunal Administrativo de Recursos Contractuales de Andalucía estimó en parte un segundo recurso contra los pliegos de la concesión y obligó al Ayuntamiento a corregirlos y abrir otro plazo. La primera licitación de la ampliación del Museo quedó desierta, y el Ayuntamiento la <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>ha convocado de nuevo por 1,16 millones de euros</a>, unos 192.400 euros más que la anterior.",
     "## La respuesta del gobierno",
     "Rivas explicó en declaraciones a El Panadero que la reclamación del Hotel Oromana la presentó la misma empresa que la primera vez y que el tribunal pidió ahora con más claridad qué elementos cambiar. Los cambios se aprobaron la semana pasada en la Junta de Gobierno y el plazo para las empresas ya está abierto. «Confío en que sea el definitivo», afirmó.",
     "El delegado recordó que el tribunal es un órgano administrativo de la Junta, no un juzgado, y que los pliegos los redactaron los servicios municipales de Contratación y Vicesecretaría, con participación de otras áreas. «No somos los concejales los que nos ponemos a redactar los pliegos técnicos», sostuvo. Según Rivas, el proyecto prevé una inversión de unos 30 millones de euros y una concesión de cerca de 40 años; tras este plazo, el Ayuntamiento preseleccionará hasta cinco licitadores, que presentarán su proyecto.",
@@ -10181,7 +10252,7 @@ window.EP = {
     "## El caso de la concejala",
     "Fuster, delegada de Comercio, Juventud y Empleo, <a href='#paula-fuster-listado-vpo-mar-mediterraneo-pide-exclusion'>pidió por escrito salir del sorteo</a> después de que se conociera que figuraba en el listado provisional. Según su versión, se inscribió como demandante en septiembre de 2022, antes de formar parte de la corporación, y ya no tiene intención de optar a una vivienda protegida.",
     "El PP ha vuelto a cargar contra la concejala este miércoles 9 de diciembre en su perfil de Facebook. Sostiene que Fuster era demandante de vivienda protegida en 2025, cuando ya ocupaba su puesto en el gobierno municipal, y que cobra 45.500 euros al año. Ni el Ayuntamiento ni VIVE Alcalá se han pronunciado en público sobre el escrito de Alcalá Nos Importa.",
-    "Las listas provisionales se publicaron el 1 de diciembre con <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>un plazo de cinco días para alegar</a>. Las viviendas, todas de dos dormitorios, cuestan 115.000 euros, más 15.000 por la plaza de garaje y el trastero. Tras resolver las alegaciones, el Consejo de Administración de VIVE Alcalá debe fijar la fecha, el lugar y la hora del sorteo, que se hará ante notario."
+    "Las listas provisionales se publicaron el 1 de diciembre con un plazo de cinco días para alegar. Las viviendas, todas de dos dormitorios, cuestan 115.000 euros, más 15.000 por la plaza de garaje y el trastero. Tras resolver las alegaciones, el Consejo de Administración de VIVE Alcalá debe fijar la fecha, el lugar y la hora del sorteo, que se hará ante notario."
    ],
    "seo": [
     "alcala-nos-importa-impugna-listas-vpo-mar-mediterraneo",
@@ -11145,7 +11216,7 @@ window.EP = {
     "La reapertura llega catorce años después del cierre, en enero de 2012. Durante ese tiempo el complejo ha permanecido sin actividad hotelera.",
     "## Turismo y empleo",
     "Con 267 plazas, La Boticaria suma capacidad de alojamiento y de celebración de eventos a la oferta turística de Alcalá. AZZ Hoteles no ha detallado por ahora cuántos empleos generará la reapertura ni la inversión realizada para poner el edificio de nuevo en marcha.",
-    "La noticia coincide con otros movimientos en el sector hotelero de la ciudad, como el procedimiento abierto para el <a href='#hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion'>Hotel Oromana</a>, de titularidad municipal, cuyos pliegos de concesión ha vuelto a anular en parte el tribunal de contratos de la Junta.",
+    "La noticia coincide con otros movimientos en el sector hotelero de la ciudad, como el procedimiento abierto para el Hotel Oromana, de titularidad municipal, cuyos pliegos de concesión ha vuelto a anular en parte el tribunal de contratos de la Junta.",
     "<span class='howto'>Hacienda La Boticaria: reapertura prevista el 17 de marzo de 2027, gestionada por AZZ Hoteles. 130 habitaciones y suites, capacidad para 267 huéspedes. Las reservas ya están abiertas a través de la cadena hotelera.</span>"
    ],
    "seo": [
@@ -11505,7 +11576,7 @@ window.EP = {
    ],
    "body": [
     "Paula Fuster, concejala del PSOE en el Ayuntamiento de Alcalá de Guadaíra y delegada de Comercio, Juventud y Empleo, ha pedido por escrito que la excluyan del sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo, después de que se conociera que su nombre figura en el listado provisional de participantes.",
-    "Los listados provisionales de esta promoción de la empresa municipal Vive Alcalá se publicaron el martes 1 de diciembre, como <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>informó El Panadero</a>, con un plazo de cinco días para presentar alegaciones antes del sorteo.",
+    "Los listados provisionales de esta promoción de la empresa municipal Vive Alcalá se publicaron el martes 1 de diciembre, como informó El Panadero, con un plazo de cinco días para presentar alegaciones antes del sorteo.",
     "## La explicación de la concejala",
     "Fuster ha difundido un comunicado para explicar su situación. Según su versión, se inscribió en el registro de demandantes de vivienda protegida el 5 de septiembre de 2022, cuando todavía no pertenecía a la corporación municipal y antes de que se creara Vive Alcalá.",
     "La delegada sostiene que sus circunstancias personales han cambiado desde entonces y que no tiene intención de participar en ningún procedimiento de adjudicación de vivienda protegida. Por ese motivo, afirma, ha registrado un escrito en el que pide salir del listado provisional de Mar Mediterráneo y de todas las promociones futuras.",
@@ -11517,7 +11588,7 @@ window.EP = {
     "## Una promoción de 107 viviendas",
     "La promoción de Mar Mediterráneo es una de las dos que tiene en marcha Vive Alcalá, junto a las 84 viviendas en alquiler. La presencia de una integrante del gobierno municipal en el listado ha abierto la polémica en la ciudad.",
     "La exclusión que solicita Fuster tendrá que resolverse dentro del procedimiento de la promoción, antes de que se aprueben los listados definitivos y se celebre el sorteo. Vive Alcalá no ha informado todavía de la fecha del sorteo.",
-    "<span class='howto'>Los listados provisionales de las 107 viviendas protegidas de Mar Mediterráneo se publicaron el 1 de diciembre de 2026, con cinco días para presentar alegaciones. El detalle está en <a href='#vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones'>la información sobre los listados</a>.</span>"
+    "<span class='howto'>Los listados provisionales de las 107 viviendas protegidas de Mar Mediterráneo se publicaron el 1 de diciembre de 2026, con cinco días para presentar alegaciones.</span>"
    ],
    "seo": [
     "paula-fuster-sorteo-vpo-mar-mediterraneo-exclusion",
@@ -12361,379 +12432,6 @@ window.EP = {
      "FICA",
      "Ayuntamiento de Alcalá de Guadaíra",
      "campaña de Navidad"
-    ]
-   ]
-  },
-  {
-   "id": "vpo-107-viviendas-mar-mediterraneo-listados-provisionales-alegaciones",
-   "sec": "alcala",
-   "kicker": "Vivienda",
-   "iso": "2026-12-01",
-   "hora": "22:08",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=ztOnBdKdqD8&t=134s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Salen las listas provisionales de las 107 viviendas protegidas de Mar Mediterráneo: cinco días para alegar",
-   "sub": "Las viviendas de dos dormitorios costarán 115.000 euros más 15.000 de garaje y trastero; el sorteo será ante notario cuando haya lista definitiva",
-   "caption": "La alcaldesa, Ana Isabel Jiménez, en la presentación de una promoción de VIVE Alcalá, en una imagen de archivo.",
-   "foto": "vpo-107-viviendas-listados-provisionales-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "VIVE Alcalá publicó el martes 1 de diciembre de 2026 las listas provisionales de participantes en el sorteo de las 107 viviendas protegidas de la avenida Mar Mediterráneo.",
-    "Los interesados tienen cinco días desde el 1 de diciembre para presentar alegaciones en la sede electrónica de VIVE Alcalá.",
-    "Cada vivienda, de dos dormitorios, cuesta 115.000 euros, más 15.000 euros por el garaje y el trastero.",
-    "La fecha, el lugar y la hora del sorteo ante notario los fijará el Consejo de Administración de VIVE Alcalá tras aprobar la lista definitiva."
-   ],
-   "body": [
-    "La empresa municipal de vivienda de Alcalá de Guadaíra, VIVE Alcalá, publicó el martes 1 de diciembre de 2026 las listas provisionales de las personas que pueden participar en el sorteo de las 107 viviendas protegidas en compraventa de la avenida Mar Mediterráneo. Desde ese día hay cinco días para presentar alegaciones.",
-    "Las listas se pueden consultar en la web municipal y en el <a href='https://vivealcaladeguadaira.sedelectronica.es/transparency/73c56382-e827-42fd-adc8-bdf410b6f0ce/' target='_blank' rel='noopener'>portal de transparencia de VIVE Alcalá</a>. Quien detecte un error, por ejemplo que no aparece pese a haber presentado la solicitud, debe registrar la reclamación en la sede electrónica de la empresa pública. Hay además una lista específica para las personas con movilidad reducida que optan al cupo de viviendas adaptadas.",
-    "## Quién figura en las listas",
-    "Según la <a href='https://www.alcaladeguadaira.es/noticias/10045/publicados-los-listados-provisionales-de-participantes-en-el-proceso-de-seleccion-de-las-107-viviendas-protegidas-promovidas-por-vive-alcala' target='_blank' rel='noopener'>nota del Ayuntamiento</a>, en las listas aparecen quienes cumplen los requisitos de la convocatoria: estar empadronados en Alcalá, no tener una vivienda en propiedad y haber pedido la inscripción en el Registro de Demandantes de Vivienda antes del 31 de julio de 2026.",
-    "Todas las viviendas de la promoción tienen dos dormitorios. Su precio es de 115.000 euros, a los que se suman 15.000 euros por la plaza de garaje y el trastero, 130.000 euros en total.",
-    "Cuando termine el plazo de alegaciones, VIVE Alcalá emitirá un certificado con la lista definitiva. Después, su Consejo de Administración aprobará la fecha, el lugar y la hora del sorteo, que se hará en un espacio público con aforo suficiente y ante notario. El Ayuntamiento habla de «las próximas semanas», sin fecha concreta.",
-    "## Préstamo de 11 millones",
-    "La promoción se financia con el préstamo de 11 millones de euros que el Pleno aprobó el 17 de noviembre para VIVE Alcalá. Según explicó entonces el gobierno municipal, el crédito hipotecario se subrogará a los compradores cuando firmen sus hipotecas.",
-    "La alcaldesa, Ana Isabel Jiménez, sostiene en la nota municipal que el objetivo es ofrecer viviendas protegidas «con precios realmente asequibles, por debajo de los valores del mercado, que estén al alcance de la mayoría de las familias alcalareñas». El precio de la vivienda en Alcalá subió un 18,5 % en un año en el tercer trimestre, según los datos que publicó El Panadero.",
-    "<span class='howto'>Qué: listas provisionales del sorteo de 107 viviendas protegidas en compraventa en la avenida Mar Mediterráneo. Plazo de alegaciones: cinco días desde el martes 1 de diciembre de 2026. Dónde reclamar: sede electrónica de VIVE Alcalá (vivealcaladeguadaira.sedelectronica.es). Precio: 115.000 euros más 15.000 euros de garaje y trastero. Sorteo: ante notario, en fecha por anunciar.</span>"
-   ],
-   "seo": [
-    "listas-provisionales-107-viviendas-protegidas-mar-mediterraneo",
-    "107 viviendas protegidas en Alcalá: listas y alegaciones",
-    "VIVE Alcalá publica las listas provisionales del sorteo de 107 viviendas protegidas en Mar Mediterráneo, a 115.000 euros: cinco días para alegar.",
-    [
-     "VIVE Alcalá",
-     "vivienda protegida",
-     "avenida Mar Mediterráneo",
-     "sorteo de viviendas",
-     "Ana Isabel Jiménez",
-     "Registro de Demandantes"
-    ]
-   ]
-  },
-  {
-   "id": "hotel-oromana-tribunal-recursos-segundo-recurso-pliegos-concesion",
-   "sec": "economia",
-   "kicker": "Contratos",
-   "iso": "2026-12-01",
-   "hora": "22:08",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=ztOnBdKdqD8&t=357s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El tribunal de contratos de la Junta anula otra vez parte de los pliegos del Hotel Oromana",
-   "sub": "Es la segunda resolución contra la concesión de 40 años y casi 30 millones: el Ayuntamiento tendrá que corregir los criterios y abrir otro plazo",
-   "caption": "Entrada del Hotel Oromana, en el pinar de Oromana.",
-   "foto": "hotel-oromana-tarcja-segundo-recurso-pliegos-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El Tribunal Administrativo de Recursos Contractuales de Andalucía estimó en parte, en una resolución del 18 de noviembre de 2026, un segundo recurso contra los pliegos de la concesión del Hotel Oromana.",
-    "El tribunal anula dos apartados sobre la puntuación de las inversiones adicionales, ordena eliminar las mejoras libres y adaptar el pliego técnico al administrativo.",
-    "El procedimiento vuelve al momento anterior a la aprobación de los pliegos: el Ayuntamiento debe corregirlos, publicarlos de nuevo y abrir un plazo completo de solicitudes.",
-    "La concesión es por 40 años, con un valor estimado de casi 30 millones de euros, para rehabilitar el hotel y convertirlo en un cuatro estrellas."
-   ],
-   "body": [
-    "El Tribunal Administrativo de Recursos Contractuales de Andalucía ha estimado en parte un segundo recurso contra los pliegos de la concesión del Hotel Oromana, en Alcalá de Guadaíra. La resolución, del 18 de noviembre de 2026, obliga al Ayuntamiento a corregir de nuevo las condiciones y a abrir otro plazo para que las empresas presenten sus ofertas.",
-    "Es la segunda vez que el órgano de la Junta de Andalucía corrige esta licitación. El Ayuntamiento aprobó en octubre una nueva convocatoria para subsanar los defectos que el mismo tribunal había señalado al resolver un primer recurso. Con la nueva resolución, el procedimiento vuelve al punto anterior a la aprobación de los pliegos.",
-    "Vox ha criticado al gobierno municipal tras esta segunda anulación. Su portavoz en el Ayuntamiento, Pedro Navarro, ha calificado de «indecente» la gestión turística de la alcaldesa, Ana Isabel Jiménez, y del teniente de alcaldesa Christopher Rivas, responsable del expediente. Navarro sostiene que el nuevo revés perjudica la imagen de Alcalá como destino turístico y que la incertidumbre jurídica puede alejar a las empresas interesadas en invertir. También acusa al pacto de gobierno entre el PSOE y Andalucía por Sí de anteponer sus intereses políticos al desarrollo económico, y reclama responsabilidades.",
-    "## Qué anula el tribunal",
-    "El tribunal anula dos apartados de los criterios de valoración, los que puntuaban las inversiones adicionales que pudieran comprometer los licitadores. Considera que no fijaban un método suficientemente claro para convertir esas cantidades de dinero en puntos.",
-    "La resolución ordena también eliminar las mejoras libres que las empresas podían proponer y adaptar el pliego de condiciones técnicas para que coincida con los criterios del pliego administrativo. No consta qué empresa o entidad presentó el recurso.",
-    "El Ayuntamiento tendrá que rehacer la documentación, publicarla otra vez y conceder un plazo íntegro para presentar candidaturas.",
-    "## Una concesión de 40 años",
-    "La concesión prevé la rehabilitación, la modernización y la posible ampliación del establecimiento, con el objetivo de convertirlo en un hotel de cuatro estrellas. El contrato tendría una duración de 40 años y un valor estimado de casi 30 millones de euros.",
-    "La licitación ya salió en el debate político de noviembre. Tras el Pleno, la concejala de Vox Carmen Loscertales dudó de que hubiera empresas interesadas por el coste de las reformas exigidas, y el delegado de Turismo, Christopher Rivas, defendió que los cambios en los pliegos habían sido técnicos, según recogió El Panadero. El plazo de candidaturas de la convocatoria de octubre terminaba el 27 de noviembre.",
-    "<span class='howto'>Qué ha pasado: segunda resolución del Tribunal Administrativo de Recursos Contractuales de Andalucía contra los pliegos de la concesión del Hotel Oromana (18 de noviembre de 2026). Consecuencia: el procedimiento se retrotrae a antes de la aprobación de los pliegos. Próximo paso: el Ayuntamiento debe publicar pliegos corregidos y un nuevo plazo de presentación de candidaturas, sin fecha anunciada.</span>"
-   ],
-   "seo": [
-    "hotel-oromana-tribunal-recursos-contractuales-pliegos-licitacion",
-    "Hotel Oromana: el tribunal anula otra vez parte del pliego",
-    "Un segundo recurso obliga al Ayuntamiento de Alcalá a corregir los pliegos de la concesión del Hotel Oromana, de 40 años y casi 30 millones de euros.",
-    [
-     "Hotel Oromana",
-     "Tribunal Administrativo de Recursos Contractuales de Andalucía",
-     "concesión",
-     "licitación",
-     "pinar de Oromana",
-     "turismo"
-    ]
-   ],
-   "actualizada": "2026-12-02T22:01"
-  },
-  {
-   "id": "parque-cerro-de-la-era-obras-muros-rampas-abril-2027",
-   "sec": "alcala",
-   "kicker": "Medio ambiente",
-   "iso": "2026-12-01",
-   "hora": "22:08",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=ztOnBdKdqD8&t=759s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Las obras del nuevo parque del Cerro de la Era levantan ya los muros de las rampas y acabarán en abril",
-   "sub": "El Ayuntamiento invierte más de 600.000 euros en convertir un solar municipal sin uso junto al centro en una zona verde de 3.000 metros cuadrados",
-   "caption": "Máquinas y operarios en las obras del parque entre la calle Profesor Esteban Palacios y la plaza Maestro Francisco Rodríguez Cordero.",
-   "foto": "parque-cerro-era-obras-muros-rampas-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Las obras del parque del Cerro de la Era, entre la calle Profesor Esteban Palacios y la plaza Maestro Francisco Rodríguez Cordero, empezaron el 13 de octubre de 2026.",
-    "Estos días se levantan los muros interiores de hormigón de las rampas y los de contención junto a las escaleras laterales.",
-    "El proyecto supera los 600.000 euros y prevé terminar en abril de 2027, según el Ayuntamiento.",
-    "El parque tendrá unos 3.000 metros cuadrados, medio centenar de árboles, juegos infantiles, calistenia, zona canina y riego inteligente."
-   ],
-   "body": [
-    "Las obras del nuevo parque del Cerro de la Era, en Alcalá de Guadaíra, han llegado a la fase de muros. Los operarios levantan estos días los muros interiores de hormigón de las rampas de acceso y los de contención junto a las escaleras laterales. El Ayuntamiento prevé terminar en abril de 2027 una actuación de más de 600.000 euros.",
-    "El parque ocupa un solar municipal entre la calle Profesor Esteban Palacios y la plaza Maestro Francisco Rodríguez Cordero, junto al centro urbano. Según la <a href='https://www.alcaladeguadaira.es/noticias/10043/%E2%80%8Bavanzan-a-buen-ritmo-las-obras-del-nuevo-parque-junto-al-centro-de-alcala--%E2%80%8B' target='_blank' rel='noopener'>nota municipal</a>, el solar tiene 3.600 metros cuadrados y el parque, unos 3.000. Los trabajos empezaron el 13 de octubre.",
-    "La delegada de Monumento Natural, Medioambiente y Sostenibilidad, Luisa Campos, y el responsable del área de Identidad, Christopher Rivas, visitaron la obra el martes 1 de diciembre. Campos explicó a El Panadero que el terreno estaba abandonado desde los años 80 y que el proyecto responde a peticiones de los vecinos del barrio a su delegación.",
-    "## Qué tendrá el parque",
-    "El proyecto incluye itinerarios peatonales adaptados a la pendiente, zonas de descanso, superficies ajardinadas con alrededor de medio centenar de árboles, arbustos y parterres, y pérgolas para dar sombra. Habrá juegos infantiles, aparatos biosaludables y de calistenia y un espacio para perros.",
-    "El alumbrado será LED. El riego será inteligente y se instalará un sistema urbano de drenaje sostenible (SUDS) para recoger el agua de lluvia, que según la delegada servirá después para regar el propio parque. También se reordenará el aparcamiento de la calle, sin perder las plazas que había, según Campos.",
-    "## Sombra en verano",
-    "Rivas defendió que este tipo de parques sirven de «refugios climáticos» en los meses de calor. El Ayuntamiento sostiene que la plantación aumentará la masa forestal y reducirá el efecto isla de calor en la zona. El Cerro de la Era figura entre los puntos de la temporada de plantaciones de más de 1.200 árboles que el Ayuntamiento anunció en noviembre.",
-    "El Ayuntamiento no ha detallado qué empresa ejecuta la obra ni el importe exacto de adjudicación.",
-    "<span class='howto'>Dónde: solar municipal entre la calle Profesor Esteban Palacios y la plaza Maestro Francisco Rodríguez Cordero (Cerro de la Era). Superficie: unos 3.000 metros cuadrados de parque. Inversión: más de 600.000 euros. Inicio: 13 de octubre de 2026. Final previsto: abril de 2027.</span>"
-   ],
-   "seo": [
-    "parque-cerro-de-la-era-obras-alcala",
-    "Parque del Cerro de la Era: obras hasta abril de 2027",
-    "El nuevo parque del Cerro de la Era, junto al centro de Alcalá, levanta sus muros: 3.000 m², 50 árboles y más de 600.000 euros, con final previsto en abril",
-    [
-     "Cerro de la Era",
-     "parques",
-     "zonas verdes",
-     "Luisa Campos",
-     "Christopher Rivas",
-     "refugios climáticos"
-    ]
-   ]
-  },
-  {
-   "id": "eracis-zona-norte-72-inserciones-laborales-217-participantes",
-   "sec": "economia",
-   "kicker": "Empleo",
-   "iso": "2026-12-01",
-   "hora": "22:08",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10046/eracis-alcala-ha-propiciado-la-insercion-laboral-de-72-personas-con-especial-dificultad-de-acceso-al-mercado-de-trabajo",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El programa Eracis+ de la zona norte de Alcalá suma 72 inserciones laborales y 217 participantes desde 2024",
-   "sub": "La comisión de seguimiento repasa un plan financiado en un 85 % por el Fondo Social Europeo que en 2026 ha abierto 86 itinerarios de formación",
-   "caption": "Participantes en la tercera Comisión Local de Impulso Comunitario de Eracis+ en Alcalá de Guadaíra.",
-   "foto": "eracis-72-inserciones-laborales-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "La Estrategia Regional Andaluza para la Cohesión e Inclusión Social (Eracis+) ha logrado 72 inserciones laborales en la zona norte de Alcalá de Guadaíra, según el Ayuntamiento.",
-    "Desde 2024 han participado 217 personas, 152 mujeres y 65 hombres.",
-    "En 2026 se han hecho 86 itinerarios personalizados de formación; el objetivo del programa es llegar a 280.",
-    "El programa lo financian el Fondo Social Europeo Plus (85 %) y la Junta de Andalucía (15 %) y tiene como horizonte 2028."
-   ],
-   "body": [
-    "El programa Eracis+ de la zona norte de Alcalá de Guadaíra ha conseguido que 72 personas con especial dificultad para encontrar trabajo hayan sido contratadas, según los datos presentados en la tercera Comisión Local de Impulso Comunitario del programa. Desde 2024 han pasado por él 217 participantes.",
-    "Eracis+ es la Estrategia Regional Andaluza para la Cohesión e Inclusión Social. En Alcalá se aplica en la zona norte del municipio y la coordina la Delegación de Servicios Sociales. Trabaja con itinerarios personalizados de formación y empleo, y también con actuaciones de educación, familia, convivencia vecinal y salud.",
-    "## Más mujeres que hombres",
-    "De los 217 participantes registrados desde 2024, 152 son mujeres y 65, hombres, según la <a href='https://www.alcaladeguadaira.es/noticias/10046/eracis-alcala-ha-propiciado-la-insercion-laboral-de-72-personas-con-especial-dificultad-de-acceso-al-mercado-de-trabajo' target='_blank' rel='noopener'>nota del Ayuntamiento</a>. En 2026 se han desarrollado 86 itinerarios personalizados de formación. El objetivo del programa es alcanzar los 280 itinerarios. El Ayuntamiento sostiene que el ritmo supera las exigencias del programa. ",
-    "La comisión es un órgano de seguimiento que se reúne una vez al año. Participan responsables municipales y de la Junta de Andalucía, el Servicio Andaluz de Empleo (SAE), los técnicos del programa y entidades como Cruz Roja, El Salto Adelante, CODENAF y la Federación de Asociaciones de Vecinos Alguadaíra.",
-    "## Talleres y mesas de empleo",
-    "Entre las actuaciones, el Ayuntamiento cita mesas de empleo, talleres de competencias profesionales en logística, atención domiciliaria, búsqueda de empleo y competencias digitales, y la coordinación con otros programas municipales como Relanza-T, Vives Emplea y GPS. También ha habido escuelas de familias, escuelas de verano, talleres de salud mental y gestión emocional y atención psicológica gratuita.",
-    "La delegada de Servicios Sociales, Rocío Bastida, destacó en la nota «la implicación activa de los agentes sociales de la zona» y el seguimiento coordinado de las actuaciones.",
-    "El programa tiene como horizonte 2028. Lo financian el Fondo Social Europeo Plus (FSE+), con el 85 %, y la Junta de Andalucía, con el 15 %. El Ayuntamiento no ha dado el presupuesto total.",
-    "<span class='howto'>Qué es: Eracis+, programa de inclusión social y empleo para vecinos de la zona norte de Alcalá de Guadaíra. Datos: 217 participantes desde 2024, 72 inserciones laborales y 86 itinerarios en 2026. Quién lo coordina: Delegación de Servicios Sociales del Ayuntamiento. Financiación: FSE+ (85 %) y Junta de Andalucía (15 %).</span>"
-   ],
-   "seo": [
-    "eracis-zona-norte-alcala-inserciones-laborales",
-    "Eracis+ en Alcalá: 72 inserciones laborales en la zona norte",
-    "El programa Eracis+ de la zona norte de Alcalá de Guadaíra suma 72 personas contratadas y 217 participantes desde 2024, con 86 itinerarios en 2026.",
-    [
-     "Eracis+",
-     "zona norte",
-     "empleo",
-     "inclusión social",
-     "Rocío Bastida",
-     "Fondo Social Europeo"
-    ]
-   ]
-  },
-  {
-   "id": "escuela-carnaval-cantera-ensayos-comparsa-colegio-san-mateo",
-   "sec": "cultura",
-   "kicker": "Carnaval",
-   "iso": "2026-12-01",
-   "hora": "22:08",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=ztOnBdKdqD8&t=1050s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "La cantera del Carnaval de Alcalá ensaya ya: la agrupación del colegio San Mateo pasa de chirigota a comparsa",
-   "sub": "Los monitores de la Escuela de Carnaval preparan a las agrupaciones infantiles y juveniles, que este año cantan todo el repertorio a dos voces",
-   "caption": "Ensayo de una agrupación infantil de la Escuela de Carnaval en el colegio San Mateo.",
-   "foto": "escuela-carnaval-cantera-ensayos-san-mateo-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Las agrupaciones infantiles de la Escuela de Carnaval de Alcalá de Guadaíra ensayan cada semana para el Carnaval de 2027.",
-    "La agrupación que ensaya en el colegio San Mateo, con componentes de 14 y 15 años, cambia este año la chirigota por la comparsa.",
-    "Los monitores, entre ellos Francisco Piña, destacan que el grupo canta este año todo el repertorio a dos voces.",
-    "El Carnaval de Alcalá 2027 empieza el 8 de enero y su gala infantil será el 22 de enero."
-   ],
-   "body": [
-    "La Escuela de Carnaval de Alcalá de Guadaíra prepara ya a sus agrupaciones infantiles para el Carnaval de 2027. En el colegio San Mateo ensaya cada semana una agrupación de chicos y chicas de 14 y 15 años que este año cambia de modalidad: deja la chirigota y sale como comparsa.",
-    "Muchos de sus componentes empezaron en la escuela con 7 u 8 años y llevan cinco temporadas en el mismo grupo. Los monitores cuentan que al principio hubo hasta 25 o 26 niños, que el grupo llegó a ser solo de chicas y que después dejó de tener esa etiqueta.",
-    "## A dos voces",
-    "Los monitores, entre ellos Francisco Piña, explicaron a El Panadero que el cambio a comparsa lo pidieron los propios componentes, porque se sienten «más comparsistas». Según los monitores, la principal novedad de este año es que todo el repertorio se canta a dos voces, algo que atribuye a la evolución de los chavales: el equipo los separa por voces según quién llega más bajo y quién más alto.",
-    "Ese cambio ha obligado también a los monitores a modificar la forma de ensayar y de escribir las letras. Insisten en que la mejora del grupo no viene de fichajes, sino del trabajo de los mismos componentes año tras año.",
-    "## La referencia de la comparsa juvenil",
-    "Los monitores ponen como modelo a la comparsa juvenil de Alcalá, que ya ha cantado en el Gran Teatro Falla de Cádiz. Reconocen que les queda mucho trabajo, pero dicen que de momento el grupo va bien. Detrás de cada actuación hay semanas para aprender letras, familiarizarse con las músicas y coordinarse en el escenario.",
-    "Las agrupaciones de la cantera tendrán su cita en la gala infantil del 22 de enero, dentro del <a href='#carnaval-alcala-2027-calendario-fechas-horarios-pregon-concurso-desfile'>calendario del Carnaval de Alcalá 2027</a>, que arranca el 8 de enero con la merienda de la cantera. La Máscara de Oro de esta edición será para Carlos Javier García «Pichón».",
-    "<span class='howto'>Qué: ensayos de las agrupaciones infantiles de la Escuela de Carnaval de Alcalá de Guadaíra. Próximas citas de la cantera: merienda el 8 de enero y gala infantil con el concurso del cartel y el pregón infantil el 22 de enero de 2027. Información: Asociación Alcalareña de Carnaval.</span>"
-   ],
-   "seo": [
-    "escuela-carnaval-alcala-cantera-comparsa-san-mateo",
-    "Escuela de Carnaval de Alcalá: la cantera ensaya para 2027",
-    "Las agrupaciones infantiles de la Escuela de Carnaval de Alcalá ensayan para 2027: la del colegio San Mateo pasa de chirigota a comparsa a dos voces.",
-    [
-     "Carnaval de Alcalá",
-     "Escuela de Carnaval",
-     "comparsa",
-     "colegio San Mateo",
-     "cantera",
-     "Asociación Alcalareña de Carnaval"
-    ]
-   ]
-  },
-  {
-   "id": "vox-alcala-9079-votos-generales-objetivo-municipales-2027",
-   "sec": "politica",
-   "kicker": "Partidos",
-   "iso": "2026-12-01",
-   "hora": "22:08",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=ztOnBdKdqD8&t=257s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Vox agradece sus 9.079 votos en Alcalá en las generales y fija como próximo objetivo las municipales",
-   "sub": "El partido, tercera fuerza en el municipio el 29N, sumó 3.084 votos más que en 2023 y señala la seguridad, los impuestos y los barrios como prioridades",
-   "caption": "Material electoral de Vox en una mesa informativa durante la campaña del 29N.",
-   "foto": "vox-9079-votos-alcala-municipales-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Vox obtuvo 9.079 votos (18,84 %) en Alcalá de Guadaíra en las generales del 29 de noviembre de 2026, 3.084 más que en julio de 2023.",
-    "Su portavoz en Alcalá, Pedro Navarro, ha agradecido el apoyo en un comunicado y sitúa como próximo objetivo las elecciones municipales.",
-    "Vox señala la seguridad, los impuestos y la situación de los barrios como sus prioridades para Alcalá."
-   ],
-   "body": [
-    "Vox ha hecho balance de su resultado en Alcalá de Guadaíra en las elecciones generales del domingo 29 de noviembre de 2026 y mira ya a las municipales. Su portavoz en la ciudad, Pedro Navarro, ha agradecido en un comunicado los 9.079 votos obtenidos, 3.084 más que en las generales de julio de 2023.",
-    "Según el escrutinio provisional del Ministerio del Interior, Vox fue la tercera candidatura más votada en Alcalá, con el 18,84 % de los votos válidos. En 2023 obtuvo 5.995 votos, el 15,48 %. Sube 3,36 puntos y aumenta un 51 % su número de papeletas. Mantiene la tercera posición, por detrás del PP y del PSOE, como recoge la pieza de resultados de Alcalá.",
-    "## «Ahora a por Alcalá»",
-    "En el comunicado, Navarro da las gracias a los votantes y al trabajo de afiliados, apoderados, simpatizantes y colaboradores durante la campaña. El partido sostiene que ahora su objetivo es el Ayuntamiento y plantea «una nueva etapa» en la ciudad. Entre sus prioridades cita la seguridad, los impuestos y la situación de los barrios. El texto termina con el lema «Andalucía, España y ahora a por Alcalá».",
-    "Las próximas elecciones municipales están previstas para mayo de 2027. Vox tiene representación en el Pleno de Alcalá, donde su portavoz es Pedro Navarro.",
-    "## El resto de partidos",
-    "El PP fue la candidatura más votada en Alcalá en unas generales por primera vez, con 14.199 votos (29,47 %), por delante del PSOE, con 12.488 (25,92 %). Adelante Andalucía fue cuarta, con 8.169 votos (16,95 %). El reparto de escaños en la provincia está en la pieza de la circunscripción de Sevilla, y el análisis de los municipios donde el PP relevó al PSOE, en esta otra.",
-    "<span class='howto'>Datos: resultados provisionales del Ministerio del Interior para el Congreso en Alcalá de Guadaíra (29 de noviembre de 2026) y de las generales del 23 de julio de 2023. Vox: 9.079 votos (18,84 %) en 2026 frente a 5.995 (15,48 %) en 2023. Próximas municipales: previstas para mayo de 2027.</span>"
-   ],
-   "seo": [
-    "vox-alcala-votos-generales-29n-municipales",
-    "Vox suma 9.079 votos en Alcalá y apunta a las municipales",
-    "Vox agradece los 9.079 votos logrados en Alcalá de Guadaíra el 29N, 3.084 más que en 2023, y fija como próximo objetivo las elecciones municipales.",
-    [
-     "Vox",
-     "Pedro Navarro",
-     "elecciones generales 29N",
-     "elecciones municipales 2027",
-     "resultados electorales",
-     "Pleno de Alcalá"
-    ]
-   ]
-  },
-  {
-   "id": "espacios-municipales-ordenanza-anexos-29-edificios-aforos",
-   "sec": "alcala",
-   "kicker": "Equipamientos",
-   "iso": "2026-12-01",
-   "hora": "07:10",
-   "src": "BOP de Sevilla",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796083217891-final-293170df.pdf",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá actualiza la lista de 29 edificios municipales que entidades y vecinos pueden pedir prestados",
-   "sub": "El BOP publica los aforos de cada sala, del Auditorio Riberas del Guadaíra a los molinos del río, y el nuevo modelo de solicitud",
-   "caption": "Fachada del Teatro Auditorio Riberas del Guadaíra, a los pies del castillo de Alcalá de Guadaíra, uno de los espacios del catálogo municipal.",
-   "foto": "espacios-municipales-ordenanza-anexos-riberas-of.jpg",
-   "fotocredito": "Zarateman / Wikimedia Commons (CC0)",
-   "claves": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha publicado en el BOP de Sevilla del 1 de diciembre de 2026 los nuevos anexos I y II de la ordenanza sobre el uso de edificios, locales e instalaciones municipales.",
-    "El anexo I enumera 29 edificios e instalaciones, con el aforo máximo de cada sala según su disposición.",
-    "El Auditorio Riberas del Guadaíra figura con 634 plazas en el patio de butacas y 250 en el anfiteatro; el Teatro Gutiérrez de Alba, con 263 y 120.",
-    "El anexo II es el modelo de solicitud, en el que la persona o entidad declara que ni ella ni la actividad tienen ánimo de lucro."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha actualizado la relación de 29 edificios, locales e instalaciones municipales que pueden solicitar entidades y vecinos para sus actividades, con el aforo máximo de cada sala. El Boletín Oficial de la Provincia (BOP) de Sevilla lo publica este martes 1 de diciembre.",
-    "La actualización afecta a los anexos I y II de la ordenanza reguladora de la autorización del uso de edificios, locales e instalaciones municipales. La aprobó la concejala delegada de Modernización Administrativa y Servicio a la Ciudadanía, Mª de los Ángeles Ballesteros Núñez (PSOE), mediante la resolución 2026-6010, del 18 de noviembre. El <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796083217891-final-293170df.pdf'>anuncio del BOP</a> ocupa 21 páginas.",
-    "## Del Auditorio a los molinos",
-    "El anexo I recorre los centros cívicos y sociales de los distritos, la Casa de la Cultura y la Universidad Popular, la Biblioteca Pública Municipal Editor José Manuel Lara, el Centro de la Igualdad, el Centro de Servicios Sociales, el Centro de Turismo, el Parque Centro, el edificio El Madroño, La Procesadora, el Museo de la Ciudad y la Casa de la Juventud.",
-    "La lista incluye también el Castillo de Alcalá y su centro de interpretación, y seis molinos del Guadaíra: La Mina, La Tapada, El Algarrobo, San Juan, Benarrosa y La Aceña. De cada espacio se indica la sala, la forma de disponer al público (auditorio, escuela, en «U», de pie o cóctel) y el aforo máximo en cada caso.",
-    "Entre los espacios grandes, el Teatro Auditorio Riberas del Guadaíra tiene 634 plazas en el patio de butacas y 250 en el anfiteatro, y el Teatro Gutiérrez de Alba, 263 en el patio de butacas y 120 en el anfiteatro. La Caseta Municipal, pabellón multiusos del recinto ferial, figura con 846 plazas en disposición de auditorio en su sala principal.",
-    "En el edificio La Procesadora, la relación separa un apartado de alquiler para eventos empresariales, con salas como la multiusos del edificio A, de 100 plazas. El Auditorio Riberas del Guadaíra ha acogido este mes actos como el concierto de Santa Cecilia de la Asociación Musical del Águila.",
-    "## Cómo se piden",
-    "El anexo II es el modelo de solicitud. En él se indican el espacio, el número de asistentes previsto, las fechas y las horas de inicio y fin, contando el montaje y el desmontaje. Quien firma declara que ni la persona o entidad solicitante ni la actividad tienen ánimo de lucro, y autoriza al Ayuntamiento a comprobar de oficio los datos.",
-    "El formulario pide adjuntar, si procede, el justificante de pago de los precios públicos vigentes. El anuncio no recoge las tarifas ni detalla qué cambia respecto a la versión anterior de los anexos.",
-    "<span class='howto'>Qué es: actualización de los anexos I (relación de edificios y aforos) y II (modelo de solicitud) de la ordenanza de uso de edificios, locales e instalaciones municipales. Dónde se publica: BOP de Sevilla número 232, del martes 1 de diciembre de 2026 (CVE BOP-SE-2026-232003). Quién la firma: resolución 2026-6010, del 18 de noviembre. Verificación del documento: sede electrónica del Ayuntamiento, ciudadalcala.sedelectronica.es.</span>"
-   ],
-   "seo": [
-    "espacios-municipales-alcala-aforos-ordenanza-solicitud",
-    "Espacios municipales de Alcalá: 29 edificios y sus aforos",
-    "El BOP publica la lista actualizada de 29 edificios municipales de Alcalá de Guadaíra que se pueden pedir, con aforos y el nuevo modelo de solicitud.",
-    [
-     "espacios municipales",
-     "Auditorio Riberas del Guadaíra",
-     "Teatro Gutiérrez de Alba",
-     "molinos del Guadaíra",
-     "La Procesadora",
-     "BOP de Sevilla"
-    ]
-   ]
-  },
-  {
-   "id": "cordel-gandul-via-pecuaria-acceso-se-208-induplaver",
-   "sec": "alcala",
-   "kicker": "Medio ambiente",
-   "iso": "2026-12-01",
-   "hora": "07:10",
-   "src": "Junta de Andalucía",
-   "fuente_url": "https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796083281534-final-258e02d3.pdf",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Una empresa pide ocupar 200 m² del Cordel del Gandul para abrir un acceso desde una finca a la SE-208",
-   "sub": "La Junta somete a información pública durante un mes la solicitud de Induplaver Trading en el término de Alcalá de Guadaíra",
-   "caption": "El núcleo de Gandul, en el término de Alcalá de Guadaíra, visto desde el campo. Imagen de archivo.",
-   "foto": "cordel-gandul-via-pecuaria-acceso-se-208-of.jpg",
-   "fotocredito": "Javitour / Wikimedia Commons (CC0)",
-   "claves": [
-    "La Delegación Territorial en Sevilla de la Consejería de Sostenibilidad abre información pública sobre la ocupación de 200 metros cuadrados de la vía pecuaria Cordel del Gandul, en Alcalá de Guadaíra.",
-    "La ocupación es para ejecutar el acceso desde una finca a la carretera SE-208, ramal de la A-92 a El Gandul, en el punto kilométrico 0,100.",
-    "La promueve la empresa Induplaver Trading, S.L., según el anuncio publicado en el BOP de Sevilla del 1 de diciembre de 2026.",
-    "El expediente, VP/1515/2026, puede consultarse y recibir alegaciones durante un mes desde el día siguiente a la publicación."
-   ],
-   "body": [
-    "La Junta de Andalucía ha abierto un periodo de información pública de un mes sobre la petición de la empresa Induplaver Trading para ocupar 200 metros cuadrados de la vía pecuaria Cordel del Gandul, en Alcalá de Guadaíra, y construir un acceso desde una finca a la carretera provincial SE-208.",
-    "El anuncio se publica en el BOP de Sevilla del martes 1 de diciembre. El acuerdo lo firma la delegada territorial en Sevilla de la Consejería de Sostenibilidad, Inmaculada Gallardo Pinto. El expediente lleva el número VP/1515/2026 y su denominación es «ocupación para la ejecución del proyecto de acceso desde finca a la carretera de la Diputación Provincial de Sevilla», en el ramal de la A-92 a El Gandul, en el punto kilométrico 0,100.",
-    "Las vías pecuarias son caminos de titularidad pública de la Junta, destinados en origen al tránsito del ganado. La Delegación abre esta información pública conforme al artículo 48.1 del Reglamento de Vías Pecuarias de Andalucía, de 1998, dentro del procedimiento para autorizar la ocupación.",
-    "El anuncio no detalla el tipo de actividad de la finca ni la duración de la ocupación solicitada. Tampoco precisa si la carretera tendrá un nuevo cruce o solo un acceso directo desde la parcela.",
-    "## Cómo presentar alegaciones",
-    "El plazo de exposición pública es de un mes a contar desde el día siguiente a la publicación en el BOP. A las personas que reciban notificación directa se les da además un plazo de 15 días desde que la reciban. Las alegaciones se dirigen a la delegada territorial y se presentan por escrito en cualquier registro público, incluido el Registro Electrónico General de la Junta.",
-    "La documentación se puede consultar en la web de participación de la Consejería y en la Delegación Territorial, en la avenida de Grecia, 17 (edificio administrativo Los Bermejales, Sevilla), de 9.00 a 14.00 horas, de lunes a viernes y con cita previa.",
-    "<span class='howto'>Expediente: VP/1515/2026, ocupación de 200 m² del Cordel del Gandul (Alcalá de Guadaíra). Promotor: Induplaver Trading, S.L. Plazo: un mes desde el 2 de diciembre de 2026. Dónde consultar: juntadeandalucia.es/organismos/sostenibilidadymedioambiente/servicios/participacion/todos-documentos.html o en la Delegación Territorial (avenida de Grecia, 17, Sevilla; teléfono 955 121 144). Anuncio: <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1796083281534-final-258e02d3.pdf'>BOP de Sevilla, CVE BOP-SE-2026-232040</a>.</span>"
-   ],
-   "seo": [
-    "cordel-gandul-via-pecuaria-ocupacion-acceso-se-208",
-    "Cordel del Gandul: piden ocupar 200 m² para un acceso",
-    "La Junta abre un mes de información pública sobre la ocupación de 200 m² del Cordel del Gandul, en Alcalá de Guadaíra, para un acceso a la SE-208.",
-    [
-     "Cordel del Gandul",
-     "vías pecuarias",
-     "Gandul",
-     "SE-208",
-     "Junta de Andalucía",
-     "información pública"
     ]
    ]
   }
