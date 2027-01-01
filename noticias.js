@@ -65,6 +65,13 @@ window.EP = {
  },
  "agenda": [
   {
+   "cuando": "Sáb 2 ene, 16.30",
+   "que": "Día de la Familia: talleres, tributo a Disney (17.30) y D’Dulce (19.00)",
+   "donde": "Parque Centro",
+   "noticia": "dia-de-la-familia-parque-centro-2-enero-2027-talleres-tributo-disney-grupo-d-dulce",
+   "hasta": "2027-01-02"
+  },
+  {
    "cuando": "Sáb 2 ene, 16.00",
    "que": "Cartero Real de la Hermandad del Soberano Poder (salida del cortejo, 17.00)",
    "donde": "Parroquia de San Mateo, avenida Princesa Sofía",
@@ -74,7 +81,7 @@ window.EP = {
   {
    "cuando": "Lun 4 ene, 18.30",
    "que": "Heraldos Reales a caballo",
-   "donde": "Salida: plaza del Derribo",
+   "donde": "Salida: plaza del Duque, según la agenda municipal de enero",
    "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
    "hasta": "2027-01-04"
   },
@@ -129,9 +136,9 @@ window.EP = {
   },
   {
    "cuando": "Sáb 16 ene, 20.00",
-   "que": "«El Kokal», comedia del arte en italiano (entrada libre)",
+   "que": "«El Kokal», comedia del arte en italiano (gratis, con inscripción)",
    "donde": "Centro San Miguel, avda. del Águila, 16",
-   "noticia": "amor-en-sevilla-comedia-del-arte-centro-san-miguel-19-diciembre",
+   "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
    "hasta": "2027-01-16"
   },
   {
@@ -354,7 +361,7 @@ window.EP = {
    "cuando": "Hasta el 17 ene",
    "que": "«El paisaje en los viajes de Ramón Gaya», exposición",
    "donde": "Museo de Alcalá",
-   "noticia": "semana-28-diciembre-3-enero-alcala-agenda-sorteo-precampanadas-nochevieja-nino-dios",
+   "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
    "hasta": "2027-01-17"
   },
   {
@@ -491,13 +498,6 @@ window.EP = {
    "hasta": "2027-01-31"
   },
   {
-   "cuando": "Vie 1 ene, 12.00",
-   "que": "Misa de la Hermandad de la Borriquita",
-   "donde": "Parroquia de San Agustín",
-   "noticia": null,
-   "hasta": "2027-01-01"
-  },
-  {
    "cuando": "Hasta el 4 ene, horario comercial",
    "que": "Nacimientos de la Cabalgata: tradicional y de Playmobil (gratis)",
    "donde": "Calle Mairena, 27 y 36",
@@ -524,9 +524,204 @@ window.EP = {
    "donde": "Sede electrónica de la Junta de Andalucía",
    "noticia": "ayudas-nuevos-autonomos-junta-2027-5000-euros-plazo-3-mayo-30-junio",
    "hasta": "2027-06-30"
+  },
+  {
+   "cuando": "Mar 5 ene, 13.15",
+   "que": "Entrega de las llaves de la ciudad a los Reyes Magos (hasta completar aforo)",
+   "donde": "Patio del Ayuntamiento",
+   "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
+   "hasta": "2027-01-05"
+  },
+  {
+   "cuando": "Jue 14 ene, 19.30",
+   "que": "Coloquio «Ramón Gaya y la Generación del 27»",
+   "donde": "Museo de Alcalá",
+   "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
+   "hasta": "2027-01-14"
+  },
+  {
+   "cuando": "Vie 15 ene, 20.00",
+   "que": "Inauguración de la exposición +ART, de ADHARA (hasta el 31 ene)",
+   "donde": "Casa de la Cultura, sala 1",
+   "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
+   "hasta": "2027-01-31"
+  },
+  {
+   "cuando": "Dom 17 ene, 18.30",
+   "que": "«Somos del TBO», comedia del arte (gratis, con inscripción)",
+   "donde": "Centro San Miguel, avda. del Águila, 16",
+   "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
+   "hasta": "2027-01-17"
+  },
+  {
+   "cuando": "Jue 21 ene, 20.00",
+   "que": "Inauguración de «Nuevas incorporaciones a las colecciones municipales 2026»",
+   "donde": "Museo de Alcalá",
+   "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
+   "hasta": "2027-01-21"
+  },
+  {
+   "cuando": "Sáb 23 ene, 13.00",
+   "que": "Recital de cante de Manuel Agujetas (entrada libre)",
+   "donde": "Centro San Miguel, avda. del Águila, 16",
+   "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
+   "hasta": "2027-01-23"
+  },
+  {
+   "cuando": "Jue 28 ene, 20.30",
+   "que": "Cantera de Artistas, micro libre de Metapoética",
+   "donde": "La Cueva de la Roezna, calle León XIII, 26",
+   "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
+   "hasta": "2027-01-28"
+  },
+  {
+   "cuando": "Vie 29 ene, 21.00",
+   "que": "«Luisa», drama del Grupo Matrioshka (entrada libre)",
+   "donde": "Centro San Miguel, avda. del Águila, 16",
+   "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
+   "hasta": "2027-01-29"
+  },
+  {
+   "cuando": "Sáb 30 ene, 20.00",
+   "que": "«Siglos Paralelos», festival de poesía sobre la Generación del 27 (entrada libre)",
+   "donde": "Centro San Miguel, avda. del Águila, 16",
+   "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
+   "hasta": "2027-01-30"
   }
  ],
  "noticias": [
+  {
+   "id": "dia-de-la-familia-parque-centro-2-enero-2027-talleres-tributo-disney-grupo-d-dulce",
+   "sec": "alcala",
+   "kicker": "Navidad",
+   "iso": "2027-01-01",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ana Isabel Jiménez (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1647552870726953",
+   "title": "Parque Centro celebra este sábado el Día de la Familia, con talleres, un tributo a Disney y música",
+   "sub": "La tarde empieza a las 16.30 y termina con el grupo D’Dulce, que actúa a las 19.00",
+   "caption": "Detalle del cartel del Día de la Familia del 2 de enero de 2027 en Parque Centro.",
+   "foto": "dia-familia-parque-centro-2-enero-2027-cartel-fb.jpg",
+   "fotocredito": "Facebook de Ana Isabel Jiménez",
+   "claves": [
+    "Alcalá de Guadaíra celebra el Día de la Familia el sábado 2 de enero de 2027 en Parque Centro.",
+    "Los talleres infantiles empiezan a las 16.30 y el tributo a Disney, a las 17.30.",
+    "El grupo D’Dulce actúa a las 19.00."
+   ],
+   "body": [
+    "Parque Centro acoge el sábado 2 de enero de 2027 el Día de la Familia de Alcalá de Guadaíra, una tarde de talleres infantiles y música. Lo ha anunciado este viernes la alcaldesa, Ana Isabel Jiménez, en su perfil de Facebook. El cartel lleva los logotipos del Ayuntamiento y de la empresa municipal Aira.",
+    "Los talleres para niños empiezan a las 16.30. A las 17.30 está previsto un tributo a Disney y a las 19.00 toca el grupo D’Dulce. El anuncio no indica la hora de cierre ni si hay que inscribirse en los talleres.",
+    "## A la misma hora que dos cortejos",
+    "La cita coincide con otros dos actos de tarde. A las 17.00 salen <a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>la procesión del Niño Dios de la Amargura</a>, desde la parroquia de San Sebastián, y <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, desde la de San Mateo. El resto de las actividades está en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía del fin de semana</a>.",
+    "La Agencia Estatal de Meteorología (AEMET) prevé para el sábado cielo cubierto con lluvia escasa y una máxima de 18 grados. La probabilidad de lluvia es del 55 % en el conjunto del día y del 15 % entre las 12.00 y las 18.00. La publicación no dice qué ocurrirá si llueve.",
+    "<span class='howto'><b>Día de la Familia.</b> Sábado 2 de enero de 2027, Parque Centro. 16.30: talleres infantiles. 17.30: tributo a Disney. 19.00: grupo D’Dulce.</span>"
+   ],
+   "seo": [
+    "dia-familia-parque-centro-alcala-2-enero",
+    "Día de la Familia en Parque Centro de Alcalá: horarios",
+    "Alcalá de Guadaíra celebra el sábado 2 de enero el Día de la Familia en Parque Centro, con talleres infantiles a las 16.30 y música hasta la noche.",
+    [
+     "Día de la Familia",
+     "Parque Centro",
+     "Navidad en Alcalá de Guadaíra",
+     "planes con niños",
+     "D’Dulce"
+    ]
+   ]
+  },
+  {
+   "id": "juego-movil-cabalgata-reyes-alcala-2027-nueve-calles-gratis-amigos-reyes-magos",
+   "sec": "alcala",
+   "kicker": "Cabalgata de Reyes",
+   "iso": "2027-01-01",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Cabalgata de Reyes Magos de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/reel/2153781855256075",
+   "title": "La Cabalgata de Alcalá lanza un juego gratuito para el móvil basado en su recorrido del 5 de enero",
+   "sub": "El jugador supera retos en nueve puntos del itinerario, entre ellos La Mina y la calle Mairena; no pide nombre ni correo",
+   "caption": "Pantalla de inicio del juego de la Cabalgata de Reyes de Alcalá de Guadaíra 2027.",
+   "foto": "juego-cabalgata-reyes-alcala-2027-pantalla-inicio-of.jpg",
+   "fotocredito": "juego.cabalgatalcala.es",
+   "claves": [
+    "La asociación de la Cabalgata de Alcalá de Guadaíra ha publicado un juego gratuito para el móvil.",
+    "El juego recorre nueve puntos del itinerario del 5 de enero, con sus horas de paso previstas.",
+    "Se puede jugar sin perfil; la clasificación es opcional y solo para mayores de 18 años."
+   ],
+   "body": [
+    "La Asociación Amigos de los Reyes Magos, que organiza la Cabalgata de Alcalá de Guadaíra, ha publicado un juego gratuito para el móvil basado en el recorrido del martes 5 de enero de 2027. Lo ha anunciado este viernes en su perfil de Facebook. Se abre en el navegador, en <a href='https://juego.cabalgatalcala.es' target='_blank' rel='noopener'>juego.cabalgatalcala.es</a>, y también se puede instalar.",
+    "El jugador tiene que encender nueve calles y llevar a los Reyes hasta la llegada, en Escultor Duque Cornejo. Las pruebas consisten en preparar una cesta, esquivar el carbón y combinar colores en un tablero. Con Melchor se juntan bolas, con Gaspar se buscan parejas y con Baltasar se ordenan caramelos.",
+    "## El mapa de la Cabalgata",
+    "Las nueve paradas son Escultor Duque Cornejo, avenida Antonio Mairena, Esperanza Macarena, Malasmañanas, General Prim, Cristo del Amor, Nuestra Señora del Águila (La Mina), calle Mairena y Zuloaga. Cada una lleva la hora a la que está previsto que pase el cortejo. Las horas coinciden con las que la asociación adelantó en diciembre con <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>el orden de las carrozas</a>.",
+    "Algunas ayudas del juego tienen nombre local, como el Dragón del Guadaíra o el Castillo de Alcalá, que despejan filas del tablero. Hay además un reto nuevo cada día, música de banda y una postal del recorrido para guardar.",
+    "## Sin datos de los menores",
+    "La asociación explica que se puede jugar a todas las calles sin crear un perfil, sin pagar y sin dar el correo. El juego no tiene chat, anuncios ni compras. Recomienda que los menores no compartan su nombre, su colegio ni su dirección.",
+    "La clasificación es opcional y está reservada a mayores de 18 años, que participan con un apodo aleatorio. Las estadísticas de uso están desactivadas salvo que un adulto las acepte.",
+    "<span class='howto'><b>Cómo se juega.</b> En el navegador del móvil, gratis, en juego.cabalgatalcala.es. Una vez instalado funciona sin conexión, salvo la clasificación. <b>La Cabalgata.</b> Martes 5 de enero de 2027, de 17.00 a 21.00. Calles y horarios de todos los cortejos, en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de las cabalgatas</a>.</span>"
+   ],
+   "seo": [
+    "juego-movil-cabalgata-reyes-alcala",
+    "Juego gratis de la Cabalgata de Reyes de Alcalá 2027",
+    "La asociación de la Cabalgata de Alcalá de Guadaíra estrena un juego gratuito para el móvil que recorre nueve puntos del itinerario del 5 de enero.",
+    [
+     "Cabalgata de Reyes",
+     "Amigos de los Reyes Magos",
+     "juego para móvil",
+     "Navidad en Alcalá de Guadaíra",
+     "Reyes Magos 2027"
+    ]
+   ]
+  },
+  {
+   "id": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
+   "sec": "cultura",
+   "kicker": "Exposiciones",
+   "iso": "2027-01-01",
+   "hora": "22:12",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/agenda/2027/enero/2193/agenda-de-alcala-de-enero",
+   "title": "El Museo de Alcalá cierra la muestra de Ramón Gaya el 17 de enero y abre el 21 otra con piezas nuevas",
+   "sub": "La Casa de la Cultura expone un proyecto de arte y VIH, y el Centro San Miguel ofrece teatro, flamenco y poesía con entrada gratuita",
+   "caption": "Visitantes en la exposición de Ramón Gaya en el Museo de Alcalá de Guadaíra, en noviembre de 2026.",
+   "foto": "exposicion-ramon-gaya-museo-alcala-noviembre-2026-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "La exposición «El paisaje en los viajes de Ramón Gaya» se puede ver en el Museo de Alcalá hasta el 17 de enero de 2027.",
+    "El jueves 21 de enero se inaugura la de las incorporaciones de 2026 a las colecciones municipales.",
+    "La Casa de la Cultura acoge del 15 al 31 de enero la colectiva +ART, de la asociación ADHARA.",
+    "El Centro San Miguel programa cinco citas gratuitas entre el 16 y el 30 de enero."
+   ],
+   "body": [
+    "El Museo de Alcalá de Guadaíra mantiene hasta el domingo 17 de enero de 2027 la exposición «El paisaje en los viajes de Ramón Gaya» y el jueves 21, a las 20.00, inaugura «Nuevas incorporaciones a las colecciones municipales 2026». Las fechas figuran en la agenda de enero que el Ayuntamiento ha publicado este viernes.",
+    "Ramón Gaya (Murcia, 1910 - Valencia, 2005) fue pintor y escritor. La muestra está organizada con el museo que lleva su nombre en Murcia y recorre los lugares que marcaron su obra. El jueves 14, a las 19.30, habrá un coloquio titulado «Ramón Gaya y la Generación del 27». En diciembre de 2027 se cumple un siglo de la reunión de aquellos poetas en el Ateneo de Sevilla.",
+    "El Museo está además pendiente de una obra. Las empresas pueden presentar hasta el 8 de enero sus ofertas para <a href='#museo-ampliacion-nueva-licitacion-1159331-euros'>la ampliación del edificio</a>, que sale por 1,16 millones de euros.",
+    "## Arte y VIH en la Casa de la Cultura",
+    "La Casa de la Cultura inaugura el viernes 15, a las 20.00, la exposición colectiva +ART, de ADHARA Asociación VIH/SIDA. El proyecto usa el arte para dar visibilidad a las personas con VIH y reducir el estigma asociado al virus. Ocupará la sala 1 hasta el 31 de enero. Antes, hasta el día 10, sigue allí <a href='#arte-ikigai-exposicion-casa-cultura-ocho-artistas-10-enero'>la colectiva «Arte Ikigai»</a>.",
+    "## Cinco citas en el Centro San Miguel",
+    "El Festival de Comedia del Arte vuelve al Centro San Miguel con dos funciones gratuitas que requieren inscripción. El sábado 16, a las 20.00, la compañía Magnolia, de Trieste, representa «El Kokal» en italiano. El domingo 17, a las 18.30, la Compañía 41010 hace «Somos del TBO».",
+    "El sábado 23, a las 13.00, la Peña Flamenca El Arrabal organiza un recital de cante de Manuel Agujetas. El viernes 29, a las 21.00, el Grupo Matrioshka, de Argentina, representa el drama «Luisa». El sábado 30, a las 20.00, Metapoética celebra el festival de poesía «Siglos Paralelos: Una mirada a la Generación del 27». En las tres, la entrada es libre hasta completar el aforo.",
+    "Metapoética recupera también su micro libre, la Cantera de Artistas, el jueves 28, a las 20.30, en La Cueva de la Roezna. Los espectáculos del Auditorio Riberas del Guadaíra están en <a href='#el-brujo-segunda-venida-cristo-auditorio-riberas-guadaira-22-enero-programacion-enero-2027'>la programación de enero del recinto</a>, encabezada por El Brujo.",
+    "<span class='howto'><b>Exposiciones.</b> Casa de la Cultura: de 11.00 a 14.00 y de 18.00 a 21.00. <b>Comedia del arte.</b> Inscripción gratuita en infolasalasevilla@gmail.com. <b>Centro San Miguel.</b> Avenida del Águila, 16. <b>La Cueva de la Roezna.</b> Calle León XIII, 26.</span>"
+   ],
+   "seo": [
+    "museo-alcala-ramon-gaya-agenda-enero",
+    "Museo de Alcalá: Ramón Gaya y agenda cultural de enero",
+    "La exposición de Ramón Gaya en el Museo de Alcalá de Guadaíra acaba el 17 de enero; el 21 abre otra con las últimas piezas de la colección municipal.",
+    [
+     "Museo de Alcalá de Guadaíra",
+     "Ramón Gaya",
+     "Casa de la Cultura",
+     "Centro San Miguel",
+     "ADHARA",
+     "Metapoética"
+    ]
+   ]
+  },
   {
    "id": "cambios-1-enero-2027-alcala-tasa-bomberos-pensiones-autobus-ayudas",
    "sec": "alcala",
@@ -728,7 +923,7 @@ window.EP = {
    "src": "El Panadero",
    "fuente_url": "https://www.youtube.com/watch?v=W9l8zUWYSf8&t=24s",
    "title": "El Niño Dios de la Amargura, una imagen pensada para un salón, abre las procesiones de 2027 en Alcalá",
-   "sub": "Sale el sábado 2 de enero a las 17.00 de San Sebastián, llevado por niños de varias hermandades; hay un 80 % de probabilidad de lluvia ese día",
+   "sub": "Sale el sábado 2 de enero a las 17.00 de San Sebastián, llevado por niños de varias hermandades; la probabilidad de lluvia ese día baja al 55 %",
    "caption": "El Niño Dios de la Hermandad de la Amargura, en su paso, en una salida anterior por el centro de Alcalá.",
    "foto": "nino-dios-amargura-procesion-infantil-alcala-fb.jpg",
    "fotocredito": "Jacobo Díaz / Facebook de la Hermandad de la Amargura",
@@ -744,7 +939,7 @@ window.EP = {
     "Portillo compara la procesión con las cruces de mayo que organizan otras hermandades. Bajo el paso irán dos cuadrillas de niños, que vienen de distintas hermandades. Este año se ha incorporado otra niña. La organización ha intentado que nadie se quede fuera, aunque la altura lo ha impedido en un par de casos.",
     "La música será de la Banda Juvenil de la Centuria Romana Macarena, que ha tocado en todas las ediciones. El primer año acordaron un precio y la hermandad puso además bocadillos de filete para los músicos, recuerda el promotor. El grupo joven de la hermandad se encarga de organizar el cortejo.",
     "## Pendientes de la lluvia",
-    "La Agencia Estatal de Meteorología (AEMET) da un 80 % de probabilidad de lluvia para el sábado, concentrada a partir del mediodía, en la predicción elaborada la noche del 31 de diciembre. La hermandad no había anunciado cambios en su perfil de Facebook a primera hora de este viernes.",
+    "La Agencia Estatal de Meteorología (AEMET) da un 55 % de probabilidad de lluvia para el conjunto del sábado, en la predicción elaborada la noche del viernes 1 de enero. Entre las 12.00 y las 18.00 queda en el 15 %. La hermandad no había anunciado cambios en su perfil de Facebook a esa hora.",
     "El sábado hay otra cita a la misma hora, <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que sale de San Mateo. El domingo 3 será el turno de la procesión infantil del Dulce Nombre, incluida en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía del fin de semana</a>.",
     "<span class='howto'><b>Recorrido.</b> Parroquia de San Sebastián (17.00), San Sebastián, plaza de la Almazara, Mairena, La Plazuela, Gutiérrez de Alba, Canalejas y Méndez, San Sebastián y casa hermandad (20.00), según el cartel. <b>Para participar.</b> Los niños pueden ir en el cortejo con cirio o varita, sean o no hermanos. Hay que apuntarse en el WhatsApp 674 09 26 97 o en la casa hermandad, en el horario del belén.</span>"
    ],
@@ -761,7 +956,7 @@ window.EP = {
      "parroquia de San Sebastián"
     ]
    ],
-   "actualizada": "2027-01-01T07:13",
+   "actualizada": "2027-01-01T22:12",
    "destacado": true
   },
   {
@@ -1004,33 +1199,33 @@ window.EP = {
    "firma": "Redacción El Panadero",
    "elaboracion": "ia",
    "src": "El Panadero",
-   "title": "Qué hacer en Alcalá de Año Nuevo al domingo: procesiones, concierto, belenes y farmacias de noche",
-   "sub": "El sábado coinciden dos cortejos a las 17.00, con un 80 % de probabilidad de lluvia ese día; el domingo hay concierto en La Plazuela",
+   "title": "Qué hacer en Alcalá este fin de semana: Día de la Familia, procesiones, concierto y belenes",
+   "sub": "El sábado hay talleres y música en Parque Centro y dos cortejos a las 17.00; el domingo, concierto en La Plazuela",
    "caption": "Pantalla con el mensaje «Feliz 2027» en las Precampanadas de la plaza del Duque, el 30 de diciembre de 2026.",
    "foto": "feliz-2027-pantalla-plaza-duque-alcala-fb.jpg",
    "fotocredito": "Facebook de Ana Isabel Jiménez",
    "claves": [
-    "El viernes 1 de enero de 2027 cierran al menos cinco de los belenes de Alcalá de Guadaíra.",
-    "El sábado 2 de enero de 2027, a las 17.00, salen el Niño Dios de la Amargura y el Cartero Real del Soberano Poder.",
+    "Parque Centro celebra el Día de la Familia el sábado 2 de enero de 2027, desde las 16.30.",
+    "El sábado, a las 17.00, salen el Niño Dios de la Amargura y el Cartero Real del Soberano Poder.",
     "El domingo 3 toca la Banda Académica en La Plazuela, a las 12.30, y el Dulce Nombre sale a las 18.30.",
-    "La AEMET da un 80 % de probabilidad de lluvia para el sábado, a partir del mediodía, y un 35 % para el domingo."
+    "La AEMET da un 55 % de probabilidad de lluvia para el sábado y un 10 % para el domingo."
    ],
    "body": [
-    "Alcalá de Guadaíra tiene dos procesiones del Niño Jesús, un Cartero Real y un concierto gratuito en el fin de semana del 2 y 3 de enero de 2027. Este viernes, Año Nuevo, cierran al menos cinco de los belenes. Esta guía reúne horarios, lugares y farmacias de noche.",
-    "La Agencia Estatal de Meteorología (AEMET) no prevé lluvia este viernes, con 15 grados de máxima y cuatro de mínima. Para el sábado da un 80 % de probabilidad de lluvia, a partir del mediodía, y para el domingo, un 35 %. La predicción es de la noche del 31 de diciembre.",
-    "## Viernes 1: misa de la Borriquita",
-    "La Hermandad de la Borriquita celebra su misa mensual a las 12.00 en la parroquia de San Agustín, según ha publicado en su perfil de Facebook. El jueves por la tarde estaba programada <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>la música de «Alcalá suena a Navidad»</a>, que vuelve el día de Reyes a la plaza del Cabildo.",
-    "## Sábado 2: Niño Dios y Cartero Real",
+    "Alcalá de Guadaíra tiene dos procesiones del Niño Jesús, un Cartero Real, una fiesta infantil y un concierto gratuito en el fin de semana del 2 y 3 de enero de 2027. Esta guía reúne horarios, lugares, belenes abiertos y farmacias de noche.",
+    "La Agencia Estatal de Meteorología (AEMET) da un 55 % de probabilidad de lluvia para el conjunto del sábado, con cielo cubierto y lluvia escasa. Entre las 12.00 y las 18.00 queda en el 15 %. Para el domingo es del 10 %. Las máximas serán de 18 y 19 grados. La predicción es de la noche del viernes 1.",
+    "## Sábado 2: Día de la Familia, Niño Dios y Cartero Real",
+    "Parque Centro acoge <a href='#dia-de-la-familia-parque-centro-2-enero-2027-talleres-tributo-disney-grupo-d-dulce'>el Día de la Familia</a>. Hay talleres infantiles desde las 16.30, un tributo a Disney a las 17.30 y el grupo D’Dulce a las 19.00.",
     "La Amargura saca <a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>al Niño Dios</a> a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. A la misma hora arranca en Pablo VI <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recibe a los niños desde las 16.00 en San Mateo y vuelve a las 20.30.",
     "## Domingo 3: concierto y Dulce Nombre",
-    "La Banda Académica de Nuestra Señora del Águila ofrece a las 12.30 «Sones de Cabalgata» en La Plazuela, gratis. A las 18.30 sale de San Sebastián la procesión infantil del <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>Dulce Nombre de Jesús</a>, que entra a las 19.45. Un Rey Mago y una charanga recorren el centro comercial Parque Guadaíra el sábado y el domingo, de 18.00 a 20.00.",
-    "<span class='howto'><b>Belenes.</b> Ayuntamiento: cerrado el viernes y el fin de semana; reabre el lunes 4, 10.00-14.00. Rosario (casa de hermandad): 11.00-13.00 y 18.00-20.30; cierra el día 1. Dulce Nombre: domingo, 11.30-13.30; cierra el viernes y el sábado. Consejo (Nuestra Señora del Águila, 30): 11.30-13.30 y 18.00-20.00; cierra el viernes y la tarde del domingo. Emanuel (Antonio Mairena, 60): 17.00-20.00; cierra el día 1. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata (Mairena, 27 y 36)</a>: horario comercial.</span>",
+    "La Banda Académica de Nuestra Señora del Águila ofrece a las 12.30 «Sones de Cabalgata» en La Plazuela, gratis. A las 18.30 sale de San Sebastián la procesión infantil del <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>Dulce Nombre de Jesús</a>, que entra a las 19.45. Un Rey Mago y una charanga recorren el centro comercial Parque Guadaíra el sábado y el domingo, de 18.00 a 20.00. El domingo, a las 12.00, el CD Alcalá juega <a href='#cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17'>sin público en Mairena del Alcor</a>.",
+    "Para jugar en casa, la Cabalgata de Reyes ha publicado <a href='#juego-movil-cabalgata-reyes-alcala-2027-nueve-calles-gratis-amigos-reyes-magos'>un juego gratuito para el móvil</a> con el recorrido del 5 de enero. La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> vuelve el día de Reyes a la plaza del Cabildo.",
+    "<span class='howto'><b>Belenes.</b> Ayuntamiento: cerrado el fin de semana; reabre el lunes 4, 10.00-14.00. Rosario (casa de hermandad): 11.00-13.00 y 18.00-20.30. Dulce Nombre: domingo, 11.30-13.30; cierra el sábado. Consejo (Nuestra Señora del Águila, 30): 11.30-13.30 y 18.00-20.00; cierra la tarde del domingo. Emanuel (Antonio Mairena, 60): 17.00-20.00. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata (Mairena, 27 y 36)</a>: horario comercial.</span>",
     "<span class='howto'><b>Farmacias de noche.</b> Viernes 1: plaza del Paraíso, 4 (955 683 392). Sábado 2: Madueño de los Aires, 39 (955 686 504). Domingo 3: Reyes Católicos, s/n (955 686 872).</span>"
    ],
    "seo": [
     "que-hacer-alcala-nochevieja-ano-nuevo",
-    "Qué hacer en Alcalá en Año Nuevo y el 2 y 3 de enero",
-    "Procesiones del Niño Jesús, Cartero Real, concierto, belenes abiertos y farmacias de noche en Alcalá de Guadaíra, del 1 al 3 de enero de 2027.",
+    "Qué hacer en Alcalá el 2 y 3 de enero: planes y horarios",
+    "Día de la Familia, procesiones, Cartero Real, concierto, belenes abiertos y farmacias de noche en Alcalá de Guadaíra, el 2 y el 3 de enero de 2027.",
     [
      "Cartero Real",
      "Año Nuevo 2027",
@@ -1040,7 +1235,7 @@ window.EP = {
      "Hermandad de la Amargura"
     ]
    ],
-   "actualizada": "2027-01-01T07:13"
+   "actualizada": "2027-01-01T22:12"
   },
   {
    "id": "junta-gobierno-30-diciembre-2026-intermodal-montecarmelo-toldos-medina-haro-furgoneta-bomberos",
@@ -1160,7 +1355,7 @@ window.EP = {
    "body": [
     "El Cartero Real de la Hermandad del Soberano Poder recorrerá el sábado 2 de enero de 2027 la barriada de Pablo VI, en Alcalá de Guadaíra, para recoger las cartas de los niños a los Reyes Magos. Estará a las 16.00 en la parroquia de San Mateo, en la avenida Princesa Sofía, y el cortejo se pondrá en marcha a las 17.00.",
     "Según ha publicado la hermandad en su perfil de Facebook, participarán unas 60 personas, con beduinos y una charanga. Hay dos paradas previstas para entregar las cartas: la Asociación de Vecinos Primero de Mayo, a las 17.30, y la Asociación de Vecinos Hienipa, a las 19.00.",
-    "La hermandad ya recorrió la barriada el 13 de diciembre con <a href='#soberano-poder-xxx-recogida-alimentos-pablo-vi-caritas-cartero-real'>su recogida de alimentos</a>. El 2 de enero, también a las 17.00, sale de San Sebastián <a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>la procesión del Niño Dios de la Amargura</a>. La Agencia Estatal de Meteorología da para ese día un 80 % de probabilidad de lluvia, a partir del mediodía, según la predicción de la noche del 31.",
+    "La hermandad ya recorrió la barriada el 13 de diciembre con <a href='#soberano-poder-xxx-recogida-alimentos-pablo-vi-caritas-cartero-real'>su recogida de alimentos</a>. El 2 de enero, también a las 17.00, sale de San Sebastián <a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>la procesión del Niño Dios de la Amargura</a>. La Agencia Estatal de Meteorología da para el conjunto del día un 55 % de probabilidad de lluvia, que baja al 15 % entre las 12.00 y las 18.00, según la predicción de la noche del viernes 1.",
     "<span class='howto'><b>Primer tramo, 17.00.</b> Avenida Princesa Sofía, avenida Purísima Concepción, Samaria, Escultor Pineda Calderón, Vicente Aleixandre y A. V. Primero de Mayo. <b>Segundo tramo, 18.30.</b> Vicente Aleixandre, Federico García Lorca, Betsabé, Picuda, Rapazalla, Félix Rodríguez de la Fuente, Pico Limón y A. V. Hienipa. <b>Regreso.</b> Alcalá y Henke, Picuda, Morón, José García Alcalareño, Nuestro Padre Jesús del Soberano Poder, Jorge Guillén y parroquia, a las 20.30. El texto de la hermandad fija la salida de este último tramo a las 19.30 y el cartel, a las 20.00.</span>"
    ],
    "seo": [
@@ -1176,7 +1371,7 @@ window.EP = {
      "Navidad en Alcalá"
     ]
    ],
-   "actualizada": "2027-01-01T07:13"
+   "actualizada": "2027-01-01T22:12"
   },
   {
    "id": "dulce-nombre-cartel-75-aniversario-presentado-cabrera-lasso-de-la-vega",
@@ -3015,7 +3210,7 @@ window.EP = {
    "elaboracion": "ia",
    "src": "El Panadero",
    "title": "La semana en Alcalá, día a día: Cartero Real, dos procesiones del Niño Jesús y concierto en La Plazuela",
-   "sub": "La Amargura y el Soberano Poder salen el sábado 2 de enero a las 17.00; la probabilidad de lluvia ese día es del 80 %",
+   "sub": "La Amargura y el Soberano Poder salen el sábado 2 de enero a las 17.00; la probabilidad de lluvia ese día baja al 55 %",
    "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra iluminada, en la plaza del Duque, en una imagen difundida en la Navidad de 2026.",
    "foto": "ayuntamiento-alcala-plaza-duque-navidad-2026-fb.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
@@ -3023,11 +3218,11 @@ window.EP = {
     "La Banda Académica toca gratis en La Plazuela el domingo 3 de enero de 2027, a las 12.30.",
     "La Amargura saca al Niño Dios el sábado 2 de enero de 2027, a las 17.00, la misma hora a la que sale el Cartero Real del Soberano Poder.",
     "El Dulce Nombre sale el domingo 3 a las 18.30.",
-    "La AEMET da un 80 % de probabilidad de lluvia para el sábado 2, a partir del mediodía, y un 35 % para el domingo 3."
+    "La AEMET da un 55 % de probabilidad de lluvia para el sábado y un 10 % para el domingo."
    ],
    "body": [
     "Alcalá de Guadaíra empieza 2027 con dos procesiones del Niño Jesús, un Cartero Real y un concierto en La Plazuela, los días 2 y 3 de enero. La semana arrancó con el sorteo de las 107 viviendas protegidas de Mar Mediterráneo y siguió con <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>las Precampanadas de la plaza del Duque</a>.",
-    "La predicción que la Agencia Estatal de Meteorología (AEMET) elaboró la noche del jueves 31 no prevé lluvia en Año Nuevo. Para el sábado 2 de enero da un 80 % de probabilidad de lluvia, a partir del mediodía, y para el domingo 3, un 35 %. La máxima será de 15 grados el viernes, 18 el sábado y 19 el domingo, con una mínima de cuatro en Año Nuevo.",
+    "La predicción que la Agencia Estatal de Meteorología (AEMET) elaboró la noche del viernes 1 da un 55 % de probabilidad de lluvia para el conjunto del sábado 2 de enero y un 10 % para el domingo 3. Entre las 12.00 y las 18.00 del sábado queda en el 15 %. La máxima será de 18 grados el sábado y de 19 el domingo.",
     "## Lunes 28 y martes 29",
     "El lunes, las trabajadoras de la ayuda a domicilio <a href='#ayuda-a-domicilio-manifestacion-28-diciembre-ccoo-alcala'>estaban llamadas por CCOO a manifestarse</a> desde Servicios Sociales hasta el Ayuntamiento. La Biblioteca Editor José Manuel Lara tenía previsto por la mañana un torneo infantil de ajedrez según <a href='https://www.turismoalcaladeguadaira.es/agenda/'>la agenda municipal de turismo</a>.",
     "El martes por la tarde, el sorteo ante notario en el Auditorio Riberas del Guadaíra <a href='#sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala'>dio adjudicatarios provisionales a las 107 viviendas</a>. La Cabalgata de Reyes Magos había fijado para el martes y el miércoles la entrega de trajes, según publicó en su Facebook.",
@@ -3037,10 +3232,10 @@ window.EP = {
     "## Jueves 31: música y fin de plazo del Zacatín",
     "El jueves por la tarde estaba anunciada <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>la música en la calle de «Alcalá suena a Navidad»</a>, desde las 16.30 en La Plazuela y la plaza del Cabildo y también en Parque Centro. El programa vuelve a la plaza del Cabildo el día de Reyes, a las 18.00. El jueves acabó además el plazo garantizado para optar a las 84 viviendas de alquiler del Zacatín.",
     "## Fin de semana del 2 y 3 de enero",
-    "<a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>La procesión del Niño Dios de la Amargura</a> sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También a las 17.00 sale de San Mateo <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recorre Pablo VI y regresa a las 20.30.",
+    "<a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>La procesión del Niño Dios de la Amargura</a> sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También a las 17.00 sale de San Mateo <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recorre Pablo VI y regresa a las 20.30. En Parque Centro se celebra desde las 16.30 <a href='#dia-de-la-familia-parque-centro-2-enero-2027-talleres-tributo-disney-grupo-d-dulce'>el Día de la Familia</a>.",
     "El domingo, a las 12.00, el CD Alcalá juega <a href='#cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17'>sin público en Mairena del Alcor</a>. A las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de Cabalgata». A las 18.30 sale de la parroquia de San Sebastián la procesión infantil del Dulce Nombre de Jesús, con el coro de la hermandad. Pasa por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba, y entra a las 19.45.",
     "El centro comercial Parque Guadaíra ha programado un pasacalles con un Rey Mago y una charanga el sábado y el domingo, de 18.00 a 20.00. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
-    "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00; cierra el día 1. Asociación Los Gallos (calle Antón de Medellín, 20): lunes 4 de enero, 17.00-19.00. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata</a> (calle Mairena, 27 y 36): horario comercial. Más horarios y farmacias de noche, en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Año Nuevo al domingo</a>. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero. «Pequeño formato», colectiva en el salón Talavera de la Casa de la Cultura, 11.00-14.00 y 18.00-21.00, hasta el 10 de enero.</span>"
+    "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00, hasta el 5 de enero. Asociación Los Gallos (calle Antón de Medellín, 20): lunes 4 de enero, 17.00-19.00. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata</a> (calle Mairena, 27 y 36): horario comercial. Más horarios y farmacias de noche, en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Año Nuevo al domingo</a>. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero. «Pequeño formato», colectiva en el salón Talavera de la Casa de la Cultura, 11.00-14.00 y 18.00-21.00, hasta el 10 de enero.</span>"
    ],
    "seo": [
     "agenda-alcala-guadaira-28-diciembre-3-enero",
@@ -3055,7 +3250,7 @@ window.EP = {
      "Diego Magdaleno"
     ]
    ],
-   "actualizada": "2027-01-01T07:13"
+   "actualizada": "2027-01-01T22:12"
   },
   {
    "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
@@ -3774,7 +3969,7 @@ window.EP = {
     "La Plaza del Cabildo es uno de los dos espacios del centro que el Ayuntamiento ha abierto para estas fiestas antes de acabar las obras. <a href='#la-mina-abierta-navidad-alcaldesa-pp-garantias-seguridad'>La calle La Mina y la plaza</a> se pueden usar durante la Navidad y los trabajos se reanudarán después de Reyes.",
     "## Las Precampanadas, un día antes",
     "La plaza del Duque acogió el miércoles 30 de diciembre <a href='#precampanadas-2027-alcala-cronica-gusanitos-plaza-duque-30-diciembre'>la fiesta municipal de las Precampanadas</a>, con gusanitos en lugar de uvas. Forma parte del <a href='#navidad-2026-programa-medio-centenar-actividades-gratuitas'>programa de más de 50 actividades gratuitas de Navidad</a>.",
-    "La Agencia Estatal de Meteorología (AEMET) da para el miércoles 6 cielo despejado, una máxima de 21 grados y un 0 % de probabilidad de lluvia, según la predicción elaborada la noche del 31.",
+    "La Agencia Estatal de Meteorología (AEMET) da para el miércoles 6 cielo poco nuboso, una máxima de 22 grados y un 0 % de probabilidad de lluvia, según la predicción elaborada la noche del 1 de enero.",
     "El 6 de enero, la música del Cabildo coincide con la Cabalgata ReyeSilos, que recorre Alcalá de 17.00 a 21.00 y pasa por la plaza de Cervantes, La Plata y la plaza del Paraíso, según <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>los recorridos publicados por el Ayuntamiento</a>.",
     "<span class='howto'><b>Alcalá suena a Navidad.</b> Última cita: miércoles 6 de enero de 2027, 18.00, plaza del Cabildo (Bliss).</span>"
    ],
@@ -3791,7 +3986,7 @@ window.EP = {
      "Precampanadas"
     ]
    ],
-   "actualizada": "2027-01-01T07:13"
+   "actualizada": "2027-01-01T22:12"
   },
   {
    "id": "tasa-bomberos-2027-ordenanza-definitiva-10-por-ciento-seguro-20-euros",
@@ -7401,17 +7596,19 @@ window.EP = {
    "body": [
     "Alcalá de Guadaíra tendrá tres cabalgatas de Reyes Magos y un cortejo de Heraldos Reales entre el 4 y el 6 de enero de 2027. El Ayuntamiento ha publicado los horarios y los recorridos tras reunir a las entidades organizadoras con la Policía Local, Protección Civil, la empresa municipal Aira y los servicios de tráfico y equipamientos urbanos.",
     "La reunión, que el Ayuntamiento llama «Plan Caramelos», la presidió la delegada de Fiestas Mayores, Rocío Bastida (PSOE). En ella se trataron los recorridos, los dispositivos de seguridad y limpieza, los cortes de tráfico, los aparcamientos, la altura de los cables, el apoyo sanitario y las inspecciones previas. El Ayuntamiento no ha detallado todavía los cortes ni las zonas donde se prohibirá aparcar.",
-    "La Agencia Estatal de Meteorología (AEMET) no espera lluvia para la Cabalgata: da un 5 % de probabilidad el lunes 4 y un 0 % el martes 5 y el miércoles 6, con máximas de entre 20 y 22 grados. Es la predicción elaborada la noche del 31 de diciembre.",
+    "La Agencia Estatal de Meteorología (AEMET) no espera lluvia para las cabalgatas: da un 0 % de probabilidad el lunes 4, el martes 5 y el miércoles 6, con máximas de entre 21 y 22 grados. Es la predicción elaborada la noche del 1 de enero.",
     "## Lunes 4: los Heraldos Reales",
-    "El cortejo a caballo de la Asociación Amigos de los Reyes Magos sale a las 18.30 de la plaza del Derribo. Pasa por José Lafita, plaza del Duque, La Mina, Cervantes, la Plazuela, Mairena, Santa Ana, San Sebastián, plaza de la Almazara y Pepe Luces. Llega a la Casa de la Cultura a las 20.30.",
+    "El cortejo a caballo de la Asociación Amigos de los Reyes Magos sale a las 18.30. La agenda municipal de enero, publicada el día 1, sitúa la salida en la plaza del Duque; la nota que el Ayuntamiento difundió en diciembre la fijaba en la plaza del Derribo, con paso por José Lafita. Desde la plaza del Duque sigue por La Mina, Cervantes, la Plazuela, Mairena, Santa Ana, San Sebastián, plaza de la Almazara y Pepe Luces. Llega a la Casa de la Cultura a las 20.30.",
     "## Martes 5: la Cabalgata de Reyes Magos",
-    "La misma asociación, que lleva meses construyendo sus carrozas, organiza la comitiva principal. Sale a las 17.00 de la calle Escultor Duque Cornejo y entra a las 21.00 en el mismo punto.",
+    "Antes del desfile, a las 13.15, la alcaldesa, Ana Isabel Jiménez, entrega a los Reyes las llaves de la ciudad en el patio del Ayuntamiento. El acto está abierto al público hasta completar el aforo.",
+    "La Asociación Amigos de los Reyes Magos, que lleva meses construyendo sus carrozas, organiza la comitiva principal. Sale a las 17.00 de la calle Escultor Duque Cornejo y entra a las 21.00 en el mismo punto.",
     "El itinerario incluye, por este orden, avenida Escultora la Roldana, Antonio Maura, Sagasta, 28 de Febrero, Pepe Corzo, Antón de Medellín, Alonso Gascón, Princesa Sofía, Federico García Lorca, Jorge Guillén, Esperanza Macarena, Los Claveles, Ortega y Gasset, Malasmañanas, Garci Pérez de Vargas, Fernando Arias de Saavedra, Joaquín Hazañas, General Prim, Pepe Luces y San Sebastián.",
     "Sigue por Cristo del Amor, Gutiérrez de Alba, plaza del Paraíso, La Plata, Alcalá y Ortí, Herreros, La Mina, plaza de Cervantes, la Plazuela, Antonio Mairena, rotonda de Beca, 28 de Febrero, Salud Gutiérrez, Zuloaga y Escultora la Roldana.",
+    "La agenda municipal de enero cambia algunas calles de este itinerario. Incluye Alcalá Zamora, Rafael Alberti, avenida de la Asunción, Esperanza de la Trinidad, Escultor Ruiz Gijón y Pérez Galdós, y no cita Antonio Maura, Federico García Lorca, Jorge Guillén, Los Claveles ni Ortega y Gasset. Las horas de paso por cada zona están en <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>la pieza sobre las carrozas</a>. La asociación ha publicado también <a href='#juego-movil-cabalgata-reyes-alcala-2027-nueve-calles-gratis-amigos-reyes-magos'>un juego para el móvil</a> con las paradas del recorrido.",
     "## Miércoles 6: Campo de las Beatas y Silos",
     "La Asociación Reyes Magos Campo de las Beatas recorre la zona sur de 11.30 a 14.30. Sale por Reyes Católicos y pasa, entre otras calles, por Francisco Pizarro, Diego de Almagro, Martín Alonso Pinzón, Rábida, Bernal Díaz del Castillo, Cardenal Amigo Vallejo, Machu Pichu, Hernán Cortés, Cuba, Pedro de Valdivia, Puerto de Palos, Santa María y Rodrigo de Triana.",
     "Por la tarde sale la Cabalgata ReyeSilos, que <a href='#reyesilos-presenta-carrozas-cortejo-real-6-enero-2027'>presentó sus carrozas el sábado 12</a>. Parte a las 17.00 de la avenida Mar Mediterráneo y termina a las 21.00 en Mar Egeo. Cruza la avenida de la Constitución, Lope de Vega, Silos, Trigo, plaza Conde de Colombí, Luis Romera Ojeda, Isaac Albéniz, Centeno, Espiga, Maíz, plaza de España, Gestoso, Rafael de los Santos, Pescadería, plaza de Cervantes, La Plata, plaza del Paraíso, plaza de San Mateo, Barrio Obrero y Atilano de Acevedo.",
-    "<span class='howto'>Heraldos Reales: lunes 4 de enero, 18.30, plaza del Derribo. Cabalgata de Reyes Magos: martes 5, 17.00, calle Escultor Duque Cornejo. Campo de las Beatas: miércoles 6, 11.30, Reyes Católicos. ReyeSilos: miércoles 6, 17.00, avenida Mar Mediterráneo. Los recorridos completos, calle a calle, están en <a href='https://www.alcaladeguadaira.es/noticias/10080/%E2%80%8Bel-ayuntamiento-coordina-el-operativo-para-las-salidas-de-las-cabalgatas-de-reyes-magos'>la web del Ayuntamiento</a>.</span>"
+    "<span class='howto'>Heraldos Reales: lunes 4 de enero, 18.30, plaza del Duque, según la agenda municipal de enero. Cabalgata de Reyes Magos: martes 5, 17.00, calle Escultor Duque Cornejo. Campo de las Beatas: miércoles 6, 11.30, Reyes Católicos. ReyeSilos: miércoles 6, 17.00, avenida Mar Mediterráneo. Los recorridos completos, calle a calle, están en <a href='https://www.alcaladeguadaira.es/noticias/10080/%E2%80%8Bel-ayuntamiento-coordina-el-operativo-para-las-salidas-de-las-cabalgatas-de-reyes-magos'>la web del Ayuntamiento</a>.</span>"
    ],
    "seo": [
     "cabalgatas-reyes-magos-alcala-guadaira-2027-recorridos",
@@ -7426,7 +7623,7 @@ window.EP = {
      "Rocío Bastida"
     ]
    ],
-   "actualizada": "2027-01-01T07:13"
+   "actualizada": "2027-01-01T22:12"
   },
   {
    "id": "pleno-ordenanza-cesion-espacios-municipales-pp-dia-constitucion",
