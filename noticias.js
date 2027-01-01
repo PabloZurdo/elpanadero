@@ -1,6 +1,6 @@
 window.EP = {
  "meta": {
-  "actualizado": "2026-12-31",
+  "actualizado": "2027-01-01",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
@@ -600,6 +600,54 @@ window.EP = {
      "Real Decreto 1108/2026",
      "subvenciones",
      "desempleo"
+    ]
+   ]
+  },
+  {
+   "id": "compraventa-viviendas-alcala-tercer-trimestre-2026",
+   "sec": "economia",
+   "kicker": "Vivienda",
+   "iso": "2027-01-01",
+   "hora": "06:19",
+   "src": "El Panadero",
+   "fuente_url": "https://cdn.transportes.gob.es/estadistica/BoletinOnline2/34010210.xls",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "La compraventa de viviendas sube un 1,6 % en Alcalá hasta septiembre, mientras baja un 6,6 % en la provincia",
+   "sub": "Se vendieron 754 casas en nueve meses, aunque el segundo y el tercer trimestre quedaron por debajo de los de 2025",
+   "caption": "Gráfico con las viviendas vendidas en Alcalá de Guadaíra de enero a septiembre de cada año, de 2020 a 2026, según el Ministerio de Vivienda y Agenda Urbana.",
+   "foto": "compraventa-viviendas-alcala-tercer-trimestre-2026-gfx.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "En Alcalá de Guadaíra se vendieron 754 viviendas entre enero y septiembre de 2026, 12 más que en el mismo periodo de 2025, según el Ministerio de Vivienda y Agenda Urbana.",
+    "La subida es del 1,6 %, frente a caídas del 6,6 % en la provincia de Sevilla, del 12 % en Utrera y del 25,9 % en Dos Hermanas.",
+    "El aumento viene del primer trimestre: en el tercero hubo 234 ventas, un 3,3 % menos que un año antes.",
+    "La vivienda libre se tasó de media en 1.701,3 euros por metro cuadrado en el segundo trimestre, un 17,6 % más que un año antes."
+   ],
+   "body": [
+    "En Alcalá de Guadaíra se vendieron 754 viviendas entre enero y septiembre de 2026, 12 más que en los mismos meses de 2025, según los datos del Ministerio de Vivienda y Agenda Urbana que ha analizado El Panadero. Es una subida del 1,6 %. En el conjunto de la provincia de Sevilla, las ventas bajaron un 6,6 %.",
+    "La diferencia es mayor con los dos municipios de comparación. Dos Hermanas pasó de 2.107 a 1.562 ventas, un 25,9 % menos, y Utrera, de 559 a 492, un 12 % menos. Alcalá es el tercer municipio de la provincia con más operaciones en lo que va de año, por detrás de Sevilla capital, con 6.857, y de Dos Hermanas.",
+    "## Un primer trimestre fuerte y dos a la baja",
+    "El aumento de Alcalá se concentra en el arranque del año. Entre enero y marzo se vendieron 283 viviendas, 48 más que en el primer trimestre de 2025. En el segundo fueron 237, frente a 265, y en el tercero, 234, frente a 242. La caída de ese último trimestre, del 3,3 %, es menor que la de la provincia, del 11,8 %.",
+    "Las 754 ventas son el segundo mejor dato de enero a septiembre desde 2007, cuando hubo 1.026. Solo lo supera el de 2024, con 764. El mínimo de la serie, que empieza en 2004, es de 2013: 182 viviendas en nueve meses.",
+    "De las 754 operaciones, 658 fueron de vivienda libre, ocho menos que un año antes, y 96 de vivienda protegida, 20 más. Los datos llegan hasta septiembre, así que no incluyen <a href='#sorteo-107-viviendas-mar-mediterraneo-resultado-adjudicatarios-provisionales-vive-alcala'>las 107 viviendas protegidas de Mar Mediterráneo, sorteadas el 29 de diciembre</a>.",
+    "## El metro cuadrado, a 1.701 euros",
+    "El ministerio publica también cuánto valen las casas según las tasaciones. En Alcalá, el valor medio de la vivienda libre fue de 1.701,3 euros por metro cuadrado en el segundo trimestre de 2026, el último disponible. Son 254 euros más que un año antes, un 17,6 %. En Dos Hermanas el valor medio fue de 1.992,9 euros y en Utrera, de 1.510,6.",
+    "La cifra de Alcalá es algo menor que la del primer trimestre, de 1.731,1 euros, que fue la más alta desde comienzos de 2009. Las tasaciones no son precios de anuncio, como los que recogía el informe que situó <a href='#precio-vivienda-la-paz-montecarmelo-sube-17-8-idealista-noviembre'>La Paz-Montecarmelo como la zona de Alcalá donde más subió la vivienda en venta</a> hasta noviembre.",
+    "<span class='howto'><b>De dónde salen los datos.</b> Ministerio de Vivienda y Agenda Urbana: <a href='https://cdn.transportes.gob.es/estadistica/BoletinOnline2/34010210.xls'>transacciones inmobiliarias de viviendas por municipios</a> y <a href='https://cdn.transportes.gob.es/estadistica/BoletinOnline2/35103500.xls'>valor tasado medio de la vivienda libre en municipios de más de 25.000 habitantes</a>. <b>Método:</b> se suman los tres primeros trimestres de cada año. Son compraventas firmadas en escritura pública ante notario. El tercer trimestre de 2026 es provisional y puede cambiar.</span>"
+   ],
+   "seo": [
+    "compraventa-viviendas-alcala-guadaira-tercer-trimestre-2026",
+    "Compraventa de viviendas en Alcalá: sube un 1,6 % en 2026",
+    "Alcalá de Guadaíra suma 754 viviendas vendidas de enero a septiembre de 2026, 12 más que un año antes. El valor tasado es de 1.701 euros por metro.",
+    [
+     "compraventa de viviendas",
+     "precio de la vivienda",
+     "vivienda protegida",
+     "Ministerio de Vivienda y Agenda Urbana",
+     "Dos Hermanas",
+     "Utrera"
     ]
    ]
   },
