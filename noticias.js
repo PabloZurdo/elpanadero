@@ -1,14 +1,10 @@
 window.EP = {
  "meta": {
-  "actualizado": "2027-01-01",
+  "actualizado": "2027-01-02",
   "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
-   {
-    "id": "isidoro-villalba-40-cabalgatas-director-artistico",
-    "fecha": "2026-12-18"
-   },
    {
     "id": "belen-viviente-flamenco-la-roezna-castillo-20-diciembre-san-miguel",
     "fecha": "2026-12-20"
@@ -60,6 +56,10 @@ window.EP = {
    {
     "id": "nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido",
     "fecha": "2027-01-01"
+   },
+   {
+    "id": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
+    "fecha": "2027-01-02"
    }
   ]
  },
@@ -81,7 +81,7 @@ window.EP = {
   {
    "cuando": "Lun 4 ene, 18.30",
    "que": "Heraldos Reales a caballo",
-   "donde": "Salida: plaza del Duque, según la agenda municipal de enero",
+   "donde": "Salida: plaza del Duque",
    "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
    "hasta": "2027-01-04"
   },
@@ -97,6 +97,13 @@ window.EP = {
    "que": "Cabalgata del Campo de las Beatas",
    "donde": "Salida: calle Reyes Católicos",
    "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
+   "hasta": "2027-01-06"
+  },
+  {
+   "cuando": "Mié 6 ene, 12.00",
+   "que": "Cabalgata de El Eucaliptal",
+   "donde": "Salida: club social de la urbanización",
+   "noticia": "cabalgata-eucaliptal-la-andrada-6-enero-2027-club-social-recorrido-regalos",
    "hasta": "2027-01-06"
   },
   {
@@ -166,7 +173,7 @@ window.EP = {
    "cuando": "Lun 4 ene, 9.00",
    "que": "Campus Deportivo de Navidad (también 7 y 8 ene)",
    "donde": "Complejos deportivos Malasmañanas y Distrito Sur",
-   "noticia": null,
+   "noticia": "planes-ninos-vacaciones-navidad-alcala-biblioteca-ajedrez-talleres-reyes",
    "hasta": "2027-01-08"
   },
   {
@@ -587,9 +594,108 @@ window.EP = {
    "donde": "Centro San Miguel, avda. del Águila, 16",
    "noticia": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
    "hasta": "2027-01-30"
+  },
+  {
+   "cuando": "Dom 10 ene, 12.00",
+   "que": "Eucaristía de acción de gracias de la Cabalgata de Reyes Magos",
+   "donde": "Capilla de los Salesianos",
+   "noticia": "cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos",
+   "hasta": "2027-01-10"
   }
  ],
  "noticias": [
+  {
+   "id": "molinos-guadaira-subvencion-diputacion-capacitacion-laboral-discapacidad-afar-alcala",
+   "sec": "alcala",
+   "kicker": "Inclusión",
+   "iso": "2027-01-02",
+   "hora": "07:19",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Asociación Molinos de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1691633226089190&set=a.434109601841565",
+   "title": "Molinos de Guadaíra logra una ayuda de la Diputación para la capacitación laboral de personas con discapacidad",
+   "sub": "Otras dos entidades de Alcalá, AFAR y la Asociación Alcalareña de Educación Especial, lograron 23.400 euros de la misma convocatoria en septiembre",
+   "caption": "Representantes de las entidades beneficiarias, en la sede de la Diputación de Sevilla durante la entrega de las resoluciones.",
+   "foto": "diputacion-sevilla-entrega-resoluciones-concertacion-diciembre-2026-of.jpg",
+   "fotocredito": "Diputación de Sevilla",
+   "claves": [
+    "La Asociación Molinos de Guadaíra ha obtenido una subvención de la Diputación de Sevilla para la capacitación laboral de personas con discapacidad.",
+    "La Diputación reparte 1,5 millones de euros entre 233 proyectos sociales y culturales de 215 entidades de la provincia.",
+    "AFAR recibió 16.560 euros de la misma convocatoria en septiembre de 2026, y la Asociación Alcalareña de Educación Especial, 6.839,99."
+   ],
+   "body": [
+    "La Asociación Molinos de Guadaíra, que gestiona un colegio de educación especial en Alcalá de Guadaíra, ha obtenido una subvención de la Diputación de Sevilla para la capacitación laboral de personas con discapacidad. La entidad recogió la resolución favorable el martes 29 de diciembre de 2026 en la sede de la Diputación, según ha publicado en su perfil de Facebook. No indica el importe.",
+    "La ayuda forma parte de los 1,5 millones de euros que <a href='https://www.dipusevilla.es/comunicacion/noticias/La-Diputacion-financia-con-15M-los-233-proyectos-sociales-y-culturales-de-interes-para-la-provincia-de-215-entidades-sin-fin-de-lucro-con-el-foco-puesto-en-que-detras-de-cada-asociacion-estais-las-personas/' target='_blank' rel='noopener'>la Diputación ha concedido a 233 proyectos</a> sociales y culturales de 215 asociaciones y entidades sin ánimo de lucro. En el acto estuvieron el presidente de la institución, Javier Fernández, y la diputada de Hacienda y Concertación, Inmaculada Márquez.",
+    "## Un colegio que enseña oficios",
+    "El centro Molinos del Guadaíra es un colegio privado concertado situado en la carretera de Sevilla a Alcalá. Atiende a alumnado con discapacidad intelectual de entre seis y 21 años. Sus <a href='https://colegiomolinosdelguadaira.es/oferta-educativa/' target='_blank' rel='noopener'>programas de transición a la vida adulta y laboral</a> preparan como ayudante de alfarería y cerámica, de mantenimiento básico de edificios o de artesanía y reciclaje, y como auxiliar de gestión administrativa. La asociación titular, formada por trabajadores del propio centro, se constituyó en 2011.",
+    "## Dos ayudas anteriores en Alcalá",
+    "La convocatoria se abrió en marzo con un presupuesto de 2,9 millones de euros y preveía tres resoluciones. La <a href='https://www.infosubvenciones.es/bdnstrans/GE/es/convocatorias/895433' target='_blank' rel='noopener'>Base de Datos Nacional de Subvenciones</a> recoge 65 de las ayudas concedidas el 18 de septiembre, y al menos dos son para entidades de Alcalá. La Asociación Nacional AFAR, que atiende a personas sin hogar y este otoño <a href='#afar-vivienda-acogida-reforma-obramat-voluntarios-alcala'>reformó una vivienda de acogida</a>, obtuvo 16.560 euros. La Asociación Alcalareña para la Enseñanza y Educación Especial recibió 6.839,99.",
+    "Esa base de datos estaba incompleta este sábado, 2 de enero: faltaban parte de las ayudas de septiembre y todas las de diciembre. Por eso no se puede comprobar aún cuánto recibe Molinos de Guadaíra ni si hay más beneficiarios del municipio.",
+    "## Más solicitudes cada año",
+    "La Diputación recibió 511 solicitudes en 2026, frente a las 309 de la primera edición, en 2024. En los tres años ha financiado más de 900 proyectos con 7,2 millones de euros.",
+    "<span class='howto'><b>Cómo funciona la ayuda.</b> Cada entidad puede recibir hasta 18.000 euros por convocatoria, y la subvención puede cubrir el coste completo del proyecto. El plazo para ejecutarlo es de 12 meses desde que se publica la resolución definitiva. Pueden pedirla asociaciones y fundaciones con sede en la provincia y fines sociales o culturales. Las condiciones de 2026 están en <a href='https://bopsevilla.dipusevilla.es/export/sites/bop/.galleries/Documentos-Anuncios-en-PDF/firmado-1774825222663-final-4a078fa7.pdf' target='_blank' rel='noopener'>el Boletín Oficial de la Provincia</a>.</span>"
+   ],
+   "seo": [
+    "molinos-guadaira-subvencion-diputacion-capacitacion-laboral",
+    "Ayuda a Molinos de Guadaíra para formar en un empleo",
+    "La Diputación de Sevilla concede a la Asociación Molinos de Guadaíra, de Alcalá, una subvención para la capacitación laboral de personas con discapacidad.",
+    [
+     "Asociación Molinos de Guadaíra",
+     "Diputación de Sevilla",
+     "discapacidad",
+     "educación especial",
+     "AFAR",
+     "subvenciones",
+     "Javier Fernández"
+    ]
+   ]
+  },
+  {
+   "id": "cabalgata-eucaliptal-la-andrada-6-enero-2027-club-social-recorrido-regalos",
+   "sec": "alcala",
+   "kicker": "Reyes Magos",
+   "iso": "2027-01-02",
+   "hora": "07:19",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "src": "Asociación de Vecinos La Andrada (Facebook)",
+   "fuente_url": "https://www.facebook.com/photo/?fbid=1140383245654884",
+   "title": "El Eucaliptal tendrá su propia cabalgata de Reyes el 6 de enero, a las 12.00, con salida en el club social",
+   "sub": "La asociación vecinal entregará los regalos que lleven antes las familias y ofrece ayuda anónima a quien no pueda comprarlos",
+   "caption": "Cartel de la cabalgata de Reyes de El Eucaliptal, que se celebra el 6 de enero de 2027.",
+   "foto": "cabalgata-eucaliptal-6-enero-2027-cartel-fb.jpg",
+   "fotocredito": "Facebook de la Asociación de Vecinos La Andrada",
+   "encuadre": "contain",
+   "claves": [
+    "La cabalgata de El Eucaliptal, en Alcalá de Guadaíra, sale el miércoles 6 de enero de 2027, a las 12.00, del club social de la urbanización.",
+    "El recorrido pasa por las calles Cordialidad, Amistad y Deferencia y termina en el mismo club social.",
+    "La asociación de vecinos ayudará de forma anónima a las familias de la urbanización que no puedan comprar regalos."
+   ],
+   "body": [
+    "La urbanización El Eucaliptal, en Alcalá de Guadaíra, celebrará su cabalgata de Reyes Magos el miércoles 6 de enero de 2027, a las 12.00. La organiza la Asociación de Vecinos La Andrada, que ha publicado el cartel en su perfil de Facebook. El cortejo sale de la explanada del club social, recorre las calles Cordialidad, Amistad y Deferencia y vuelve al punto de partida.",
+    "La asociación la define como «una cabalgata modesta» y anuncia beduinos, caramelos y regalos. El cartel lleva el escudo del Ayuntamiento como colaborador.",
+    "## Regalos entregados por los Reyes",
+    "Al terminar el desfile, los Reyes repartirán los regalos que los padres hayan hecho llegar antes a la asociación. La entidad pide que sean de valor moderado, para evitar comparaciones entre los niños, y pone como ejemplo de lo que no debe llevarse un teléfono de gama alta o un patinete eléctrico. La publicación no fija un plazo ni un lugar para entregarlos.",
+    "Las familias de la urbanización que no puedan comprar regalos tienen un teléfono de WhatsApp para pedir ayuda. Según la asociación, solo una persona de la junta directiva conocerá cada caso. Ha firmado un documento de confidencialidad, y ni los demás directivos ni los vecinos sabrán quién lo ha solicitado.",
+    "Los organizadores buscan además vecinos que ayuden a adornar la carroza, aporten caramelos u otros detalles para repartir o salgan de beduinos.",
+    "## Otras dos cabalgatas ese día",
+    "El Eucaliptal coincide en hora con la cabalgata del Campo de las Beatas, que recorre la zona sur de Alcalá de 11.30 a 14.30. Por la tarde sale la de Silos, a las 17.00. La principal es la víspera, el martes 5. Todos los itinerarios están en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de las cabalgatas</a>.",
+    "<span class='howto'><b>Cabalgata de El Eucaliptal.</b> Miércoles 6 de enero de 2027, 12.00. Salida y llegada: club social. Ayuda con los regalos para familias de la urbanización, por WhatsApp: 613 27 74 97. El club social abrirá ese día con carta especial, con reserva previa en el 657 51 01 60. Allí sigue hasta el 10 de enero la exposición de fotografía «Una mirada diminuta», de Roberto Rogelio Andrade.</span>"
+   ],
+   "seo": [
+    "cabalgata-eucaliptal-6-enero-2027",
+    "Cabalgata de El Eucaliptal: hora y recorrido del 6 de enero",
+    "La cabalgata de Reyes de El Eucaliptal, en Alcalá de Guadaíra, sale el 6 de enero de 2027 a las 12.00 del club social. Recorrido, regalos y teléfonos.",
+    [
+     "Cabalgata de Reyes",
+     "El Eucaliptal",
+     "Asociación de Vecinos La Andrada",
+     "Reyes Magos 2027",
+     "urbanizaciones de Alcalá"
+    ]
+   ]
+  },
   {
    "id": "dia-de-la-familia-parque-centro-2-enero-2027-talleres-tributo-disney-grupo-d-dulce",
    "sec": "alcala",
@@ -720,7 +826,8 @@ window.EP = {
      "ADHARA",
      "Metapoética"
     ]
-   ]
+   ],
+   "destacado": true
   },
   {
    "id": "cambios-1-enero-2027-alcala-tasa-bomberos-pensiones-autobus-ayudas",
@@ -847,7 +954,7 @@ window.EP = {
     "Bio-Alverde es <a href='https://bioalverde.com/' target='_blank' rel='noopener'>una empresa de inserción sin ánimo de lucro</a> que impulsa Cáritas Diocesana de Sevilla. Su objetivo es dar trabajo a personas en situación o riesgo de exclusión social. El huerto está en Montequinto, en Dos Hermanas, junto a la estación de metro Olivar de Quintos. La finca tiene 30 hectáreas, según <a href='https://www.upo.es/diario/cultura-social/2022/10/bioalverde-consumo-mas-justo-saludable/' target='_blank' rel='noopener'>la Universidad Pablo de Olavide</a>, que presentó con la empresa un programa conjunto en 2022.",
     "La empresa organiza visitas guiadas para colegios, entidades y particulares. Los grupos pueden pedirlas a partir de diez personas, y suelen hacerse los jueves por la mañana.",
     "## Otras actividades de ZALO",
-    "El alumnado del programa de Transición a la Vida Adulta de la asociación aprendió en noviembre a estampar tazas, gorras y tejidos. ZALO también ha participado este otoño en <a href='#zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion'>un programa de remo y piragüismo en el Guadalquivir</a>, y estuvo en <a href='#dia-personas-discapacidad-encuentro-intergeneracional-mesa-capacidades'>el encuentro entre mayores y niños</a> del Día de las Personas con Discapacidad.",
+    "El alumnado del programa de Transición a la Vida Adulta de la asociación aprendió en noviembre a estampar tazas, gorras y tejidos. ZALO también ha participado este otoño en <a href='#zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion'>un programa de remo y piragüismo en el Guadalquivir</a>, y estuvo en el encuentro entre mayores y niños del Día de las Personas con Discapacidad.",
     "<span class='howto'><b>Visitar el huerto de Bio-Alverde.</b> Avenida Condes de Ibarra, s/n, Montequinto (Dos Hermanas). Grupos de diez personas o más: formulario en <a href='https://bioalverde.com/visita-el-huerto/' target='_blank' rel='noopener'>su web</a>, con una propuesta de fecha. Particulares: lista de interesados para las visitas guiadas, que suelen ser un sábado al mes. Teléfono del huerto: 686 322 595.</span>"
    ],
    "seo": [
@@ -890,7 +997,7 @@ window.EP = {
     "La ayuda todavía no está concedida. El Ayuntamiento debe solicitarla y presentar una memoria con las obras o servicios, sus objetivos y los puestos que quiere cubrir. Si otros municipios piden menos de lo que tienen asignado, Alcalá podría recibir hasta 42.850 euros más. Ese sobrante se repartirá por orden de llegada de las solicitudes.",
     "## El único municipio de Sevilla en este reparto",
     "El anexo del decreto incluye 25 municipios, 22 andaluces y tres extremeños. Alcalá de Guadaíra es el único de la provincia de Sevilla. Son localidades que se quedaron fuera de un primer decreto, aprobado en julio con 50 millones de euros.",
-    "Cada municipio parte de un mínimo de 11.124 euros. El resto se calcula con el coste de los daños sufridos, que pesa la mitad, la población de 2025 y el paro registrado a 31 de marzo de 2026. En noviembre, último dato publicado, Alcalá tenía <a href='#paro-noviembre-2026-alcala-5768'>5.768 personas en paro</a>.",
+    "Cada municipio parte de un mínimo de 11.124 euros. El resto se calcula con el coste de los daños sufridos, que pesa la mitad, la población de 2025 y el paro registrado a 31 de marzo de 2026. En noviembre, último dato publicado, Alcalá tenía 5.768 personas en paro.",
     "El decreto no detalla qué daños se han valorado en cada localidad. En Alcalá, <a href='https://www.alcaladeguadaira.es/noticias/9308/balance-provisional-de-la-borrasca-leonardo-en-alcala-de-guadaira' target='_blank' rel='noopener'>la borrasca Leonardo</a> derribó en febrero tres pinos en Oromana, sin causar daños según el balance municipal. La crecida del Guadaíra obligó además a cortar unas horas el tráfico en el puente de la A-392.",
     "## Quién podrá trabajar",
     "Los contratos serán para personas inscritas como demandantes en los servicios públicos de empleo. Durarán entre tres y seis meses, a jornada completa o a media jornada como mínimo. La subvención cubre el salario que marque el convenio y la cotización de la empresa a la Seguridad Social. No sirve para ocupar puestos estructurales del Ayuntamiento.",
@@ -956,8 +1063,7 @@ window.EP = {
      "parroquia de San Sebastián"
     ]
    ],
-   "actualizada": "2027-01-01T22:12",
-   "destacado": true
+   "actualizada": "2027-01-01T22:12"
   },
   {
    "id": "cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17",
@@ -1172,7 +1278,7 @@ window.EP = {
     "Los dos nacimientos ocupan locales de negocios que ya no funcionan. El tradicional está en la antigua Óptica Alcalá. El de Playmobil, en el que fue el bar de los Salesianos.",
     "La entidad los inauguró y bendijo el martes 8 de diciembre de 2026, como adelantó <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>la agenda de belenes de El Panadero</a>. Abren en horario comercial. La agenda municipal de turismo los anuncia hasta el lunes 4 de enero, con entrada gratuita.",
     "## La Cabalgata, el martes 5",
-    "La asociación que los monta es la misma que organiza el cortejo del 5 de enero, que saldrá a las 17.00 de la calle Escultor Duque Cornejo. El día antes, a las 18.30, los Heraldos Reales recorren la ciudad a caballo desde la plaza del Derribo. Los itinerarios están en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de las cabalgatas de 2027</a>.",
+    "La asociación que los monta es la misma que organiza el cortejo del 5 de enero, que saldrá a las 17.00 de la calle Escultor Duque Cornejo. El día antes, a las 18.30, los Heraldos Reales recorren la ciudad a caballo desde la plaza del Duque. Los itinerarios están en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de las cabalgatas de 2027</a>.",
     "En la misma zona del centro se puede visitar también <a href='#nacimiento-consejo-hermandades-sede-calle-aguila-horario'>el Nacimiento del Consejo de Hermandades</a>, en la calle Nuestra Señora del Águila, y el belén del Ayuntamiento, en la plaza del Duque.",
     "<span class='howto'><b>Nacimientos de la Cabalgata.</b> Tradicional: calle Mairena, 27. Playmobil: calle Mairena, 36. En horario comercial, hasta el 4 de enero de 2027, según la agenda municipal. Entrada gratuita.</span>"
    ],
@@ -1188,7 +1294,8 @@ window.EP = {
      "parroquia de San Sebastián",
      "Navidad 2026"
     ]
-   ]
+   ],
+   "actualizada": "2027-01-02T07:19"
   },
   {
    "id": "que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero",
@@ -1218,9 +1325,9 @@ window.EP = {
     "La Amargura saca <a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>al Niño Dios</a> a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. A la misma hora arranca en Pablo VI <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recibe a los niños desde las 16.00 en San Mateo y vuelve a las 20.30.",
     "## Domingo 3: concierto y Dulce Nombre",
     "La Banda Académica de Nuestra Señora del Águila ofrece a las 12.30 «Sones de Cabalgata» en La Plazuela, gratis. A las 18.30 sale de San Sebastián la procesión infantil del <a href='#dulce-nombre-75-aniversario-cartel-cabrera-lasso-30-diciembre-programa-2027'>Dulce Nombre de Jesús</a>, que entra a las 19.45. Un Rey Mago y una charanga recorren el centro comercial Parque Guadaíra el sábado y el domingo, de 18.00 a 20.00. El domingo, a las 12.00, el CD Alcalá juega <a href='#cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17'>sin público en Mairena del Alcor</a>.",
-    "Para jugar en casa, la Cabalgata de Reyes ha publicado <a href='#juego-movil-cabalgata-reyes-alcala-2027-nueve-calles-gratis-amigos-reyes-magos'>un juego gratuito para el móvil</a> con el recorrido del 5 de enero. La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> vuelve el día de Reyes a la plaza del Cabildo.",
+    "Para jugar en casa, la Cabalgata de Reyes ha publicado <a href='#juego-movil-cabalgata-reyes-alcala-2027-nueve-calles-gratis-amigos-reyes-magos'>un juego gratuito para el móvil</a> con el recorrido del 5 de enero. La música de <a href='#musica-nochevieja-reyes-plazuela-cabildo-parque-centro-hosteleros-precampanadas'>«Alcalá suena a Navidad»</a> vuelve el día de Reyes a la plaza del Cabildo. Las <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>cuatro cabalgatas</a> son el martes 5 y el miércoles 6.",
     "<span class='howto'><b>Belenes.</b> Ayuntamiento: cerrado el fin de semana; reabre el lunes 4, 10.00-14.00. Rosario (casa de hermandad): 11.00-13.00 y 18.00-20.30. Dulce Nombre: domingo, 11.30-13.30; cierra el sábado. Consejo (Nuestra Señora del Águila, 30): 11.30-13.30 y 18.00-20.00; cierra la tarde del domingo. Emanuel (Antonio Mairena, 60): 17.00-20.00. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata (Mairena, 27 y 36)</a>: horario comercial.</span>",
-    "<span class='howto'><b>Farmacias de noche.</b> Viernes 1: plaza del Paraíso, 4 (955 683 392). Sábado 2: Madueño de los Aires, 39 (955 686 504). Domingo 3: Reyes Católicos, s/n (955 686 872).</span>"
+    "<span class='howto'><b>Farmacias de noche.</b> Sábado 2: Madueño de los Aires, 39 (955 686 504). Domingo 3: Reyes Católicos, s/n (955 686 872).</span>"
    ],
    "seo": [
     "que-hacer-alcala-nochevieja-ano-nuevo",
@@ -1235,7 +1342,7 @@ window.EP = {
      "Hermandad de la Amargura"
     ]
    ],
-   "actualizada": "2027-01-01T22:12"
+   "actualizada": "2027-01-02T07:19"
   },
   {
    "id": "junta-gobierno-30-diciembre-2026-intermodal-montecarmelo-toldos-medina-haro-furgoneta-bomberos",
@@ -3210,7 +3317,7 @@ window.EP = {
    "elaboracion": "ia",
    "src": "El Panadero",
    "title": "La semana en Alcalá, día a día: Cartero Real, dos procesiones del Niño Jesús y concierto en La Plazuela",
-   "sub": "La Amargura y el Soberano Poder salen el sábado 2 de enero a las 17.00; la probabilidad de lluvia ese día baja al 55 %",
+   "sub": "La Amargura y el Soberano Poder salen el sábado 2 de enero a las 17.00; la probabilidad de lluvia ese día es del 55 %",
    "caption": "Fachada del Ayuntamiento de Alcalá de Guadaíra iluminada, en la plaza del Duque, en una imagen difundida en la Navidad de 2026.",
    "foto": "ayuntamiento-alcala-plaza-duque-navidad-2026-fb.jpg",
    "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
@@ -3234,7 +3341,7 @@ window.EP = {
     "## Fin de semana del 2 y 3 de enero",
     "<a href='#nino-dios-amargura-2-enero-2027-procesion-infantil-origen-jose-maria-leal-recorrido'>La procesión del Niño Dios de la Amargura</a> sale el sábado a las 17.00 de la parroquia de San Sebastián, con la Banda Juvenil de la Centuria Romana Macarena. También a las 17.00 sale de San Mateo <a href='#cartero-real-soberano-poder-2-enero-2027-recorrido-horarios-san-mateo'>el Cartero Real del Soberano Poder</a>, que recorre Pablo VI y regresa a las 20.30. En Parque Centro se celebra desde las 16.30 <a href='#dia-de-la-familia-parque-centro-2-enero-2027-talleres-tributo-disney-grupo-d-dulce'>el Día de la Familia</a>.",
     "El domingo, a las 12.00, el CD Alcalá juega <a href='#cd-mairena-cd-alcala-puerta-cerrada-3-enero-2027-san-bartolome-jornada-17'>sin público en Mairena del Alcor</a>. A las 12.30, la Banda Académica de Nuestra Señora del Águila toca gratis en La Plazuela «Sones de Cabalgata». A las 18.30 sale de la parroquia de San Sebastián la procesión infantil del Dulce Nombre de Jesús, con el coro de la hermandad. Pasa por Canalejas y Méndez, Mairena, La Plazuela y Gutiérrez de Alba, y entra a las 19.45.",
-    "El centro comercial Parque Guadaíra ha programado un pasacalles con un Rey Mago y una charanga el sábado y el domingo, de 18.00 a 20.00. Los Heraldos Reales salen el lunes 4 y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
+    "El centro comercial Parque Guadaíra ha programado un pasacalles con un Rey Mago y una charanga el sábado y el domingo, de 18.00 a 20.00. Los Heraldos Reales salen el lunes 4, a las 18.30, de la plaza del Duque, y <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la Cabalgata, el martes 5</a>.",
     "<span class='howto'><b>Belenes.</b> Ayuntamiento: de lunes a viernes, salvo festivos, 10.00-14.00, hasta el 5 de enero. Comunidad Emanuel (avenida Antonio Mairena, 60): 17.00-20.00, hasta el 5 de enero. Asociación Los Gallos (calle Antón de Medellín, 20): lunes 4 de enero, 17.00-19.00. <a href='#nacimientos-cabalgata-alcala-calle-mairena-playmobil-san-sebastian-bar-malaguita'>Cabalgata</a> (calle Mairena, 27 y 36): horario comercial. Más horarios y farmacias de noche, en <a href='#que-hacer-alcala-nochevieja-ano-nuevo-musica-belenes-farmacias-31-diciembre-3-enero'>la guía de Año Nuevo al domingo</a>. <b>Exposiciones.</b> «El paisaje en los viajes de Ramón Gaya», Museo de Alcalá, hasta el 17 de enero. «Una mirada diminuta», fotografías de Roberto Rogelio Andrade, club social de El Eucaliptal, hasta el 10 de enero. «Pequeño formato», colectiva en el salón Talavera de la Casa de la Cultura, 11.00-14.00 y 18.00-21.00, hasta el 10 de enero.</span>"
    ],
    "seo": [
@@ -3250,7 +3357,7 @@ window.EP = {
      "Diego Magdaleno"
     ]
    ],
-   "actualizada": "2027-01-01T22:12"
+   "actualizada": "2027-01-02T07:19"
   },
   {
    "id": "accidente-a92-diez-heridos-leves-vuelco-dos-coches-26-diciembre-sevilla-alcala",
@@ -3592,7 +3699,7 @@ window.EP = {
     "A partir de esa hora, la cabalgata recorrerá los balcones y fachadas para valorarlos. El cartel indica que quien los engalane a tiempo entra directamente en el concurso, y la convocatoria no menciona inscripción previa.",
     "La propia asociación avisará al ganador. El cheque se gasta en dos comercios, 50 euros en cada uno, elegidos entre los anunciantes de la revista de la cabalgata. En la sede, en la calle Cabalgata ReySilos, siguen a la venta sus balconeras.",
     "## Por dónde pasa el cortejo",
-    "El concurso busca adornar las calles del recorrido. ReyeSilos sale a las 17.00 de la avenida Mar Mediterráneo y termina a las 21.00 en Mar Egeo. Pasa, entre otras, por la avenida de la Constitución, Silos, Trigo, Espiga, Maíz, la plaza de España, Gestoso, la plaza de Cervantes y Barrio Obrero. El itinerario completo está en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de las tres cabalgatas</a>.",
+    "El concurso busca adornar las calles del recorrido. ReyeSilos sale a las 17.00 de la avenida Mar Mediterráneo y termina a las 21.00 en Mar Egeo. Pasa, entre otras, por la avenida de la Constitución, Silos, Trigo, Espiga, Maíz, la plaza de España, Gestoso, la plaza de Cervantes y Barrio Obrero. El itinerario completo está en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de las cabalgatas</a>.",
     "Las visitas coinciden con la ronda que harán los Reyes de Silos esa mañana, <a href='#reyesilos-visitas-reyes-magos-6-enero-residencia-afar-paz-bien-san-juan-dios'>con seis paradas entre las 11.45 y las 15.15</a> en centros asistenciales y templos de la ciudad.",
     "<span class='howto'><b>Concurso de balcones y fachadas.</b> Miércoles 6 de enero de 2027. Decoración puesta antes de las 13.00. Premio: cheque de 100 euros (50 y 50) en dos comercios. <b>Teléfono de la asociación:</b> 687 05 26 76.</span>"
    ],
@@ -3876,7 +3983,7 @@ window.EP = {
     "## Quiénes son los Reyes de Silos",
     "David Martínez Naranjo será Melchor; Álvaro Gómez García, Gaspar, y Diego Fuentes Cruz, Baltasar. Los acompaña Ángela Harana Sánchez, la Estrella de la Ilusión. La asociación <a href='#reyesilos-presenta-carrozas-cortejo-real-6-enero-2027'>presentó sus carrozas el sábado 12 de diciembre</a>.",
     "## La cabalgata, a las 17.00",
-    "ReyeSilos sale a las 17.00 de la avenida Mar Mediterráneo y termina a las 21.00 en Mar Egeo. Es la segunda cabalgata del día en Alcalá: la del Campo de las Beatas recorre la zona sur de 11.30 a 14.30. La víspera, el martes 5, sale la principal. Los itinerarios calle a calle están en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de recorridos de las tres cabalgatas</a>.",
+    "ReyeSilos sale a las 17.00 de la avenida Mar Mediterráneo y termina a las 21.00 en Mar Egeo. Antes, ese mismo día, la del Campo de las Beatas recorre la zona sur de 11.30 a 14.30 y la de El Eucaliptal sale a las 12.00. La víspera, el martes 5, sale la principal. Los itinerarios calle a calle están en <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>la guía de recorridos de las cabalgatas</a>.",
     "La asociación vende balconeras para decorar las fachadas al paso del cortejo y décimos del sorteo del Niño, que se celebra ese mismo 6 de enero. Juega el número 17157, a 23 euros. Varias <a href='#loteria-nino-2027-hermandades-alcala-numeros'>hermandades de la ciudad</a> también tienen número propio.",
     "<span class='howto'><b>Visitas del 6 de enero.</b> 11.00, reunión en la sede. 11.45, Asociación Paz y Bien. 12.15, AFAR. 13.00, parroquia de la Inmaculada. 14.00, Santuario de la Virgen del Águila. 14.45, residencia Cristo de la Salud. 15.15, Ciudad San Juan de Dios. 16.30, vuelta a la sede. <b>Cabalgata:</b> 17.00-21.00, de la avenida Mar Mediterráneo a Mar Egeo.</span>"
    ],
@@ -4439,16 +4546,16 @@ window.EP = {
     "El domingo 27 de diciembre hay teatro infantil en la Harinera y un musical en el Auditorio Riberas del Guadaíra."
    ],
    "body": [
-    "Los escolares de Alcalá de Guadaíra están de vacaciones desde el miércoles 23 de diciembre de 2026 y volverán a clase el lunes 11 de enero de 2027. Hasta entonces, la ciudad tiene actividades infantiles en la biblioteca, el auditorio, la Harinera y los complejos deportivos, además de cuatro cabalgatas y desfiles de Reyes.",
+    "Los escolares de Alcalá de Guadaíra están de vacaciones desde el miércoles 23 de diciembre de 2026 y volverán a clase el lunes 11 de enero de 2027. Hasta entonces, la ciudad tiene actividades infantiles en la biblioteca, el auditorio, la Harinera y los complejos deportivos, además de las cabalgatas de Reyes.",
     "## La biblioteca, los días 28, 30 y 4",
     "La Biblioteca Municipal Editor José Manuel Lara acoge un torneo infantil de ajedrez el lunes 28 de diciembre y talleres navideños el miércoles 30. El lunes 4 de enero, de 10:30 a 12:00, será el turno de «Pequeños Cuentistas», un taller para niños de 6 a 11 años.",
     "## Teatro y musical el domingo 27",
     "El domingo 27 de diciembre coinciden dos propuestas. La Harinera del Guadaíra abre de 12:00 a 20:00 <a href='#ciudad-cuentos-navidad-programa-27-diciembre-harinera-teatro-infantil'>«La ciudad de los cuentos de Navidad»</a>, con cuatro obras, talleres y un concurso de postales. A las 12:30, el Auditorio Riberas del Guadaíra programa «El libro de la selva, el musical de la jungla», con entradas en Giglon.",
     "Para quien necesite varios días seguidos está el Campus Deportivo de Navidad, de la Delegación de Deportes, para niños de 4 a 14 años. Ya ha celebrado las jornadas del 28, 29 y 30 de diciembre en los complejos de Malasmañanas y Distrito Sur y <a href='https://www.alcalamasdeporte.com/noticias/8475/el-campus-de-navidad-de-alcala-de-guadaira-completa-sus-primeras-jornadas-y-regresara-los-dias-4-7-y-8-de-enero' target='_blank' rel='noopener'>se reanudará el 4, el 7 y el 8 de enero</a>. El Aula Concilia, el servicio municipal gratuito para niños de 3 a 12 años en el Centro de la Igualdad, cerró la inscripción el 22 de diciembre.",
     "## Los Reyes, del 4 al 6 de enero",
-    "Los Heraldos Reales salen a caballo el lunes 4 de enero a las 18:30 desde la plaza del Derribo. La Cabalgata de Reyes Magos parte el martes 5 a las 17:00 de la calle Escultor Duque Cornejo. El miércoles 6 hay otras dos: la del Campo de las Beatas, a las 11:30, y ReyeSilos, a las 17:00. Los <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>recorridos completos</a> ya son públicos.",
+    "Los Heraldos Reales salen a caballo el lunes 4 de enero a las 18:30 desde la plaza del Duque. La Cabalgata de Reyes Magos parte el martes 5 a las 17:00 de la calle Escultor Duque Cornejo. El miércoles 6 hay otras tres: la del Campo de las Beatas, a las 11:30; <a href='#cabalgata-eucaliptal-la-andrada-6-enero-2027-club-social-recorrido-regalos'>la de El Eucaliptal</a>, a las 12:00, y ReyeSilos, a las 17:00. Los <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>recorridos completos</a> ya son públicos.",
     "El belén del Ayuntamiento se puede visitar gratis <a href='#belen-ayuntamiento-abierto-5-enero-certamen-nacimientos-cabalgata'>hasta el 5 de enero</a>, de lunes a viernes de 10:00 a 14:00.",
-    "<span class='howto'><b>Fechas.</b> 27 dic: Harinera (12:00-20:00) y musical (12:30). 28 dic: torneo de ajedrez en la biblioteca. 30 dic: talleres navideños en la biblioteca. 4 ene: «Pequeños Cuentistas» (10:30-12:00) y Heraldos (18:30). 5 ene: Cabalgata (17:00). 6 ene: Campo de las Beatas (11:30) y ReyeSilos (17:00). 11 ene: vuelta al colegio.</span>"
+    "<span class='howto'><b>Fechas.</b> 27 dic: Harinera (12:00-20:00) y musical (12:30). 28 dic: torneo de ajedrez en la biblioteca. 30 dic: talleres navideños en la biblioteca. 4 ene: «Pequeños Cuentistas» (10:30-12:00) y Heraldos (18:30). 5 ene: Cabalgata (17:00). 6 ene: Campo de las Beatas (11:30), El Eucaliptal (12:00) y ReyeSilos (17:00). 11 ene: vuelta al colegio.</span>"
    ],
    "seo": [
     "planes-ninos-navidad-alcala-guadaira-2026",
@@ -4463,7 +4570,7 @@ window.EP = {
      "vacaciones escolares"
     ]
    ],
-   "actualizada": "2026-12-31T22:11"
+   "actualizada": "2027-01-02T07:19"
   },
   {
    "id": "suplemento-credito-1-2-millones-inversiones-definitivo-reclamaciones-presupuesto-exposicion",
@@ -7582,48 +7689,49 @@ window.EP = {
    "elaboracion": "ia",
    "src": "Ayuntamiento de Alcalá de Guadaíra",
    "fuente_url": "https://www.alcaladeguadaira.es/noticias/10080/%E2%80%8Bel-ayuntamiento-coordina-el-operativo-para-las-salidas-de-las-cabalgatas-de-reyes-magos",
-   "title": "Horarios y recorridos de las tres cabalgatas de Reyes de Alcalá y de los Heraldos, del 4 al 6 de enero",
-   "sub": "La principal sale el martes 5 a las 17.00; el día de Reyes desfilan la del Campo de las Beatas por la mañana y la de Silos por la tarde",
+   "title": "Horarios y recorridos de las cuatro cabalgatas de Reyes de Alcalá y de los Heraldos, del 4 al 6 de enero",
+   "sub": "La principal sale el martes 5 a las 17.00; el día de Reyes desfilan las del Campo de las Beatas, El Eucaliptal y Silos",
    "caption": "Reunión del «Plan Caramelos», con la delegada de Fiestas Mayores, Rocío Bastida, representantes de las cabalgatas y de los servicios municipales.",
    "foto": "cabalgatas-2027-plan-caramelos-reunion-of.jpg",
    "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
    "claves": [
-    "Los Heraldos Reales saldrán a caballo por el centro de Alcalá de Guadaíra el lunes 4 de enero de 2027, a las 18.30.",
+    "Los Heraldos Reales saldrán a caballo de la plaza del Duque de Alcalá de Guadaíra el lunes 4 de enero de 2027, a las 18.30.",
     "La Cabalgata de Reyes Magos recorrerá la ciudad el martes 5 de enero, de 17.00 a 21.00.",
-    "La del Campo de las Beatas saldrá el miércoles 6 a las 11.30 y la de Silos, el mismo día a las 17.00.",
+    "El miércoles 6 salen la del Campo de las Beatas, a las 11.30; la de El Eucaliptal, a las 12.00, y la de Silos, a las 17.00.",
     "El Ayuntamiento ha reunido a las entidades y a los servicios municipales para preparar la seguridad, el tráfico y la limpieza."
    ],
    "body": [
-    "Alcalá de Guadaíra tendrá tres cabalgatas de Reyes Magos y un cortejo de Heraldos Reales entre el 4 y el 6 de enero de 2027. El Ayuntamiento ha publicado los horarios y los recorridos tras reunir a las entidades organizadoras con la Policía Local, Protección Civil, la empresa municipal Aira y los servicios de tráfico y equipamientos urbanos.",
-    "La reunión, que el Ayuntamiento llama «Plan Caramelos», la presidió la delegada de Fiestas Mayores, Rocío Bastida (PSOE). En ella se trataron los recorridos, los dispositivos de seguridad y limpieza, los cortes de tráfico, los aparcamientos, la altura de los cables, el apoyo sanitario y las inspecciones previas. El Ayuntamiento no ha detallado todavía los cortes ni las zonas donde se prohibirá aparcar.",
-    "La Agencia Estatal de Meteorología (AEMET) no espera lluvia para las cabalgatas: da un 0 % de probabilidad el lunes 4, el martes 5 y el miércoles 6, con máximas de entre 21 y 22 grados. Es la predicción elaborada la noche del 1 de enero.",
+    "Alcalá de Guadaíra tendrá cuatro cabalgatas de Reyes Magos y un cortejo de Heraldos Reales entre el 4 y el 6 de enero de 2027. El Ayuntamiento publicó los horarios y los recorridos de tres de ellas tras reunir a las entidades organizadoras con la Policía Local y los servicios municipales. La cuarta, en la urbanización El Eucaliptal, la ha anunciado su asociación de vecinos.",
+    "La reunión, que el Ayuntamiento llama «Plan Caramelos», la presidió la delegada de Fiestas Mayores, Rocío Bastida (PSOE). Trató la seguridad, la limpieza y los cortes de tráfico. El Ayuntamiento no ha detallado los cortes ni las zonas donde se prohibirá aparcar.",
+    "La Agencia Estatal de Meteorología (AEMET) da un 0 % de probabilidad de lluvia los tres días, con máximas de entre 21 y 22 grados, en la predicción elaborada la noche del 1 de enero.",
     "## Lunes 4: los Heraldos Reales",
-    "El cortejo a caballo de la Asociación Amigos de los Reyes Magos sale a las 18.30. La agenda municipal de enero, publicada el día 1, sitúa la salida en la plaza del Duque; la nota que el Ayuntamiento difundió en diciembre la fijaba en la plaza del Derribo, con paso por José Lafita. Desde la plaza del Duque sigue por La Mina, Cervantes, la Plazuela, Mairena, Santa Ana, San Sebastián, plaza de la Almazara y Pepe Luces. Llega a la Casa de la Cultura a las 20.30.",
+    "El cortejo a caballo de la Asociación Amigos de los Reyes Magos sale a las 18.30 de la plaza del Duque, según ha publicado la entidad en Facebook. La nota municipal de diciembre daba la plaza del Derribo. El recorrido sigue por Nuestra Señora del Águila (La Mina), plaza de Cervantes, la Plazuela, Mairena, plaza del Barrero, San Sebastián, plaza de la Almazara y Pepe Luces. La asociación fija la llegada a la Casa de la Cultura a las 20.00; la agenda municipal de enero, a las 20.30.",
     "## Martes 5: la Cabalgata de Reyes Magos",
     "Antes del desfile, a las 13.15, la alcaldesa, Ana Isabel Jiménez, entrega a los Reyes las llaves de la ciudad en el patio del Ayuntamiento. El acto está abierto al público hasta completar el aforo.",
-    "La Asociación Amigos de los Reyes Magos, que lleva meses construyendo sus carrozas, organiza la comitiva principal. Sale a las 17.00 de la calle Escultor Duque Cornejo y entra a las 21.00 en el mismo punto.",
+    "La Asociación Amigos de los Reyes Magos organiza la comitiva principal. Sale a las 17.00 de la calle Escultor Duque Cornejo y entra a las 21.00 en el mismo punto.",
     "El itinerario incluye, por este orden, avenida Escultora la Roldana, Antonio Maura, Sagasta, 28 de Febrero, Pepe Corzo, Antón de Medellín, Alonso Gascón, Princesa Sofía, Federico García Lorca, Jorge Guillén, Esperanza Macarena, Los Claveles, Ortega y Gasset, Malasmañanas, Garci Pérez de Vargas, Fernando Arias de Saavedra, Joaquín Hazañas, General Prim, Pepe Luces y San Sebastián.",
     "Sigue por Cristo del Amor, Gutiérrez de Alba, plaza del Paraíso, La Plata, Alcalá y Ortí, Herreros, La Mina, plaza de Cervantes, la Plazuela, Antonio Mairena, rotonda de Beca, 28 de Febrero, Salud Gutiérrez, Zuloaga y Escultora la Roldana.",
     "La agenda municipal de enero cambia algunas calles de este itinerario. Incluye Alcalá Zamora, Rafael Alberti, avenida de la Asunción, Esperanza de la Trinidad, Escultor Ruiz Gijón y Pérez Galdós, y no cita Antonio Maura, Federico García Lorca, Jorge Guillén, Los Claveles ni Ortega y Gasset. Las horas de paso por cada zona están en <a href='#cabalgata-reyes-2027-cortejo-carrozas-horas-paso'>la pieza sobre las carrozas</a>. La asociación ha publicado también <a href='#juego-movil-cabalgata-reyes-alcala-2027-nueve-calles-gratis-amigos-reyes-magos'>un juego para el móvil</a> con las paradas del recorrido.",
-    "## Miércoles 6: Campo de las Beatas y Silos",
+    "## Miércoles 6: Campo de las Beatas, El Eucaliptal y Silos",
     "La Asociación Reyes Magos Campo de las Beatas recorre la zona sur de 11.30 a 14.30. Sale por Reyes Católicos y pasa, entre otras calles, por Francisco Pizarro, Diego de Almagro, Martín Alonso Pinzón, Rábida, Bernal Díaz del Castillo, Cardenal Amigo Vallejo, Machu Pichu, Hernán Cortés, Cuba, Pedro de Valdivia, Puerto de Palos, Santa María y Rodrigo de Triana.",
+    "A las 12.00 sale <a href='#cabalgata-eucaliptal-la-andrada-6-enero-2027-club-social-recorrido-regalos'>la cabalgata de El Eucaliptal</a> de la explanada del club social de la urbanización. Pasa por las calles Cordialidad, Amistad y Deferencia y vuelve al punto de partida. La organiza la Asociación de Vecinos La Andrada.",
     "Por la tarde sale la Cabalgata ReyeSilos, que <a href='#reyesilos-presenta-carrozas-cortejo-real-6-enero-2027'>presentó sus carrozas el sábado 12</a>. Parte a las 17.00 de la avenida Mar Mediterráneo y termina a las 21.00 en Mar Egeo. Cruza la avenida de la Constitución, Lope de Vega, Silos, Trigo, plaza Conde de Colombí, Luis Romera Ojeda, Isaac Albéniz, Centeno, Espiga, Maíz, plaza de España, Gestoso, Rafael de los Santos, Pescadería, plaza de Cervantes, La Plata, plaza del Paraíso, plaza de San Mateo, Barrio Obrero y Atilano de Acevedo.",
-    "<span class='howto'>Heraldos Reales: lunes 4 de enero, 18.30, plaza del Duque, según la agenda municipal de enero. Cabalgata de Reyes Magos: martes 5, 17.00, calle Escultor Duque Cornejo. Campo de las Beatas: miércoles 6, 11.30, Reyes Católicos. ReyeSilos: miércoles 6, 17.00, avenida Mar Mediterráneo. Los recorridos completos, calle a calle, están en <a href='https://www.alcaladeguadaira.es/noticias/10080/%E2%80%8Bel-ayuntamiento-coordina-el-operativo-para-las-salidas-de-las-cabalgatas-de-reyes-magos'>la web del Ayuntamiento</a>.</span>"
+    "<span class='howto'>Heraldos Reales: lunes 4 de enero, 18.30, plaza del Duque. Cabalgata de Reyes Magos: martes 5, 17.00, calle Escultor Duque Cornejo. Campo de las Beatas: miércoles 6, 11.30, Reyes Católicos. El Eucaliptal: miércoles 6, 12.00, club social. ReyeSilos: miércoles 6, 17.00, avenida Mar Mediterráneo. Eucaristía de acción de gracias de la Asociación Amigos de los Reyes Magos: domingo 10, 12.00, capilla de los Salesianos. Los recorridos de las tres cabalgatas coordinadas por el Ayuntamiento, calle a calle, están en <a href='https://www.alcaladeguadaira.es/noticias/10080/%E2%80%8Bel-ayuntamiento-coordina-el-operativo-para-las-salidas-de-las-cabalgatas-de-reyes-magos'>la web del Ayuntamiento</a>.</span>"
    ],
    "seo": [
     "cabalgatas-reyes-magos-alcala-guadaira-2027-recorridos",
     "Cabalgatas de Reyes 2027 en Alcalá: horarios y recorridos",
-    "Horarios y recorridos de las tres cabalgatas de Reyes Magos de Alcalá de Guadaíra y de los Heraldos Reales: salidas del 4 al 6 de enero de 2027.",
+    "Horarios y recorridos de las cuatro cabalgatas de Reyes Magos de Alcalá de Guadaíra y de los Heraldos Reales: salidas del 4 al 6 de enero de 2027.",
     [
      "Cabalgata de Reyes Magos",
      "Heraldos Reales",
      "ReyeSilos",
      "Campo de las Beatas",
      "Navidad 2026",
-     "Rocío Bastida"
+     "El Eucaliptal"
     ]
    ],
-   "actualizada": "2027-01-01T22:12"
+   "actualizada": "2027-01-02T07:19"
   },
   {
    "id": "pleno-ordenanza-cesion-espacios-municipales-pp-dia-constitucion",
@@ -8737,7 +8845,7 @@ window.EP = {
     "David Martínez Naranjo encarnará a Melchor; Álvaro Gómez García, a Gaspar, y Diego Fuentes Cruz, a Baltasar. Ángela Harana Sánchez será la Estrella de la Ilusión. Los cuatro fueron coronados el 21 de noviembre en un almuerzo en la Hacienda La Caridad.",
     "El programa del sábado incluía el encendido del cortejo, la visita del Cartero Real, música y un ambigú a precios populares, tal como <a href='#belenes-zambombas-cartero-real-hermandades-entidades-8-15-diciembre'>había anunciado la asociación</a>.",
     "## Dos cabalgatas en dos días",
-    "La de Silos sale el día de Reyes, un día después de la Cabalgata de Reyes Magos de Alcalá, que recorre la ciudad la tarde del 5 de enero y que también construye sus carrozas desde hace meses. ReyeSilos saldrá a las 17.00 de la avenida Mar Mediterráneo y terminará a las 21.00 en Mar Egeo, según <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>los horarios y recorridos de las tres cabalgatas</a> que ha publicado el Ayuntamiento.",
+    "La de Silos sale el día de Reyes, un día después de la Cabalgata de Reyes Magos de Alcalá, que recorre la ciudad la tarde del 5 de enero y que también construye sus carrozas desde hace meses. ReyeSilos saldrá a las 17.00 de la avenida Mar Mediterráneo y terminará a las 21.00 en Mar Egeo, según <a href='#cabalgatas-reyes-alcala-2027-horarios-recorridos-heraldos'>los horarios y recorridos de las cabalgatas</a> que ha publicado el Ayuntamiento.",
     "La entidad mantiene abierta su campaña de captación de socios, con los que financia la actividad de todo el año.",
     "<span class='howto'>Cabalgata ReyeSilos: miércoles 6 de enero de 2027, de 17.00 a 21.00, con salida de la avenida Mar Mediterráneo. Información para hacerse socio: 687 05 26 76.</span>"
    ],
@@ -9004,7 +9112,7 @@ window.EP = {
     "Aira Gestión Ambiental, la empresa municipal que presta los servicios de limpieza viaria y recogida de residuos en Alcalá de Guadaíra, ha publicado las calificaciones provisionales del ejercicio práctico de su proceso para cubrir seis plazas de operario especialista fijo discontinuo. La prueba se celebró el miércoles 9 de diciembre y las notas ya pueden consultarse en el tablón de anuncios de su sede electrónica.",
     "Con la publicación se abre el plazo para presentar alegaciones. Una vez estudiadas y resueltas, la empresa dará a conocer la relación definitiva de las seis personas con mejores calificaciones. Estas seis personas pasarán a formar parte de la plantilla fija discontinua de Aira y se incorporarán con motivo de las próximas fiestas navideñas.",
     "## Segunda prueba de un proceso de 14 plazas",
-    "El ejercicio práctico era la segunda prueba de los procesos selectivos de acceso libre que Aira convocó para <a href='#aira-segundo-ejercicio-practico-9-diciembre-14-plazas'>14 plazas fijas discontinuas: ocho de oficial conductor y seis de operario especialista</a>. Las calificaciones que ahora se publican corresponden a la categoría de operario especialista.",
+    "El ejercicio práctico era la segunda prueba de los procesos selectivos de acceso libre que Aira convocó para 14 plazas fijas discontinuas: ocho de oficial conductor y seis de operario especialista. Las calificaciones que ahora se publican corresponden a la categoría de operario especialista.",
     "La información difundida no precisa cuántos días dura el plazo de alegaciones ni la fecha exacta de incorporación de las nuevas operarias y operarios. Tampoco detalla si se han publicado ya las notas de la prueba práctica de oficial conductor.",
     "Aira ha sido noticia estos días por el gesto de una de sus trabajadoras, Priscila Moreno, que <a href='#priscila-moreno-aira-devuelve-1200-euros-cartilla-pablo-vi'>encontró 1.200 euros y una cartilla en Pablo VI y los devolvió a su dueño</a>.",
     "<span class='howto'>Dónde consultar las notas: tablón de anuncios de la sede electrónica de Aira Gestión Ambiental (airagestionambiental.sedelectronica.es). Las alegaciones se presentan en el plazo que fija el anuncio del tribunal calificador.</span>"
@@ -9233,7 +9341,7 @@ window.EP = {
     "## Un pregonero vinculado al centro",
     "Según el Consejo, la relación de Giráldez con la Ciudad San Juan de Dios viene de su juventud. Entró como voluntario en el grupo «Jóvenes Hospitalarios» y después compaginó la carrera universitaria con un trabajo de cuidador-educador en el propio centro. El Consejo destaca que esa etapa le hizo conocer de cerca los valores de servicio y atención a los demás que promueve la orden.",
     "No es su primera intervención como orador. Ha participado en varios actos del Consejo y fue el encargado de las meditaciones ante el Cristo del Amor en 2021 y de las Siete Palabras en la parroquia de San Sebastián en 2024.",
-    "La Ciudad San Juan de Dios forma parte de la Mesa de las Capacidades, que reúne a las <a href='#dia-personas-discapacidad-encuentro-intergeneracional-mesa-capacidades'>entidades que trabajan con personas con discapacidad en Alcalá</a>. Su relación con las hermandades locales es estrecha: niños y jóvenes del centro acompañan desde hace más de cuatro décadas a la Hermandad del Rocío, que lo recordó en su <a href='#rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades'>peregrinación extraordinaria a Almonte</a> del lunes 7, y la Orden de San Juan de Dios concedió a esa hermandad el título de Hospitalaria, que ya recogen sus <a href='#rocio-nuevas-reglas-junta-15-miembros-carretas-antiguedad-hermano'>nuevas reglas</a>.",
+    "La Ciudad San Juan de Dios forma parte de la Mesa de las Capacidades, que reúne a las entidades que trabajan con personas con discapacidad en Alcalá. Su relación con las hermandades locales es estrecha: niños y jóvenes del centro acompañan desde hace más de cuatro décadas a la Hermandad del Rocío, que lo recordó en su <a href='#rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades'>peregrinación extraordinaria a Almonte</a> del lunes 7, y la Orden de San Juan de Dios concedió a esa hermandad el título de Hospitalaria, que ya recogen sus <a href='#rocio-nuevas-reglas-junta-15-miembros-carretas-antiguedad-hermano'>nuevas reglas</a>.",
     "El pregón coincide con la programación navideña del propio Consejo, que ha abierto el <a href='#nacimiento-consejo-hermandades-sede-calle-aguila-horario'>Nacimiento de su sede en la calle Nuestra Señora del Águila</a>.",
     "<span class='howto'><b>XLII Pregón de Navidad de la Ciudad San Juan de Dios.</b> Domingo 13 de diciembre de 2026. Eucaristía a las 11.00 y pregón a las 12.00. Pregonero: Luis Giráldez Sánchez. Presentadora: Lucía Rodríguez Fernández. Lugar: Ciudad San Juan de Dios, Alcalá de Guadaíra.</span>"
    ],
@@ -9370,7 +9478,7 @@ window.EP = {
     "Según el relato de Aira, Moreno estaba haciendo sus tareas de limpieza en la calle cuando dio con la cartilla y el dinero, que un vecino acababa de sacar del banco. La operaria fue a la entidad bancaria y no se separó del dinero hasta que localizaron al propietario y este se presentó a recogerlo.",
     "La empresa no ha precisado el día exacto, la calle ni la entidad bancaria, y no ha identificado al vecino que perdió el dinero.",
     "La publicación de Aira, compartida con la alcaldesa, Ana Isabel Jiménez, describe el gesto como «una auténtica lección de honestidad, humanidad y compromiso con los demás» y termina con un agradecimiento a la trabajadora. En pocas horas sumó cerca de 200 reacciones y más de 60 comentarios de vecinos y compañeros.",
-    "Aira Gestión Ambiental presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá. La empresa tiene abiertos procesos selectivos para 14 plazas de operario especialista y de oficial conductor, cuya <a href='#aira-segundo-ejercicio-practico-9-diciembre-14-plazas'>prueba práctica se celebró el 9 de diciembre</a>.",
+    "Aira Gestión Ambiental presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá. La empresa tiene abiertos procesos selectivos para 14 plazas de operario especialista y de oficial conductor, cuya prueba práctica se celebró el 9 de diciembre.",
     "<span class='howto'>Qué hacer si encuentra dinero u objetos perdidos: el artículo 615 del Código Civil obliga a quien encuentra una cosa mueble a devolverla a su dueño y, si no se le conoce, a entregarla de inmediato en el Ayuntamiento del lugar donde la encontró.</span>"
    ],
    "seo": [
@@ -10768,7 +10876,7 @@ window.EP = {
     "La ruta siguió por La Plazuela, una de las plazas de estilo regionalista de la ciudad, y terminó en el Parque Centro, junto al Museo y la Casa de la Cultura, y en el Parque de Blas Infante, donde está el busto del político andalucista.",
     "## Valoración municipal",
     "El delegado del Área de Identidad, Christopher Rivas, sostiene que la ruta «favorece la recuperación y puesta en valor de elementos patrimoniales e históricos que han pasado inadvertidos con el paso del tiempo». Según Rivas, el itinerario «ha rescatado a personas y realidades de la ciudad que habían quedado en el olvido».",
-    "La ruta fue la última cita de un programa que incluyó la proyección del documental «Ellas en la ciudad», el concierto de Alba Molina y Álvaro Gandul y el reconocimiento a la comparsa que llevó a Blas Infante al Carnaval, recogido en <a href='#comparsa-el-patriota-reconocimiento-identidad-andaluza-ruta-blas-infante'>el homenaje a «El Patriota»</a>. El programa completo se detalló en <a href='#dia-bandera-andalucia-2026-documental-ellas-en-la-ciudad-ruta-blas-infante'>la previa del Día de la Bandera</a>.",
+    "La ruta fue la última cita de un programa que incluyó la proyección del documental «Ellas en la ciudad», el concierto de Alba Molina y Álvaro Gandul y el reconocimiento a la comparsa que llevó a Blas Infante al Carnaval, recogido en <a href='#comparsa-el-patriota-reconocimiento-identidad-andaluza-ruta-blas-infante'>el homenaje a «El Patriota»</a>. El programa completo se detalló en la previa del Día de la Bandera.",
     "El Ayuntamiento no ha informado de cuántas personas participaron ni de si habrá nuevas visitas guiadas. Las reservas para esta edición se hicieron en la web municipal de entradas, entradas.alcaladeguadaira.es."
    ],
    "seo": [
@@ -10897,7 +11005,7 @@ window.EP = {
     "## Contratos en Alcalá: leve subida tras la caída de 2025",
     "Los 20.375 contratos de 2026 son 167 más que de enero a octubre de 2025, cuando hubo 20.208, un 0,8 % más. El año pasado el número había bajado un 11,9 %. La cifra de 2026 es la segunda más baja de los 11 años analizados. Frente a 2019, último año antes de la pandemia, Alcalá registra 12.392 contratos menos, un 37,8 % menos.",
     "La caída desde 2019 se concentra en los temporales, que han pasado de 30.224 a 11.849, un 60,8 % menos. Los indefinidos iniciales se han multiplicado por más de seis. El cambio empieza en 2022, el año en que se aplicó la reforma laboral del Real Decreto-ley 32/2021, que limitó los contratos temporales y extendió el contrato fijo discontinuo. Ese año, los indefinidos iniciales pasaron del 3,6 % al 24,5 % del total.",
-    "Menos contratos no significa necesariamente menos empleo. Quien tiene un contrato indefinido o fijo discontinuo no firma uno nuevo cada vez que vuelve a trabajar, mientras que antes de la reforma era frecuente encadenar contratos temporales de días o semanas. Los ficheros del SEPE cuentan contratos, no personas ni puestos de trabajo. En noviembre, Alcalá tenía <a href='#paro-noviembre-2026-alcala-5768'>5.768 parados registrados, 861 menos que un año antes</a>.",
+    "Menos contratos no significa necesariamente menos empleo. Quien tiene un contrato indefinido o fijo discontinuo no firma uno nuevo cada vez que vuelve a trabajar, mientras que antes de la reforma era frecuente encadenar contratos temporales de días o semanas. Los ficheros del SEPE cuentan contratos, no personas ni puestos de trabajo. En noviembre, Alcalá tenía 5.768 parados registrados, 861 menos que un año antes.",
     "## La industria sube y la agricultura baja",
     "Los servicios suman 13.232 contratos en 2026, el 64,9 % del total y casi los mismos que en 2025. La industria registró 4.093, el 20,1 %, con 377 más que el año pasado, un 10,1 % más. La construcción bajó un 2,4 %, hasta 2.294, y la agricultura un 14,9 %, hasta 756; en 2016 la agricultura sumó 1.999 contratos en esos mismos meses. Por sexo, las mujeres firmaron 7.610 contratos, el 37,4 %, y 2.519 de los 7.606 indefinidos iniciales.",
     "## Dos Hermanas, Utrera y la provincia",
@@ -11272,7 +11380,7 @@ window.EP = {
     "## El inicio del carril bici hasta la UPO",
     "El túnel es el primer tramo del carril bici del Guadaíra, que está en obras y llegará hasta la Universidad Pablo de Olavide (UPO). Tendrá nueve kilómetros e incluye una pasarela metálica nueva sobre el río, de 48 metros de largo y cinco de ancho, a la altura del canal del Bajo Guadalquivir. El proyecto prevé 2.700 arbustos, 600 puntos de luz y cuatro áreas de descanso, entre ellas la del Realaje, con pérgolas y placas solares que alimentarán el alumbrado y permitirán recargar bicicletas eléctricas.",
     "La obra se ha dividido en cinco lotes con un importe total de 5,3 millones de euros, cofinanciados por el Gobierno de España, con fondos europeos a través del Ministerio de Transportes y Movilidad Sostenible, y el Ayuntamiento. Las empresas adjudicatarias son Martín Casillas, Azvi, Majoi y Grupo Sice. El Ayuntamiento calcula que la vía evitará la emisión de 1.564 toneladas de CO2 al año y no ha dado fecha para el final de los trabajos del carril bici.",
-    "El Panadero <a href='#tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista'>adelantó la apertura del túnel y los detalles de la obra</a> el 2 de diciembre.",
+    "El Panadero adelantó la apertura del túnel y los detalles de la obra el 2 de diciembre.",
     "<span class='howto'>Dónde: el túnel une la zona del Auditorio Riberas del Guadaíra con la plaza del Perejil. Uso: paso para peatones y carril bici. Longitud: 370 metros. Ayuda: punto SOS en el interior.</span>"
    ],
    "seo": [
@@ -11315,7 +11423,7 @@ window.EP = {
     "El Ayuntamiento de Alcalá de Guadaíra entregó el viernes 4 de diciembre de 2026, Día de la Bandera de Andalucía, su reconocimiento a la Promoción de la Identidad Andaluza a la comparsa alcalareña que llevó al Carnaval de 2026 el repertorio «El Patriota», dedicado a Blas Infante. El acto precedió al concierto de Alba Molina y Álvaro Gandul en el Auditorio Riberas del Guadaíra.",
     "Según el Ayuntamiento, la comparsa consiguió con ese repertorio el primer premio en los concursos de Alcalá de Guadaíra y de Carmona y el tercer premio en Cádiz, entre otros. El reconocimiento consiste en una réplica del busto de Blas Infante realizada por la escultora alcalareña Mercedes Casado. Lo recogió Jesús Díaz en nombre de un grupo numeroso de componentes, que agradecieron la distinción.",
     "El delegado responsable del Área de Identidad, Christopher Rivas, justificó la elección porque la agrupación ha hecho que Blas Infante «llegue a nuevas generaciones a través del arte y la emoción». «Han sabido contarnos la historia de Blas Infante haciéndonos sentir la lucha por nuestra tierra en escenarios de toda Andalucía», añadió.",
-    "El acto terminó con el Himno de Andalucía al piano, interpretado por Álvaro Gandul, que abrió el concierto de Alba Molina. El Panadero publicó el <a href='#dia-bandera-andalucia-2026-documental-ellas-en-la-ciudad-ruta-blas-infante'>programa completo del 4 de diciembre</a>, que incluía también la proyección del documental «Ellas en la ciudad» el jueves 3.",
+    "El acto terminó con el Himno de Andalucía al piano, interpretado por Álvaro Gandul, que abrió el concierto de Alba Molina. El Panadero publicó el programa completo del 4 de diciembre, que incluía también la proyección del documental «Ellas en la ciudad» el jueves 3.",
     "## La ruta de Blas Infante cierra los actos",
     "La programación municipal terminó el sábado 5 con la ruta de Blas Infante, abierta al público. Alcalá se adhirió hace un año a esta ruta, que reúne a 10 municipios andaluces y señala lugares relacionados con la historia del andalucismo. En Alcalá, el itinerario relaciona la ciudad con la arquitectura regionalista de Juan Talavera y Aníbal González, con el escritor Mario Méndez Bejarano y con Blas Infante.",
     "El recorrido subió por la calle José Lafita hasta la plaza del Derribo, con paradas ante la cuesta de Santa María, la iglesia de Santiago y la antigua Casa Cuartel, y un recuerdo al médico Pedro Vallina. Siguió por las calles Herreros y Nuestra Señora del Águila hasta el Teatro Gutiérrez de Alba y la calle Méndez Bejarano, intelectual vinculado a Blas Infante cuyos restos están en el cementerio de Alcalá.",
@@ -11733,7 +11841,7 @@ window.EP = {
     "## Las citas del mes",
     "La delegada de Fiestas Mayores, Rocío Bastida, destacó entre las citas la fiesta de las Precampanadas del 30 de diciembre en la plaza del Duque y el Concierto de Navidad del 18 de diciembre en el Auditorio Riberas del Guadaíra, este año con Cantores de Híspalis. Las invitaciones para el concierto se podrán recoger en los próximos días, según el Ayuntamiento, que no ha dado aún la fecha.",
     "El programa incluye también conciertos en la Casa de la Juventud y en la calle, el Roscón de Reyes Solidario en la Plazuela, el recital de villancicos «Pavo, turrón y a cantar», el Belén Viviente del Santuario del Águila, los conciertos de la Banda de Música y las zambombas y fiestas infantiles de asociaciones, cabalgatas y hermandades.",
-    "Bastida añadió que en estas fiestas se estrenarán dos espacios: el nuevo Centro Cívico Medina de Haro, en el Distrito Este, y la calle Malasmañanas renovada, cuyas <a href='#medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur'>fechas de apertura</a> ya se conocen. El sábado 5 de diciembre reabre además el <a href='#tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista'>túnel del tren de los panaderos</a>.",
+    "Bastida añadió que en estas fiestas se estrenarán dos espacios: el nuevo Centro Cívico Medina de Haro, en el Distrito Este, y la calle Malasmañanas renovada, cuyas <a href='#medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur'>fechas de apertura</a> ya se conocen. El sábado 5 de diciembre reabre además el túnel del tren de los panaderos.",
     "<span class='howto'>Encendido del árbol: viernes 4 de diciembre, plaza de la Almazara; actividades desde las 16.30 y encendido a las 19.00. Todas las actividades del programa son gratuitas. El Ayuntamiento ha editado un folleto con el programa completo, que difunde en sus redes sociales y en alcaladeguadaira.es.</span>"
    ],
    "seo": [
@@ -12150,7 +12258,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Alcalá de Guadaíra inaugurará el jueves 10 de diciembre de 2026 el Centro Cívico Medina de Haro y abrirá entera la calle Malas Mañanas el martes 8. Lo anunciaron en el programa La Tribuna la concejala de Recursos Humanos y Participación Ciudadana, Teresa García (PSOE), y la segunda teniente de alcaldesa y delegada de Hacienda, Ángeles Ballesteros (PSOE).",
-    "Las dos citas se suman a la apertura del <a href='#tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista'>túnel del tren de los panaderos</a>, prevista para el sábado 5. Según explicaron en el programa, el gobierno municipal retoma ahora las inauguraciones que había dejado para después de las elecciones generales.",
+    "Las dos citas se suman a la apertura del túnel del tren de los panaderos, prevista para el sábado 5. Según explicaron en el programa, el gobierno municipal retoma ahora las inauguraciones que había dejado para después de las elecciones generales.",
     "## Un centro cívico para el Distrito Este",
     "El Centro Cívico Medina de Haro ocupa el edificio del antiguo colegio Reina Fabiola, que después se usó como sede de distrito. García, que es también responsable del Distrito Este, contó que los vecinos llevaban tiempo pidiendo su rehabilitación. El Ayuntamiento adjudicó en noviembre el mobiliario y el equipamiento, el último trámite que faltaba para abrirlo.",
     "El edificio está en la avenida Santa Lucía. El acto será a las 17:00 en la plaza que hay frente a él, ya renovada. Según la concejala, el centro tendrá una oficina de atención a la ciudadanía en la que se podrá registrar documentación dirigida al Ayuntamiento o a otras administraciones, y dos puestos de trabajadores sociales para atender a la zona. Ese día se pondrá en uso también un parque infantil junto al edificio. En el mismo entorno se construye la nueva Jefatura de la Policía Local.",
@@ -12304,331 +12412,6 @@ window.EP = {
      "Cecop",
      "polígono industrial",
      "sucesos"
-    ]
-   ]
-  },
-  {
-   "id": "tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista",
-   "sec": "alcala",
-   "kicker": "Patrimonio",
-   "iso": "2026-12-02",
-   "hora": "22:01",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=442s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El túnel del tren de los panaderos reabre el sábado 5 de diciembre como paso para peatones y bicicletas",
-   "sub": "La galería de 1873, de unos 370 metros bajo el cerro de San Miguel, une el entorno del Auditorio Riberas del Guadaíra con la plaza del Perejil",
-   "caption": "Boca del túnel del antiguo tren de los panaderos, con el carril bici ya pintado, en Alcalá de Guadaíra.",
-   "foto": "tunel-tren-panaderos-reapertura-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "El antiguo túnel ferroviario del tren de los panaderos, construido en 1873 bajo el cerro de San Miguel y el recinto fortificado, se abre al público el sábado 5 de diciembre de 2026.",
-    "La galería, de unos 370 metros, conecta el entorno del Auditorio Riberas del Guadaíra con la plaza del Perejil y tendrá espacios separados para peatones y ciclistas.",
-    "La rehabilitación incluye 90 proyectores, alumbrado de emergencia, cámaras, megafonía, sensores, un punto SOS y control remoto de los accesos.",
-    "El túnel forma parte de la vía ciclista del Guadaíra, de unos nueve kilómetros, que unirá Alcalá con la Universidad Pablo de Olavide y la red ciclista metropolitana."
-   ],
-   "body": [
-    "El antiguo túnel del tren de los panaderos de Alcalá de Guadaíra se abrirá al público el sábado 5 de diciembre de 2026, convertido en un paso para peatones y bicicletas. La galería, de 1873, llevaba décadas sin uso y se ha rehabilitado dentro del proyecto de la vía ciclista del Guadaíra.",
-    "Construido bajo el cerro de San Miguel y el recinto fortificado, el túnel formaba parte del trazado ferroviario que unía Alcalá con Sevilla. Por esa línea viajaban mercancías y, entre ellas, el pan alcalareño que se vendía en la capital, de ahí el nombre con el que se conoce el tren.",
-    "## Qué se ha hecho",
-    "Los trabajos han consistido en una rehabilitación integral del paso subterráneo: adecuación de la estructura, urbanización y mejoras de accesibilidad y seguridad. Sus aproximadamente 370 metros conectan la zona del Auditorio Riberas del Guadaíra con la plaza del Perejil, y el recorrido tendrá un espacio diferenciado para bicicletas y otro para peatones.",
-    "En el interior se han instalado 90 proyectores de iluminación, alumbrado autónomo de emergencia, cámaras de vigilancia, megafonía y sensores para detectar incidencias. Hay también un punto SOS para pedir asistencia y un sistema de control remoto de los accesos. La obra incluye además una nueva plaza de entrada desde el Perejil, con zonas ajardinadas y elementos de sombra.",
-    "## Parte de una vía de nueve kilómetros",
-    "La recuperación del túnel es una pieza de la vía ciclista del Guadaíra, un itinerario de unos nueve kilómetros que conectará Alcalá con la Universidad Pablo de Olavide y con la red ciclista metropolitana de Sevilla. El proyecto contempla también una pasarela nueva sobre el río Guadaíra, de 48 metros de longitud y cinco de anchura, y cuatro áreas de descanso con refugios climáticos, pérgolas y placas fotovoltaicas.",
-    "La apertura oficial será el sábado 5 a partir de las 13:30, en un acto público con representantes municipales, entidades ciudadanas y del deporte local. Tras el corte de cinta habrá un recorrido por el interior con puntos informativos sobre la historia del túnel y del tren que llevaba el pan de Alcalá a Sevilla.",
-    "<span class='howto'>Apertura: sábado 5 de diciembre de 2026, desde las 13:30. Recorrido: unos 370 metros entre el entorno del Auditorio Riberas del Guadaíra y la plaza del Perejil. Uso: peatones y ciclistas, con espacios separados. El acto incluye un recorrido con puntos informativos sobre la historia del túnel.</span>"
-   ],
-   "seo": [
-    "tunel-tren-panaderos-alcala-reapertura-via-ciclista-guadaira",
-    "Túnel del tren de los panaderos: reabre el 5 de diciembre",
-    "El túnel de 1873 del tren de los panaderos de Alcalá de Guadaíra abre el sábado 5 de diciembre como paso de 370 metros para peatones y bicicletas.",
-    [
-     "tren de los panaderos",
-     "túnel ferroviario",
-     "vía ciclista del Guadaíra",
-     "cerro de San Miguel",
-     "plaza del Perejil",
-     "patrimonio"
-    ]
-   ]
-  },
-  {
-   "id": "paro-noviembre-2026-alcala-5768",
-   "sec": "economia",
-   "kicker": "Empleo",
-   "iso": "2026-12-02",
-   "hora": "22:01",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=156s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "El paro baja en Alcalá a 5.768 personas en noviembre, 861 menos que hace un año",
-   "sub": "La ciudad suma 173 parados menos que en octubre; las mujeres concentran el 63 % del desempleo registrado",
-   "caption": "Evolución del paro registrado en Alcalá de Guadaíra: noviembre de 2025, octubre de 2026 y noviembre de 2026.",
-   "foto": "paro-noviembre-2026-alcala-5768-gfx.jpg",
-   "fotocredito": "Gráfico El Panadero",
-   "encuadre": "contain",
-   "claves": [
-    "Alcalá de Guadaíra cerró noviembre de 2026 con 5.768 personas paradas registradas, 173 menos que en octubre (5.941), un descenso del 2,9 %.",
-    "Frente a noviembre de 2025, cuando había 6.629 parados, el paro ha bajado en 861 personas, casi un 13 %.",
-    "Hay 3.667 mujeres y 2.101 hombres en paro: ellas suman alrededor del 63 % del total.",
-    "La provincia de Sevilla bajó en el mes a 129.207 parados (−1,9 %) y Andalucía a 530.849 (−1,5 %)."
-   ],
-   "body": [
-    "Alcalá de Guadaíra terminó noviembre de 2026 con 5.768 personas paradas registradas, 173 menos que en octubre, cuando eran 5.941. Es un descenso mensual del 2,9 %. En comparación con noviembre de 2025, la ciudad tiene 861 parados menos, una reducción interanual de casi el 13 %.",
-    "La bajada de noviembre es mayor que la de octubre, cuando el paro apenas se redujo en cinco personas, según publicó El Panadero con los datos de ese mes.",
-    "## Las mujeres, casi dos de cada tres parados",
-    "Por sexos, hay 3.667 mujeres y 2.101 hombres en paro. El descenso del mes se ha concentrado sobre todo entre ellas: 152 mujeres han salido de las listas del paro, frente a 21 hombres. A pesar de esa evolución, las mujeres siguen representando alrededor del 63 % del desempleo registrado en la ciudad.",
-    "En el último año la reducción también ha sido mayor entre las mujeres. De las 861 personas paradas menos que en noviembre de 2025, 670 son mujeres y 191 son hombres.",
-    "## Demandantes que ya trabajan",
-    "Las estadísticas de noviembre recogen además 9.126 demandantes de empleo en Alcalá. De ellos, 2.712 ya tienen trabajo, pero buscan otro empleo o mejorar sus condiciones: 1.164 hombres y 1.548 mujeres. Los demandantes ocupados no cuentan como parados registrados.",
-    "## Sevilla y Andalucía",
-    "El paro también bajó en noviembre en el conjunto de la provincia y de la comunidad. La provincia de Sevilla cerró el mes con 129.207 personas desempleadas, 2.538 menos que en octubre, un 1,9 % menos. En Andalucía la cifra se situó en 530.849 personas, tras un descenso de 8.192, equivalente al 1,5 %. En términos mensuales, Alcalá bajó más que la provincia y que la comunidad.",
-    "El paro registrado cuenta a las personas inscritas como demandantes de empleo sin trabajo en las oficinas públicas de empleo. No es la tasa de paro de la Encuesta de Población Activa, que se calcula con una encuesta trimestral.",
-    "<span class='howto'>Noviembre de 2026 en Alcalá: 5.768 parados (octubre: 5.941; noviembre de 2025: 6.629). Mujeres: 3.667. Hombres: 2.101. Demandantes de empleo: 9.126, de ellos 2.712 con trabajo. Provincia de Sevilla: 129.207 parados. Andalucía: 530.849.</span>"
-   ],
-   "seo": [
-    "paro-noviembre-2026-alcala-de-guadaira",
-    "Paro en Alcalá: 5.768 personas en noviembre de 2026",
-    "El paro baja en Alcalá de Guadaíra a 5.768 personas en noviembre de 2026, 173 menos que en octubre y 861 menos que hace un año, casi un 13 % menos.",
-    [
-     "paro registrado",
-     "empleo",
-     "noviembre 2026",
-     "paro femenino",
-     "provincia de Sevilla",
-     "demandantes de empleo"
-    ]
-   ]
-  },
-  {
-   "id": "dia-personas-discapacidad-encuentro-intergeneracional-mesa-capacidades",
-   "sec": "alcala",
-   "kicker": "Inclusión",
-   "iso": "2026-12-02",
-   "hora": "22:01",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10048/alcala-conmemora-el-dia-internacional-de-las-personas-con-discapacidad-bajo-el-lema-%E2%80%9Cla-diversidad-nos-une%E2%80%9D",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Mayores y niños se reúnen en el Luis Velázquez Peña por el Día de las Personas con Discapacidad",
-   "sub": "Las once entidades de la Mesa de las Capacidades organizan un encuentro intergeneracional bajo el lema «La diversidad nos une»",
-   "caption": "Asistentes al encuentro intergeneracional de la Mesa de las Capacidades en el Centro de Mayores Luis Velázquez Peña.",
-   "foto": "dia-discapacidad-encuentro-intergeneracional-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "claves": [
-    "Alcalá de Guadaíra adelantó al miércoles 2 de diciembre de 2026 la conmemoración del Día Internacional de las Personas con Discapacidad, que se celebra el 3 de diciembre.",
-    "El acto fue un encuentro intergeneracional en el Centro de Mayores Luis Velázquez Peña, organizado por las entidades de la Mesa de las Capacidades con el lema «La diversidad nos une».",
-    "Mayores, niños y niñas compartieron juegos y actividades de sensibilización sobre la discapacidad.",
-    "Participaron la alcaldesa, Ana Isabel Jiménez, y la delegada de Servicios Sociales, Rocío Bastida."
-   ],
-   "body": [
-    "Alcalá de Guadaíra conmemoró este miércoles 2 de diciembre de 2026, un día antes de la fecha, el Día Internacional de las Personas con Discapacidad con un encuentro intergeneracional en el Centro de Mayores Luis Velázquez Peña. Lo organizaron las entidades de la Mesa de las Capacidades bajo el lema «La diversidad nos une».",
-    "Durante la jornada, personas mayores y niños y niñas compartieron juegos y actividades de sensibilización. Según el Ayuntamiento, el objetivo era educar en igualdad y por una sociedad inclusiva, con el diálogo entre generaciones en torno a la discapacidad como eje de la propuesta.",
-    "## Once entidades",
-    "La Mesa de las Capacidades reúne a once entidades que trabajan con personas con discapacidad en Alcalá: Paz y Bien, Asaenes, San Juan de Dios, Molinos del Guadaíra, Prolaya-Los Pinares, Autismo Sevilla, Planeta Propio, Te Naces, Fundación Centro Girasol, Asociación Zalo y la Asociación Alcalareña de Educación Especial. La Mesa cumplió diez años de trabajo en noviembre.",
-    "Al encuentro asistieron la alcaldesa, Ana Isabel Jiménez, y la delegada de Servicios Sociales, Rocío Bastida. Jiménez defendió «la educación inclusiva, en el respeto y reconocimiento a necesidades particulares» y pidió poner el énfasis «no en los déficits, sino en las proyecciones de cada persona». «Con estas actividades pretendemos dar a conocer su realidad y favorecer su inclusión social», añadió, según la nota municipal.",
-    "El Ayuntamiento enmarca la jornada en su programa de participación activa en la ciudad. No ha detallado otras actividades para el propio 3 de diciembre.",
-    "## Entidades con actividad propia",
-    "Varias de las entidades de la Mesa mantienen proyectos en la ciudad durante todo el año. La Asociación Zalo ha puesto en marcha un taller de sublimación para la transición a la vida adulta y Te Naces organiza una zambomba solidaria en la caseta municipal estas navidades.",
-    "<span class='howto'>Qué: encuentro intergeneracional por el Día Internacional de las Personas con Discapacidad (3 de diciembre). Cuándo: miércoles 2 de diciembre de 2026. Dónde: Centro de Mayores Luis Velázquez Peña. Organiza: Mesa de las Capacidades, con el Ayuntamiento de Alcalá de Guadaíra.</span>"
-   ],
-   "seo": [
-    "dia-personas-discapacidad-alcala-mesa-capacidades-encuentro",
-    "Alcalá celebra el Día de la Discapacidad con mayores y niños",
-    "La Mesa de las Capacidades reúne a mayores y niños en el Centro Luis Velázquez Peña de Alcalá de Guadaíra por el Día de las Personas con Discapacidad.",
-    [
-     "Mesa de las Capacidades",
-     "discapacidad",
-     "inclusión",
-     "Centro de Mayores Luis Velázquez Peña",
-     "Servicios Sociales",
-     "intergeneracional"
-    ]
-   ]
-  },
-  {
-   "id": "dia-bandera-andalucia-2026-documental-ellas-en-la-ciudad-ruta-blas-infante",
-   "sec": "cultura",
-   "kicker": "4 de diciembre",
-   "iso": "2026-12-02",
-   "hora": "22:01",
-   "src": "Ayuntamiento de Alcalá de Guadaíra",
-   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10047/alcala-celebra-el-4-de-diciembre-con-un-programa-de-actividades-que-reafirman-su-compromiso-con-andalucia",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Alcalá celebra el 4 de diciembre con un documental, un concierto de Alba Molina y la ruta de Blas Infante",
-   "sub": "El programa empieza el jueves 3 con «Ellas en la ciudad», de Reyes Gallegos, y termina el sábado 5 con una ruta con reserva previa",
-   "caption": "Cartel del programa municipal del Día de la Bandera de Andalucía en Alcalá de Guadaíra.",
-   "foto": "dia-bandera-andalucia-2026-programa-cartel-of.jpg",
-   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
-   "encuadre": "contain",
-   "claves": [
-    "El jueves 3 de diciembre de 2026, a las 18:00, la Casa de la Cultura de Alcalá proyecta el documental «Ellas en la ciudad», de la arquitecta y urbanista Reyes Gallegos.",
-    "El viernes 4, Día de la Bandera de Andalucía, a las 20:30, el Ayuntamiento entrega sus reconocimientos a la promoción de la identidad andaluza y después actúan Alba Molina y Álvaro Gandul, con entradas a 5 euros.",
-    "El sábado 5, a las 11:00, sale la ruta de Blas Infante, con reserva en entradas.alcaladeguadaira.es.",
-    "La exposición «Paseo Matemático Al-Ándalus» sigue en el Salón Talavera de la Casa de la Cultura hasta el martes 8."
-   ],
-   "body": [
-    "El Ayuntamiento de Alcalá de Guadaíra ha cerrado el programa con el que celebrará el 4 de diciembre, Día de la Bandera de Andalucía. Incluye un documental el jueves 3, un acto de reconocimientos y un concierto de Alba Molina y Álvaro Gandul el viernes 4 y la ruta de Blas Infante el sábado 5.",
-    "El delegado responsable del Área de Identidad, Christopher Rivas, ha explicado que la fecha «no debe quedarse en un acto institucional o en una conmemoración simbólica» y que el programa busca «acercar nuestra historia, nuestra cultura y nuestra identidad a la ciudadanía».",
-    "## Un documental sobre las vecinas de los barrios",
-    "El jueves 3 de diciembre, a las 18:00, la Casa de la Cultura proyecta «Ellas en la ciudad», dirigido por la arquitecta y urbanista sevillana Reyes Gallegos. La película recupera la historia de las mujeres que llegaron en los años setenta a los barrios populares de Sevilla y se organizaron para reclamar colegios, centros de salud, parques y servicios públicos.",
-    "## Reconocimientos y concierto el día 4",
-    "El viernes 4, a las 20:30, el Ayuntamiento celebrará el acto de reconocimiento a la «Promoción de la Identidad Andaluza». Después actuarán la cantante Alba Molina y el músico alcalareño Álvaro Gandul. Las entradas cuestan 5 euros y se venden en la web municipal de entradas. El concierto ya figuraba en la programación que avanzó El Panadero en noviembre.",
-    "El sábado 5, a las 11:00, saldrá la ruta de Blas Infante, abierta al público general. Para participar hay que reservar plaza en entradas.alcaladeguadaira.es. El Ayuntamiento no ha detallado el recorrido ni el punto de salida en su nota.",
-    "La programación se completa con la exposición «Paseo Matemático Al-Ándalus», de la Fundación Descubre, que puede verse hasta el martes 8 de diciembre en el Salón Talavera de la Casa de la Cultura. Sus 24 paneles explican cómo la geometría y la proporción están presentes en la Alhambra de Granada, la Mezquita de Córdoba o el Real Alcázar de Sevilla.",
-    "<span class='howto'>Jueves 3, 18:00: documental «Ellas en la ciudad», Casa de la Cultura. Viernes 4, 20:30: acto de reconocimientos y concierto de Alba Molina y Álvaro Gandul (5 euros, web municipal de entradas). Sábado 5, 11:00: ruta de Blas Infante (reserva en entradas.alcaladeguadaira.es). Hasta el martes 8: exposición «Paseo Matemático Al-Ándalus», Salón Talavera de la Casa de la Cultura.</span>"
-   ],
-   "seo": [
-    "dia-bandera-andalucia-alcala-2026-programa-alba-molina-blas-infante",
-    "4 de diciembre en Alcalá: Alba Molina y ruta de Blas Infante",
-    "Alcalá de Guadaíra celebra el Día de la Bandera de Andalucía con el documental «Ellas en la ciudad», un concierto de Alba Molina y la ruta de Blas Infante.",
-    [
-     "Día de la Bandera de Andalucía",
-     "4 de diciembre",
-     "Alba Molina",
-     "Álvaro Gandul",
-     "Blas Infante",
-     "Casa de la Cultura"
-    ]
-   ]
-  },
-  {
-   "id": "enfermeras-alcala-premio-pulseras-vacunacion-escolar",
-   "sec": "alcala",
-   "kicker": "Salud",
-   "iso": "2026-12-02",
-   "hora": "22:01",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=715s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Cuatro enfermeras de Alcalá, premiadas por un sistema de pulseras que eleva un 60 % la vacunación escolar",
-   "sub": "El área sanitaria sur de Sevilla reconoce como mejor buena práctica un procedimiento de triple verificación aplicado en 20 colegios",
-   "caption": "Entrega del premio a la mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla.",
-   "foto": "enfermeras-premio-pulseras-vacunacion-escolar-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Cuatro enfermeras de Alcalá de Guadaíra han recibido el premio a la mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla.",
-    "Su proyecto usa pulseras identificativas y una triple verificación de familias, profesorado y personal sanitario antes de vacunar a los escolares.",
-    "El sistema se ha implantado en 20 colegios de Alcalá y ha elevado de 405 a 648 los escolares vacunados, un 60 % más, sin errores de identificación."
-   ],
-   "body": [
-    "Cuatro enfermeras de Alcalá de Guadaíra han recibido el premio a la mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla por un proyecto que mejora la seguridad de la vacunación infantil en los colegios. El sistema, basado en pulseras identificativas, se aplica en 20 centros educativos de la ciudad.",
-    "Su propuesta consiste en un sistema de triple verificación para evitar errores cuando se vacuna a los escolares en el propio centro.",
-    "## Tres comprobaciones antes de vacunar",
-    "El procedimiento implica a tres partes: las familias, el profesorado y el personal sanitario. Cada una comprueba la identidad del menor y que cuenta con la autorización correspondiente antes de que se le administre la vacuna. La pulsera identificativa permite hacer esa comprobación en el momento de la vacunación.",
-    "Según los datos del proyecto, el número de escolares vacunados ha pasado de 405 a 648 desde que se aplica el sistema, un aumento del 60 %. En ese tiempo no se ha registrado ninguna incidencia de identificación.",
-    "## La campaña de gripe infantil",
-    "El reconocimiento coincide con la campaña de vacunación contra la gripe 2026-2027. El Servicio Andaluz de Salud habilitó este miércoles 2 de diciembre una jornada sin cita previa para niños de entre seis meses y cinco años que aún no se habían vacunado. En Alcalá, el punto fue el centro de salud Nuestra Señora de la Oliva, de 11:00 a 19:00, uno de los 11 municipios de la provincia con esa jornada y uno de los 85 puntos de toda Andalucía.",
-    "Una de las novedades de esta campaña es la vacuna en pulverizador nasal para niños de determinadas edades, que evita el pinchazo. El plan de vacunación de Andalucía recuerda que la gripe suele alcanzar sus niveles más altos entre diciembre y enero.",
-    "<span class='howto'>Premio: mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla. Proyecto: pulseras identificativas y triple verificación (familia, profesorado y personal sanitario) en la vacunación escolar. Alcance: 20 colegios de Alcalá. Resultado: de 405 a 648 escolares vacunados, sin incidencias de identificación.</span>"
-   ],
-   "seo": [
-    "enfermeras-alcala-premio-pulseras-vacunacion-escolar",
-    "Premio a enfermeras de Alcalá por la vacunación escolar",
-    "Cuatro enfermeras de Alcalá de Guadaíra, premiadas por un sistema de pulseras y triple verificación que eleva de 405 a 648 los escolares vacunados.",
-    [
-     "vacunación escolar",
-     "enfermería",
-     "área sanitaria sur de Sevilla",
-     "buenas prácticas",
-     "gripe",
-     "colegios"
-    ]
-   ]
-  },
-  {
-   "id": "aira-segundo-ejercicio-practico-9-diciembre-14-plazas",
-   "sec": "economia",
-   "kicker": "Empleo público",
-   "iso": "2026-12-02",
-   "hora": "22:01",
-   "src": "El Panadero",
-   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=776s",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Aira fija para el miércoles 9 de diciembre la prueba práctica de sus 14 plazas de limpieza y recogida",
-   "sub": "La empresa municipal publicará en su sede electrónica la hora y el lugar junto a las notas definitivas del primer ejercicio",
-   "caption": "Un operario limpia con agua a presión una calle de Alcalá de Guadaíra.",
-   "foto": "aira-pruebas-practicas-9-diciembre-tv.jpg",
-   "fotocredito": "MiGuadaíraTV",
-   "claves": [
-    "Aira Gestión Ambiental, la empresa que presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá de Guadaíra, celebrará el miércoles 9 de diciembre de 2026 el segundo ejercicio, de carácter práctico, de sus procesos selectivos.",
-    "La convocatoria ofrece 14 plazas fijas discontinuas de acceso libre: ocho de oficial conductor y seis de operario especialista.",
-    "Los horarios y el lugar se publicarán en el tablón de la sede electrónica de Aira con las calificaciones definitivas del primer ejercicio."
-   ],
-   "body": [
-    "Aira Gestión Ambiental, la empresa que presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá de Guadaíra, celebrará el miércoles 9 de diciembre de 2026 el segundo ejercicio de sus procesos selectivos para cubrir plazas de operario especialista y de oficial conductor. Es una prueba práctica.",
-    "La empresa ha adelantado la fecha para que las personas aspirantes puedan organizarse ante los festivos de diciembre. Todavía quedan detalles por concretar: en los próximos días, junto con las calificaciones definitivas del primer ejercicio, Aira publicará la convocatoria oficial con los horarios y el lugar de la prueba.",
-    "Esa información se colgará en el tablón de anuncios de la sede electrónica de Aira, que conviene consultar en los días previos porque el lugar de la prueba no se conoce todavía. La empresa advierte de que el anuncio de la fecha tiene carácter informativo y que será la publicación oficial la que confirme todos los detalles de esta segunda fase.",
-    "## Catorce plazas fijas discontinuas",
-    "La convocatoria ofrece 14 plazas de acceso libre para reforzar los servicios de limpieza viaria y recogida de residuos: ocho de oficial conductor y seis de operario especialista. Todas son fijas discontinuas.",
-    "Los operarios tendrán un periodo de trabajo previsto de 150 días al año. En el caso de los oficiales, ese periodo oscilará entre 58 y 150 días según la categoría.",
-    "## Dos ejercicios",
-    "El proceso se resuelve por oposición libre y tiene dos ejercicios. El primero, de carácter teórico, ya se ha celebrado. El segundo es esta prueba práctica del día 9, que cerrará la fase de exámenes.",
-    "<span class='howto'>Prueba: segundo ejercicio (práctico) de los procesos selectivos de Aira Gestión Ambiental. Fecha: miércoles 9 de diciembre de 2026. Horario y lugar: se publicarán en el tablón de la sede electrónica de Aira junto a las notas definitivas del primer ejercicio. Plazas: 8 de oficial conductor y 6 de operario especialista, fijas discontinuas.</span>"
-   ],
-   "seo": [
-    "aira-gestion-ambiental-prueba-practica-9-diciembre-plazas",
-    "Aira: prueba práctica de sus 14 plazas el 9 de diciembre",
-    "Aira Gestión Ambiental fija el 9 de diciembre la prueba práctica de 14 plazas fijas discontinuas de limpieza y recogida de residuos en Alcalá de Guadaíra.",
-    [
-     "Aira Gestión Ambiental",
-     "oposiciones",
-     "empleo público",
-     "limpieza viaria",
-     "recogida de residuos",
-     "oficial conductor"
-    ]
-   ]
-  },
-  {
-   "id": "cartel-navidad-compra-local-sofia-martin-tierno-galvan",
-   "sec": "economia",
-   "kicker": "Comercio local",
-   "iso": "2026-12-02",
-   "hora": "08:03",
-   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
-   "fuente_url": "https://www.facebook.com/aytoguadaira/posts/pfbid025xECzstMZezUNBNBPoF31rhV4bdB8v8TNH74c7kFuExnutjYZ5CZpNfH2AAF8bjGl",
-   "firma": "Redacción El Panadero",
-   "elaboracion": "ia",
-   "title": "Una alumna del Tierno Galván firma el cartel de la campaña de Navidad para comprar en el comercio de Alcalá",
-   "sub": "Sofía Martín Bono, de 2.º de Bachillerato de Artes, ilustra el Castillo bajo el lema «Si quieres una Navidad especial, compra en comercio local»",
-   "caption": "Cartel de la campaña navideña de apoyo al comercio local de Alcalá de Guadaíra, obra de la alumna Sofía Martín Bono.",
-   "foto": "compra-local-navidad-cartel-sofia-martin-of.jpg",
-   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
-   "encuadre": "contain",
-   "claves": [
-    "Sofía Martín Bono, alumna de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván, ha diseñado el cartel de la campaña navideña de comercio local.",
-    "El lema es «Si quieres una Navidad especial, compra en comercio local» y el cartel ilustra el Castillo de Alcalá.",
-    "Apoyan la campaña FICA, la Asociación de Hosteleros y las marcas Pan de Alcalá y Tortas de Alcalá, según los logotipos del cartel.",
-    "El alumbrado navideño se enciende el viernes 4 de diciembre a las 19.00 en la plaza de la Almazara."
-   ],
-   "body": [
-    "La alumna Sofía Martín Bono, de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván, es la autora del cartel con el que el Ayuntamiento de Alcalá de Guadaíra pide a los vecinos que hagan sus compras de Navidad en el comercio de la ciudad. El Ayuntamiento lo ha presentado en su perfil de Facebook.",
-    "El cartel lleva el lema «Si quieres una Navidad especial, compra en comercio local». Ilustra el Castillo de Alcalá con su caserío blanco, entre pinos con luces de colores, y una guirnalda navideña que cuelga sobre las letras. El Ayuntamiento ha felicitado a la estudiante por su trabajo.",
-    "## Comercio, hostelería y productos de Alcalá",
-    "Junto al escudo municipal, el cartel reúne los logotipos de la Federación de Industriales y Comerciantes de Alcalá (FICA), la Asociación de Hosteleros de Alcalá de Guadaíra, las marcas Pan de Alcalá y Tortas de Alcalá y el propio instituto de la autora.",
-    "Según el texto con el que el Ayuntamiento acompaña el cartel, comprar en los establecimientos de Alcalá ayuda a generar empleo, a mantener vivas las calles y a sostener la economía de la ciudad. La campaña se difunde con el lema «Esta Navidad, compra en Alcalá».",
-    "La campaña llega días después de la que FICA lanzó para el Black Friday, con la que la federación pidió comprar en las tiendas de Alcalá durante las semanas de descuentos. El Ayuntamiento no ha detallado si la campaña de Navidad incluye sorteos, descuentos u otras acciones además del cartel.",
-    "## El alumbrado, el viernes 4",
-    "La temporada de compras navideñas arranca oficialmente en Alcalá con el encendido del alumbrado del viernes 4 de diciembre en la plaza de la Almazara. Según el Ayuntamiento, 900.000 lámparas led y 345 motivos navideños decorarán calles y zonas comerciales, edificios públicos y rotondas.",
-    "<span class='howto'>Campaña «Esta Navidad, compra en Alcalá». Promueve: Ayuntamiento de Alcalá de Guadaíra. Cartel: Sofía Martín Bono, alumna de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván. Encendido del alumbrado: viernes 4 de diciembre, 19.00, plaza de la Almazara (fiesta desde las 16.30).</span>"
-   ],
-   "seo": [
-    "cartel-navidad-compra-local-alcala-tierno-galvan",
-    "Cartel de Navidad del comercio local de Alcalá",
-    "Sofía Martín Bono, alumna del IES Tierno Galván, firma el cartel de la campaña del Ayuntamiento para comprar en el comercio de Alcalá esta Navidad.",
-    [
-     "comercio local",
-     "Navidad 2026",
-     "IES Profesor Tierno Galván",
-     "FICA",
-     "Ayuntamiento de Alcalá de Guadaíra",
-     "campaña de Navidad"
     ]
    ]
   }

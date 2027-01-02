@@ -4,13 +4,6 @@ window.TIEMPO = {
  "elaborado": "2027-01-01T20:59:08",
  "dias": [
   {
-   "fecha": "2027-01-01",
-   "cielo": "Nuboso",
-   "max": 15,
-   "min": 3,
-   "lluvia": 0
-  },
-  {
    "fecha": "2027-01-02",
    "cielo": "Cubierto",
    "max": 18,
