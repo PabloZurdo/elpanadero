@@ -1,7 +1,6 @@
 window.EP = {
  "meta": {
   "actualizado": "2027-01-02",
-  "ventana_dias": 30,
   "nota": "Archivo de datos de El Panadero. Lo actualiza la tarea diaria a partir del Radar informativo (solo Alcalá de Guadaíra), redactando cada pieza con la skill redaccion-el-panadero. Cada noticia: id único, sec (alcala|sucesos|politica|economia|cultura|hermandades|deportes|opinion), iso AAAA-MM-DD, src (medio o fuente), fuente_url, foto (archivo en fotos/), claves (2-4 frases), body (párrafos de 300 a 750 palabras en total; un párrafo que empiece por '## ' es un ladillo; uno que empiece por <span class='howto'> se muestra como recuadro práctico; enlaces internos con <a href='#id'>), seo [slug, titulo<=60, descripcion 140-155, etiquetas]. Las piezas de opinión llevan autor y autor_cargo. Campos de hora (desde el 30/10/2026): hora = hora de publicación en Madrid, «HH:MM» (se pone al crear la pieza, con la hora real de publicación); actualizada = «AAAA-MM-DDTHH:MM», solo si una pieza ya publicada se actualiza con información nueva (no por correcciones de erratas): la firma muestra entonces «Actualización: fecha · hora». No cambies iso ni hora al actualizar. Campo meta.apertura (2, 3 o 4): peso de la apertura de portada, según el sistema de diseño El Panadero. 2 = día normal (por defecto si no se pone); 3 = la noticia principal destaca; 4 = solo para noticias de impacto, con foto original horizontal. La noticia que abre es la primera del array con la fecha más reciente y debe llevar foto propia, no genérica. La sección «Pan de Alcalá» se eliminó el 30 de octubre de 2026: las noticias de pan, panaderías y molinos van a economia, cultura o alcala según su contenido. Campo opcional destacado: true marca la noticia que ocupa la banda «Destacado» de portada (una historia de Alcalá con tinte social, cultural o patrimonial); si ninguna lo lleva, la portada elige la más reciente de alcala, cultura o hermandades con foto propia. El destacado se renueva cada día en el turno de mañana (decisión de Pablo, 25/11/2026): solo una pieza lo lleva y meta.destacado_historial guarda los últimos para no repetirlos en 7 días.",
   "apertura": 2,
   "destacado_historial": [
@@ -61,7 +60,8 @@ window.EP = {
     "id": "museo-alcala-ramon-gaya-17-enero-nuevas-incorporaciones-21-enero-centro-san-miguel-agenda-enero-2027",
     "fecha": "2027-01-02"
    }
-  ]
+  ],
+  "archivo": "Desde el 2 de enero de 2027 no se retira ninguna noticia por antigüedad (Pablo). Todas quedan como archivo del periódico."
  },
  "agenda": [
   {
@@ -954,7 +954,7 @@ window.EP = {
     "Bio-Alverde es <a href='https://bioalverde.com/' target='_blank' rel='noopener'>una empresa de inserción sin ánimo de lucro</a> que impulsa Cáritas Diocesana de Sevilla. Su objetivo es dar trabajo a personas en situación o riesgo de exclusión social. El huerto está en Montequinto, en Dos Hermanas, junto a la estación de metro Olivar de Quintos. La finca tiene 30 hectáreas, según <a href='https://www.upo.es/diario/cultura-social/2022/10/bioalverde-consumo-mas-justo-saludable/' target='_blank' rel='noopener'>la Universidad Pablo de Olavide</a>, que presentó con la empresa un programa conjunto en 2022.",
     "La empresa organiza visitas guiadas para colegios, entidades y particulares. Los grupos pueden pedirlas a partir de diez personas, y suelen hacerse los jueves por la mañana.",
     "## Otras actividades de ZALO",
-    "El alumnado del programa de Transición a la Vida Adulta de la asociación aprendió en noviembre a estampar tazas, gorras y tejidos. ZALO también ha participado este otoño en <a href='#zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion'>un programa de remo y piragüismo en el Guadalquivir</a>, y estuvo en el encuentro entre mayores y niños del Día de las Personas con Discapacidad.",
+    "El alumnado del programa de Transición a la Vida Adulta de la asociación aprendió en noviembre a estampar tazas, gorras y tejidos. ZALO también ha participado este otoño en <a href='#zalo-remo-piraguismo-the-crew-together-guadalquivir-inclusion'>un programa de remo y piragüismo en el Guadalquivir</a>, y estuvo en <a href='#dia-personas-discapacidad-encuentro-intergeneracional-mesa-capacidades'>el encuentro entre mayores y niños</a> del Día de las Personas con Discapacidad.",
     "<span class='howto'><b>Visitar el huerto de Bio-Alverde.</b> Avenida Condes de Ibarra, s/n, Montequinto (Dos Hermanas). Grupos de diez personas o más: formulario en <a href='https://bioalverde.com/visita-el-huerto/' target='_blank' rel='noopener'>su web</a>, con una propuesta de fecha. Particulares: lista de interesados para las visitas guiadas, que suelen ser un sábado al mes. Teléfono del huerto: 686 322 595.</span>"
    ],
    "seo": [
@@ -997,7 +997,7 @@ window.EP = {
     "La ayuda todavía no está concedida. El Ayuntamiento debe solicitarla y presentar una memoria con las obras o servicios, sus objetivos y los puestos que quiere cubrir. Si otros municipios piden menos de lo que tienen asignado, Alcalá podría recibir hasta 42.850 euros más. Ese sobrante se repartirá por orden de llegada de las solicitudes.",
     "## El único municipio de Sevilla en este reparto",
     "El anexo del decreto incluye 25 municipios, 22 andaluces y tres extremeños. Alcalá de Guadaíra es el único de la provincia de Sevilla. Son localidades que se quedaron fuera de un primer decreto, aprobado en julio con 50 millones de euros.",
-    "Cada municipio parte de un mínimo de 11.124 euros. El resto se calcula con el coste de los daños sufridos, que pesa la mitad, la población de 2025 y el paro registrado a 31 de marzo de 2026. En noviembre, último dato publicado, Alcalá tenía 5.768 personas en paro.",
+    "Cada municipio parte de un mínimo de 11.124 euros. El resto se calcula con el coste de los daños sufridos, que pesa la mitad, la población de 2025 y el paro registrado a 31 de marzo de 2026. En noviembre, último dato publicado, Alcalá tenía <a href='#paro-noviembre-2026-alcala-5768'>5.768 personas en paro</a>.",
     "El decreto no detalla qué daños se han valorado en cada localidad. En Alcalá, <a href='https://www.alcaladeguadaira.es/noticias/9308/balance-provisional-de-la-borrasca-leonardo-en-alcala-de-guadaira' target='_blank' rel='noopener'>la borrasca Leonardo</a> derribó en febrero tres pinos en Oromana, sin causar daños según el balance municipal. La crecida del Guadaíra obligó además a cortar unas horas el tráfico en el puente de la A-392.",
     "## Quién podrá trabajar",
     "Los contratos serán para personas inscritas como demandantes en los servicios públicos de empleo. Durarán entre tres y seis meses, a jornada completa o a media jornada como mínimo. La subvención cubre el salario que marque el convenio y la cotización de la empresa a la Seguridad Social. No sirve para ocupar puestos estructurales del Ayuntamiento.",
@@ -9112,7 +9112,7 @@ window.EP = {
     "Aira Gestión Ambiental, la empresa municipal que presta los servicios de limpieza viaria y recogida de residuos en Alcalá de Guadaíra, ha publicado las calificaciones provisionales del ejercicio práctico de su proceso para cubrir seis plazas de operario especialista fijo discontinuo. La prueba se celebró el miércoles 9 de diciembre y las notas ya pueden consultarse en el tablón de anuncios de su sede electrónica.",
     "Con la publicación se abre el plazo para presentar alegaciones. Una vez estudiadas y resueltas, la empresa dará a conocer la relación definitiva de las seis personas con mejores calificaciones. Estas seis personas pasarán a formar parte de la plantilla fija discontinua de Aira y se incorporarán con motivo de las próximas fiestas navideñas.",
     "## Segunda prueba de un proceso de 14 plazas",
-    "El ejercicio práctico era la segunda prueba de los procesos selectivos de acceso libre que Aira convocó para 14 plazas fijas discontinuas: ocho de oficial conductor y seis de operario especialista. Las calificaciones que ahora se publican corresponden a la categoría de operario especialista.",
+    "El ejercicio práctico era la segunda prueba de los procesos selectivos de acceso libre que Aira convocó para <a href='#aira-segundo-ejercicio-practico-9-diciembre-14-plazas'>14 plazas fijas discontinuas: ocho de oficial conductor y seis de operario especialista</a>. Las calificaciones que ahora se publican corresponden a la categoría de operario especialista.",
     "La información difundida no precisa cuántos días dura el plazo de alegaciones ni la fecha exacta de incorporación de las nuevas operarias y operarios. Tampoco detalla si se han publicado ya las notas de la prueba práctica de oficial conductor.",
     "Aira ha sido noticia estos días por el gesto de una de sus trabajadoras, Priscila Moreno, que <a href='#priscila-moreno-aira-devuelve-1200-euros-cartilla-pablo-vi'>encontró 1.200 euros y una cartilla en Pablo VI y los devolvió a su dueño</a>.",
     "<span class='howto'>Dónde consultar las notas: tablón de anuncios de la sede electrónica de Aira Gestión Ambiental (airagestionambiental.sedelectronica.es). Las alegaciones se presentan en el plazo que fija el anuncio del tribunal calificador.</span>"
@@ -9341,7 +9341,7 @@ window.EP = {
     "## Un pregonero vinculado al centro",
     "Según el Consejo, la relación de Giráldez con la Ciudad San Juan de Dios viene de su juventud. Entró como voluntario en el grupo «Jóvenes Hospitalarios» y después compaginó la carrera universitaria con un trabajo de cuidador-educador en el propio centro. El Consejo destaca que esa etapa le hizo conocer de cerca los valores de servicio y atención a los demás que promueve la orden.",
     "No es su primera intervención como orador. Ha participado en varios actos del Consejo y fue el encargado de las meditaciones ante el Cristo del Amor en 2021 y de las Siete Palabras en la parroquia de San Sebastián en 2024.",
-    "La Ciudad San Juan de Dios forma parte de la Mesa de las Capacidades, que reúne a las entidades que trabajan con personas con discapacidad en Alcalá. Su relación con las hermandades locales es estrecha: niños y jóvenes del centro acompañan desde hace más de cuatro décadas a la Hermandad del Rocío, que lo recordó en su <a href='#rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades'>peregrinación extraordinaria a Almonte</a> del lunes 7, y la Orden de San Juan de Dios concedió a esa hermandad el título de Hospitalaria, que ya recogen sus <a href='#rocio-nuevas-reglas-junta-15-miembros-carretas-antiguedad-hermano'>nuevas reglas</a>.",
+    "La Ciudad San Juan de Dios forma parte de la Mesa de las Capacidades, que reúne a las <a href='#dia-personas-discapacidad-encuentro-intergeneracional-mesa-capacidades'>entidades que trabajan con personas con discapacidad en Alcalá</a>. Su relación con las hermandades locales es estrecha: niños y jóvenes del centro acompañan desde hace más de cuatro décadas a la Hermandad del Rocío, que lo recordó en su <a href='#rocio-peregrinacion-extraordinaria-almonte-ano-jubilar-hermandades'>peregrinación extraordinaria a Almonte</a> del lunes 7, y la Orden de San Juan de Dios concedió a esa hermandad el título de Hospitalaria, que ya recogen sus <a href='#rocio-nuevas-reglas-junta-15-miembros-carretas-antiguedad-hermano'>nuevas reglas</a>.",
     "El pregón coincide con la programación navideña del propio Consejo, que ha abierto el <a href='#nacimiento-consejo-hermandades-sede-calle-aguila-horario'>Nacimiento de su sede en la calle Nuestra Señora del Águila</a>.",
     "<span class='howto'><b>XLII Pregón de Navidad de la Ciudad San Juan de Dios.</b> Domingo 13 de diciembre de 2026. Eucaristía a las 11.00 y pregón a las 12.00. Pregonero: Luis Giráldez Sánchez. Presentadora: Lucía Rodríguez Fernández. Lugar: Ciudad San Juan de Dios, Alcalá de Guadaíra.</span>"
    ],
@@ -9478,7 +9478,7 @@ window.EP = {
     "Según el relato de Aira, Moreno estaba haciendo sus tareas de limpieza en la calle cuando dio con la cartilla y el dinero, que un vecino acababa de sacar del banco. La operaria fue a la entidad bancaria y no se separó del dinero hasta que localizaron al propietario y este se presentó a recogerlo.",
     "La empresa no ha precisado el día exacto, la calle ni la entidad bancaria, y no ha identificado al vecino que perdió el dinero.",
     "La publicación de Aira, compartida con la alcaldesa, Ana Isabel Jiménez, describe el gesto como «una auténtica lección de honestidad, humanidad y compromiso con los demás» y termina con un agradecimiento a la trabajadora. En pocas horas sumó cerca de 200 reacciones y más de 60 comentarios de vecinos y compañeros.",
-    "Aira Gestión Ambiental presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá. La empresa tiene abiertos procesos selectivos para 14 plazas de operario especialista y de oficial conductor, cuya prueba práctica se celebró el 9 de diciembre.",
+    "Aira Gestión Ambiental presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá. La empresa tiene abiertos procesos selectivos para 14 plazas de operario especialista y de oficial conductor, cuya <a href='#aira-segundo-ejercicio-practico-9-diciembre-14-plazas'>prueba práctica se celebró el 9 de diciembre</a>.",
     "<span class='howto'>Qué hacer si encuentra dinero u objetos perdidos: el artículo 615 del Código Civil obliga a quien encuentra una cosa mueble a devolverla a su dueño y, si no se le conoce, a entregarla de inmediato en el Ayuntamiento del lugar donde la encontró.</span>"
    ],
    "seo": [
@@ -10876,7 +10876,7 @@ window.EP = {
     "La ruta siguió por La Plazuela, una de las plazas de estilo regionalista de la ciudad, y terminó en el Parque Centro, junto al Museo y la Casa de la Cultura, y en el Parque de Blas Infante, donde está el busto del político andalucista.",
     "## Valoración municipal",
     "El delegado del Área de Identidad, Christopher Rivas, sostiene que la ruta «favorece la recuperación y puesta en valor de elementos patrimoniales e históricos que han pasado inadvertidos con el paso del tiempo». Según Rivas, el itinerario «ha rescatado a personas y realidades de la ciudad que habían quedado en el olvido».",
-    "La ruta fue la última cita de un programa que incluyó la proyección del documental «Ellas en la ciudad», el concierto de Alba Molina y Álvaro Gandul y el reconocimiento a la comparsa que llevó a Blas Infante al Carnaval, recogido en <a href='#comparsa-el-patriota-reconocimiento-identidad-andaluza-ruta-blas-infante'>el homenaje a «El Patriota»</a>. El programa completo se detalló en la previa del Día de la Bandera.",
+    "La ruta fue la última cita de un programa que incluyó la proyección del documental «Ellas en la ciudad», el concierto de Alba Molina y Álvaro Gandul y el reconocimiento a la comparsa que llevó a Blas Infante al Carnaval, recogido en <a href='#comparsa-el-patriota-reconocimiento-identidad-andaluza-ruta-blas-infante'>el homenaje a «El Patriota»</a>. El programa completo se detalló en <a href='#dia-bandera-andalucia-2026-documental-ellas-en-la-ciudad-ruta-blas-infante'>la previa del Día de la Bandera</a>.",
     "El Ayuntamiento no ha informado de cuántas personas participaron ni de si habrá nuevas visitas guiadas. Las reservas para esta edición se hicieron en la web municipal de entradas, entradas.alcaladeguadaira.es."
    ],
    "seo": [
@@ -11005,7 +11005,7 @@ window.EP = {
     "## Contratos en Alcalá: leve subida tras la caída de 2025",
     "Los 20.375 contratos de 2026 son 167 más que de enero a octubre de 2025, cuando hubo 20.208, un 0,8 % más. El año pasado el número había bajado un 11,9 %. La cifra de 2026 es la segunda más baja de los 11 años analizados. Frente a 2019, último año antes de la pandemia, Alcalá registra 12.392 contratos menos, un 37,8 % menos.",
     "La caída desde 2019 se concentra en los temporales, que han pasado de 30.224 a 11.849, un 60,8 % menos. Los indefinidos iniciales se han multiplicado por más de seis. El cambio empieza en 2022, el año en que se aplicó la reforma laboral del Real Decreto-ley 32/2021, que limitó los contratos temporales y extendió el contrato fijo discontinuo. Ese año, los indefinidos iniciales pasaron del 3,6 % al 24,5 % del total.",
-    "Menos contratos no significa necesariamente menos empleo. Quien tiene un contrato indefinido o fijo discontinuo no firma uno nuevo cada vez que vuelve a trabajar, mientras que antes de la reforma era frecuente encadenar contratos temporales de días o semanas. Los ficheros del SEPE cuentan contratos, no personas ni puestos de trabajo. En noviembre, Alcalá tenía 5.768 parados registrados, 861 menos que un año antes.",
+    "Menos contratos no significa necesariamente menos empleo. Quien tiene un contrato indefinido o fijo discontinuo no firma uno nuevo cada vez que vuelve a trabajar, mientras que antes de la reforma era frecuente encadenar contratos temporales de días o semanas. Los ficheros del SEPE cuentan contratos, no personas ni puestos de trabajo. En noviembre, Alcalá tenía <a href='#paro-noviembre-2026-alcala-5768'>5.768 parados registrados, 861 menos que un año antes</a>.",
     "## La industria sube y la agricultura baja",
     "Los servicios suman 13.232 contratos en 2026, el 64,9 % del total y casi los mismos que en 2025. La industria registró 4.093, el 20,1 %, con 377 más que el año pasado, un 10,1 % más. La construcción bajó un 2,4 %, hasta 2.294, y la agricultura un 14,9 %, hasta 756; en 2016 la agricultura sumó 1.999 contratos en esos mismos meses. Por sexo, las mujeres firmaron 7.610 contratos, el 37,4 %, y 2.519 de los 7.606 indefinidos iniciales.",
     "## Dos Hermanas, Utrera y la provincia",
@@ -11380,7 +11380,7 @@ window.EP = {
     "## El inicio del carril bici hasta la UPO",
     "El túnel es el primer tramo del carril bici del Guadaíra, que está en obras y llegará hasta la Universidad Pablo de Olavide (UPO). Tendrá nueve kilómetros e incluye una pasarela metálica nueva sobre el río, de 48 metros de largo y cinco de ancho, a la altura del canal del Bajo Guadalquivir. El proyecto prevé 2.700 arbustos, 600 puntos de luz y cuatro áreas de descanso, entre ellas la del Realaje, con pérgolas y placas solares que alimentarán el alumbrado y permitirán recargar bicicletas eléctricas.",
     "La obra se ha dividido en cinco lotes con un importe total de 5,3 millones de euros, cofinanciados por el Gobierno de España, con fondos europeos a través del Ministerio de Transportes y Movilidad Sostenible, y el Ayuntamiento. Las empresas adjudicatarias son Martín Casillas, Azvi, Majoi y Grupo Sice. El Ayuntamiento calcula que la vía evitará la emisión de 1.564 toneladas de CO2 al año y no ha dado fecha para el final de los trabajos del carril bici.",
-    "El Panadero adelantó la apertura del túnel y los detalles de la obra el 2 de diciembre.",
+    "El Panadero <a href='#tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista'>adelantó la apertura del túnel y los detalles de la obra</a> el 2 de diciembre.",
     "<span class='howto'>Dónde: el túnel une la zona del Auditorio Riberas del Guadaíra con la plaza del Perejil. Uso: paso para peatones y carril bici. Longitud: 370 metros. Ayuda: punto SOS en el interior.</span>"
    ],
    "seo": [
@@ -11423,7 +11423,7 @@ window.EP = {
     "El Ayuntamiento de Alcalá de Guadaíra entregó el viernes 4 de diciembre de 2026, Día de la Bandera de Andalucía, su reconocimiento a la Promoción de la Identidad Andaluza a la comparsa alcalareña que llevó al Carnaval de 2026 el repertorio «El Patriota», dedicado a Blas Infante. El acto precedió al concierto de Alba Molina y Álvaro Gandul en el Auditorio Riberas del Guadaíra.",
     "Según el Ayuntamiento, la comparsa consiguió con ese repertorio el primer premio en los concursos de Alcalá de Guadaíra y de Carmona y el tercer premio en Cádiz, entre otros. El reconocimiento consiste en una réplica del busto de Blas Infante realizada por la escultora alcalareña Mercedes Casado. Lo recogió Jesús Díaz en nombre de un grupo numeroso de componentes, que agradecieron la distinción.",
     "El delegado responsable del Área de Identidad, Christopher Rivas, justificó la elección porque la agrupación ha hecho que Blas Infante «llegue a nuevas generaciones a través del arte y la emoción». «Han sabido contarnos la historia de Blas Infante haciéndonos sentir la lucha por nuestra tierra en escenarios de toda Andalucía», añadió.",
-    "El acto terminó con el Himno de Andalucía al piano, interpretado por Álvaro Gandul, que abrió el concierto de Alba Molina. El Panadero publicó el programa completo del 4 de diciembre, que incluía también la proyección del documental «Ellas en la ciudad» el jueves 3.",
+    "El acto terminó con el Himno de Andalucía al piano, interpretado por Álvaro Gandul, que abrió el concierto de Alba Molina. El Panadero publicó el <a href='#dia-bandera-andalucia-2026-documental-ellas-en-la-ciudad-ruta-blas-infante'>programa completo del 4 de diciembre</a>, que incluía también la proyección del documental «Ellas en la ciudad» el jueves 3.",
     "## La ruta de Blas Infante cierra los actos",
     "La programación municipal terminó el sábado 5 con la ruta de Blas Infante, abierta al público. Alcalá se adhirió hace un año a esta ruta, que reúne a 10 municipios andaluces y señala lugares relacionados con la historia del andalucismo. En Alcalá, el itinerario relaciona la ciudad con la arquitectura regionalista de Juan Talavera y Aníbal González, con el escritor Mario Méndez Bejarano y con Blas Infante.",
     "El recorrido subió por la calle José Lafita hasta la plaza del Derribo, con paradas ante la cuesta de Santa María, la iglesia de Santiago y la antigua Casa Cuartel, y un recuerdo al médico Pedro Vallina. Siguió por las calles Herreros y Nuestra Señora del Águila hasta el Teatro Gutiérrez de Alba y la calle Méndez Bejarano, intelectual vinculado a Blas Infante cuyos restos están en el cementerio de Alcalá.",
@@ -11841,7 +11841,7 @@ window.EP = {
     "## Las citas del mes",
     "La delegada de Fiestas Mayores, Rocío Bastida, destacó entre las citas la fiesta de las Precampanadas del 30 de diciembre en la plaza del Duque y el Concierto de Navidad del 18 de diciembre en el Auditorio Riberas del Guadaíra, este año con Cantores de Híspalis. Las invitaciones para el concierto se podrán recoger en los próximos días, según el Ayuntamiento, que no ha dado aún la fecha.",
     "El programa incluye también conciertos en la Casa de la Juventud y en la calle, el Roscón de Reyes Solidario en la Plazuela, el recital de villancicos «Pavo, turrón y a cantar», el Belén Viviente del Santuario del Águila, los conciertos de la Banda de Música y las zambombas y fiestas infantiles de asociaciones, cabalgatas y hermandades.",
-    "Bastida añadió que en estas fiestas se estrenarán dos espacios: el nuevo Centro Cívico Medina de Haro, en el Distrito Este, y la calle Malasmañanas renovada, cuyas <a href='#medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur'>fechas de apertura</a> ya se conocen. El sábado 5 de diciembre reabre además el túnel del tren de los panaderos.",
+    "Bastida añadió que en estas fiestas se estrenarán dos espacios: el nuevo Centro Cívico Medina de Haro, en el Distrito Este, y la calle Malasmañanas renovada, cuyas <a href='#medina-de-haro-10-diciembre-malas-mananas-8-diciembre-ronda-sur'>fechas de apertura</a> ya se conocen. El sábado 5 de diciembre reabre además el <a href='#tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista'>túnel del tren de los panaderos</a>.",
     "<span class='howto'>Encendido del árbol: viernes 4 de diciembre, plaza de la Almazara; actividades desde las 16.30 y encendido a las 19.00. Todas las actividades del programa son gratuitas. El Ayuntamiento ha editado un folleto con el programa completo, que difunde en sus redes sociales y en alcaladeguadaira.es.</span>"
    ],
    "seo": [
@@ -12258,7 +12258,7 @@ window.EP = {
    ],
    "body": [
     "El Ayuntamiento de Alcalá de Guadaíra inaugurará el jueves 10 de diciembre de 2026 el Centro Cívico Medina de Haro y abrirá entera la calle Malas Mañanas el martes 8. Lo anunciaron en el programa La Tribuna la concejala de Recursos Humanos y Participación Ciudadana, Teresa García (PSOE), y la segunda teniente de alcaldesa y delegada de Hacienda, Ángeles Ballesteros (PSOE).",
-    "Las dos citas se suman a la apertura del túnel del tren de los panaderos, prevista para el sábado 5. Según explicaron en el programa, el gobierno municipal retoma ahora las inauguraciones que había dejado para después de las elecciones generales.",
+    "Las dos citas se suman a la apertura del <a href='#tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista'>túnel del tren de los panaderos</a>, prevista para el sábado 5. Según explicaron en el programa, el gobierno municipal retoma ahora las inauguraciones que había dejado para después de las elecciones generales.",
     "## Un centro cívico para el Distrito Este",
     "El Centro Cívico Medina de Haro ocupa el edificio del antiguo colegio Reina Fabiola, que después se usó como sede de distrito. García, que es también responsable del Distrito Este, contó que los vecinos llevaban tiempo pidiendo su rehabilitación. El Ayuntamiento adjudicó en noviembre el mobiliario y el equipamiento, el último trámite que faltaba para abrirlo.",
     "El edificio está en la avenida Santa Lucía. El acto será a las 17:00 en la plaza que hay frente a él, ya renovada. Según la concejala, el centro tendrá una oficina de atención a la ciudadanía en la que se podrá registrar documentación dirigida al Ayuntamiento o a otras administraciones, y dos puestos de trabajadores sociales para atender a la zona. Ese día se pondrá en uso también un parque infantil junto al edificio. En el mismo entorno se construye la nueva Jefatura de la Policía Local.",
@@ -12414,6 +12414,648 @@ window.EP = {
      "sucesos"
     ]
    ]
+  },
+  {
+   "id": "tunel-tren-panaderos-reapertura-5-diciembre-via-ciclista",
+   "sec": "alcala",
+   "kicker": "Patrimonio",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=442s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El túnel del tren de los panaderos reabre el sábado 5 de diciembre como paso para peatones y bicicletas",
+   "sub": "La galería de 1873, de unos 370 metros bajo el cerro de San Miguel, une el entorno del Auditorio Riberas del Guadaíra con la plaza del Perejil",
+   "caption": "Boca del túnel del antiguo tren de los panaderos, con el carril bici ya pintado, en Alcalá de Guadaíra.",
+   "foto": "tunel-tren-panaderos-reapertura-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "El antiguo túnel ferroviario del tren de los panaderos, construido en 1873 bajo el cerro de San Miguel y el recinto fortificado, se abre al público el sábado 5 de diciembre de 2026.",
+    "La galería, de unos 370 metros, conecta el entorno del Auditorio Riberas del Guadaíra con la plaza del Perejil y tendrá espacios separados para peatones y ciclistas.",
+    "La rehabilitación incluye 90 proyectores, alumbrado de emergencia, cámaras, megafonía, sensores, un punto SOS y control remoto de los accesos.",
+    "El túnel forma parte de la vía ciclista del Guadaíra, de unos nueve kilómetros, que unirá Alcalá con la Universidad Pablo de Olavide y la red ciclista metropolitana."
+   ],
+   "body": [
+    "El antiguo túnel del tren de los panaderos de Alcalá de Guadaíra se abrirá al público el sábado 5 de diciembre de 2026, convertido en un paso para peatones y bicicletas. La galería, de 1873, llevaba décadas sin uso y se ha rehabilitado dentro del proyecto de la vía ciclista del Guadaíra.",
+    "Construido bajo el cerro de San Miguel y el recinto fortificado, el túnel formaba parte del trazado ferroviario que unía Alcalá con Sevilla. Por esa línea viajaban mercancías y, entre ellas, el pan alcalareño que se vendía en la capital, de ahí el nombre con el que se conoce el tren.",
+    "## Qué se ha hecho",
+    "Los trabajos han consistido en una rehabilitación integral del paso subterráneo: adecuación de la estructura, urbanización y mejoras de accesibilidad y seguridad. Sus aproximadamente 370 metros conectan la zona del Auditorio Riberas del Guadaíra con la plaza del Perejil, y el recorrido tendrá un espacio diferenciado para bicicletas y otro para peatones.",
+    "En el interior se han instalado 90 proyectores de iluminación, alumbrado autónomo de emergencia, cámaras de vigilancia, megafonía y sensores para detectar incidencias. Hay también un punto SOS para pedir asistencia y un sistema de control remoto de los accesos. La obra incluye además una nueva plaza de entrada desde el Perejil, con zonas ajardinadas y elementos de sombra.",
+    "## Parte de una vía de nueve kilómetros",
+    "La recuperación del túnel es una pieza de la vía ciclista del Guadaíra, un itinerario de unos nueve kilómetros que conectará Alcalá con la Universidad Pablo de Olavide y con la red ciclista metropolitana de Sevilla. El proyecto contempla también una pasarela nueva sobre el río Guadaíra, de 48 metros de longitud y cinco de anchura, y cuatro áreas de descanso con refugios climáticos, pérgolas y placas fotovoltaicas.",
+    "La apertura oficial será el sábado 5 a partir de las 13:30, en un acto público con representantes municipales, entidades ciudadanas y del deporte local. Tras el corte de cinta habrá un recorrido por el interior con puntos informativos sobre la historia del túnel y del tren que llevaba el pan de Alcalá a Sevilla.",
+    "<span class='howto'>Apertura: sábado 5 de diciembre de 2026, desde las 13:30. Recorrido: unos 370 metros entre el entorno del Auditorio Riberas del Guadaíra y la plaza del Perejil. Uso: peatones y ciclistas, con espacios separados. El acto incluye un recorrido con puntos informativos sobre la historia del túnel.</span>"
+   ],
+   "seo": [
+    "tunel-tren-panaderos-alcala-reapertura-via-ciclista-guadaira",
+    "Túnel del tren de los panaderos: reabre el 5 de diciembre",
+    "El túnel de 1873 del tren de los panaderos de Alcalá de Guadaíra abre el sábado 5 de diciembre como paso de 370 metros para peatones y bicicletas.",
+    [
+     "tren de los panaderos",
+     "túnel ferroviario",
+     "vía ciclista del Guadaíra",
+     "cerro de San Miguel",
+     "plaza del Perejil",
+     "patrimonio"
+    ]
+   ]
+  },
+  {
+   "id": "paro-noviembre-2026-alcala-5768",
+   "sec": "economia",
+   "kicker": "Empleo",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=156s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El paro baja en Alcalá a 5.768 personas en noviembre, 861 menos que hace un año",
+   "sub": "La ciudad suma 173 parados menos que en octubre; las mujeres concentran el 63 % del desempleo registrado",
+   "caption": "Evolución del paro registrado en Alcalá de Guadaíra: noviembre de 2025, octubre de 2026 y noviembre de 2026.",
+   "foto": "paro-noviembre-2026-alcala-5768-gfx.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "Alcalá de Guadaíra cerró noviembre de 2026 con 5.768 personas paradas registradas, 173 menos que en octubre (5.941), un descenso del 2,9 %.",
+    "Frente a noviembre de 2025, cuando había 6.629 parados, el paro ha bajado en 861 personas, casi un 13 %.",
+    "Hay 3.667 mujeres y 2.101 hombres en paro: ellas suman alrededor del 63 % del total.",
+    "La provincia de Sevilla bajó en el mes a 129.207 parados (−1,9 %) y Andalucía a 530.849 (−1,5 %)."
+   ],
+   "body": [
+    "Alcalá de Guadaíra terminó noviembre de 2026 con 5.768 personas paradas registradas, 173 menos que en octubre, cuando eran 5.941. Es un descenso mensual del 2,9 %. En comparación con noviembre de 2025, la ciudad tiene 861 parados menos, una reducción interanual de casi el 13 %.",
+    "La bajada de noviembre es mayor que la de octubre, cuando el paro apenas se redujo en cinco personas, según publicó El Panadero con los datos de ese mes.",
+    "## Las mujeres, casi dos de cada tres parados",
+    "Por sexos, hay 3.667 mujeres y 2.101 hombres en paro. El descenso del mes se ha concentrado sobre todo entre ellas: 152 mujeres han salido de las listas del paro, frente a 21 hombres. A pesar de esa evolución, las mujeres siguen representando alrededor del 63 % del desempleo registrado en la ciudad.",
+    "En el último año la reducción también ha sido mayor entre las mujeres. De las 861 personas paradas menos que en noviembre de 2025, 670 son mujeres y 191 son hombres.",
+    "## Demandantes que ya trabajan",
+    "Las estadísticas de noviembre recogen además 9.126 demandantes de empleo en Alcalá. De ellos, 2.712 ya tienen trabajo, pero buscan otro empleo o mejorar sus condiciones: 1.164 hombres y 1.548 mujeres. Los demandantes ocupados no cuentan como parados registrados.",
+    "## Sevilla y Andalucía",
+    "El paro también bajó en noviembre en el conjunto de la provincia y de la comunidad. La provincia de Sevilla cerró el mes con 129.207 personas desempleadas, 2.538 menos que en octubre, un 1,9 % menos. En Andalucía la cifra se situó en 530.849 personas, tras un descenso de 8.192, equivalente al 1,5 %. En términos mensuales, Alcalá bajó más que la provincia y que la comunidad.",
+    "El paro registrado cuenta a las personas inscritas como demandantes de empleo sin trabajo en las oficinas públicas de empleo. No es la tasa de paro de la Encuesta de Población Activa, que se calcula con una encuesta trimestral.",
+    "<span class='howto'>Noviembre de 2026 en Alcalá: 5.768 parados (octubre: 5.941; noviembre de 2025: 6.629). Mujeres: 3.667. Hombres: 2.101. Demandantes de empleo: 9.126, de ellos 2.712 con trabajo. Provincia de Sevilla: 129.207 parados. Andalucía: 530.849.</span>"
+   ],
+   "seo": [
+    "paro-noviembre-2026-alcala-de-guadaira",
+    "Paro en Alcalá: 5.768 personas en noviembre de 2026",
+    "El paro baja en Alcalá de Guadaíra a 5.768 personas en noviembre de 2026, 173 menos que en octubre y 861 menos que hace un año, casi un 13 % menos.",
+    [
+     "paro registrado",
+     "empleo",
+     "noviembre 2026",
+     "paro femenino",
+     "provincia de Sevilla",
+     "demandantes de empleo"
+    ]
+   ]
+  },
+  {
+   "id": "dia-personas-discapacidad-encuentro-intergeneracional-mesa-capacidades",
+   "sec": "alcala",
+   "kicker": "Inclusión",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10048/alcala-conmemora-el-dia-internacional-de-las-personas-con-discapacidad-bajo-el-lema-%E2%80%9Cla-diversidad-nos-une%E2%80%9D",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Mayores y niños se reúnen en el Luis Velázquez Peña por el Día de las Personas con Discapacidad",
+   "sub": "Las once entidades de la Mesa de las Capacidades organizan un encuentro intergeneracional bajo el lema «La diversidad nos une»",
+   "caption": "Asistentes al encuentro intergeneracional de la Mesa de las Capacidades en el Centro de Mayores Luis Velázquez Peña.",
+   "foto": "dia-discapacidad-encuentro-intergeneracional-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "claves": [
+    "Alcalá de Guadaíra adelantó al miércoles 2 de diciembre de 2026 la conmemoración del Día Internacional de las Personas con Discapacidad, que se celebra el 3 de diciembre.",
+    "El acto fue un encuentro intergeneracional en el Centro de Mayores Luis Velázquez Peña, organizado por las entidades de la Mesa de las Capacidades con el lema «La diversidad nos une».",
+    "Mayores, niños y niñas compartieron juegos y actividades de sensibilización sobre la discapacidad.",
+    "Participaron la alcaldesa, Ana Isabel Jiménez, y la delegada de Servicios Sociales, Rocío Bastida."
+   ],
+   "body": [
+    "Alcalá de Guadaíra conmemoró este miércoles 2 de diciembre de 2026, un día antes de la fecha, el Día Internacional de las Personas con Discapacidad con un encuentro intergeneracional en el Centro de Mayores Luis Velázquez Peña. Lo organizaron las entidades de la Mesa de las Capacidades bajo el lema «La diversidad nos une».",
+    "Durante la jornada, personas mayores y niños y niñas compartieron juegos y actividades de sensibilización. Según el Ayuntamiento, el objetivo era educar en igualdad y por una sociedad inclusiva, con el diálogo entre generaciones en torno a la discapacidad como eje de la propuesta.",
+    "## Once entidades",
+    "La Mesa de las Capacidades reúne a once entidades que trabajan con personas con discapacidad en Alcalá: Paz y Bien, Asaenes, San Juan de Dios, Molinos del Guadaíra, Prolaya-Los Pinares, Autismo Sevilla, Planeta Propio, Te Naces, Fundación Centro Girasol, Asociación Zalo y la Asociación Alcalareña de Educación Especial. La Mesa cumplió diez años de trabajo en noviembre.",
+    "Al encuentro asistieron la alcaldesa, Ana Isabel Jiménez, y la delegada de Servicios Sociales, Rocío Bastida. Jiménez defendió «la educación inclusiva, en el respeto y reconocimiento a necesidades particulares» y pidió poner el énfasis «no en los déficits, sino en las proyecciones de cada persona». «Con estas actividades pretendemos dar a conocer su realidad y favorecer su inclusión social», añadió, según la nota municipal.",
+    "El Ayuntamiento enmarca la jornada en su programa de participación activa en la ciudad. No ha detallado otras actividades para el propio 3 de diciembre.",
+    "## Entidades con actividad propia",
+    "Varias de las entidades de la Mesa mantienen proyectos en la ciudad durante todo el año. La Asociación Zalo ha puesto en marcha un taller de sublimación para la transición a la vida adulta y Te Naces organiza una zambomba solidaria en la caseta municipal estas navidades.",
+    "<span class='howto'>Qué: encuentro intergeneracional por el Día Internacional de las Personas con Discapacidad (3 de diciembre). Cuándo: miércoles 2 de diciembre de 2026. Dónde: Centro de Mayores Luis Velázquez Peña. Organiza: Mesa de las Capacidades, con el Ayuntamiento de Alcalá de Guadaíra.</span>"
+   ],
+   "seo": [
+    "dia-personas-discapacidad-alcala-mesa-capacidades-encuentro",
+    "Alcalá celebra el Día de la Discapacidad con mayores y niños",
+    "La Mesa de las Capacidades reúne a mayores y niños en el Centro Luis Velázquez Peña de Alcalá de Guadaíra por el Día de las Personas con Discapacidad.",
+    [
+     "Mesa de las Capacidades",
+     "discapacidad",
+     "inclusión",
+     "Centro de Mayores Luis Velázquez Peña",
+     "Servicios Sociales",
+     "intergeneracional"
+    ]
+   ]
+  },
+  {
+   "id": "dia-bandera-andalucia-2026-documental-ellas-en-la-ciudad-ruta-blas-infante",
+   "sec": "cultura",
+   "kicker": "4 de diciembre",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "Ayuntamiento de Alcalá de Guadaíra",
+   "fuente_url": "https://www.alcaladeguadaira.es/noticias/10047/alcala-celebra-el-4-de-diciembre-con-un-programa-de-actividades-que-reafirman-su-compromiso-con-andalucia",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá celebra el 4 de diciembre con un documental, un concierto de Alba Molina y la ruta de Blas Infante",
+   "sub": "El programa empieza el jueves 3 con «Ellas en la ciudad», de Reyes Gallegos, y termina el sábado 5 con una ruta con reserva previa",
+   "caption": "Cartel del programa municipal del Día de la Bandera de Andalucía en Alcalá de Guadaíra.",
+   "foto": "dia-bandera-andalucia-2026-programa-cartel-of.jpg",
+   "fotocredito": "Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "El jueves 3 de diciembre de 2026, a las 18:00, la Casa de la Cultura de Alcalá proyecta el documental «Ellas en la ciudad», de la arquitecta y urbanista Reyes Gallegos.",
+    "El viernes 4, Día de la Bandera de Andalucía, a las 20:30, el Ayuntamiento entrega sus reconocimientos a la promoción de la identidad andaluza y después actúan Alba Molina y Álvaro Gandul, con entradas a 5 euros.",
+    "El sábado 5, a las 11:00, sale la ruta de Blas Infante, con reserva en entradas.alcaladeguadaira.es.",
+    "La exposición «Paseo Matemático Al-Ándalus» sigue en el Salón Talavera de la Casa de la Cultura hasta el martes 8."
+   ],
+   "body": [
+    "El Ayuntamiento de Alcalá de Guadaíra ha cerrado el programa con el que celebrará el 4 de diciembre, Día de la Bandera de Andalucía. Incluye un documental el jueves 3, un acto de reconocimientos y un concierto de Alba Molina y Álvaro Gandul el viernes 4 y la ruta de Blas Infante el sábado 5.",
+    "El delegado responsable del Área de Identidad, Christopher Rivas, ha explicado que la fecha «no debe quedarse en un acto institucional o en una conmemoración simbólica» y que el programa busca «acercar nuestra historia, nuestra cultura y nuestra identidad a la ciudadanía».",
+    "## Un documental sobre las vecinas de los barrios",
+    "El jueves 3 de diciembre, a las 18:00, la Casa de la Cultura proyecta «Ellas en la ciudad», dirigido por la arquitecta y urbanista sevillana Reyes Gallegos. La película recupera la historia de las mujeres que llegaron en los años setenta a los barrios populares de Sevilla y se organizaron para reclamar colegios, centros de salud, parques y servicios públicos.",
+    "## Reconocimientos y concierto el día 4",
+    "El viernes 4, a las 20:30, el Ayuntamiento celebrará el acto de reconocimiento a la «Promoción de la Identidad Andaluza». Después actuarán la cantante Alba Molina y el músico alcalareño Álvaro Gandul. Las entradas cuestan 5 euros y se venden en la web municipal de entradas. El concierto ya figuraba en la programación que avanzó El Panadero en noviembre.",
+    "El sábado 5, a las 11:00, saldrá la ruta de Blas Infante, abierta al público general. Para participar hay que reservar plaza en entradas.alcaladeguadaira.es. El Ayuntamiento no ha detallado el recorrido ni el punto de salida en su nota.",
+    "La programación se completa con la exposición «Paseo Matemático Al-Ándalus», de la Fundación Descubre, que puede verse hasta el martes 8 de diciembre en el Salón Talavera de la Casa de la Cultura. Sus 24 paneles explican cómo la geometría y la proporción están presentes en la Alhambra de Granada, la Mezquita de Córdoba o el Real Alcázar de Sevilla.",
+    "<span class='howto'>Jueves 3, 18:00: documental «Ellas en la ciudad», Casa de la Cultura. Viernes 4, 20:30: acto de reconocimientos y concierto de Alba Molina y Álvaro Gandul (5 euros, web municipal de entradas). Sábado 5, 11:00: ruta de Blas Infante (reserva en entradas.alcaladeguadaira.es). Hasta el martes 8: exposición «Paseo Matemático Al-Ándalus», Salón Talavera de la Casa de la Cultura.</span>"
+   ],
+   "seo": [
+    "dia-bandera-andalucia-alcala-2026-programa-alba-molina-blas-infante",
+    "4 de diciembre en Alcalá: Alba Molina y ruta de Blas Infante",
+    "Alcalá de Guadaíra celebra el Día de la Bandera de Andalucía con el documental «Ellas en la ciudad», un concierto de Alba Molina y la ruta de Blas Infante.",
+    [
+     "Día de la Bandera de Andalucía",
+     "4 de diciembre",
+     "Alba Molina",
+     "Álvaro Gandul",
+     "Blas Infante",
+     "Casa de la Cultura"
+    ]
+   ]
+  },
+  {
+   "id": "enfermeras-alcala-premio-pulseras-vacunacion-escolar",
+   "sec": "alcala",
+   "kicker": "Salud",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=715s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Cuatro enfermeras de Alcalá, premiadas por un sistema de pulseras que eleva un 60 % la vacunación escolar",
+   "sub": "El área sanitaria sur de Sevilla reconoce como mejor buena práctica un procedimiento de triple verificación aplicado en 20 colegios",
+   "caption": "Entrega del premio a la mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla.",
+   "foto": "enfermeras-premio-pulseras-vacunacion-escolar-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Cuatro enfermeras de Alcalá de Guadaíra han recibido el premio a la mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla.",
+    "Su proyecto usa pulseras identificativas y una triple verificación de familias, profesorado y personal sanitario antes de vacunar a los escolares.",
+    "El sistema se ha implantado en 20 colegios de Alcalá y ha elevado de 405 a 648 los escolares vacunados, un 60 % más, sin errores de identificación."
+   ],
+   "body": [
+    "Cuatro enfermeras de Alcalá de Guadaíra han recibido el premio a la mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla por un proyecto que mejora la seguridad de la vacunación infantil en los colegios. El sistema, basado en pulseras identificativas, se aplica en 20 centros educativos de la ciudad.",
+    "Su propuesta consiste en un sistema de triple verificación para evitar errores cuando se vacuna a los escolares en el propio centro.",
+    "## Tres comprobaciones antes de vacunar",
+    "El procedimiento implica a tres partes: las familias, el profesorado y el personal sanitario. Cada una comprueba la identidad del menor y que cuenta con la autorización correspondiente antes de que se le administre la vacuna. La pulsera identificativa permite hacer esa comprobación en el momento de la vacunación.",
+    "Según los datos del proyecto, el número de escolares vacunados ha pasado de 405 a 648 desde que se aplica el sistema, un aumento del 60 %. En ese tiempo no se ha registrado ninguna incidencia de identificación.",
+    "## La campaña de gripe infantil",
+    "El reconocimiento coincide con la campaña de vacunación contra la gripe 2026-2027. El Servicio Andaluz de Salud habilitó este miércoles 2 de diciembre una jornada sin cita previa para niños de entre seis meses y cinco años que aún no se habían vacunado. En Alcalá, el punto fue el centro de salud Nuestra Señora de la Oliva, de 11:00 a 19:00, uno de los 11 municipios de la provincia con esa jornada y uno de los 85 puntos de toda Andalucía.",
+    "Una de las novedades de esta campaña es la vacuna en pulverizador nasal para niños de determinadas edades, que evita el pinchazo. El plan de vacunación de Andalucía recuerda que la gripe suele alcanzar sus niveles más altos entre diciembre y enero.",
+    "<span class='howto'>Premio: mejor iniciativa de buenas prácticas del área sanitaria sur de Sevilla. Proyecto: pulseras identificativas y triple verificación (familia, profesorado y personal sanitario) en la vacunación escolar. Alcance: 20 colegios de Alcalá. Resultado: de 405 a 648 escolares vacunados, sin incidencias de identificación.</span>"
+   ],
+   "seo": [
+    "enfermeras-alcala-premio-pulseras-vacunacion-escolar",
+    "Premio a enfermeras de Alcalá por la vacunación escolar",
+    "Cuatro enfermeras de Alcalá de Guadaíra, premiadas por un sistema de pulseras y triple verificación que eleva de 405 a 648 los escolares vacunados.",
+    [
+     "vacunación escolar",
+     "enfermería",
+     "área sanitaria sur de Sevilla",
+     "buenas prácticas",
+     "gripe",
+     "colegios"
+    ]
+   ]
+  },
+  {
+   "id": "aira-segundo-ejercicio-practico-9-diciembre-14-plazas",
+   "sec": "economia",
+   "kicker": "Empleo público",
+   "iso": "2026-12-02",
+   "hora": "22:01",
+   "src": "El Panadero",
+   "fuente_url": "https://www.youtube.com/watch?v=p2twoJyTPU8&t=776s",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Aira fija para el miércoles 9 de diciembre la prueba práctica de sus 14 plazas de limpieza y recogida",
+   "sub": "La empresa municipal publicará en su sede electrónica la hora y el lugar junto a las notas definitivas del primer ejercicio",
+   "caption": "Un operario limpia con agua a presión una calle de Alcalá de Guadaíra.",
+   "foto": "aira-pruebas-practicas-9-diciembre-tv.jpg",
+   "fotocredito": "MiGuadaíraTV",
+   "claves": [
+    "Aira Gestión Ambiental, la empresa que presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá de Guadaíra, celebrará el miércoles 9 de diciembre de 2026 el segundo ejercicio, de carácter práctico, de sus procesos selectivos.",
+    "La convocatoria ofrece 14 plazas fijas discontinuas de acceso libre: ocho de oficial conductor y seis de operario especialista.",
+    "Los horarios y el lugar se publicarán en el tablón de la sede electrónica de Aira con las calificaciones definitivas del primer ejercicio."
+   ],
+   "body": [
+    "Aira Gestión Ambiental, la empresa que presta los servicios municipales de limpieza viaria y recogida de residuos en Alcalá de Guadaíra, celebrará el miércoles 9 de diciembre de 2026 el segundo ejercicio de sus procesos selectivos para cubrir plazas de operario especialista y de oficial conductor. Es una prueba práctica.",
+    "La empresa ha adelantado la fecha para que las personas aspirantes puedan organizarse ante los festivos de diciembre. Todavía quedan detalles por concretar: en los próximos días, junto con las calificaciones definitivas del primer ejercicio, Aira publicará la convocatoria oficial con los horarios y el lugar de la prueba.",
+    "Esa información se colgará en el tablón de anuncios de la sede electrónica de Aira, que conviene consultar en los días previos porque el lugar de la prueba no se conoce todavía. La empresa advierte de que el anuncio de la fecha tiene carácter informativo y que será la publicación oficial la que confirme todos los detalles de esta segunda fase.",
+    "## Catorce plazas fijas discontinuas",
+    "La convocatoria ofrece 14 plazas de acceso libre para reforzar los servicios de limpieza viaria y recogida de residuos: ocho de oficial conductor y seis de operario especialista. Todas son fijas discontinuas.",
+    "Los operarios tendrán un periodo de trabajo previsto de 150 días al año. En el caso de los oficiales, ese periodo oscilará entre 58 y 150 días según la categoría.",
+    "## Dos ejercicios",
+    "El proceso se resuelve por oposición libre y tiene dos ejercicios. El primero, de carácter teórico, ya se ha celebrado. El segundo es esta prueba práctica del día 9, que cerrará la fase de exámenes.",
+    "<span class='howto'>Prueba: segundo ejercicio (práctico) de los procesos selectivos de Aira Gestión Ambiental. Fecha: miércoles 9 de diciembre de 2026. Horario y lugar: se publicarán en el tablón de la sede electrónica de Aira junto a las notas definitivas del primer ejercicio. Plazas: 8 de oficial conductor y 6 de operario especialista, fijas discontinuas.</span>"
+   ],
+   "seo": [
+    "aira-gestion-ambiental-prueba-practica-9-diciembre-plazas",
+    "Aira: prueba práctica de sus 14 plazas el 9 de diciembre",
+    "Aira Gestión Ambiental fija el 9 de diciembre la prueba práctica de 14 plazas fijas discontinuas de limpieza y recogida de residuos en Alcalá de Guadaíra.",
+    [
+     "Aira Gestión Ambiental",
+     "oposiciones",
+     "empleo público",
+     "limpieza viaria",
+     "recogida de residuos",
+     "oficial conductor"
+    ]
+   ]
+  },
+  {
+   "id": "cartel-navidad-compra-local-sofia-martin-tierno-galvan",
+   "sec": "economia",
+   "kicker": "Comercio local",
+   "iso": "2026-12-02",
+   "hora": "08:03",
+   "src": "Ayuntamiento de Alcalá de Guadaíra (Facebook)",
+   "fuente_url": "https://www.facebook.com/aytoguadaira/posts/pfbid025xECzstMZezUNBNBPoF31rhV4bdB8v8TNH74c7kFuExnutjYZ5CZpNfH2AAF8bjGl",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Una alumna del Tierno Galván firma el cartel de la campaña de Navidad para comprar en el comercio de Alcalá",
+   "sub": "Sofía Martín Bono, de 2.º de Bachillerato de Artes, ilustra el Castillo bajo el lema «Si quieres una Navidad especial, compra en comercio local»",
+   "caption": "Cartel de la campaña navideña de apoyo al comercio local de Alcalá de Guadaíra, obra de la alumna Sofía Martín Bono.",
+   "foto": "compra-local-navidad-cartel-sofia-martin-of.jpg",
+   "fotocredito": "Facebook del Ayuntamiento de Alcalá de Guadaíra",
+   "encuadre": "contain",
+   "claves": [
+    "Sofía Martín Bono, alumna de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván, ha diseñado el cartel de la campaña navideña de comercio local.",
+    "El lema es «Si quieres una Navidad especial, compra en comercio local» y el cartel ilustra el Castillo de Alcalá.",
+    "Apoyan la campaña FICA, la Asociación de Hosteleros y las marcas Pan de Alcalá y Tortas de Alcalá, según los logotipos del cartel.",
+    "El alumbrado navideño se enciende el viernes 4 de diciembre a las 19.00 en la plaza de la Almazara."
+   ],
+   "body": [
+    "La alumna Sofía Martín Bono, de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván, es la autora del cartel con el que el Ayuntamiento de Alcalá de Guadaíra pide a los vecinos que hagan sus compras de Navidad en el comercio de la ciudad. El Ayuntamiento lo ha presentado en su perfil de Facebook.",
+    "El cartel lleva el lema «Si quieres una Navidad especial, compra en comercio local». Ilustra el Castillo de Alcalá con su caserío blanco, entre pinos con luces de colores, y una guirnalda navideña que cuelga sobre las letras. El Ayuntamiento ha felicitado a la estudiante por su trabajo.",
+    "## Comercio, hostelería y productos de Alcalá",
+    "Junto al escudo municipal, el cartel reúne los logotipos de la Federación de Industriales y Comerciantes de Alcalá (FICA), la Asociación de Hosteleros de Alcalá de Guadaíra, las marcas Pan de Alcalá y Tortas de Alcalá y el propio instituto de la autora.",
+    "Según el texto con el que el Ayuntamiento acompaña el cartel, comprar en los establecimientos de Alcalá ayuda a generar empleo, a mantener vivas las calles y a sostener la economía de la ciudad. La campaña se difunde con el lema «Esta Navidad, compra en Alcalá».",
+    "La campaña llega días después de la que FICA lanzó para el Black Friday, con la que la federación pidió comprar en las tiendas de Alcalá durante las semanas de descuentos. El Ayuntamiento no ha detallado si la campaña de Navidad incluye sorteos, descuentos u otras acciones además del cartel.",
+    "## El alumbrado, el viernes 4",
+    "La temporada de compras navideñas arranca oficialmente en Alcalá con el encendido del alumbrado del viernes 4 de diciembre en la plaza de la Almazara. Según el Ayuntamiento, 900.000 lámparas led y 345 motivos navideños decorarán calles y zonas comerciales, edificios públicos y rotondas.",
+    "<span class='howto'>Campaña «Esta Navidad, compra en Alcalá». Promueve: Ayuntamiento de Alcalá de Guadaíra. Cartel: Sofía Martín Bono, alumna de 2.º de Bachillerato de Artes del IES Profesor Tierno Galván. Encendido del alumbrado: viernes 4 de diciembre, 19.00, plaza de la Almazara (fiesta desde las 16.30).</span>"
+   ],
+   "seo": [
+    "cartel-navidad-compra-local-alcala-tierno-galvan",
+    "Cartel de Navidad del comercio local de Alcalá",
+    "Sofía Martín Bono, alumna del IES Tierno Galván, firma el cartel de la campaña del Ayuntamiento para comprar en el comercio de Alcalá esta Navidad.",
+    [
+     "comercio local",
+     "Navidad 2026",
+     "IES Profesor Tierno Galván",
+     "FICA",
+     "Ayuntamiento de Alcalá de Guadaíra",
+     "campaña de Navidad"
+    ]
+   ]
+  },
+  {
+   "id": "29n-escrutinio-directo",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "01:38",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Escrutinio del 29N: el PP gana en Alcalá, en la provincia de Sevilla y en España, con casi todo escrutado",
+   "sub": "En Sevilla, con el 99,92 % de las mesas, PP y PSOE logran cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos; en España, el PP suma 132 diputados",
+   "caption": "Voto al Congreso en Alcalá de Guadaíra, con el 100 % escrutado, y en la provincia de Sevilla, con el 99,92 %, en las generales del 29 de noviembre de 2026, según el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-escrutinio-directo-gfx-0135.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "Con el 100 % de las mesas escrutadas en Alcalá de Guadaíra, el PP suma el 29,47 % de los votos al Congreso y el PSOE, el 25,92 %, según el Ministerio del Interior.",
+    "En la provincia de Sevilla, con el 99,92 % escrutado, PP y PSOE logran cuatro de los 12 escaños cada uno, VOX dos y ADELANTE ANDALUCÍA dos.",
+    "En Andalucía, con el 99,97 %, el PP suma 23 escaños, el PSOE 19, VOX 14 y ADELANTE ANDALUCÍA cuatro.",
+    "En España, con el 99,98 % de las mesas, el PP logra 132 escaños, el PSOE 116 y VOX 52; son datos provisionales."
+   ],
+   "body": [
+    "<i>Actualizado a las 01:38 con el 100 % escrutado en Alcalá, el 99,92 % en la provincia y el 99,98 % en España.</i>",
+    "El PP es la candidatura más votada en Alcalá de Guadaíra al Congreso de los Diputados en las elecciones generales del domingo 29 de noviembre, con las 107 mesas escrutadas: suma 14.199 votos, el 29,47 % de los válidos, según el escrutinio provisional del Ministerio del Interior. El PSOE le sigue a 1.711 votos, con 12.488 y el 25,92 %.",
+    "VOX logra en Alcalá el 18,84 % (9.079 votos); ADELANTE ANDALUCÍA, el 16,95 % (8.169); SALF, el 3,64 % (1.755), y FA, el 2,57 % (1.240). Han votado 48.723 personas, el 78,01 % del censo, frente al 66,01 % de 2023. El análisis del municipio está en <a href='#29n-resultados-alcala'>los resultados de Alcalá</a>.",
+    "## Provincia de Sevilla",
+    "En la circunscripción de Sevilla, que elige 12 diputados, el escrutinio llega al 99,92 % con datos de las 00.57. El PP logra el 31,92 % y cuatro escaños; el PSOE, el 28,79 % y cuatro; VOX, el 16,82 % y dos, y ADELANTE ANDALUCÍA, el 14,5 % y dos. En 2023, el PSOE obtuvo cinco escaños, el PP cuatro, SUMAR dos y VOX uno. La participación provincial es del 80,79 %. Al Senado, con el 98,24 % escrutado, los cuatro más votados son dos candidatos del PP y dos de SDP. El detalle está en <a href='#29n-resultados-provincia-sevilla'>los resultados de la provincia</a>.",
+    "## Andalucía y España",
+    "En Andalucía, con el 99,97 % escrutado, el PP logra el 34,41 % y 23 escaños; el PSOE, el 27,93 % y 19; VOX, el 19,92 % y 14, y ADELANTE ANDALUCÍA, el 10,61 % y cuatro (<a href='#29n-resultados-andalucia'>resultados de Andalucía</a>).",
+    "En el conjunto de España, con el 99,98 % de las mesas y datos de las 01.33, el PP logra el 32,53 % y 132 escaños; el PSOE, el 28,87 % y 116, y VOX, el 16,1 % y 52. Ninguna candidatura alcanza la mayoría absoluta de 176. La participación es del 79,52 %, frente al 70,4 % de 2023. El reparto completo está en <a href='#29n-resultados-espana'>los resultados de España</a> y la participación de la jornada, en la pieza de participación.",
+    "<span class='howto'><b>Dónde consultar el recuento.</b> El Ministerio del Interior publica el escrutinio provisional por municipio y por mesa en resultados.29neleccionesgenerales.es. Los resultados provisionales no son los oficiales: el escrutinio general lo hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "escrutinio-elecciones-generales-29n-alcala-guadaira-directo",
+    "Escrutinio del 29N en Alcalá de Guadaíra, en directo",
+    "Escrutinio del 29N: el PP gana en Alcalá de Guadaíra con el 29,47 %, en la provincia de Sevilla y en España. Resultados con el recuento casi completo.",
+    [
+     "elecciones generales 29N",
+     "escrutinio",
+     "Alcalá de Guadaíra",
+     "provincia de Sevilla",
+     "Congreso de los Diputados",
+     "Ministerio del Interior"
+    ]
+   ],
+   "rel": [
+    "29n-resultados-alcala",
+    "29n-resultados-provincia-sevilla",
+    "29n-resultados-andalucia",
+    "29n-resultados-espana"
+   ],
+   "actualizada": "2026-11-30T01:38"
+  },
+  {
+   "id": "alcala-29n-pp-primera-fuerza-municipios-sevilla",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "04:27",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "Alcalá es uno de los 16 municipios de Sevilla donde el PP releva al PSOE como lista más votada el 29N",
+   "sub": "El PP gana ahora en 33 de los 106 municipios de la provincia, frente a 18 en 2023; entre los grandes, el cambio se da en siete, con Dos Hermanas y Utrera",
+   "caption": "Número de municipios de la provincia de Sevilla en los que cada candidatura fue la más votada al Congreso en las generales de 2023 y en las del 29 de noviembre de 2026.",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "El PP es la lista más votada al Congreso en 33 de los 106 municipios de la provincia de Sevilla en las generales del 29 de noviembre de 2026, frente a 18 en julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
+    "Alcalá de Guadaíra es uno de los 16 municipios donde el PP pasa por delante del PSOE; solo Dos Hermanas, de ellos, tiene más electores.",
+    "Entre los 20 municipios de la provincia con 15.000 electores o más, el PSOE fue primero en 13 en 2023 y pierde ese puesto en siete: Alcalá, Dos Hermanas, Carmona, Lebrija, Utrera, El Viso del Alcor y Marchena.",
+    "La participación en Alcalá sube 12 puntos, hasta el 78,01 %, y su distancia con la media provincial baja de 4,16 a 2,78 puntos."
+   ],
+   "body": [
+    "Alcalá de Guadaíra es uno de los 16 municipios de la provincia de Sevilla en los que el PP ha pasado por delante del PSOE como lista más votada al Congreso en las elecciones generales del domingo 29 de noviembre de 2026, según el escrutinio provisional del Ministerio del Interior. Entre ellos, solo Dos Hermanas tiene más electores.",
+    "En Alcalá, el PP obtiene 14.199 votos (29,47 %) y el PSOE, 12.488 (25,92 %), con 1.711 votos de diferencia. En julio de 2023 el orden era el contrario: PSOE, 13.955 votos (36,05 %), y PP, 11.797 (30,47 %). El resultado completo está en <a href='#29n-resultados-alcala'>la información de los resultados en Alcalá</a>.",
+    "## El mapa de la provincia",
+    "El PP es la candidatura más votada en 33 de los 106 municipios de la provincia, frente a 18 en 2023. El PSOE lo es en 72, frente a 84. SUMAR, que fue primera en cuatro municipios hace tres años, no se presenta en Sevilla en estas elecciones, y PODEMOS gana en uno, Marinaleda.",
+    "En total, 21 municipios cambian de lista más votada respecto a 2023. En 16 el PSOE cede el primer puesto al PP. En los demás, el PSOE gana en tres donde ganó SUMAR (Pedrera, Badolatosa y Casariche) y en uno donde ganó el PP (Alanís), y PODEMOS, en Marinaleda.",
+    "El cambio se concentra en las ciudades medias. De los 20 municipios con 15.000 electores o más, el PSOE fue primero en 13 en 2023 y conserva ese puesto en seis: Morón de la Frontera, Coria del Río, San Juan de Aznalfarache, Arahal, Camas y La Rinconada. En los otros siete pasa a ser primero el PP: Alcalá, Dos Hermanas, Carmona, Lebrija, Utrera, El Viso del Alcor y Marchena. El PP es ahora la lista más votada en 14 de los 20, el doble que en 2023.",
+    "El porcentaje del PSOE en Alcalá, del 25,92 %, es el 14.º de esos 20 municipios. El de ADELANTE ANDALUCÍA, del 16,95 %, es el tercero más alto, por detrás de La Rinconada y Mairena del Aljarafe. VOX logra en Alcalá el 18,84 %, 3,36 puntos más que en 2023.",
+    "## Participación",
+    "En Alcalá han votado 48.723 de los 62.454 electores, el 78,01 %, 12 puntos más que en 2023. Entre los municipios grandes, solo Coria del Río, Dos Hermanas y El Viso del Alcor tienen una subida mayor. La distancia con la media provincial, del 80,79 % con el 99,96 % de las mesas escrutadas, baja de 4,16 puntos en 2023 a 2,78. Alcalá ha votado por debajo de la provincia en las cinco generales desde 2016, como contó El Panadero en su análisis por secciones previo a la jornada.",
+    "Interior todavía no ha publicado los resultados de 2026 por sección censal, por lo que aún no se puede saber en qué barrios de Alcalá ha cambiado más el voto.",
+    "<span class='howto'><b>De dónde salen los datos.</b> Escrutinio provisional del Congreso del Ministerio del Interior (resultados.29neleccionesgenerales.es), consultado el 30 de noviembre a las 4.20 para los 106 municipios de la provincia, con la comparación con julio de 2023 que publica la misma web. Todos están escrutados al 100 %, salvo Sevilla capital (99,89 %). «Lista más votada» se refiere al número de votos en cada municipio; los escaños se reparten en el conjunto de la provincia, como recoge <a href='#29n-resultados-provincia-sevilla'>la pieza de resultados provinciales</a>. Los datos por mesa llegarán a la web Infoelectoral de Interior.</span>"
+   ],
+   "seo": [
+    "alcala-pp-lista-mas-votada-municipios-sevilla-29n",
+    "29N: el PP gana en Alcalá y en 33 municipios de Sevilla",
+    "Alcalá de Guadaíra es uno de los 16 municipios de Sevilla donde el PP supera al PSOE el 29N. El PP es primero en 33 de 106 municipios, frente a 18 en 2023.",
+    [
+     "elecciones generales 29N",
+     "Alcalá de Guadaíra",
+     "provincia de Sevilla",
+     "PP",
+     "PSOE",
+     "ADELANTE ANDALUCÍA",
+     "VOX",
+     "Ministerio del Interior"
+    ]
+   ],
+   "foto": "alcala-29n-pp-primera-fuerza-municipios-sevilla-gfx.jpg"
+  },
+  {
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "01:38",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "id": "29n-resultados-provincia-sevilla",
+   "title": "PP y PSOE logran cuatro diputados cada uno por Sevilla en el 29N y VOX y ADELANTE ANDALUCÍA, dos",
+   "sub": "Con el 99,92 % escrutado, el PSOE pierde un escaño respecto a 2023 y VOX gana uno; en el Senado, PP y SDP se reparten los cuatro puestos",
+   "caption": "Porcentaje de voto y escaños al Congreso por candidatura en la circunscripción de Sevilla en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-resultados-provincia-sevilla-gfx-0135.jpg",
+   "claves": [
+    "En la circunscripción de Sevilla, que elige 12 diputados, el PP logra el 31,92 % y cuatro escaños, y el PSOE, el 28,79 % y cuatro, con el 99,92 % de las mesas escrutadas, según el Ministerio del Interior.",
+    "VOX obtiene el 16,82 % y dos escaños, uno más que en 2023, y ADELANTE ANDALUCÍA, el 14,5 % y dos.",
+    "El PSOE, primero en 2023 con el 36,63 % y cinco escaños, pierde uno y pasa a segunda fuerza.",
+    "Al Senado, con el 98,24 % escrutado, los cuatro más votados son dos candidatos del PP y dos de SDP (PSOE, IU y MS)."
+   ],
+   "body": [
+    "El PP ha sido la candidatura más votada al Congreso en la provincia de Sevilla en las elecciones generales del domingo 29 de noviembre de 2026. Con el 99,92 % de las mesas escrutadas, suma 398.313 votos, el 31,92 % de los válidos, y cuatro de los 12 escaños de la circunscripción, según el escrutinio provisional del Ministerio del Interior.",
+    "El PSOE obtiene 359.258 votos (28,79 %) y otros cuatro diputados, 39.055 votos por detrás. VOX logra 209.900 votos (16,82 %) y dos escaños, y ADELANTE ANDALUCÍA, 180.979 votos (14,5 %) y dos. FA, con el 3,04 %, y SALF, con el 2,6 %, se quedan sin representación. El dato es de las 00.57 y quedan por escrutar dos de las 2.625 mesas.",
+    "## Un escaño menos para el PSOE y uno más para VOX",
+    "En las generales del 23 de julio de 2023, el PSOE ganó en la provincia con el 36,63 % y cinco escaños; el PP fue segundo con el 33,37 % y cuatro; SUMAR logró el 14 % y dos, y VOX, el 13,32 % y uno. El PSOE pierde ahora un diputado y 27.255 votos. El PP mantiene sus cuatro escaños y suma 46.211 votos más, aunque baja 1,45 puntos. VOX gana un escaño y 69.378 votos. Los dos diputados que tuvo SUMAR van ahora a ADELANTE ANDALUCÍA, que en 2023 no se presentó en la provincia de Sevilla.",
+    "La participación provincial es del 80,79 %, frente al 70,17 % de 2023: han votado 1.262.296 personas, 191.651 más. En <a href='#29n-resultados-alcala'>Alcalá de Guadaíra</a>, con el recuento completo, el PP es primero con el 29,47 % y el PSOE, segundo con el 25,92 %.",
+    "## Senado",
+    "El escrutinio del Senado en Sevilla llega al 98,24 % de las mesas con datos de las 01.34. Los cuatro candidatos más votados son Juan Manuel Ávila Gutiérrez (PP), con 493.298 votos; María Teresa Astolfi González-Mogena (PP), con 483.901; Rosario Andújar Torrejón (SDP, la candidatura de PSOE, IU y MS), con 397.671, y Antonio Gutiérrez Limones (SDP), con 384.938. La quinta es Eva Patricia Bueno Campanario (SDP), con 377.440, 7.498 votos por detrás del cuarto. Interior todavía no ha marcado a los cuatro como electos.",
+    "El reparto en Andalucía está en <a href='#29n-resultados-andalucia'>los resultados andaluces</a> y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "resultados-elecciones-generales-29n-provincia-sevilla-escanos",
+    "Resultados del 29N en Sevilla: PP y PSOE, 4 escaños",
+    "PP y PSOE logran cuatro diputados cada uno por Sevilla en las generales del 29N, VOX y ADELANTE ANDALUCÍA dos. Resultados del Congreso y el Senado.",
+    [
+     "elecciones generales 29N",
+     "provincia de Sevilla",
+     "resultados electorales",
+     "Congreso de los Diputados",
+     "Senado",
+     "PP",
+     "PSOE",
+     "VOX"
+    ]
+   ],
+   "rel": [
+    "29n-escrutinio-directo",
+    "29n-resultados-alcala",
+    "29n-resultados-andalucia"
+   ]
+  },
+  {
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "01:38",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "id": "29n-resultados-andalucia",
+   "title": "El PP gana en Andalucía las generales del 29N con 23 escaños y VOX sube de nueve a 14",
+   "sub": "Con el 99,97 % escrutado, el PSOE logra 19 diputados andaluces, dos menos que en 2023, y ADELANTE ANDALUCÍA entra con cuatro",
+   "caption": "Porcentaje de voto y escaños al Congreso por candidatura en Andalucía en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-resultados-andalucia-gfx-0135.jpg",
+   "claves": [
+    "El PP es la candidatura más votada al Congreso en Andalucía en las generales del 29 de noviembre de 2026, con el 34,41 % y 23 de los 61 escaños andaluces, con el 99,97 % escrutado.",
+    "El PSOE logra el 27,93 % y 19 escaños; VOX, el 19,92 % y 14, y ADELANTE ANDALUCÍA, el 10,61 % y cuatro.",
+    "En 2023, el PP sumó 25 escaños andaluces, el PSOE 21, VOX nueve y SUMAR seis.",
+    "La participación en Andalucía es del 78,9 %, frente al 68,99 % de 2023."
+   ],
+   "body": [
+    "El PP ha sido la candidatura más votada al Congreso en Andalucía en las elecciones generales del domingo 29 de noviembre de 2026. Con el 99,97 % de las mesas escrutadas, suma 1.754.144 votos, el 34,41 %, y 23 de los 61 diputados que eligen las ocho provincias, según el escrutinio provisional del Ministerio del Interior, con datos de las 01.33.",
+    "El PSOE obtiene 1.424.028 votos (27,93 %) y 19 escaños. VOX logra 1.015.486 votos (19,92 %) y 14 diputados, y ADELANTE ANDALUCÍA, 541.304 votos (10,61 %) y cuatro. FA (2,51 %) y SALF (2,41 %) no obtienen escaño en la comunidad.",
+    "## Cambios respecto a 2023",
+    "En las generales del 23 de julio de 2023, el PP sumó en Andalucía el 36,44 % y 25 escaños; el PSOE, el 33,48 % y 21; VOX, el 15,33 % y nueve, y SUMAR, el 11,95 % y seis. El PP pierde ahora dos diputados aunque gana 165.965 votos; el PSOE pierde dos escaños y 35.236 votos, y VOX gana cinco escaños y 347.207 votos. ADELANTE ANDALUCÍA, que en 2023 solo logró el 0,2 % en la comunidad, consigue cuatro diputados.",
+    "Han votado 5.153.823 andaluces, el 78,9 % del censo, frente al 68,99 % de 2023. En la <a href='#29n-resultados-provincia-sevilla'>provincia de Sevilla</a>, PP y PSOE logran cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos. El reparto nacional está en <a href='#29n-resultados-espana'>los resultados de España</a> y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "resultados-elecciones-generales-29n-andalucia-escanos",
+    "Resultados del 29N en Andalucía: el PP logra 23 escaños",
+    "El PP gana en Andalucía las generales del 29N con 23 escaños, el PSOE logra 19, VOX 14 y ADELANTE ANDALUCÍA cuatro, con el 99,97 % escrutado.",
+    [
+     "elecciones generales 29N",
+     "Andalucía",
+     "resultados electorales",
+     "Congreso de los Diputados",
+     "PP",
+     "PSOE",
+     "VOX",
+     "ADELANTE ANDALUCÍA"
+    ]
+   ],
+   "rel": [
+    "29n-escrutinio-directo",
+    "29n-resultados-provincia-sevilla",
+    "29n-resultados-espana"
+   ]
+  },
+  {
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "01:38",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "id": "29n-resultados-espana",
+   "title": "El PP gana las generales del 29N con 132 escaños, el PSOE logra 116 y VOX, 52",
+   "sub": "Con el 99,98 % escrutado, ninguna candidatura llega a la mayoría absoluta de 176 diputados; la participación sube al 79,52 %",
+   "caption": "Escaños del Congreso por candidatura en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, según el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-resultados-espana-gfx-0135.jpg",
+   "claves": [
+    "El PP es la candidatura más votada en las generales del 29 de noviembre de 2026, con el 32,53 % y 132 escaños, con el 99,98 % escrutado, según el Ministerio del Interior.",
+    "El PSOE logra el 28,87 % y 116 diputados, y VOX, el 16,1 % y 52.",
+    "Ninguna candidatura alcanza la mayoría absoluta del Congreso, fijada en 176 de 350 escaños.",
+    "La participación es del 79,52 %, frente al 70,4 % de 2023."
+   ],
+   "body": [
+    "El PP ha sido la candidatura más votada en las elecciones generales del domingo 29 de noviembre de 2026. Con el 99,98 % de las mesas escrutadas, suma 9.202.033 votos, el 32,53 %, y 132 de los 350 escaños del Congreso, según el escrutinio provisional del Ministerio del Interior, con datos de las 01.33. Ninguna candidatura alcanza la mayoría absoluta, de 176.",
+    "El PSOE obtiene 8.167.284 votos (28,87 %) y 116 diputados, y VOX, 4.554.310 votos (16,1 %) y 52. Les siguen ERC, con 11 escaños; FA, con 10; EH BILDU, con siete; JxCat, con cinco; ADELANTE ANDALUCÍA, con cuatro; COMPROMIS-EUPV-PODEM-ERPV, BNG y EAJ-PNV, con tres cada una, y CCa-1ºCAN y UPN-PP, con dos cada una. SALF, con el 1,63 %, no obtiene escaño.",
+    "## Cambios respecto a 2023",
+    "En las generales del 23 de julio de 2023, el PP obtuvo 136 escaños; el PSOE, 122; VOX, 33; SUMAR, 31; ERC y JxCAT - JUNTS, siete cada una; EH Bildu, seis, y EAJ-PNV, cinco. El PP pierde ahora cuatro diputados aunque suma 1.110.193 votos más; el PSOE pierde seis y gana 406.314 votos, y VOX gana 19 escaños y 1.520.566 votos. ERC pasa de siete a 11, BNG de uno a tres, EAJ-PNV de cinco a tres y JxCat de siete a cinco.",
+    "Han votado 28.588.605 personas, el 79,52 % del censo, frente al 70,4 % de 2023. Los pactos posibles se siguen en las cuentas de la investidura. Los resultados de <a href='#29n-resultados-andalucia'>Andalucía</a>, de <a href='#29n-resultados-provincia-sevilla'>la provincia de Sevilla</a> y de <a href='#29n-resultados-alcala'>Alcalá de Guadaíra</a> están en sus piezas, y la evolución de la noche, en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "resultados-elecciones-generales-29n-espana-escanos-congreso",
+    "Resultados del 29N en España: PP 132, PSOE 116 y VOX 52",
+    "El PP gana las generales del 29N con 132 escaños, el PSOE logra 116 y VOX 52, con el 99,98 % escrutado. Ningún partido llega a la mayoría absoluta.",
+    [
+     "elecciones generales 29N",
+     "resultados electorales",
+     "Congreso de los Diputados",
+     "escaños",
+     "PP",
+     "PSOE",
+     "VOX",
+     "mayoría absoluta"
+    ]
+   ],
+   "rel": [
+    "29n-escrutinio-directo",
+    "29n-resultados-andalucia",
+    "29n-pactos-directo"
+   ]
+  },
+  {
+   "id": "29n-resultados-alcala",
+   "sec": "politica",
+   "kicker": "Elecciones 29N",
+   "iso": "2026-11-30",
+   "hora": "00:40",
+   "src": "Ministerio del Interior",
+   "fuente_url": "https://resultados.29neleccionesgenerales.es/",
+   "firma": "Redacción El Panadero",
+   "elaboracion": "ia",
+   "title": "El PP gana las generales del 29N en Alcalá de Guadaíra con el 29,47 % y el PSOE pasa a segunda fuerza",
+   "sub": "Con el 100 % escrutado, VOX es tercero con el 18,84 % y ADELANTE ANDALUCÍA, cuarta con el 16,95 %; la participación llega al 78,01 %, 12 puntos más que en 2023",
+   "caption": "Porcentaje de voto al Congreso por candidatura en Alcalá de Guadaíra en las generales del 29 de noviembre de 2026, frente a las de julio de 2023, con el escrutinio provisional del Ministerio del Interior.",
+   "foto": "29n-resultados-alcala-gfx-0040.jpg",
+   "fotocredito": "Gráfico El Panadero",
+   "encuadre": "contain",
+   "claves": [
+    "El PP es la candidatura más votada al Congreso en Alcalá de Guadaíra en las generales del 29 de noviembre de 2026, con 14.199 votos (29,47 %) y el 100 % de las mesas escrutadas, según el Ministerio del Interior.",
+    "El PSOE, primero en julio de 2023 con el 36,05 %, queda segundo con 12.488 votos (25,92 %), 1.711 menos que el PP.",
+    "VOX sube del 15,48 % al 18,84 % y ADELANTE ANDALUCÍA, que no se presentó en la provincia de Sevilla en 2023, logra el 16,95 %.",
+    "La participación es del 78,01 %, frente al 66,01 % de 2023: votan 48.723 personas, 9.400 más."
+   ],
+   "body": [
+    "El PP ha sido la candidatura más votada al Congreso de los Diputados en Alcalá de Guadaíra en las elecciones generales del domingo 29 de noviembre de 2026. Con las 107 mesas escrutadas, suma 14.199 votos, el 29,47 % de los válidos, según el escrutinio provisional del Ministerio del Interior. El PSOE queda segundo con 12.488 votos.",
+    "La diferencia entre las dos primeras candidaturas es de 1.711 votos. El PSOE obtiene el 25,92 %; VOX es tercero con 9.079 votos (18,84 %), y ADELANTE ANDALUCÍA, cuarta con 8.169 (16,95 %). Les siguen SALF, con 1.755 votos (3,64 %); FA, con 1.240 (2,57 %), y PACMA, con 305 (0,63 %). El resto de candidaturas no llega al 0,5 %.",
+    "## Cambio en el primer puesto respecto a 2023",
+    "En las generales del 23 de julio de 2023, el PSOE fue primero en Alcalá con 13.955 votos (36,05 %); el PP, segundo con 11.797 (30,47 %); VOX, tercero con 5.995 (15,48 %), y SUMAR, cuarto con 5.563 (14,37 %). PP y PSOE intercambian ahora las dos primeras posiciones, y el cuarto puesto, que entonces ocupó SUMAR, es para ADELANTE ANDALUCÍA, que en 2023 no concurrió en la provincia de Sevilla.",
+    "El PP gana 2.402 votos respecto a 2023, aunque su porcentaje baja un punto por el aumento de la participación. El PSOE pierde 1.467 votos y 10,13 puntos. VOX suma 3.084 votos más y sube 3,36 puntos. El PSOE había sido el partido más votado en el municipio en las cuatro generales celebradas entre 2016 y 2023, según el análisis por secciones de El Panadero con datos de Interior.",
+    "Han votado 48.723 personas de un censo de 62.454, el 78,01 %, frente al 66,01 % de 2023, cuando votaron 39.323. Hubo 611 votos en blanco y 547 nulos. La participación de Alcalá queda 2,76 puntos por debajo de la provincial, del 80,77 % con el 99,65 % escrutado. La evolución de la jornada está en la pieza de participación.",
+    "## Dos Hermanas y Utrera",
+    "El PP también es primero en los municipios cercanos. En Dos Hermanas, con el 98,4 % escrutado, logra el 30 %, frente al 26,64 % del PSOE, el 18,61 % de VOX y el 16,45 % de ADELANTE ANDALUCÍA. En Utrera, con el recuento completo, el PP suma el 30,7 %; el PSOE, el 26,59 %; VOX, el 21,13 %, y ADELANTE ANDALUCÍA, el 13,69 %. En 2023, el PSOE ganó en los dos municipios, con el 36,97 % y el 36,11 %.",
+    "En la circunscripción de Sevilla, con el 99,65 % escrutado, PP y PSOE logran cuatro escaños cada uno, y VOX y ADELANTE ANDALUCÍA, dos. El recuento provincial y nacional se sigue en <a href='#29n-escrutinio-directo'>el escrutinio en directo</a>.",
+    "<span class='howto'><b>Resultados provisionales.</b> Son los datos que el Ministerio del Interior publica la noche electoral en resultados.29neleccionesgenerales.es, consultables por municipio y por mesa. No incluyen el voto de los residentes en el extranjero. Los resultados oficiales salen del escrutinio general que hacen las juntas electorales a partir del miércoles siguiente a la votación.</span>"
+   ],
+   "seo": [
+    "resultados-elecciones-generales-29n-alcala-guadaira",
+    "Resultados del 29N en Alcalá: el PP gana con el 29,47 %",
+    "El PP gana las generales del 29N en Alcalá de Guadaíra con el 29,47 % y el PSOE es segundo con el 25,92 %, con el 100 % escrutado. Comparación con 2023.",
+    [
+     "elecciones generales 29N",
+     "resultados electorales",
+     "Alcalá de Guadaíra",
+     "PP",
+     "PSOE",
+     "VOX",
+     "ADELANTE ANDALUCÍA",
+     "Ministerio del Interior"
+    ]
+   ],
+   "rel": [
+    "29n-escrutinio-directo",
+    "29n-participacion-alcala",
+    "alcala-generales-secciones-2016-2023"
+   ],
+   "actualizada": "2026-11-30T00:40"
   }
  ]
 };

@@ -272,7 +272,7 @@ function section(sec) {
   if (sec === "opinion") return `<main class="front v2">${SectionHead(name, list.length + (list.length === 1 ? " columna" : " columnas"))}<div style="max-width:var(--article-w)">${OpinionBox(list, { title: "", showSub: true })}</div></main>`;
   const [first, ...more] = list;
   return `<main class="front v2">
-    ${SectionHead(name, list.length + (list.length === 1 ? " noticia" : " noticias") + " · últimos 30 días")}
+    ${SectionHead(name, list.length + (list.length === 1 ? " noticia" : " noticias"))}
     <div class="lower">
       <div class="blocks">
         ${first ? `<section class="sec-lead">${Card(first, { variant: "lead", photo: true, sub: true })}</section>` : ""}
